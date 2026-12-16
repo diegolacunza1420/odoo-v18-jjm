@@ -1,0 +1,4957 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * web_studio
+#
+# Translators:
+# Martin Trigaux <mat@odoo.com>, 2017
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+# Bone NI <bounkirdni@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 11.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 17:44+0000\n"
+"PO-Revision-Date: 2026-10-27 12:31+0000\n"
+"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-18/web_studio/"
+"lo/>\n"
+"Language: lo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid ""
+"\n"
+"                <p class=\"o_view_nocontent_smiling_face\">\n"
+"                    This is your new action.\n"
+"                </p>\n"
+"                <p>By default, it contains a list and a form view and "
+"possibly\n"
+"                    other view types depending on the options you chose for "
+"your model.\n"
+"                </p>\n"
+"                <p>\n"
+"                    You can start customizing these screens by clicking on "
+"the Studio icon on the\n"
+"                    top right corner (you can also customize this help "
+"message there).\n"
+"                </p>\n"
+"            "
+msgstr ""
+"\n"
+"                <p class=\"o_view_nocontent_smiling_face\">\n"
+"                    ນີ້ຄືການດຳເນີນການໃໝ່ຂອງທ່ານ.\n"
+"                </p>\n"
+"                <p>ໂດຍຄ່າເລີ່ມຕົ້ນ, ມັນປະກອບມີລາຍການ ແລະ ມຸມມອງແບບຟອມ ແລະ ອາດຈະມີ\n"
+"                    ມຸມມອງປະເພດອື່ນໆ ຂຶ້ນຢູ່ກັບຕົວເລືອກທີ່ທ່ານເລືອກສຳລັບໂມເດວຂອງທ່ານ.\n"
+"                </p>\n"
+"                <p>\n"
+"                    ທ່ານສາມາດເລີ່ມປັບແຕ່ງໜ້າຈໍເຫຼົ່ານີ້ໄດ້ໂດຍການຄລິກທີ່ໄອຄອນ Studio ຢູ່\n"
+"                    ມຸມຂວາເທິງ (ທ່ານຍັງສາມາດປັບແຕ່ງຂໍ້ຄວາມຊ່ວຍເຫຼືອນີ້ໄດ້ຢູ່ທີ່ນັ້ນ).\n"
+"                </p>\n"
+"            "
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor.js:0
+msgid ""
+"\n"
+"    There are no many2one fields related to the current model.\n"
+"    To create a one2many field on the current model, you must first create "
+"its many2one counterpart on the model you want to relate to.\n"
+msgstr ""
+"\n"
+"    ບໍ່ມີຟິວ many2one ທີ່ກ່ຽວຂ້ອງກັບໂມເດວປະຈຸບັນ.\n"
+"    ເພື່ອສ້າງຟິວ one2many ໃນໂມເດວປະຈຸບັນ, ກ່ອນອື່ນທ່ານຕ້ອງສ້າງ many2one "
+"ທີ່ຄູ່ກັນໃນໂມເດວທີ່ທ່ານຕ້ອງການເຊື່ອມໂຍງກ່ອນ.\n"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid ""
+" <p class=\"o_view_nocontent_empty_report\">\n"
+"                Add a new report\n"
+"            </p>\n"
+"            "
+msgstr ""
+" <p class=\"o_view_nocontent_empty_report\">\n"
+"                ເພີ່ມລາຍງານໃໝ່\n"
+"            </p>\n"
+"            "
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid ""
+" <p class=\"o_view_nocontent_smiling_face\">\n"
+"                Add a new filter\n"
+"            </p>\n"
+"            "
+msgstr ""
+" <p class=\"o_view_nocontent_smiling_face\">\n"
+"                ເພີ່ມຕົວຕອງໃໝ່\n"
+"            </p>\n"
+"            "
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid " until %s"
+msgstr " ຈົນເຖິງ %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "\" failed."
+msgstr "\" ບໍ່ສຳເລັດ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "%(user_name)s delegated approval rights to %(delegate_to)s"
+msgstr "%(user_name)s ໄດ້ມອບສິດການອະນຸມັດໃຫ້ແກ່ %(delegate_to)s"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"%(user_name)s has set approval rights from %(previous_approvers)s to %"
+"(next_approvers)s"
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "%(user_name)s revoked their delegation to %(revoked_users)s"
+msgstr "%(user_name)s ໄດ້ຍົກເລີກການມອບສິດໃຫ້ກັບ %(revoked_users)s"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/report.py:0
+msgid "%s Report"
+msgstr "ລາຍງານ %s"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_export_model.py:0
+msgid "%s record(s)"
+msgstr "%s ລາຍການ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_kanban_view
+msgid ""
+"<i role=\"img\" class=\"fa fa-user-times\" title=\"Exclusive approval\"/>"
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid ""
+"<p class=\"o_view_nocontent_smiling_face\">\n"
+"                Add a new access control list\n"
+"            </p>\n"
+"            "
+msgstr ""
+"<p class=\"o_view_nocontent_smiling_face\">\n"
+"                ເພີ່ມລາຍການຄວບຄຸມການເຂົ້າເຖິງໃໝ່\n"
+"            </p>\n"
+"            "
+
+#. module: web_studio
+#: model_terms:web_tour.tour,rainbow_man_message:web_studio.web_studio_new_app_tour
+msgid "<span><b>Good job!</b> You went through all steps of this tour.</span>"
+msgstr "<span><b>ເກັ່ງຫຼາຍ!</b> ທ່ານໄດ້ຜ່ານທຸກຂັ້ນຕອນຂອງການແນະນໍານີ້ແລ້ວ.</span>"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_model.js:0
+msgid "A field with the same name already exists."
+msgstr "ມີຟິວທີ່ມີຊື່ດຽວກັນນີ້ຢູ່ແລ້ວ."
+
+#. module: web_studio
+#: model:ir.model.constraint,message:web_studio.constraint_studio_approval_entry_uniq_combination
+msgid "A rule can only be approved/rejected once per record."
+msgstr "ກົດລະບຽບສາມາດຖືກອະນຸມັດ/ປະຕິເສດໄດ້ພຽງຄັ້ງດຽວຕໍ່ແຖວຂໍ້ມູນ."
+
+#. module: web_studio
+#: model:ir.model.constraint,message:web_studio.constraint_studio_approval_rule_method_or_action_together
+msgid "A rule must apply to an action or a method (but not both)."
+msgstr "ກົດລະບຽບຕ້ອງນຳໃຊ້ກັບການດຳເນີນການ ຫຼື ວິທີການ (ແຕ່ບໍ່ແມ່ນທັງສອງ)."
+
+#. module: web_studio
+#: model:ir.model.constraint,message:web_studio.constraint_studio_approval_rule_method_or_action_not_null
+msgid "A rule must apply to an action or a method."
+msgstr "ກົດລະບຽບຕ້ອງນຳໃຊ້ກັບການດຳເນີນການ ຫຼື ວິທີການ."
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_ir_model__abstract
+msgid "Abstract"
+msgstr "Abstract"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+msgid "Access Control"
+msgstr "ການຄວບຄຸມການເຂົ້າເຖິງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "Access Control Lists"
+msgstr "ລາຍການຄວບຄຸມການເຂົ້າເຖິງ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_res_groups
+msgid "Access Groups"
+msgstr "ກຸ່ມການເຂົ້າເຖິງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/pivot/pivot_editor_sidebar.xml:0
+msgid "Access records from cell"
+msgstr "ເຂົ້າເຖິງຂໍ້ມູນຈາກເຊວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "Access records from graph"
+msgstr "ເຂົ້າເຖິງຂໍ້ມູນຈາກກຣາບ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_mail_activity_type__category
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__action_id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__action_id
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_search_view
+msgid "Action"
+msgstr "ການດຳເນີນການ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_needaction
+msgid "Action Needed"
+msgstr "ຕ້ອງດຳເນີນການ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_actions_act_window
+msgid "Action Window"
+msgstr "ໜ້າຕ່າງການດຳເນີນການ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_actions_act_window_view
+msgid "Action Window View"
+msgstr "ມຸມມອງໜ້າຕ່າງການດຳເນີນການ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Action to approve:"
+msgstr "ການດຳເນີນການທີ່ຈະອະນຸມັດ:"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Action to run"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+msgid "Action's title"
+msgstr "ຫົວຂໍ້ຂອງການດຳເນີນການ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Action: %s"
+msgstr "ການກະທຳ: %s"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_actions_actions
+msgid "Actions"
+msgstr "ການປະຕິບັດ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_mail_activity_type__category
+msgid ""
+"Actions may trigger specific behavior like opening calendar view or "
+"automatically mark as done when a document is uploaded"
+msgstr ""
+"ການດຳເນີນການອາດຈະກະຕຸ້ນພຶດຕິກຳສະເພາະ ເຊັ່ນ: ການເປີດມຸມມອງປະຕິທິນ ຫຼື "
+"ໝາຍວ່າສຳເລັດໂດຍອັດຕະໂນມັດເມື່ອມີການອັບໂຫຼດເອກະສານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/map_new_view_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/new_view_dialog.xml:0
+msgid "Activate View"
+msgstr "ເປີດໃຊ້ງານມຸມມອງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__active
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_search_view
+msgid "Active"
+msgstr "ເປີດໃຊ້ງານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+#: model:ir.model,name:web_studio.model_mail_activity
+msgid "Activity"
+msgstr "ກິດຈະກຳ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_mail_activity_type
+msgid "Activity Type"
+msgstr "ປະເພດກິດຈະກຳ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "Activity view unavailable on this model"
+msgstr "ມຸມມອງກິດຈະກຳບໍ່ມີໃຫ້ໃຊ້ໃນໂມເດວນີ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor_sidebar.js:0
+msgid "Add"
+msgstr "ເພີ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/chatter_container.xml:0
+msgid "Add Chatter Widget"
+msgstr "ເພີ່ມວິດເຈັດການສົນທະນາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "Add Picture"
+msgstr "ເພີ່ມຮູບພາບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Add a Button"
+msgstr "ເພີ່ມປຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Add a button"
+msgstr "ເພີ່ມປຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "Add a pipeline status bar"
+msgstr "ເພີ່ມແຖບສະຖານະຂັ້ນຕອນການເຮັດວຽກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_compiler_legacy.js:0
+msgid "Add a priority"
+msgstr "ເພີ່ມລະດັບຄວາມສຳຄັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid "Add an approval step"
+msgstr "ເພີ່ມຂັ້ນຕອນການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_compiler_legacy.js:0
+msgid "Add an avatar"
+msgstr "ເພີ່ມຮູບຕົວແທນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Add details to your records with an embedded list view"
+msgstr "ເພີ່ມລາຍລະອຽດໃຫ້ກັບຂໍ້ມູນຂອງທ່ານດ້ວຍມຸມມອງລາຍການແບບຝັງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Add new value"
+msgstr "ເພີ່ມຄ່າໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Add record at the bottom"
+msgstr "ເພີ່ມຂໍ້ມູນຢູ່ລຸ່ມສຸດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Add record on top"
+msgstr "ເພີ່ມຂໍ້ມູນຢູ່ເທິງສຸດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_compiler_legacy.js:0
+msgid "Add tags"
+msgstr "ເພີ່ມແທັກ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__additional_export_data
+msgid "Additional Export Data"
+msgstr "ຂໍ້ມູນສົ່ງອອກເພີ່ມເຕີມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Additional Fields"
+msgstr "ຟິວເພີ່ມເຕີມ"
+
+#. module: web_studio
+#: model_terms:ir.actions.act_window,help:web_studio.action_models_to_export
+msgid "Additional Studio Exports"
+msgstr "ການສົ່ງອອກ Studio ເພີ່ມເຕີມ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__additional_models
+msgid "Additional models to export"
+msgstr "ຕົວແບບເພີ່ມເຕີມທີ່ຈະສົ່ງອອກ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_export_wizard__additional_models
+msgid ""
+"Additional models you may choose to export in addition to the Studio "
+"customizations"
+msgstr "ຕົວແບບເພີ່ມເຕີມທີ່ທ່ານອາດເລືອກສົ່ງອອກ ນອກເໜືອຈາກການປັບແຕ່ງ Studio"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "Aggregate"
+msgstr "ລວມຍອດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+msgid "All Day"
+msgstr "ໝົດມື້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid ""
+"All changes done to the report's structure will be discarded and the report "
+"will be reset to its factory settings."
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"All set? You are just one click away from <b>generating your first app</b>."
+msgstr "ພ້ອມແລ້ວບໍ? ທ່ານພຽງແຕ່ຄລິກດຽວກໍຈະສາມາດ <b>ສ້າງແອັບທຳອິດຂອງທ່ານ</b> ໄດ້ແລ້ວ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Allow Resequencing"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/limit_group_visibility/limit_group_visibility.xml:0
+msgid "Allow visibility to groups"
+msgstr "ອະນຸຍາດໃຫ້ເບິ່ງເຫັນສະເພາະກຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+#: code:addons/web_studio/static/src/approval/approval_hook.js:0
+msgid "An approval is missing"
+msgstr "ຍັງຂາດການອະນຸມັດ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_delegate_approvers
+msgid "Apply"
+msgstr "ນຳໃຊ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Approval"
+msgstr "ການອະນຸມັດ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+msgid "Approval Entries"
+msgstr "ລາຍການການອະນຸມັດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__approval_group_id
+msgid "Approval Group"
+msgstr "ກຸ່ມຜູ້ນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid "Approval Order"
+msgstr "ລຳດັບການອະນຸມັດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__rule_id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__rule_id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__approval_rule_id
+msgid "Approval Rule"
+msgstr "ກົດລະບຽບການອະນຸມັດ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_approval_rule_approver
+msgid "Approval Rule Approvers Enriched"
+msgstr "ຜູ້ອະນຸມັດຕາມກົດການອະນຸມັດແບບລະອຽດ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_approval_rule_delegate
+msgid "Approval Rule Delegate"
+msgstr "ຜູ້ຮັບມອບສິດກົດການອະນຸມັດ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_button_configuration_search_view
+msgid "Approval Rules"
+msgstr "ກົດລະບຽບການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid "Approvals"
+msgstr "ການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Approvals %(model_name)s"
+msgstr "ການອະນຸມັດ %(model_name)s"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Approvals can only be done on a method or an action, not both."
+msgstr "ການອະນຸມັດສາມາດເຮັດໄດ້ໃນວິທີການ ຫຼື ການດຳເນີນການເທົ່ານັ້ນ, ບໍ່ສາມາດເຮັດທັງສອງຢ່າງໄດ້."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Approvals missing"
+msgstr "ຍັງຂາດການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Approve"
+msgstr "ອະນຸມັດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__approved
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+msgid "Approved"
+msgstr "ອະນຸມັດແລ້ວ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.notify_approval
+msgid "Approved <i class=\"fa fa-thumbs-up text-success\"/>"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Approved on"
+msgstr "ອະນຸມັດເມື່ອ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__user_id
+msgid "Approved/rejected by"
+msgstr "ອະນຸມັດ/ປະຕິເສດໂດຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid "Approver Group"
+msgstr "ກຸ່ມຜູ້ອະນຸມັດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__approver_log_ids
+msgid "Approver Log"
+msgstr "ບັນທຶກຜູ້ອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__approver_ids
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__approver_ids
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_delegate_approvers
+msgid "Approvers"
+msgstr "ຜູ້ອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Archive deprecated records"
+msgstr "ເກັບຂໍ້ມູນທີ່ບໍ່ໃຊ້ແລ້ວເຂົ້າສາງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_button_configuration_search_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view
+msgid "Archived"
+msgstr "ເກັບເຂົ້າສາງແລ້ວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Archiving"
+msgstr "ກຳລັງເກັບເຂົ້າສາງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.js:0
+msgid "Are you sure you want to remove the selection values?"
+msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບຄ່າຕົວເລືອກເຫຼົ່ານີ້ອອກ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/sidebar_properties_toolbox/sidebar_properties_toolbox.js:0
+msgid "Are you sure you want to remove this %s from the view?"
+msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລຶບ %s ນີ້ອອກຈາກມຸມມອງ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.js:0
+msgid "Are you sure you want to reset the background image?"
+msgstr "ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການລ້າງຄ່າຮູບພື້ນຫຼັງ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/edition_flow.js:0
+msgid ""
+"Are you sure you want to restore the default view?\r\n"
+"All customization done with studio on this view will be lost."
+msgstr ""
+"ທ່ານແນ່ໃຈບໍວ່າຕ້ອງການກັບຄືນສູ່ມຸມມອງເລີ່ມຕົ້ນ?\r\n"
+"ການປັບແຕ່ງທັງໝົດທີ່ເຮັດດ້ວຍ Studio ໃນມຸມມອງນີ້ຈະສູນຫາຍໄປ."
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__is_demo_data
+msgid "As Demo"
+msgstr "ເປັນຂໍ້ມູນຕົວຢ່າງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Ascending"
+msgstr "ຮຽງລຳດັບຈາກໜ້ອຍຫາຫຼາຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Assign a responsible to each record"
+msgstr "ມອບໝາຍຜູ້ຮັບຜິດຊອບໃຫ້ແຕ່ລະຂໍ້ມູນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Assign dates and visualize records in a calendar"
+msgstr "ກຳນົດວັນທີ ແລະ ສະແດງຂໍ້ມູນໃນປະຕິທິນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Attach a picture to a record"
+msgstr "ແນບຮູບພາບໃສ່ຂໍ້ມູນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_attachment_count
+msgid "Attachment Count"
+msgstr "ຈຳນວນເອກະສານຕິດຄັດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__include_attachment
+msgid "Attachments"
+msgstr "ໄຟລ໌ຄັດຕິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+msgid "Autocompletion Fields"
+msgstr "ຟິວຕື່ມຂໍ້ມູນອັດຕະໂນມັດ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_base_automation
+msgid "Automation Rule"
+msgstr "ກົດເກນອັດຕະໂນມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+msgid "Automations"
+msgstr "ລະບົບອັດຕະໂນມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "Average"
+msgstr "ຄ່າສະເລ່ຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Average of %s"
+msgstr "ຄ່າສະເລ່ຍຂອງ %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Awaiting approval"
+msgstr "ກຳລັງລໍຖ້າການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+msgid "Backwards"
+msgstr "ຖອຍຫຼັງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor.js:0
+msgid "Bar"
+msgstr "ກຣາບແທ່ງ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_base
+msgid "Base"
+msgstr "ພື້ນຖານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.js:0
+msgid "Blank"
+msgstr "ວ່າງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Blocked"
+msgstr "ຖືກບລັອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Bold"
+msgstr "ຕົວໜາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.js:0
+msgid "Business header/footer"
+msgstr "ສ່ວນຫົວ/ສ່ວນທ້າຍທາງທຸລະກິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/properties/kanban_button_properties/kanban_button_properties.js:0
+msgid "Button"
+msgstr "ປຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Buttons Properties"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/properties/aside_properties/aside_properties.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/properties/div_properties/div_properties.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/properties/footer_properties/footer_properties.xml:0
+msgid "CSS style"
+msgstr "ຮູບແບບ CSS"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Calendar"
+msgstr "ປະຕິທິນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Call a method"
+msgstr "ຮຽກໃຊ້ເມທອດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/form_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Can Create"
+msgstr "ສາມາດສ້າງໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/form_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Can Delete"
+msgstr "ສາມາດລຶບໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/form_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Can Edit"
+msgstr "ສາມາດແກ້ໄຂໄດ້"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__can_validate
+msgid "Can be approved"
+msgstr "ສາມາດອະນຸມັດໄດ້"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Can't patch 'create', 'write' and 'unlink'."
+msgstr "ບໍ່ສາມາດປັບແປງ (patch) 'create', 'write' ແລະ 'unlink' ໄດ້."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Can't patch private methods."
+msgstr "ບໍ່ສາມາດປັບແປງ (patch) ເມທອດສ່ວນຕົວ (private methods) ໄດ້."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/editor/new_model_item/new_model_item.xml:0
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/map_new_view_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/new_view_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+#: code:addons/web_studio/static/src/client_action/studio_home_menu/icon_creator_dialog/icon_creator_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/field_selector_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/field_configuration.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+#: model_terms:ir.ui.view,arch_db:web_studio.view_studio_export_wizard
+msgid "Cancel"
+msgstr "ຍົກເລີກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Categorize records with custom tags"
+msgstr "ແຍກປະເພດຂໍ້ມູນດ້ວຍແທັກທີ່ກຳນົດເອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.xml:0
+msgid "Change Background"
+msgstr "ປ່ຽນພື້ນຫຼັງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Change Image"
+msgstr "ປ່ຽນຮູບພາບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Chatter"
+msgstr "ກ່ອງສົນທະນາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "CheckBox"
+msgstr "ກ່ອງໝາຍເລືອກ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_ir_model_data__studio
+msgid "Checked if it has been edited with Studio."
+msgstr "ໝາຍໄວ້ຖ້າຫາກມີການແກ້ໄຂດ້ວຍ Studio."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "Choose an app name"
+msgstr "ເລືອກຊື່ແອັບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+msgid "Choose the name of the menu"
+msgstr "ເລືອກຊື່ຂອງເມນູ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+msgid "Churn"
+msgstr "ອັດຕາການເລີກໃຊ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/class_attribute/class_attribute.xml:0
+msgid "Class"
+msgstr "ຄຼາສ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Click to edit messaging features on your model."
+msgstr "ຄລິກເພື່ອແກ້ໄຂຄຸນສົມບັດການສົ່ງຂໍ້ຄວາມໃນໂມເດວຂອງທ່ານ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/studio_approval.xml:0
+msgid "Click to see all approval rules."
+msgstr "ຄລິກເພື່ອເບິ່ງກົດລະບຽບການອະນຸມັດທັງໝົດ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+#: code:addons/web_studio/static/src/client_action/navbar/navbar.xml:0
+#: code:addons/web_studio/static/src/client_action/xml_resource_editor/xml_resource_editor.xml:0
+msgid "Close"
+msgstr "ປິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Cohort"
+msgstr "ກຸ່ມວິເຄາະ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Color"
+msgstr "ສີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+msgid "Color Picker"
+msgstr "ຕົວເລືອກສີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/form_editor_sidebar.js:0
+msgid "Column"
+msgstr "ຖັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/pivot/pivot_editor_sidebar.xml:0
+msgid "Column grouping"
+msgstr "ການຈັດກຸ່ມຕາມຖັນ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_res_company
+msgid "Companies"
+msgstr "ບໍລິສັດຕ່າງໆ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_structures.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+msgid "Components"
+msgstr "ອົງປະກອບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Conditional"
+msgstr "ແບບມີເງື່ອນໄຂ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__conditional
+msgid "Conditional Rule"
+msgstr "ກົດລະບຽບແບບມີເງື່ອນໄຂ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+#: code:addons/web_studio/models/ir_ui_menu.py:0
+msgid "Configuration"
+msgstr "ການຕັ້ງຄ່າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_model_item/new_model_item.xml:0
+msgid "Configure Model"
+msgstr "ຕັ້ງຄ່າໂມເດວ"
+
+#. module: web_studio
+#: model_terms:ir.actions.act_window,help:web_studio.action_models_to_export
+msgid ""
+"Configure additional models to export with Studio, such as records that hold "
+"configuration information or demo data."
+msgstr "ຕັ້ງຄ່າຕົວແບບເພີ່ມເຕີມເພື່ອສົ່ງອອກດ້ວຍ Studio ເຊັ່ນ: ຂໍ້ມູນທີ່ມີຂໍ້ມູນການຕັ້ງຄ່າ ຫຼື ຂໍ້ມູນຕົວຢ່າງ."
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_studio_export_wizard
+msgid "Configure data and demo data to export"
+msgstr "ຕັ້ງຄ່າຂໍ້ມູນ ແລະ ຂໍ້ມູນຕົວຢ່າງທີ່ຈະສົ່ງອອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+msgid "Configure model"
+msgstr "ຕັ້ງຄ່າຕົວແບບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+#: code:addons/web_studio/static/src/client_action/studio_home_menu/icon_creator_dialog/icon_creator_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/field_selector_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/field_configuration.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Confirm"
+msgstr "ຢືນຢັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.js:0
+msgid "Confirmation"
+msgstr "ການຢືນຢັນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Contact"
+msgstr "ຜູ້ຕິດຕໍ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/map_new_view_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Contact Field"
+msgstr "ຟິວຜູ້ຕິດຕໍ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/map_new_view_dialog.js:0
+msgid "Contact Field Required"
+msgstr "ຈຳເປັນຕ້ອງມີຟິວຜູ້ຕິດຕໍ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Contact details"
+msgstr "ລາຍລະອຽດຜູ້ຕິດຕໍ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "Context"
+msgstr "ບໍລິບົດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Continue to configure some typical behaviors for your new type of object."
+msgstr "ດຳເນີນການຕັ້ງຄ່າພຶດຕິກຳທົ່ວໄປບາງຢ່າງສຳລັບວັດຖຸປະເພດໃໝ່ຂອງທ່ານ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.js:0
+msgid "Could not change the background"
+msgstr "ບໍ່ສາມາດປ່ຽນພື້ນຫຼັງໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.js:0
+msgid "Create Menu"
+msgstr "ສ້າງເມນູ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_model_item/new_model_item.js:0
+msgid "Create Model"
+msgstr "ສ້າງໂມເດວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_model_item/new_model_item.xml:0
+msgid "Create a new Model"
+msgstr "ສ້າງໂມເດວໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Create your <b>selection values</b> (e.g.: Romance, Polar, Fantasy, etc.)"
+msgstr "ສ້າງ <b>ຄ່າຕົວເລືອກຂອງທ່ານ</b> (ເຊັ່ນ: ໂຣແມນຕິກ, ແຟນຕາຊີ, ແລະອື່ນໆ)"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "Create your App"
+msgstr "ສ້າງແອັບຂອງທ່ານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "Create your app"
+msgstr "ສ້າງແອັບຂອງທ່ານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "Create your first menu"
+msgstr "ສ້າງເມນູທຳອິດຂອງທ່ານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+msgid "Create your menu"
+msgstr "ສ້າງເມນູຂອງທ່ານ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__create_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__create_uid
+msgid "Created by"
+msgstr "ສ້າງໂດຍ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__create_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__create_date
+msgid "Created on"
+msgstr "ສ້າງເມື່ອ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "Creating this type of view is not currently supported in Studio."
+msgstr "ການສ້າງມຸມມອງປະເພດນີ້ຍັງບໍ່ທັນຮອງຮັບໃນ Studio ເທື່ອ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Currency"
+msgstr "ສະກຸນເງິນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Current model:"
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_menu.py:0
+msgid "Custom Configuration"
+msgstr "ການຕັ້ງຄ່າແບບກຳນົດເອງ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_base_module_uninstall__custom_fields
+msgid "Custom Fields"
+msgstr "ຟິວກຳນົດເອງ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_base_module_uninstall__custom_models
+msgid "Custom Models"
+msgstr "ໂໂມເດວກຳນົດເອງ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_base_module_uninstall__custom_reports
+msgid "Custom Reports"
+msgstr "ລາຍງານກຳນົດເອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Custom Sorting"
+msgstr "ການຮຽງລຳດັບແບບກຳນົດເອງ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_base_module_uninstall__custom_views
+msgid "Custom Views"
+msgstr "ມຸມມອງກຳນົດເອງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Custom field names cannot contain double underscores."
+msgstr "ຊື່ຟິວກຳນົດເອງບໍ່ສາມາດມີເຄື່ອງໝາຍຂີດກ້ອງສອງອັນຕິດກັນໄດ້."
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_base_module_uninstall_studio
+msgid "Custom fields:"
+msgstr "ຟິວກຳນົດເອງ:"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_base_module_uninstall_studio
+msgid "Custom models:"
+msgstr "ໂໂມເດວກຳນົດເອງ:"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_base_module_uninstall_studio
+msgid "Custom reports:"
+msgstr "ລາຍງານກຳນົດເອງ:"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_base_module_uninstall_studio
+msgid "Custom views:"
+msgstr "ມຸມມອງກຳນົດເອງ:"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_base_module_uninstall_studio
+msgid "Customization made with Studio will be permanently lost"
+msgstr "ການປັບແຕ່ງທີ່ເຮັດດ້ວຍ Studio ຈະສູນຫາຍໄປຢ່າງຖາວອນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_xml/report_editor_xml.xml:0
+msgid "DIFF"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/models/ir_ui_view.py:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Date"
+msgstr "ວັນທີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Date & Calendar"
+msgstr "ວັນທີ ແລະ ປະຕິທິນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__date_to
+msgid "Date To"
+msgstr "ຫາວັນທີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Date range & Gantt"
+msgstr "ຊ່ວງວັນທີ ແລະ Gantt"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Datetime"
+msgstr "ວັນທີ ແລະ ເວລາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Day"
+msgstr "ວັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Day Precision"
+msgstr "ຄວາມລະອຽດຂອງມື້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Decimal"
+msgstr "ເລກທົດສະນິຍົມ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Default %(view_type)s view for %(model)s"
+msgstr "ມຸມມອງ %(view_type)s ເລີ່ມຕົ້ນສຳລັບ %(model)s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+msgid "Default Display Mode"
+msgstr "ໂໝດການສະແດງຜົນເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__default_export_data
+msgid "Default Export Data"
+msgstr "ຂໍ້ມູນສົ່ງອອກເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Default Group By"
+msgstr "ຈັດກຸ່ມຕາມຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Default Group by"
+msgstr "ຈັດກຸ່ມຕາມຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Default Range"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Default Scale"
+msgstr "ມາດຕາສ່ວນເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/sidebar_view_toolbox/sidebar_view_toolbox.xml:0
+#: model:ir.model,name:web_studio.model_ir_default
+msgid "Default Values"
+msgstr "ຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Default value"
+msgstr "ຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+msgid "Default view"
+msgstr "ມຸມມອງເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Define start/end dates and visualize records in a Gantt chart"
+msgstr "ກຳນົດວັນທີເລີ່ມຕົ້ນ/ສິ້ນສຸດ ແລະ ສະແດງຂໍ້ມູນໃນແຜນພູມ Gantt"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_export_model__updatable
+msgid "Defines if the records would be updated during a module update."
+msgstr "ກຳນົດວ່າຂໍ້ມູນຈະຖືກອັບເດດໃນລະຫວ່າງການອັບເດດໂມດູນຫຼືບໍ່."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__notification_order
+msgid "Defines the sequential order in which the approvals are requested."
+msgstr "ກຳນົດລຳດັບຂັ້ນຕອນໃນການຮ້ອງຂໍການອະນຸມັດ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+msgid "Delay Field"
+msgstr "ຟິວໄລຍະເວລາຊັກຊ້າ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_kanban_view
+msgid "Delegate"
+msgstr "ມອບສິດ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Delegate to"
+msgstr "ມອບສິດໃຫ້ແກ່"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/qweb_table_plugin.js:0
+#: model_terms:ir.ui.view,arch_db:web_studio.act_report_xml_view_kanban
+msgid "Delete"
+msgstr "ລຶບ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__is_demo_data
+msgid "Demo"
+msgstr "ຕົວຢ່າງ (Demo)"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Dense"
+msgstr "ແໜ້ນໜາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Descending"
+msgstr "ຮຽງລຳດັບຈາກຫຼາຍຫາໜ້ອຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message
+msgid "Description"
+msgstr "ຄຳອະທິບາຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/icon_creator/icon_creator.xml:0
+msgid "Design your Icon"
+msgstr "ອອກແບບໄອຄອນຂອງທ່ານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+msgid "Disable View"
+msgstr "ປິດໃຊ້ງານມຸມມອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_snackbar.xml:0
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_delegate_approvers
+msgid "Discard"
+msgstr "ຍົກເລີກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Discard changes"
+msgstr "ຍົກເລີກການປ່ຽນແປງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Display Mode"
+msgstr "ໂໝດການສະແດງຜົນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__display_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__display_name
+msgid "Display Name"
+msgstr "ຊື່ທີ່ສະແດງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Display Total row"
+msgstr "ສະແດງແຖວລວມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Display Unavailability"
+msgstr "ສະແດງເວລາທີ່ບໍ່ວ່າງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "Displays a textual hint that helps the user when the field is empty."
+msgstr "ສະແດງຂໍ້ຄວາມແນະນຳທີ່ຊ່ວຍຜູ້ໃຊ້ເມື່ອຟິວນັ້ນວ່າງເປົ່າ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_record_legacy.js:0
+msgid "Do you want to add a dropdown with colors?"
+msgstr "ທ່ານຕ້ອງການເພີ່ມລາຍການເລືອກແບບເລື່ອນລົງພ້ອມກັບສີບໍ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__domain
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__domain
+msgid "Domain"
+msgstr "ໂດເມນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Done"
+msgstr "ສຳເລັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Drag & drop <b>another field</b>. Let's try with a <i>selection field</i>."
+msgstr "ລາກ ແລະ ວາງ <b>ຟິວອື່ນ</b>. ລອງໃຊ້ນຳ <i>ຟິວຕົວເລືອກ (Selection)</i> ເບິ່ງ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+msgid "Drag a menu to the right to create a sub-menu"
+msgstr "ລາກເມນູໄປທາງຂວາເພື່ອສ້າງເມນູຍ່ອຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/properties/kanban_cover_properties/kanban_cover_properties.js:0
+msgid "Dropdown"
+msgstr "ດຣັອບດາວ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.act_report_xml_view_kanban
+msgid "Duplicate"
+msgstr "ສ້າງສຳເນົາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Dynamic Table"
+msgstr "ຕາຕະລາງແບບໄດນາມິກ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Edit"
+msgstr "ແກ້ໄຂ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/field_content_overlay.js:0
+msgid "Edit %s view"
+msgstr "ແກ້ໄຂມຸມມອງ %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/studio_home_menu/icon_creator_dialog/icon_creator_dialog.xml:0
+msgid "Edit Application Icon"
+msgstr "ແກ້ໄຂໄອຄອນແອັບພລິເຄຊັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/properties/menu_properties/menu_properties.xml:0
+msgid "Edit Color Picker"
+msgstr "ແກ້ໄຂເຄື່ອງມືເລືອກສີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+msgid "Edit Menu"
+msgstr "ແກ້ໄຂເມນູ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Edit Values"
+msgstr "ແກ້ໄຂຄ່າຕ່າງໆ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+msgid "Edit selection"
+msgstr "ແກ້ໄຂຕົວເລືອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Edit sources"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/xml_resource_editor/xml_resource_editor.js:0
+msgid ""
+"Editing a built-in file through this editor is not advised, as it will "
+"prevent it from being updated during future App upgrades."
+msgstr "ບໍ່ແນະນຳໃຫ້ແກ້ໄຂໄຟລ໌ລະບົບຜ່ານຕົວແກ້ໄຂນີ້ ເພາະຈະເຮັດໃຫ້ບໍ່ສາມາດອັບເດດໄດ້ໃນອະນາຄົດ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Editing item:"
+msgstr "ກຳລັງແກ້ໄຂລາຍການ:"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Email"
+msgstr "ອີເມລ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/chatter_properties/chatter_properties.xml:0
+msgid "Email Alias"
+msgstr "ຊື່ແຝງອີເມລ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_mail_template
+msgid "Email Templates"
+msgstr "ເທມເພລດອີເມລ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_mail_thread
+msgid "Email Thread"
+msgstr "ກະທູ້ອີເມລ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+msgid "Empty List Message"
+msgstr "ຂໍ້ຄວາມເມື່ອລາຍການວ່າງເປົ່າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Enable Mass Editing"
+msgstr "ເປີດໃຊ້ການແກ້ໄຂເປັນກຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Enable Routing"
+msgstr "ເປີດໃຊ້ການວາງເສັ້ນທາງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "End Date"
+msgstr "ວັນທີສິ້ນສຸດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__entry_ids
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view
+msgid "Entries"
+msgstr "ລາຍການ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/studio_view.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_model.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_snackbar.xml:0
+msgid "Error"
+msgstr "ຂໍ້ຜິດພາດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "Error message:"
+msgstr "ຂໍ້ຄວາມຜິດພາດ:"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "Error name:"
+msgstr "ຊື່ຂໍ້ຜິດພາດ:"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__exclusive_user
+msgid "Exclusive Approval"
+msgstr "ການອະນຸມັດພິເສດສະເພາະ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.xml:0
+msgid "Existing Fields"
+msgstr "ຟິວທີ່ມີຢູ່ແລ້ວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.js:0
+msgid "Existing Model"
+msgstr "ໂມເດວທີ່ມີຢູ່ແລ້ວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.xml:0
+#: model_terms:ir.ui.view,arch_db:web_studio.models_to_export_list
+#: model_terms:ir.ui.view,arch_db:web_studio.view_studio_export_wizard
+msgid "Export"
+msgstr "ສົ່ງອອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.js:0
+msgid "External"
+msgstr "ພາຍນອກ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__action_xmlid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__xmlid
+msgid "External ID"
+msgstr "ໄອດີພາຍນອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Fadeout Speed"
+msgstr "ຄວາມໄວໃນການຈາງຫາຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.js:0
+msgid "Fast"
+msgstr "ໄວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+msgid "Favourites"
+msgstr "ລາຍການທີ່ມັກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/field_selector_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Field"
+msgstr "ຟິວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Field Properties"
+msgstr "ຄຸນສົມບັດຂອງຟິວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/field_configuration.js:0
+msgid "Field properties: %s"
+msgstr "ຄຸນສົມບັດຂອງຟິວ: %s"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_model_fields
+msgid "Fields"
+msgstr "ຟິວຕ່າງໆ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__excluded_fields
+#: model_terms:ir.ui.view,arch_db:web_studio.models_to_export_form_view
+msgid "Fields to exclude"
+msgstr "ຟິວທີ່ຈະຍົກເວັ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+#: model_terms:ir.ui.view,arch_db:web_studio.act_report_xml_view_kanban
+msgid "File"
+msgstr "ໄຟລ໌"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "Filename for %s"
+msgstr "ຊື່ໄຟລ໌ສຳລັບ %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.js:0
+msgid "Filter"
+msgstr "ຕົວຕອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+msgid "Filter Rules"
+msgstr "ກົດລະບຽບຕົວຕອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/field_configuration.xml:0
+msgid "Filter label"
+msgstr "ປ້າຍຊື່ຕົວຕອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+#: model:ir.model,name:web_studio.model_ir_filters
+msgid "Filters"
+msgstr "ຕົວຕອງຕ່າງໆ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "First Status"
+msgstr "ສະຖານະທຳອິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "First dimension"
+msgstr "ມິຕິທຳອິດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_follower_ids
+msgid "Followers"
+msgstr "ຜູ້ຕິດຕາມ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "ຜູ້ຕິດຕາມ (ຄູ່ຮ່ວມງານ)"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+msgid "Footer"
+msgstr "ສ່ວນທ້າຍ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"For compatibility purpose with base_automation,approvals on 'create', "
+"'write' and 'unlink' methods are forbidden."
+msgstr ""
+"ເພື່ອຄວາມເຂົ້າກັນໄດ້ກັບ base_automation, ຫ້າມບໍ່ໃຫ້ມີການອະນຸມັດໃນເມທອດ 'create', 'write' "
+"ແລະ 'unlink'."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/limit_group_visibility/limit_group_visibility.xml:0
+msgid "Forbid visibility to groups"
+msgstr "ຫ້າມການເບິ່ງເຫັນສຳລັບກຸ່ມ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_delegate_approvers
+msgid "Forever"
+msgstr "ຕະຫຼອດໄປ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Form"
+msgstr "ຟອມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/xml_resource_editor/xml_resource_editor.xml:0
+msgid "Format"
+msgstr "ຮູບແບບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+msgid "Forward"
+msgstr "ໄປຂ້າງໜ້າ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Future Activities"
+msgstr "ກິດຈະກຳໃນອະນາຄົດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Gantt"
+msgstr "Gantt"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "General views"
+msgstr "ມຸມມອງທົ່ວໄປ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/new_view_dialog.js:0
+msgid "Generate %s View"
+msgstr "ສ້າງມຸມມອງ %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Get contact, phone and email fields on records"
+msgstr "ດຶງຂໍ້ມູນການຕິດຕໍ່, ເບີໂທ ແລະ ອີເມວ ໃນບັນທຶກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Go back"
+msgstr "ກັບຄືນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Go on, you are almost done!"
+msgstr "ຕໍ່ໄປ, ເຈົ້າເກືອບຈະສຳເລັດແລ້ວ!"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Good job! To add more <b>fields</b>, come back to the <i>Add tab</i>."
+msgstr "ເຮັດໄດ້ດີຫຼາຍ! ເພື່ອເພີ່ມ <b>ຟິວ</b> ອື່ນໆ, ໃຫ້ກັບຄືນໄປທີ່ <i>ແຖບເພີ່ມ</i>."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+#: model:ir.model.fields.selection,name:web_studio.selection__mail_activity_type__category__grant_approval
+#: model:mail.activity.type,name:web_studio.mail_activity_data_approve
+msgid "Grant Approval"
+msgstr "ໃຫ້ການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Graph"
+msgstr "ກຣາບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Great !"
+msgstr "ຍອດຢ້ຽມ !"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_renderer.xml:0
+msgid "Group"
+msgstr "ກຸ່ມ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Group By"
+msgstr "ຈັດກຸ່ມຕາມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+msgid "Group by"
+msgstr "ຈັດກຸ່ມຕາມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Grouping is not applied while in Studio to allow editing."
+msgstr "ຈະບໍ່ມີການຈັດກຸ່ມໃນຂະນະທີ່ຢູ່ໃນ Studio ເພື່ອໃຫ້ສາມາດແກ້ໄຂໄດ້."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "HTML"
+msgstr "HTML"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_http
+msgid "HTTP Routing"
+msgstr "ການວາງເສັ້ນທາງ HTTP"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Half Day"
+msgstr "ເຄິ່ງມື້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Half Hour"
+msgstr "ເຄິ່ງຊົ່ວໂມງ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__has_message
+msgid "Has Message"
+msgstr "ມີຂໍ້ຄວາມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid ""
+"Header and footer are shared with other reports which may be impacted by the "
+"reset."
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Help Tooltip"
+msgstr "ຄຳແນະນຳຊ່ວຍເຫຼືອ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Here, you can <b>name</b> your field (e.g. Book reference, ISBN, Internal "
+"Note, etc.)."
+msgstr ""
+"ທີ່ນີ້ ທ່ານສາມາດ <b>ຕັ້ງຊື່</b> ຟິວຂອງທ່ານໄດ້ (ເຊັ່ນ: ລະຫັດປຶ້ມ, ISBN, ບັນທຶກພາຍໃນ ແລະອື່ນໆ)."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Hide Address"
+msgstr "ເຊື່ອງທີ່ຢູ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Hide Name"
+msgstr "ເຊື່ອງຊື່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.js:0
+msgid "Hide by default"
+msgstr "ເຊື່ອງໄວ້ໂດຍຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "High Priority"
+msgstr "ຄວາມສຳຄັນສູງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+msgid "Highlight Color Field"
+msgstr "ຟິວສີໄຮໄລ້"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_res_company__background_image
+msgid "Home Menu Background Image"
+msgstr "ຮູບພື້ນຫຼັງຂອງເມນູຫຼັກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Hour"
+msgstr "ຊົ່ວໂມງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "How do you want to <b>name</b> your app? Library, Academy, …?"
+msgstr "ທ່ານຕ້ອງການ <b>ຕັ້ງຊື່</b> ແອັບຂອງທ່ານວ່າແນວໃດ? ຫ້ອງສະໝຸດ, ສະຖາບັນ, ...?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "How do you want to name your first <b>menu</b>? My books, My courses?"
+msgstr "ທ່ານຕ້ອງການຕັ້ງຊື່ <b>ເມນູ</b> ທຳອິດຂອງທ່ານວ່າແນວໃດ? ປຶ້ມຂອງຂ້ອຍ, ວິຊາຮຽນຂອງຂ້ອຍ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"I bet you can <b>build an app</b> in 5 minutes. Ready for the challenge?"
+msgstr "ຂ້ອຍເຊື່ອວ່າທ່ານສາມາດ <b>ສ້າງແອັບ</b> ໄດ້ພາຍໃນ 5 ນາທີ. ພ້ອມສຳລັບສິ່ງທ້າທາຍນີ້ບໍ?"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__id
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__id
+msgid "ID"
+msgstr "ລະຫັດ (ID)"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "IDs"
+msgstr "IDs"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Icon"
+msgstr "ໄອຄອນ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "ຖ້າໝາຍຕິກ, ຂໍ້ຄວາມໃໝ່ຕ້ອງການຄວາມສົນໃຈຈາກທ່ານ."
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__message_has_error
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "ຖ້າໝາຍຕິກ, ຂໍ້ຄວາມບາງອັນມີຂໍ້ຜິດພາດໃນການສົ່ງ."
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_export_model__include_attachment
+msgid ""
+"If set, the attachments related to the exported records will be included in "
+"the export."
+msgstr ""
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_export_model__is_demo_data
+msgid ""
+"If set, the exported records will be considered as demo data during the "
+"import."
+msgstr "ຖ້າຕັ້ງຄ່າໄວ້, ລາຍການທີ່ສົ່ງອອກຈະຖືວ່າເປັນຂໍ້ມູນຕົວຢ່າງໃນລະຫວ່າງການນຳເຂົ້າ."
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__domain
+msgid "If set, the rule will only apply on records that match the domain."
+msgstr "ຖ້າຕັ້ງໄວ້, ກົດລະບຽບຈະໃຊ້ໄດ້ກັບຂໍ້ມູນທີ່ກົງກັບໂດເມນເທົັ້ນ."
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__exclusive_user
+msgid ""
+"If set, the user who approves this rule will not be able to approve other "
+"rules for the same record"
+msgstr "ຖ້າຕັ້ງໄວ້, ຜູ້ທີ່ອະນຸມັດກົດລະບຽບນີ້ຈະບໍ່ສາມາດອະນຸມັດກົດລະບຽບອື່ນສຳລັບຂໍ້ມູນດຽວກັນໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid ""
+"If you discard the current edits, all unsaved changes will be lost. You can "
+"cancel to return to edit mode."
+msgstr ""
+"ຖ້າທ່ານຖິ້ມການແກ້ໄຂປັດຈຸບັນ, ການປ່ຽນແປງທັງໝົດທີ່ບໍ່ໄດ້ບັນທຶກຈະສູນຫາຍ. ທ່ານສາມາດຍົກເລີກເພື່ອ "
+"ກັບຄືນສູ່ໂໝດການແກ້ໄຂ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid ""
+"If you don't want to create a new model, an existing model should be "
+"selected."
+msgstr "ຖ້າທ່ານບໍ່ຕ້ອງການສ້າງໂມເດວໃໝ່, ທ່ານຄວນເລືອກໂມເດວທີ່ມີຢູ່ແລ້ວ."
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Image"
+msgstr "ຮູບພາບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.xml:0
+msgid "Import"
+msgstr "ນຳເຂົ້າ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "In Progress"
+msgstr "ກຳລັງດຳເນີນການ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__include_additional_data
+msgid "Include Data"
+msgstr "ລວມຂໍ້ມູນນຳ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__include_demo_data
+msgid "Include Demo Data"
+msgstr "ລວມຂໍ້ມູນຕົວຢ່າງນຳ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Include header and footer"
+msgstr ""
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_ir_ui_menu__is_studio_configuration
+msgid ""
+"Indicates that this menu was created by Studio to hold configuration sub-"
+"menus"
+msgstr "ບົ່ງບອກວ່າເມນູນີ້ຖືກສ້າງຂຶ້ນໂດຍ Studio ເພື່ອເກັບເມນູຍ່ອຍການຕັ້ງຄ່າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Insert a field"
+msgstr "ແຊກຊ່ອງຂໍ້ມູນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Insert a field..."
+msgstr "ແຊກຟິວ..."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Insert a table based on a relational field."
+msgstr "ແຊກຕາຕະລາງໂດຍອີງຕາມຟິວຄວາມສຳພັນ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/qweb_table_plugin.js:0
+msgid "Insert left"
+msgstr "ແຊກເບື້ອງຊ້າຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/qweb_table_plugin.js:0
+msgid "Insert right"
+msgstr "ແຊກເບື້ອງຂວາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Integer"
+msgstr "ເລກຖ້ວນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.js:0
+msgid "Internal"
+msgstr "ພາຍໃນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor_sidebar.xml:0
+msgid "Interval"
+msgstr "ໄລຍະຫ່າງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Invalid studio_approval %s in button"
+msgstr "studio_approval %s ບໍ່ຖືກຕ້ອງໃນປຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Invisible"
+msgstr "ບໍ່ໃຫ້ເຫັນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__is_delegation
+msgid "Is Delegation"
+msgstr "ແມ່ນການມອບສິດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_is_follower
+msgid "Is Follower"
+msgstr "ແມ່ນຜູ້ຕິດຕາມ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_base_module_uninstall__is_studio
+msgid "Is Studio"
+msgstr "ແມ່ນ Studio"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+msgid "Is default view"
+msgstr "ແມ່ນມຸມເບິ່ງເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "It lacks a method to check."
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Kanban"
+msgstr "ຄັນບັງ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__kanban_color
+msgid "Kanban Color"
+msgstr "ສີຄານບານ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Kanban State"
+msgstr "ສະຖານະຄັນບັງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/group_properties/group_properties.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/page_properties/page_properties.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Label"
+msgstr "ປ້າຍຊື່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Label of the button"
+msgstr ""
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__write_uid
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__write_uid
+msgid "Last Updated by"
+msgstr "ອັບເດດລ້າສຸດໂດຍ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard__write_date
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__write_date
+msgid "Last Updated on"
+msgstr "ອັບເດດລ້າສຸດເມື່ອ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Late Activities"
+msgstr "ກິດຈະກຳຫຼ້າຊ້າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_xml/report_editor_xml.xml:0
+msgid "Leave DIFF"
+msgstr ""
+
+#. module: web_studio
+#: model:ir.actions.client,name:web_studio.action_web_studio_leave_with
+msgid "Leave Studio with another action"
+msgstr "ອອກຈາກ Studio ດ້ວຍການກະທຳອື່ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Let's check the result. Close Odoo Studio to get an <b>overview of your app</"
+"b>."
+msgstr "ມາເບິ່ງຜົນໄດ້ຮັບກັນ. ປິດ Odoo Studio ເພື່ອເບິ່ງ <b>ພາບລວມຂອງແອັບຂອງທ່ານ</b>."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Limit visibility to groups"
+msgstr "ຈຳກັດການເຫັນສະເພາະກຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor.js:0
+msgid "Line"
+msgstr "ເສັ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Lines"
+msgstr "ແຖວ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__mail_activity_id
+msgid "Linked Activity"
+msgstr "ກິດຈະກຳທີ່ເຊື່ອມໂຍງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "List"
+msgstr "ລາຍການ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Manually sort records in the list view"
+msgstr "ຈັດລຽງຂໍ້ມູນດ້ວຍຕົນເອງໃນມຸມເບິ່ງລາຍການ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Many2Many"
+msgstr "ຫຼາຍຕໍ່ຫຼາຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Many2One"
+msgstr "ຫຼາຍຕໍ່ໜຶ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Map"
+msgstr "ແຜນທີ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/map_new_view_dialog.js:0
+msgid ""
+"Map views are based on the address of a linked Contact. You need to have a "
+"Many2one field linked to the res.partner model in order to create a map view."
+msgstr ""
+"ມຸມມອງແຜນທີ່ຈະອີງໃສ່ທີ່ຢູ່ຂອງຜູ້ຕິດຕໍ່ທີ່ເຊື່ອມໂຍງ. ທ່ານຕ້ອງມີຟິວ Many2one ທີ່ເຊື່ອມໂຍງກັບຕົວແບບ "
+"res.partner ເພື່ອທີ່ຈະສ້າງມຸມມອງແຜນທີ່ໄດ້."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "Measure"
+msgstr "ການວັດແທກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor_sidebar.xml:0
+msgid "Measure Field"
+msgstr "ຫ້ອງຂໍ້ມູນການວັດແທກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/pivot/pivot_editor_sidebar.xml:0
+msgid "Measures"
+msgstr "ຕົວວັດແທກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.js:0
+msgid "Medium"
+msgstr "ປານກາງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+#: model:ir.model,name:web_studio.model_ir_ui_menu
+msgid "Menu"
+msgstr "ເມນູ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Message"
+msgstr "ຂໍ້ຄວາມ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_has_error
+msgid "Message Delivery error"
+msgstr "ຂໍ້ຜິດພາດໃນການຈັດສົ່ງຂໍ້ຄວາມ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_ids
+msgid "Messages"
+msgstr "ຂໍ້ຄວາມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/properties/kanban_button_properties/kanban_button_properties.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__method
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__method
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_search_view
+msgid "Method"
+msgstr "ວິທີການ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Method to run"
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Method: %s"
+msgstr "ເມທອດ: %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.js:0
+msgid "Minimal header/footer"
+msgstr "ຫົວ/ທ້າຍ ແບບຫຍໍ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor_sidebar.xml:0
+msgid "Mode"
+msgstr "ໂໝດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__model_id
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__model_id
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__model
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_search_view
+msgid "Model"
+msgstr "ໂໂມເດວ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/wizard/studio_export_wizard.py:0
+msgid "Model '%s' should not contain records with the same ID."
+msgstr "ຕົວແບບ '%s' ບໍ່ຄວນມີຂໍ້ມູນທີ່ມີ ID ຊ້ຳກັນ."
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_model_access
+msgid "Model Access"
+msgstr "ການເຂົ້າເຖິງໂມເດວ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_model_data
+msgid "Model Data"
+msgstr "ຂໍ້ມູນໂມເດວ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__model_name
+msgid "Model Description"
+msgstr "ຄຳອະທິບາຍໂມເດວ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__model
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__model_name
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__model_name
+msgid "Model Name"
+msgstr "ຊື່ໂມເດວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_model_item/new_model_item.xml:0
+msgid "Model name"
+msgstr "ຊື່ໂມເດວ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_model
+msgid "Models"
+msgstr "ໂມເດວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/xml_resource_editor/xml_resource_editor.xml:0
+msgid "Modified by:"
+msgstr "ແກ້ໄຂໂດຍ:"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_module_module
+msgid "Module"
+msgstr "ໂມດູນ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_base_module_uninstall
+msgid "Module Uninstall"
+msgstr "ຖອນການຕິດຕັ້ງໂມດູນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Monetary"
+msgstr "ການເງິນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Monetary value"
+msgstr "ມູນຄ່າເງິນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Month"
+msgstr "ເດືອນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Month (expanded)"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Month Precision"
+msgstr "ຄວາມລະອຽດລະດັບເດືອນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/sidebar_properties_toolbox/sidebar_properties_toolbox.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/sidebar_view_toolbox/sidebar_view_toolbox.xml:0
+msgid "More"
+msgstr "ເພີ່ມເຕີມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Multiline Text"
+msgstr "ຂໍ້ຄວາມຫຼາຍແຖວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "Multiple records views"
+msgstr "ມຸມເບິ່ງຫຼາຍຂໍ້ມູນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "My %s"
+msgstr "%s ຂອງຂ້ອຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+msgid "My Button"
+msgstr "ປຸ່ມຂອງຂ້ອຍ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+msgid "My entries"
+msgstr "ລາຍການຂອງຂ້ອຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "N/A"
+msgstr "N/A"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__name
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__name
+msgid "Name"
+msgstr "ຊື່"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "New"
+msgstr "ໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor.js:0
+msgid "New %s"
+msgstr "%s ໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/studio_home_menu/studio_home_menu.js:0
+msgid "New App"
+msgstr "ແອັບໃໝ່"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "New Approval Entry"
+msgstr "ລາຍການອະນຸມັດໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/field_selector_dialog.xml:0
+msgid "New Field"
+msgstr "ຫ້ອງຂໍ້ມູນໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.xml:0
+msgid "New Fields"
+msgstr "ຫ້ອງຂໍ້ມູນໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.js:0
+msgid "New Filter"
+msgstr "ຕົວກັ່ນຕອງໃໝ່"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "New Lines"
+msgstr "ແຖວໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+msgid "New Menu"
+msgstr "ເມນູໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_model_item/new_model_item.xml:0
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.js:0
+msgid "New Model"
+msgstr "ໂມເດວໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "New Page"
+msgstr "ໜ້າໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.js:0
+msgid "New button"
+msgstr "ປຸ່ມໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.xml:0
+msgid "Next"
+msgstr "ຖັດໄປ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Nicely done! Let's build your screen now; <b>drag</b> a <i>text field</i> "
+"and <b>drop</b> it in your view, on the right."
+msgstr ""
+"ເຮັດໄດ້ດີຫຼາຍ! ມາສ້າງໜ້າຈໍຂອງທ່ານກັນເລີຍ; <b>ລາກ</b> <i>ຟິວຂໍ້ຄວາມ</i> ແລະ <b>ວາງ</b> "
+"ມັນລົງໃນມຸມມອງຂອງທ່ານ ທາງເບື້ອງຂວາ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "No aggregation"
+msgstr "ບໍ່ມີການລວມກຸ່ມ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "No approval found for this rule, record and user combination."
+msgstr "ບໍ່ພົບການອະນຸມັດສຳລັບກົດລະບຽບ, ຂໍ້ມູນ ແລະ ຜູ້ໃຊ້ທີ່ກຳນົດນີ້."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.js:0
+msgid "No header/footer"
+msgstr "ບໍ່ມີຫົວ/ທ້າຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor.js:0
+msgid "No related many2one fields found"
+msgstr "ບໍ່ພົບຫ້ອງຂໍ້ມູນ many2one ທີ່ກ່ຽວຂ້ອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.js:0
+msgid "None"
+msgstr "ບໍ່ມີ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Notes"
+msgstr "ບັນທຶກ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__users_to_notify
+msgid "Notify to"
+msgstr "ແຈ້ງເຕືອນເຖິງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Now you're on your own. Enjoy your <b>super power</b>."
+msgstr "ຕອນນີ້ຮອດເວລາຂອງທ່ານແລ້ວ. ຂໍໃຫ້ມ່ວນກັບ <b>ພະລັງພິເສດ</b> ຂອງທ່ານ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Now, customize your icon. Make it yours."
+msgstr "ຕອນນີ້, ປັບແຕ່ງໄອຄອນຂອງທ່ານໃຫ້ເປັນແບບຂອງທ່ານເອງ."
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_needaction_counter
+msgid "Number of Actions"
+msgstr "ຈຳນວນການດຳເນີນການ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__entries_count
+msgid "Number of Entries"
+msgstr "ຈຳນວນລາຍການ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_has_error_counter
+msgid "Number of errors"
+msgstr "ຈຳນວນຂໍ້ຜິດພາດ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "ຈຳນວນຂໍ້ຄວາມທີ່ຕ້ອງການດຳເນີນການ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "ຈຳນວນຂໍ້ຄວາມທີ່ມີຂໍ້ຜິດພາດໃນການຈັດສົ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "Odoo Studio"
+msgstr "Odoo Studio"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "On view (ir.ui.view):"
+msgstr "ໃນມຸມມອງ (ir.ui.view):"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "One2Many"
+msgstr "ໜຶ່ງຕໍ່ຫຼາຍ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid ""
+"Only groups with an external ID can be used here. Please choose another "
+"group or assign manually an external ID to this group."
+msgstr ""
+"ສະເພາະກຸ່ມທີ່ມີ External ID ເທົ່ານັ້ນທີ່ສາມາດໃຊ້ໄດ້ທີ່ນີ້. ກະລຸນາເລືອກກຸ່ມອື່ນ ຫຼື ກຳນົດ External ID "
+"ໃຫ້ກຸ່ມນີ້ດ້ວຍຕົນເອງ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+msgid "Open Record On Click"
+msgstr "ເປີດລາຍການຂໍ້ມູນເມື່ອກົດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Open form view"
+msgstr "ເປີດມຸມເບິ່ງແບບຟອມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid "Open kanban view of approvals"
+msgstr "ເປີດມຸມມອງຄານບານຂອງການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Optional"
+msgstr "ທາງເລືອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Order"
+msgstr "ການສັ່ງຊື້/ລຳດັບ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.act_report_xml_view_kanban
+msgid "PDF file"
+msgstr "ໄຟລ໌ PDF"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_report_paperformat
+msgid "Paper Format Config"
+msgstr "ການຕັ້ງຄ່າຮູບແບບເຈ້ຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Paper format"
+msgstr "ຮູບແບບເຈ້ຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.js:0
+msgid "Parent Menu"
+msgstr "ເມນູຫຼັກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "Parent View (inherit_id)"
+msgstr "ມຸມມອງຫຼັກ (inherit_id)"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Partner"
+msgstr "ຄູ່ຄ້າ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Phone"
+msgstr "ເບີໂທລະສັບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Picture"
+msgstr "ຮູບພາບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor.js:0
+msgid "Pie"
+msgstr "ວົງມົນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Pipeline stages"
+msgstr "ຂັ້ນຕອນ Pipeline"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "Pipeline status bar"
+msgstr "ແຖບສະຖານະ Pipeline"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Pivot"
+msgstr "ພິວັອດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "Placeholder"
+msgstr "ຂໍ້ຄວາມຕົວຢ່າງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "Please specify a field."
+msgstr "ກະລຸນາລະບຸຫ້ອງຂໍ້ມູນ."
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__post
+msgid "Post"
+msgstr "ລົງບັນຊີ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__pre
+msgid "Pre"
+msgstr "ກ່ອນ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.models_to_export_list
+msgid "Preset"
+msgstr "ຄ່າທີ່ກຳນົດໄວ້ລ່ວງໜ້າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_record.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_record_legacy.xml:0
+msgid "Preview is not available"
+msgstr "ບໍ່ສາມາດເບິ່ງຕົວຢ່າງໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.xml:0
+msgid "Previous"
+msgstr "ກ່ອນໜ້າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Print preview"
+msgstr "ເບິ່ງຕົວຢ່າງກ່ອນພິມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Priority"
+msgstr "ລະດັບຄວາມສຳຄັນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"Private methods cannot be restricted (since they cannot be called remotely, "
+"this would be useless)."
+msgstr ""
+"ວິທີການສ່ວນຕົວບໍ່ສາມາດຖືກຈຳກັດໄດ້ (ເນື່ອງຈາກບໍ່ສາມາດເອີ້ນໃຊ້ຈາກໄລຍະໄກໄດ້, ການຈຳກັດຈຶ່ງບໍ່ມີຜົນ)."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor_sidebar.js:0
+msgid "Properties"
+msgstr "ຄຸນສົມບັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Quarter Hour"
+msgstr "15 ນາທີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.xml:0
+msgid "Quick Create"
+msgstr "ສ້າງແບບດ່ວນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+msgid "Quick Create Field"
+msgstr "ສ້າງຫ້ອງຂໍ້ມູນແບບດ່ວນ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_qweb
+msgid "Qweb"
+msgstr "Qweb"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Rainbow Effect"
+msgstr "ເອັບເຟັກສີຮຸ້ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Rainbow Man"
+msgstr "Rainbow Man"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__rating_ids
+msgid "Ratings"
+msgstr "ການໃຫ້ຄະແນນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Readonly"
+msgstr "ອ່ານຢ່າງດຽວ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Ready"
+msgstr "ພ້ອມແລ້ວ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_form_view
+msgid "Record"
+msgstr "ຂໍ້ມູນ/ບັນທຶກ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__res_id
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_request__res_id
+msgid "Record ID"
+msgstr "ID ຂອງຂໍ້ມູນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__name
+msgid "Record Name"
+msgstr "ຊື່ບັນທຶກ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__records_count
+msgid "Records"
+msgstr "ຂໍ້ມູນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_snackbar.xml:0
+msgid "Redo"
+msgstr "ເຮັດຄືນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_entry__reference
+msgid "Reference"
+msgstr "ເອກະສານອ້າງອີງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Reject"
+msgstr "ປະຕິເສດ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_search_view
+msgid "Rejected"
+msgstr "ຖືກປະຕິເສດແລ້ວ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.notify_approval
+msgid "Rejected <i class=\"fa fa-thumbs-down text-danger\"/>"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Rejected on"
+msgstr "ຖືກປະຕິເສດເມື່ອ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Related Field"
+msgstr "ຫ້ອງຂໍ້ມູນທີ່ກ່ຽວຂ້ອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Reload from attachment"
+msgstr "ໂຫຼດໃໝ່ຈາກໄຟລ໌ຄັດຕິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/sidebar_properties_toolbox/sidebar_properties_toolbox.xml:0
+msgid "Remove from View"
+msgstr "ເອົາອອກຈາກມຸມເບິ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid "Remove rule"
+msgstr "ລຶບກົດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+msgid "Remove selection"
+msgstr "ເອົາຕົວເລືອກອອກ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_actions_report
+msgid "Report Action"
+msgstr "ການດຳເນີນການລາຍງານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Report Tools"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_model.js:0
+msgid "Report edition failed"
+msgstr "ການແກ້ໄຂບົດລາຍງານບໍ່ສຳເລັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Report name"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid "Report preview not available"
+msgstr "ບໍ່ສາມາດສະແດງຕົວຢ່າງບົດລາຍງານໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "Reporting views"
+msgstr "ມຸມເບິ່ງການລາຍງານ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+msgid "Reports"
+msgstr "ລາຍງານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/modifiers/modifiers_properties.xml:0
+msgid "Required"
+msgstr "ຈຳເປັນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__res_id
+msgid "Res"
+msgstr "Res"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/home_menu_customizer/home_menu_customizer.xml:0
+msgid "Reset Default Background"
+msgstr "ຕັ້ງຄ່າພື້ນຫຼັງເລີ່ມຕົ້ນໃໝ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.xml:0
+msgid "Reset Image"
+msgstr "ຕັ້ງຄ່າຮູບໃໝ່"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.reset_view_arch_wizard_view
+msgid "Reset View"
+msgstr "ຣີເຊັດມຸມມອງ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_reset_view_arch_wizard
+msgid "Reset View Architecture Wizard"
+msgstr "ຕົວຊ່ວຍຣີເຊັດໂຄງສ້າງມຸມມອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Reset report"
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Responsible"
+msgstr "ຜູ້ຮັບຜິດຊອບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/sidebar_view_toolbox/sidebar_view_toolbox.xml:0
+msgid "Restore Default View"
+msgstr "ຄືນຄ່າມຸມເບິ່ງເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Restrict a record to a specific company"
+msgstr "ຈຳກັດຂໍ້ມູນໃຫ້ສະເພາະບໍລິສັດໃດໜຶ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+msgid "Retention"
+msgstr "ການຮັກສາໄວ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "Revoke"
+msgstr "ຖອນຄືນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+msgid "Ribbon"
+msgstr "ແຖບປ້າຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/pivot/pivot_editor_sidebar.xml:0
+msgid "Row grouping - First level"
+msgstr "ການຈັດກຸ່ມແຖວ - ລະດັບທຳອິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/pivot/pivot_editor_sidebar.xml:0
+msgid "Row grouping - Second level"
+msgstr "ການຈັດກຸ່ມແຖວ - ລະດັບທີສອງ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_rule
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__rule_id
+msgid "Rule"
+msgstr "ກົດລະບຽບ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"Rules with existing entries cannot be deleted since it would delete existing "
+"approval entries. You should archive the rule instead."
+msgstr ""
+"ກົດລະບຽບທີ່ມີລາຍການຢູ່ແລ້ວບໍ່ສາມາດລຶບໄດ້ ເພາະມັນຈະລຶບລາຍການອະນຸມັດທີ່ມີຢູ່. ທ່ານຄວນເກັບຖາວອນ "
+"(archive) ກົດລະບຽບແທນ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"Rules with existing entries cannot be modified since it would break existing "
+"approval entries. You should archive the rule and create a new one instead."
+msgstr ""
+"ກົດລະບຽບທີ່ມີລາຍການຢູ່ແລ້ວບໍ່ສາມາດແກ້ໄຂໄດ້ ເພາະມັນຈະເຮັດໃຫ້ລາຍການອະນຸມັດທີ່ມີຢູ່ເສຍຫາຍ. "
+"ທ່ານຄວນເກັບຖາວອນກົດລະບຽບນັ້ນ ແລະ ສ້າງໃໝ່ແທນ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "Run a Server Action"
+msgstr "ເອີ້ນໃຊ້ການກະທຳຂອງເຊີບເວີ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "ຂໍ້ຜິດພາດໃນການສົ່ງ SMS"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_sms_template
+msgid "SMS Templates"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_snackbar.xml:0
+#: code:addons/web_studio/static/src/client_action/xml_resource_editor/xml_resource_editor.xml:0
+msgid "Save"
+msgstr "ບັນທຶກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Save."
+msgstr "ບັນທຶກ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_snackbar.xml:0
+msgid "Saved"
+msgstr "ບັນທຶກແລ້ວ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_snackbar.xml:0
+msgid "Saving"
+msgstr "ກຳລັງບັນທຶກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_model.js:0
+msgid "Saving both some report's parts and full xml is not permitted."
+msgstr "ບໍ່ອະນຸຍາດໃຫ້ບັນທຶກທັງບາງສ່ວນຂອງບົດລາຍງານ ແລະ ໄຟລ໌ xml ເຕັມພ້ອມກັນ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "Saving the report \""
+msgstr "ກຳລັງບັນທຶກບົດລາຍງານ \""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "Search"
+msgstr "ຄົ້ນຫາ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.xml:0
+msgid "Search..."
+msgstr "ຄົ້ນຫາ..."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "Second Status"
+msgstr "ສະຖານະທີສອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "Second dimension"
+msgstr "ມິຕິທີສອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_xml/report_editor_xml.xml:0
+msgid "See what changes have been made to this view"
+msgstr "ເບິ່ງວ່າມີການປ່ຽນແປງຫຍັງແດ່ໃນມຸມມອງນີ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/field_selector_dialog.xml:0
+msgid "Select a Field"
+msgstr "ເລືອກຟິວ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view_quick_create
+msgid "Select a group..."
+msgstr "ເລືອກກຸ່ມ..."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.xml:0
+msgid "Select a related field"
+msgstr "ເລືອກຫ້ອງຂໍ້ມູນທີ່ກ່ຽວຂ້ອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/new_button_box_dialog.js:0
+msgid "Select a related field."
+msgstr "ເລືອກຫ້ອງຂໍ້ມູນທີ່ກ່ຽວຂ້ອງ."
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view
+msgid "Select group"
+msgstr "ເລືອກກຸ່ມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/map_new_view_dialog.xml:0
+msgid "Select the contact field to use to get the coordinates of your records."
+msgstr "ເລືອກຫ້ອງຂໍ້ມູນຜູ້ຕິດຕໍ່ເພື່ອໃຊ້ໃນການດຶງພິກັດ (coordinates) ຂອງຂໍ້ມູນຂອງທ່ານ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/field_configuration.xml:0
+msgid "Select the model in relation to this one"
+msgstr "ເລືອກໂມເດວທີ່ມີຄວາມສຳພັນກັບໂມເດວນີ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/field_configuration.xml:0
+msgid "Select the reciprocal ManyToOne field"
+msgstr "ເລືອກຫ້ອງຂໍ້ມູນ ManyToOne ທີ່ສຳພັນກັນ"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view_quick_create
+msgid "Select users..."
+msgstr "ເລືອກຜູ້ໃຊ້..."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Selection"
+msgstr "ການເລືອກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/chatter_properties/chatter_properties.xml:0
+msgid "Send a"
+msgstr "ສົ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Send messages, log notes and schedule activities"
+msgstr "ສົ່ງຂໍ້ຄວາມ, ບັນທຶກໂນ້ດ ແລະ ວາງແຜນກິດຈະກຳ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/search/search_editor.js:0
+msgid "Separator"
+msgstr "ເສັ້ນຂັ້ນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__sequence
+msgid "Sequence"
+msgstr "ລຳດັບ"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_ir_actions_server
+msgid "Server Action"
+msgstr "ການດຳເນີນການຂອງເຊີເວີ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.xml:0
+msgid "Set As Default"
+msgstr "ຕັ້ງເປັນຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/properties/kanban_cover_properties/kanban_cover_properties.xml:0
+msgid "Set Cover Image"
+msgstr "ຕັ້ງຮູບໜ້າປົກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Set a price or cost on records"
+msgstr "ຕັ້ງລາຄາ ຫຼື ຕົ້ນທຶນໃນຂໍ້ມູນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Set an <b>email alias</b>. Then, try to send an email to this address; it "
+"will create a document automatically for you. Pretty cool, huh?"
+msgstr ""
+"ຕັ້ງ <b>email alias</b>. ຈາກນັ້ນ, ລອງສົ່ງອີເມລ໌ຫາທີ່ຢູ່ນີ້; "
+"ມັນຈະສ້າງເອກະສານໃຫ້ທ່ານໂດຍອັດຕະໂນມັດ. ສຸດຍອດເລີຍແມ່ນບໍ່?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/sidebar_view_toolbox/sidebar_view_toolbox.xml:0
+msgid "Show Invisible Elements"
+msgstr "ສະແດງອົງປະກອບທີ່ຖືກຊ້ອນໄວ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "Show Traceback"
+msgstr "ສະແດງ Traceback"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.js:0
+msgid "Show by default"
+msgstr "ສະແດງເປັນຄ່າເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "Show in print menu"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Show link to record"
+msgstr "ສະແດງລິ້ງໄປຍັງລາຍການຂໍ້ມູນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.js:0
+msgid "Side panel"
+msgstr "ແຜງດ້ານຂ້າງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Signature"
+msgstr "ລາຍເຊັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/rainbow_effect.js:0
+msgid "Slow"
+msgstr "ຊ້າ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+#: code:addons/web_studio/static/src/approval/approval_hook.js:0
+msgid "Some approvals are missing"
+msgstr "ບາງການອະນຸມັດຍັງຂາດຢູ່"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"Some records were skipped because approvals were missing "
+"to                                    proceed with your request: "
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban/kanban_editor_sidebar/kanban_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_sidebar_legacy/kanban_editor_sidebar_legacy.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "Sort By"
+msgstr "ຈັດລຽງໂດຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/map/map_editor_sidebar.xml:0
+msgid "Sort by"
+msgstr "ຈັດລຽງໂດຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "Sorting"
+msgstr "ການຈັດລຽງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Sparse"
+msgstr "ກະຈັດກະຈາຍ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Specify all possible values"
+msgstr "ລະບຸຄ່າທີ່ເປັນໄປໄດ້ທັງໝົດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "Stacked graph"
+msgstr "ກຣາບແບບວາງຊ້ອນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Stage"
+msgstr "ຂັ້ນຕອນ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+msgid "Stage Name"
+msgstr "ຊື່ຂັ້ນຕອນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Stage and visualize records in a custom pipeline"
+msgstr "ຂັ້ນຕອນ ແລະ ສະແດງຂໍ້ມູນໃນໄພລາຍທີ່ປັບແຕ່ງເອງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Start Date"
+msgstr "ວັນທີເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/new_view_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Start Date Field"
+msgstr "ຫ້ອງຂໍ້ມູນວັນທີເລີ່ມຕົ້ນ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__notification_order
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_button_configuration_search_view
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_kanban_view
+msgid "Step"
+msgstr "ຂັ້ນຕອນ"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__1
+msgid "Step 1"
+msgstr "ຂັ້ນຕອນ 1"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__2
+msgid "Step 2"
+msgstr "ຂັ້ນຕອນ 2"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__3
+msgid "Step 3"
+msgstr "ຂັ້ນຕອນ 3"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__4
+msgid "Step 4"
+msgstr "ຂັ້ນຕອນ 4"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__5
+msgid "Step 5"
+msgstr "ຂັ້ນຕອນ 5"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__6
+msgid "Step 6"
+msgstr "ຂັ້ນຕອນ 6"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__7
+msgid "Step 7"
+msgstr "ຂັ້ນຕອນ 7"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__8
+msgid "Step 8"
+msgstr "ຂັ້ນຕອນ 8"
+
+#. module: web_studio
+#: model:ir.model.fields.selection,name:web_studio.selection__studio_approval_rule__notification_order__9
+msgid "Step 9"
+msgstr "ຂັ້ນຕອນ 9"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/new_view_dialogs/new_view_dialog.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/calendar/calendar_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor_sidebar.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Stop Date Field"
+msgstr "ຫ້ອງຂໍ້ມູນວັນທີສິ້ນສຸດ"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_ir_model_data__studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_wizard_data__studio
+msgid "Studio"
+msgstr "Studio"
+
+#. module: web_studio
+#: model:ir.actions.client,name:web_studio.action_web_studio_app_creator
+msgid "Studio App Creator"
+msgstr "Studio App Creator"
+
+#. module: web_studio
+#: model:ir.actions.act_window,name:web_studio.studio_approval_entry_action
+#: model:ir.ui.menu,name:web_studio.menu_studio_approval_entry
+msgid "Studio Approval Entries"
+msgstr "ລາຍການອະນຸມັດຂອງ Studio"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_approval_entry
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_entry_form_view
+msgid "Studio Approval Entry"
+msgstr "ລາຍການອະນຸມັດຂອງ Studio"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_approval_request
+msgid "Studio Approval Request"
+msgstr "ຄຳຮ້ອງຂໍອະນຸມັດຂອງ Studio"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_approval_rule
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_approval_rule_form_view
+msgid "Studio Approval Rule"
+msgstr "ກົດລະບຽບການອະນຸມັດຂອງ Studio"
+
+#. module: web_studio
+#: model:ir.actions.act_window,name:web_studio.studio_approval_rule_action
+#: model:ir.ui.menu,name:web_studio.menu_studio_approval_rule
+msgid "Studio Approval Rules"
+msgstr "ກົດລະບຽບການອະນຸມັດຂອງ Studio"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_ir_ui_menu__is_studio_configuration
+msgid "Studio Configuration Menu"
+msgstr "ເມນູການຕັ້ງຄ່າ Studio"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.studio_customizations_filter
+msgid "Studio Customizations"
+msgstr "ການປັບແຕ່ງ Studio"
+
+#. module: web_studio
+#: model_terms:ir.ui.view,arch_db:web_studio.view_studio_export_wizard
+msgid "Studio Customizations will be exported"
+msgstr "ການປັບແຕ່ງ Studio ຈະຖືກສົ່ງອອກ"
+
+#. module: web_studio
+#: model:ir.actions.act_window,name:web_studio.action_models_to_export
+#: model:ir.actions.act_window,name:web_studio.action_studio_export_wizard
+#: model:ir.ui.menu,name:web_studio.menu_models_to_export
+#: model_terms:ir.ui.view,arch_db:web_studio.models_to_export_form_view
+#: model_terms:ir.ui.view,arch_db:web_studio.models_to_export_list
+msgid "Studio Export"
+msgstr "ການສົ່ງອອກ Studio"
+
+#. module: web_studio
+#: model:ir.actions.client,name:web_studio.studio_export_action
+msgid "Studio Export Action"
+msgstr "ການກະທຳການສົ່ງອອກ Studio"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_export_wizard_data
+msgid "Studio Export Data"
+msgstr "ຂໍ້ມູນການສົ່ງອອກ Studio"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_export_model
+msgid "Studio Export Models"
+msgstr ""
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_export_wizard
+msgid "Studio Export Wizard"
+msgstr "ຕົວຊ່ວຍສ້າງການສົ່ງອອກ Studio"
+
+#. module: web_studio
+#: model:ir.model,name:web_studio.model_studio_mixin
+msgid "Studio Mixin"
+msgstr "Studio Mixin"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.xml:0
+msgid "Suggested features for your new model"
+msgstr "ຄຸນສົມບັດທີ່ແນະນຳສຳລັບໂມເດວໃໝ່ຂອງທ່ານ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_specific_and_computed_properties.js:0
+msgid "Sum"
+msgstr "ຜົນລວມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.js:0
+msgid "Sum of %s"
+msgstr "ຜົນລວມຂອງ %s"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/form_editor_sidebar.js:0
+msgid "Tabs"
+msgstr "ແຖບ"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Tags"
+msgstr "ແທັກ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "Technical Name"
+msgstr "ຊື່ທາງເຕັກນິກ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Template '%s' not found"
+msgstr "ບໍ່ພົບແມ່ແບບ '%s'"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.js:0
+msgid "Text"
+msgstr "ຂໍ້ຄວາມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "The fastest way to create a web application."
+msgstr "ວິທີທີ່ໄວທີ່ສຸດໃນການສ້າງເວັບແອັບພລິເຄຊັນ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The field %s does not exist."
+msgstr "ບໍ່ມີຫ້ອງຂໍ້ມູນ %s."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/components/view_fields.xml:0
+msgid "The following fields are currently not in the view."
+msgstr "ຫ້ອງຂໍ້ມູນຕໍ່ໄປນີ້ຍັງບໍ່ທັນຢູ່ໃນມຸມເບິ່ງ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The icon has not a correct format"
+msgstr "ໄອຄອນມີຮູບແບບບໍ່ຖືກຕ້ອງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The icon is not linked to an attachment"
+msgstr "ໄອຄອນບໍ່ໄດ້ຖືກເຊື່ອມໂຍງກັບໄຟລ໌ຄັດຕິດ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The method %(method)s does not exist on the model %(model)s."
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.js:0
+msgid "The method %s is private."
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The model %s does not exist."
+msgstr "ບໍ່ມີໂມເດວ %s."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The model %s doesn't exist."
+msgstr ""
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The model %s doesn't support adding fields."
+msgstr "ໂມເດວ %s ບໍ່ຮອງຮັບການເພີ່ມຫ້ອງຂໍ້ມູນ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The operation  type \"%s\" is not supported"
+msgstr "ປະເພດການດຳເນີນການ \"%s\" ບໍ່ຮອງຮັບ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "The related field of a button has to be a many2one to %s."
+msgstr "ຫ້ອງຂໍ້ມູນທີ່ກ່ຽວຂ້ອງຂອງປຸ່ມຕ້ອງເປັນ many2one ຫາ %s."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid ""
+"The report could not be loaded as some error occured. Usually it means that "
+"some view inherits from another but targets a node that doesn't exist. It "
+"might be due to the mutations of the base views during the upgrade process."
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_model.js:0
+msgid "The report is in error. Only editing the XML sources is permitted"
+msgstr "ບົດລາຍງານເກີດຂໍ້ຜິດພາດ. ອະນຸຍາດໃຫ້ແກ້ໄຂສະເພາະໂຄ້ດຕົ້ນສະບັບ XML ເທົ່ານັ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/studio_view.js:0
+msgid ""
+"The requested change caused an error in the view. It could be because a "
+"field was deleted, but still used somewhere else."
+msgstr ""
+"ການປ່ຽນແປງທີ່ຮ້ອງຂໍເຮັດໃຫ້ເກີດຂໍ້ຜິດພາດໃນມຸມເບິ່ງ. ອາດຈະເປັນຍ້ອນຫ້ອງຂໍ້ມູນຖືກລຶບໄປແລ້ວ "
+"ແຕ່ຍັງຖືກໃຊ້ຢູ່ບ່ອນອື່ນ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__message
+msgid ""
+"The step description will be displayed on the button on which an approval is "
+"requested."
+msgstr "ຄຳອະທິບາຍຂັ້ນຕອນຈະຖືກສະແດງຢູ່ເທິງປຸ່ມທີ່ມີການຮ້ອງຂໍການອະນຸມັດ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+msgid ""
+"The user who approves this step will not be able to approve other steps for "
+"the same record."
+msgstr "ຜູ້ໃຊ້ທີ່ອະນຸມັດຂັ້ນຕອນນີ້ຈະບໍ່ສາມາດອະນຸມັດຂັ້ນຕອນອື່ນໆ ສຳລັບລາຍການດຽວກັນນີ້ໄດ້ອີກ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__approval_group_id
+msgid "The users in this group are able to approve or reject the step."
+msgstr "ຜູ້ໃຊ້ໃນກຸ່ມນີ້ສາມາດອະນຸມັດ ຫຼື ປະຕິເສດຂັ້ນຕອນໄດ້."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid ""
+"There are %s records using selection values not listed in those you are "
+"trying to save.\n"
+"Are you sure you want to remove the selection values of those records?"
+msgstr ""
+"ມີ %s ຂໍ້ມູນທີ່ໃຊ້ຄ່າຕົວເລືອກທີ່ບໍ່ໄດ້ລະບຸໄວ້ໃນສິ່ງທີ່ທ່ານກຳລັງບັນທຶກ.\n"
+"ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການເອົາຄ່າຕົວເລືອກຂອງຂໍ້ມູນເຫຼົ່ານັ້ນອອກ?"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"There is no method %(method)s on the model %(model_name)s (%(model_id)s)"
+msgstr "ບໍ່ມີເມທອດ %(method)s ໃນຕົວແບບ %(model_name)s (%(model_id)s)"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.js:0
+msgid ""
+"There is no record on which this report can be previewed. Create at least "
+"one record to preview the report."
+msgstr ""
+"ບໍ່ມີລາຍການຂໍ້ມູນທີ່ຈະໃຊ້ສະແດງຕົວຢ່າງບົດລາຍງານນີ້ໄດ້. "
+"ກະລຸນາສ້າງຂໍ້ມູນຢ່າງໜ້ອຍໜຶ່ງລາຍການເພື່ອສະແດງຕົວຢ່າງບົດລາຍງານ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+msgid "There is no record to preview"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__approver_ids
+msgid ""
+"These users are able to approve or reject the step and will be assigned to "
+"an activity when their approval is requested."
+msgstr ""
+"ຜູ້ໃຊ້ເຫຼົ່ານີ້ສາມາດອະນຸມັດ ຫຼື ປະຕິເສດຂັ້ນຕອນໄດ້ ແລະ ຈະຖືກມອບໝາຍກິດຈະກຳເມື່ອມີການຮ້ອງຂໍການອະນຸມັດ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__users_to_notify
+msgid ""
+"These users will receive a notification via internal note when the step is "
+"approved or rejected"
+msgstr "ຜູ້ໃຊ້ເຫຼົ່ານີ້ຈະໄດ້ຮັບການແຈ້ງເຕືອນຜ່ານບັນທຶກພາຍໃນ ເມື່ອຂັ້ນຕອນຖືກອະນຸມັດ ຫຼື ຖືກປະຕິເສດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_renderer/form_editor_renderer_components.js:0
+msgid "Third Status"
+msgstr "ສະຖານະທີສາມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/navbar/navbar.js:0
+#: code:addons/web_studio/static/src/client_action/studio_home_menu/studio_home_menu.js:0
+#: code:addons/web_studio/static/src/studio_service.js:0
+msgid "This action is not editable by Studio"
+msgstr "ການດຳເນີນການນີ້ບໍ່ສາມາດແກ້ໄຂໄດ້ໂດຍ Studio"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"This approval or the one you already submitted limits you to a single "
+"approval on this action.\n"
+"Another user is required to further approve this action."
+msgstr ""
+"ການອະນຸມັດນີ້ ຫຼື ອັນທີ່ທ່ານໄດ້ສົ່ງໄປແລ້ວ ຈຳກັດໃຫ້ທ່ານອະນຸມັດໄດ້ພຽງຄັ້ງດຽວໃນການດຳເນີນການນີ້.\n"
+"ຕ້ອງມີຜູ້ໃຊ້ອື່ນເພື່ອມາອະນຸມັດຂັ້ນຕອນຕໍ່ໄປ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid ""
+"This could also be due to the absence of a real record to render the report "
+"with."
+msgstr "ສິ່ງນີ້ອາດເກີດຈາກການທີ່ບໍ່ມີຂໍ້ມູນຕົວຈິງທີ່ຈະໃຊ້ສະແດງຜົນບົດລາຍງານ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "This may be due to an incorrect syntax in the edited parts."
+msgstr "ສິ່ງນີ້ອາດເກີດຈາກໄວຍາກອນ (Syntax) ບໍ່ຖືກຕ້ອງໃນສ່ວນທີ່ແກ້ໄຂ."
+
+#. module: web_studio
+#: model:ir.model.constraint,message:web_studio.constraint_studio_export_model_unique_model
+msgid "This model is already being exported."
+msgstr "ຕົວແບບນີ້ກຳລັງຖືກສົ່ງອອກຢູ່ແລ້ວ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_model.js:0
+msgid "This operation caused an error, probably because a xpath was broken"
+msgstr "ການດຳເນີນການນີ້ເຮັດໃຫ້ເກີດຂໍ້ຜິດພາດ, ອາດເປັນຍ້ອນ xpath ເສຍຫາຍ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "This rule has already been approved/rejected."
+msgstr "ກົດລະບຽບນີ້ໄດ້ຖືກອະນຸມັດ/ປະຕິເສດ ໄປແລ້ວ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/approval_infos.xml:0
+msgid "This rule limits this user to a single approval for this action."
+msgstr "ກົດລະບຽບນີ້ຈຳກັດໃຫ້ຜູ້ໃຊ້ນີ້ອະນຸມັດໄດ້ພຽງຄັ້ງດຽວສຳລັບການດຳເນີນການນີ້."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor_sidebar.xml:0
+msgid "Timeline"
+msgstr "ທາມໄລນ໌"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "Timeline views"
+msgstr "ມຸມເບິ່ງແບບທາມໄລນ໌"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "To <b>customize a field</b>, click on its <i>label</i>."
+msgstr "ເພື່ອ <b>ປັບແຕ່ງຫ້ອງຂໍ້ມູນ</b>, ໃຫ້ຄລິກໃສ່ <i>ປ້າຍຊື່</i> ຂອງມັນ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Today Activities"
+msgstr "ກິດຈະກຳມື້ນີ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/systray_item/systray_item.xml:0
+msgid "Toggle Studio"
+msgstr "ເປີດ/ປິດ Studio"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Total"
+msgstr "ລວມທັງໝົດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/graph/graph_editor_sidebar.xml:0
+msgid "Type"
+msgstr "ປະເພດ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "Type down your notes here..."
+msgstr "ພິມບັນທຶກຂອງທ່ານທີ່ນີ້..."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor_wysiwyg/report_editor_wysiwyg.xml:0
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor_snackbar.xml:0
+msgid "Undo"
+msgstr "ຍົກເລີກການເຮັດ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Unsupported operator '%s' to search action_xmlid"
+msgstr ""
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_delegate__date_to
+msgid "Until"
+msgstr "ຈົນເຖິງ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "Until %s"
+msgstr "ຈົນຮອດ %s"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_export_model__updatable
+msgid "Updatable"
+msgstr "ອັບເດດໄດ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/class_attribute/class_attribute.js:0
+msgid ""
+"Use Bootstrap or any other custom classes to customize the style and the "
+"display of the element."
+msgstr "ໃຊ້ Bootstrap ຫຼື ຄລາດສກຳນົດເອງອື່ນໆ ເພື່ອປັບແຕ່ງຮູບແບບ ແລະ ການສະແດງຜົນຂອງອົງປະກອບ."
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule_approver__user_id
+msgid "User"
+msgstr "ຜູ້ໃຊ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "User assignment"
+msgstr "ການມອບໝາຍຜູ້ໃຊ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/studio_approval.xml:0
+msgid "User avatar placeholder"
+msgstr "ຕົວຢ່າງຮູບແທນຕົວຜູ້ໃຊ້"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/button_properties/button_properties.xml:0
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__users_to_notify
+msgid "Users to Notify"
+msgstr "ຜູ້ໃຊ້ທີ່ຈະແຈ້ງເຕືອນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/xml_resource_editor/xml_resource_editor.xml:0
+msgid "Uses:"
+msgstr "ນຳໃຊ້:"
+
+#. module: web_studio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/web_studio/models/ir_model.py:0
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "Value"
+msgstr "ມູນຄ່າ/ຄ່າ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/app_menu_editor/app_menu_editor.xml:0
+msgid "Value of list"
+msgstr "ຄ່າຂອງລາຍການ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/interactive_editor_sidebar.js:0
+#: model:ir.model,name:web_studio.model_ir_ui_view
+msgid "View"
+msgstr "ມຸມເບິ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/view_editor.js:0
+msgid "View Editor"
+msgstr "ຕົວແກ້ໄຂມຸມມອງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/report_editor/report_editor.xml:0
+msgid "View in Error:"
+msgstr "ມຸມມອງທີ່ເກີດຂໍ້ຜິດພາດ:"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+msgid "Views"
+msgstr "ມຸມເບິ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/approval/studio_approval.xml:0
+msgid "Waiting for approval"
+msgstr "ກຳລັງລໍຖ້າການອະນຸມັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "Want more fun? Let's create more <b>views</b>."
+msgstr "ຢາກໄດ້ຫຍັງມ່ວນໆຕື່ມອີກບໍ່? ມາສ້າງ <b>ມຸມມອງ</b> ເພີ່ມກັນເລີຍ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/controllers/main.py:0
+msgid "Webhook Automations"
+msgstr "ລະບົບອັດຕະໂນມັດ Webhook"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/editor/editor_menu/editor_menu.js:0
+msgid "Webhooks"
+msgstr "Webhooks"
+
+#. module: web_studio
+#: model:ir.model.fields,field_description:web_studio.field_studio_approval_rule__website_message_ids
+msgid "Website Messages"
+msgstr "ຂໍ້ຄວາມເວັບໄຊທ໌"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__website_message_ids
+msgid "Website communication history"
+msgstr "ປະຫວັດການສື່ສານທາງເວັບໄຊທ໌"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Week"
+msgstr "ອາທິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Week (expanded)"
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.xml:0
+msgid "Week Precision"
+msgstr "ຄວາມລະອຽດລະດັບອາທິດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "Welcome to"
+msgstr "ຍິນດີຕ້ອນຮັບສູ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid "What about a <b>Kanban view</b>?"
+msgstr "ແລ້ວ <b>ມຸມເບິ່ງຄັນບັງ (Kanban)</b> ເດ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/action_button/action_button.xml:0
+msgid "What should the button do"
+msgstr "ປຸ່ມນີ້ຄວນເຮັດວຽກຫຍັງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/list/list_editor_sidebar/list_editor_sidebar.xml:0
+msgid "When Creating Record"
+msgstr "ເມື່ອສ້າງຂໍ້ມູນ"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_studio_approval_rule__can_validate
+msgid "Whether the rule can be approved by the current user"
+msgstr "ກົດລະບຽບນີ້ສາມາດອະນຸມັດໂດຍຜູ້ໃຊ້ປັດຈຸບັນໄດ້ຫຼືບໍ່"
+
+#. module: web_studio
+#: model:ir.model.fields,help:web_studio.field_ir_model__abstract
+msgid "Whether this model is abstract"
+msgstr "ໂມເດວນີ້ເປັນແບບນາມມະທຳ (abstract) ຫຼື ບໍ່"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/views/kanban_report/new_report_dialog.xml:0
+msgid "Which type of report do you want to create?"
+msgstr "ທ່ານຕ້ອງການສ້າງບົດລາຍງານປະເພດໃດ?"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_widget_properties.xml:0
+msgid "Widget"
+msgstr "ວິດເຈັດ (Widget)"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/js/tours/web_studio_tour.js:0
+msgid ""
+"Wow, nice! And I'm sure you can make it even better! Use this icon to open "
+"<b>Odoo Studio</b> and customize any screen."
+msgstr ""
+"ວ້າວ, ດີຫຼາຍ! ແລະ ຂ້ອຍໝັ້ນໃຈວ່າທ່ານສາມາດເຮັດໃຫ້ມັນດີກວ່ານີ້ໄດ້ອີກ! ໃຊ້ໄອຄອນນີ້ເພື່ອເປີດ <b>Odoo "
+"Studio</b> ແລະ ປັບແຕ່ງໜ້າຈໍຕ່າງໆ ໄດ້ເລີຍ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/model_configurator/model_configurator.js:0
+msgid "Write additional notes or comments"
+msgstr "ຂຽນບັນທຶກ ຫຼື ຄຳຄິດເຫັນເພີ່ມເຕີມ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/sidebar_view_toolbox/sidebar_view_toolbox.xml:0
+msgid "XML"
+msgstr "XML"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/cohort/cohort_editor.js:0
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/gantt/gantt_editor_sidebar.js:0
+msgid "Year"
+msgstr "ປີ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "You are not allowed to delegate this approval rule."
+msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ມອບສິດກົດລະບຽບການອະນຸມັດນີ້."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "You can not approve this rule."
+msgstr "ທ່ານບໍ່ສາມາດອະນຸມັດກົດລະບຽບນີ້ໄດ້."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/type_widget_properties/type_widget_properties.js:0
+msgid ""
+"You can't select the 'Start date field' and 'End date field' at the same time"
+msgstr "ທ່ານບໍ່ສາມາດເລືອກ 'ຟິວວັນທີເລີ່ມຕົ້ນ' ແລະ 'ຟິວວັນທີສິ້ນສຸດ' ພ້ອມກັນໄດ້"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid ""
+"You cannot cancel an approval you didn't set yourself or you don't belong to "
+"an higher level rule's approvers."
+msgstr ""
+"ທ່ານບໍ່ສາມາດຍົກເລີກການອະນຸມັດທີ່ທ່ານບໍ່ໄດ້ເປັນຜູ້ກຳນົດເອງໄດ້ ຫຼື "
+"ທ່ານບໍ່ໄດ້ຢູ່ໃນກຸ່ມຜູ້ອະນຸມັດກົດລະບຽບລະດັບສູງກວ່າ."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/action_editor/action_editor.js:0
+msgid "You cannot deactivate this view as it is the last one active."
+msgstr "ທ່ານບໍ່ສາມາດປິດການນຳໃຊ້ມຸມເບິ່ງນີ້ໄດ້ ເພາະມັນເປັນອັນສຸດທ້າຍທີ່ຍັງເປີດໃຊ້ຢູ່."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/sidebar_properties_toolbox/sidebar_properties_toolbox.js:0
+msgid "You cannot perform this action on this field."
+msgstr ""
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/kanban_legacy/kanban_editor_record_legacy.js:0
+msgid "You first need to create a many2many field in the form view."
+msgstr "ທ່ານຈຳເປັນຕ້ອງສ້າງຫ້ອງຂໍ້ມູນ many2many ໃນມຸມເບິ່ງແບບຟອມກ່ອນ."
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "You just like to break things, don't you?"
+msgstr "ທ່ານມັກເຮັດໃຫ້ມັນເພ ແມ່ນບໍ່?"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "delegates to %s."
+msgstr "ມອບສິດໃຫ້ແກ່ %s."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/chatter_properties/chatter_properties.xml:0
+msgid "domain not defined"
+msgstr "ຍັງບໍ່ໄດ້ກຳນົດໂດເມນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/menu_creator/menu_creator.xml:0
+msgid "e.g. Properties"
+msgstr "ຕົວຢ່າງ: ຄຸນສົມບັດ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/app_creator/app_creator.xml:0
+msgid "e.g. Real Estate"
+msgstr "ຕົວຢ່າງ: ອະສັງຫາລິມະຊັບ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "for company"
+msgstr "ສຳລັບບໍລິສັດ"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "no one"
+msgstr "ບໍ່ມີໃຜ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/icon_creator/icon_creator.xml:0
+msgid "or"
+msgstr "ຫຼື"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/ir_ui_view.py:0
+msgid "studio_approval attribute can only be set in form views"
+msgstr "ຄຸນລັກສະນະ studio_approval ສາມາດຕັ້ງຄ່າໄດ້ໃນມຸມເບິ່ງແບບຟອມເທົ່ານັ້ນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/editors/form/form_editor_sidebar/properties/chatter_properties/chatter_properties.xml:0
+msgid "test email"
+msgstr "ທົດສອບອີເມລ໌"
+
+#. module: web_studio
+#. odoo-python
+#: code:addons/web_studio/models/studio_approval.py:0
+msgid "to %s."
+msgstr "ເຖິງ %s."
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/icon_creator/icon_creator.xml:0
+msgid "upload it"
+msgstr "ອັບໂຫຼດມັນ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/icon_creator/icon_creator.xml:0
+msgid "upload one"
+msgstr "ອັບໂຫຼດອັນໜຶ່ງ"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/properties/field_properties/field_properties.xml:0
+msgid "x_studio_"
+msgstr "x_studio_"
+
+#. module: web_studio
+#. odoo-javascript
+#: code:addons/web_studio/static/src/client_action/view_editor/interactive_editor/field_configuration/selection_content_dialog.xml:0
+msgid "{{ item.isInEdition ? 'Add selection' : 'Edit selection' }}"
+msgstr "{{ item.isInEdition ? 'Add selection' : 'Edit selection' }}"
+
+#~ msgid ""
+#~ " <p class=\"o_view_nocontent_smiling_face\">\n"
+#~ "                Add a new automated action\n"
+#~ "            </p>\n"
+#~ "            "
+#~ msgstr ""
+#~ " <p class=\"o_view_nocontent_smiling_face\">\n"
+#~ "                ເພີ່ມການດຳເນີນການອັດຕະໂນມັດໃໝ່\n"
+#~ "            </p>\n"
+#~ "            "
+
+#~ msgid "'My model'"
+#~ msgstr "'ໂມເດວຂອງຂ້ອຍ'"
+
+#~ msgid "(t-if=\""
+#~ msgstr "(t-if=\""
+
+#~ msgid "Add a description..."
+#~ msgstr "ເພີ່ມຄຳອະທິບາຍ..."
+
+#~ msgid "Add an approval rule"
+#~ msgstr "ເພີ່ມກົດລະບຽບການອະນຸມັດ"
+
+#~ msgid "Add in the print menu"
+#~ msgstr "ເພີ່ມເຂົ້າໃນເມນູການພິມ"
+
+#~ msgid "Add selection"
+#~ msgstr "ເພີ່ມຕົວເລືອກ"
+
+#~ msgid "Address Block"
+#~ msgstr "ບລັອກທີ່ຢູ່"
+
+#~ msgid "Alignment"
+#~ msgstr "ການຈັດວາງ"
+
+#~ msgid "Amount total"
+#~ msgstr "ຈຳນວນລວມທັງໝົດ"
+
+#~ msgid "Amount untaxed"
+#~ msgstr "ຈຳນວນບໍ່ລວມພາສີ"
+
+#~ msgid "Approved as"
+#~ msgstr "ອະນຸມັດໃນນາມ"
+
+#~ msgid "As expression"
+#~ msgstr "ໃນຮູບແບບນິພົດ"
+
+#~ msgid "Automated Action"
+#~ msgstr "ການດຳເນີນການອັດຕະໂນມັດ"
+
+#~ msgid "Automated Actions"
+#~ msgstr "ການດຳເນີນການອັດຕະໂນມັດ"
+
+#~ msgid "Block"
+#~ msgstr "ບລັອກ"
+
+#~ msgid "Bordered"
+#~ msgstr "ມີຂອບ"
+
+#~ msgid "Borderless"
+#~ msgstr "ບໍ່ມີຂອບ"
+
+#~ msgid "By default: "
+#~ msgstr "ໂດຍຄ່າເລີ່ມຕົ້ນ: "
+
+#~ msgid "Change the <b>background</b>, make it yours."
+#~ msgstr "ປ່ຽນ <b>ພື້ນຫຼັງ</b> ໃຫ້ເປັນແບບຂອງທ່ານເອງ."
+
+#~ msgid "Clear"
+#~ msgstr "ລ້າງອອກ"
+
+#~ msgid "Click here."
+#~ msgstr "ຄລິກທີ່ນີ້."
+
+#~ msgid "Colors"
+#~ msgstr "ສີຕ່າງໆ"
+
+#~ msgid "Columns"
+#~ msgstr "ຖັນຕ່າງໆ"
+
+#~ msgid "Compact"
+#~ msgstr "ກະທັດຮັດ"
+
+#~ msgid "Custom color"
+#~ msgstr "ສີກຳນົດເອງ"
+
+#~ msgid "Customizations"
+#~ msgstr "ການປັບແຕ່ງ"
+
+#~ msgid "Data table"
+#~ msgstr "ຕາຕະລາງຂໍ້ມູນ"
+
+#~ msgid ""
+#~ "Drag & drop <b>another field</b>. Let’s try with a <i>selection field</i>."
+#~ msgstr "ລາກ ແລະ ວາງ <b>ຟິວອື່ນ</b>. ລອງໃຊ້ <i>ຟິວແບບເລືອກ</i>."
+
+#~ msgid "Drag building block here"
+#~ msgstr "ລາກບລັອກສ້າງມາໃສ່ນີ້"
+
+#~ msgid "Dropdown Menu"
+#~ msgstr "ເມນູແບບເລືອກລົງ"
+
+#~ msgid "Edit Value"
+#~ msgstr "ແກ້ໄຂຄ່າ"
+
+#~ msgid "Else"
+#~ msgstr "ຖ້າບໍ່ດັ່ງນັ້ນ"
+
+#~ msgid "Esc expression"
+#~ msgstr "ນິພົດ Esc"
+
+#~ msgid "Field & Label"
+#~ msgstr "ຟິວ ແລະ ປ້າຍຊື່"
+
+#~ msgid "Field Column"
+#~ msgstr "ຖັນຟິວ"
+
+#~ msgid "Field expression"
+#~ msgstr "ນິພົດຂອງຟິວ"
+
+#~ msgid "Field in Cell"
+#~ msgstr "ຟິວໃນເຊວ"
+
+#~ msgid "Font style"
+#~ msgstr "ຮູບແບບຕົວໜັງສື"
+
+#~ msgid "Foreach expression"
+#~ msgstr "ສຳນວນ Foreach"
+
+#~ msgid "Graph View"
+#~ msgstr "ມຸມມອງກຣາບ"
+
+#~ msgid "Grid View"
+#~ msgstr "ມຸມມອງຕາຕະລາງ"
+
+#~ msgid "Groups used in approval rules must have an external identifier."
+#~ msgstr "ກຸ່ມທີ່ໃຊ້ໃນກົດລະບຽບການອະນຸມັດຕ້ອງມີ External ID."
+
+#~ msgid "Heading1"
+#~ msgstr "ຫົວຂໍ້ 1"
+
+#~ msgid "Heading2"
+#~ msgstr "ຫົວຂໍ້ 2"
+
+#~ msgid "Heading3"
+#~ msgstr "ຫົວຂໍ້ 3"
+
+#~ msgid "Heading4"
+#~ msgstr "ຫົວຂໍ້ 4"
+
+#~ msgid "Heading5"
+#~ msgstr "ຫົວຂໍ້ 5"
+
+#~ msgid "Heading6"
+#~ msgstr "ຫົວຂໍ້ 6"
+
+#~ msgid ""
+#~ "In order to use a monetary field, you need a currency field on the model. "
+#~ "Do you want to create a currency field first? You can make this field "
+#~ "invisible afterwards."
+#~ msgstr ""
+#~ "ເພື່ອທີ່ຈະນຳໃຊ້ຫ້ອງຂໍ້ມູນການເງິນ, ທ່ານຈຳເປັນຕ້ອງມີຫ້ອງຂໍ້ມູນສະກຸນເງິນໃນໂມເດວນີ້. "
+#~ "ທ່ານຕ້ອງການສ້າງຫ້ອງຂໍ້ມູນສະກຸນເງິນກ່ອນບໍ່? ທ່ານສາມາດຊ້ອນຫ້ອງຂໍ້ມູນນີ້ໄວ້ໄດ້ໃນພາຍຫຼັງ."
+
+#~ msgid "Inline"
+#~ msgstr "ໃນແຖວ"
+
+#~ msgid "Italic"
+#~ msgstr "ໂຕເນີ້ງ"
+
+#~ msgid ""
+#~ "Let’s check the result. Close Odoo Studio to get an <b>overview of your "
+#~ "app</b>."
+#~ msgstr "ມາເບິ່ງຜົນໄດ້ຮັບນຳກັນ. ປິດ Odoo Studio ເພື່ອເບິ່ງ <b>ພາບລວມຂອງແອັບຯຂອງທ່ານ</b>."
+
+#~ msgid "Limit approver to this rule"
+#~ msgstr "ຈຳກັດຜູ້ອະນຸມັດສຳລັບກົດລະບຽບນີ້"
+
+#~ msgid "List View"
+#~ msgstr "ມຸມເບິ່ງແບບລາຍການ"
+
+#~ msgid "Loading..."
+#~ msgstr "ກຳລັງໂຫຼດ..."
+
+#~ msgid "Margins"
+#~ msgstr "ຂອບ"
+
+#~ msgid "Module file (.zip)"
+#~ msgstr "ໄຟລ໌ໂມດູນ (.zip)"
+
+#~ msgid "Multine Text"
+#~ msgstr "ຂໍ້ຄວາມຫຼາຍແຖວ"
+
+#~ msgid ""
+#~ "Nicely done! Let’s build your screen now; <b>drag</b> a <i>text field</i> "
+#~ "and <b>drop</b> it in your view, on the right."
+#~ msgstr ""
+#~ "ເຮັດໄດ້ດີຫຼາຍ! ມາສ້າງໜ້າຈໍຂອງທ່ານເລີຍ; <b>ລາກ</b> <i>ຫ້ອງຂໍ້ມູນຂໍ້ຄວາມ</i> ແລະ <b>ວາງ</"
+#~ "b> ໃສ່ໃນມຸມເບິ່ງຂອງທ່ານ ທາງເບື້ອງຂວາ."
+
+#~ msgid "No view found for the given report!"
+#~ msgstr "ບໍ່ພົບມຸມເບິ່ງສຳລັບລາຍງານນີ້!"
+
+#~ msgid "Normal"
+#~ msgstr "ປົກກະຕິ"
+
+#~ msgid "Now you’re on your own. Enjoy your <b>super power</b>."
+#~ msgstr "ຕອນນີ້ທ່ານສາມາດເຮັດໄດ້ດ້ວຍຕົນເອງແລ້ວ. ມ່ວນຊື່ນກັບ <b>ພະລັງພິເສດ</b> ຂອງທ່ານ."
+
+#~ msgid "Odoo Studio Icon"
+#~ msgstr "ໄອຄອນ Odoo Studio"
+
+#~ msgid "Offset"
+#~ msgstr "ໄລຍະຫ່າງ"
+
+#~ msgid "Only %s members can approve this rule."
+#~ msgstr "ສະເພາະສະມາຊິກ %s ເທົ່ານັ້ນທີ່ສາມາດອະນຸມັດກົດລະບຽບນີ້."
+
+#~ msgid "Options"
+#~ msgstr "ທາງເລືອກ"
+
+#~ msgid "Please specify a field name for the selected model."
+#~ msgstr "ກະລຸນາລະບຸຊື່ຫ້ອງຂໍ້ມູນສຳລັບໂມເດວທີ່ເລືອກ."
+
+#~ msgid "Print"
+#~ msgstr "ພິມ"
+
+#~ msgid "Printed Report Name"
+#~ msgstr "ຊື່ລາຍງານທີ່ຈະພິມ"
+
+#~ msgid "Rejected as"
+#~ msgstr "ຖືກປະຕິເສດເປັນ"
+
+#~ msgid "Related expression"
+#~ msgstr "ນິພົດທີ່ກ່ຽວຂ້ອງ"
+
+#~ msgid "Relation:"
+#~ msgstr "ຄວາມສຳພັນ:"
+
+#~ msgid "Report"
+#~ msgstr "ລາຍງານ"
+
+#~ msgid "Select a related field:"
+#~ msgstr "ເລືອກຫ້ອງຂໍ້ມູນທີ່ກ່ຽວຂ້ອງ:"
+
+#~ msgid "Set approval rules"
+#~ msgstr "ຕັ້ງກົດລະບຽບການອະນຸມັດ"
+
+#~ msgid "Set expression"
+#~ msgstr "ຕັ້ງນິພົດ"
+
+#~ msgid "Size"
+#~ msgstr "ຂະໜາດ"
+
+#~ msgid "Small"
+#~ msgstr "ນ້ອຍ"
+
+#~ msgid "Source"
+#~ msgstr "ແຫຼ່ງທີ່ມາ"
+
+#~ msgid "Striped"
+#~ msgstr "ແບບມີແຖບສີຂັ້ນ"
+
+#~ msgid "Studio Approvals"
+#~ msgstr "ການອະນຸມັດຂອງ Studio"
+
+#~ msgid "Studio Approvals Rules"
+#~ msgstr "ກົດລະບຽບການອະນຸມັດຂອງ Studio"
+
+#~ msgid "Subtotal & Total"
+#~ msgstr "ຍອດລວມຍ່ອຍ ແລະ ຍອດລວມ"
+
+#~ msgid "Table"
+#~ msgstr "ຕາຕະລາງ"
+
+#~ msgid "Table style"
+#~ msgstr "ຮູບແບບຕາຕະລາງ"
+
+#~ msgid "Taxes amount by groups"
+#~ msgstr "ມູນຄ່າພາສີແຍກຕາມກຸ່ມ"
+
+#~ msgid "Text decoration"
+#~ msgstr "ການຕົກແຕ່ງຂໍ້ຄວາມ"
+
+#~ msgid "Text in Cell"
+#~ msgstr "ຂໍ້ຄວາມໃນຫ້ອງ"
+
+#~ msgid "The following approvals are missing:"
+#~ msgstr "ຂາດການອະນຸມັດດັ່ງຕໍ່ໄປນີ້:"
+
+#~ msgid "The record field name is missing"
+#~ msgstr "ຊື່ຫ້ອງຂໍ້ມູນຂອງບັນທຶກຂາດຫາຍໄປ"
+
+#~ msgid "There is no method %s on the model %s (%s)"
+#~ msgstr "ບໍ່ມີວິທີການ %s ໃນໂມເດວ %s (%s)"
+
+#~ msgid ""
+#~ "This field is placed after another element that is only displayed under "
+#~ "certain conditions."
+#~ msgstr "ຫ້ອງຂໍ້ມູນນີ້ຖືກວາງໄວ້ຫຼັງຈາກອົງປະກອບອື່ນທີ່ຈະສະແດງພາຍໃຕ້ເງື່ອນໄຂໃດໜຶ່ງເທົ່ານັ້ນ."
+
+#~ msgid ""
+#~ "This report could not be previewed or edited because it could not be "
+#~ "rendered with this message: %s. This could be happening because this is a "
+#~ "custom report type that needs custom data to be rendered and so is not "
+#~ "editable by studio."
+#~ msgstr ""
+#~ "ລາຍງານນີ້ບໍ່ສາມາດເບິ່ງຕົວຢ່າງ ຫຼື ແກ້ໄຂໄດ້ ເພາະບໍ່ສາມາດປະມວນຜົນໄດ້ ດ້ວຍຂໍ້ຄວາມນີ້: %s. "
+#~ "ອາດເປັນຍ້ອນວ່ານີ້ແມ່ນປະເພດລາຍງານທີ່ປັບແຕ່ງເອງ ເຊິ່ງຕ້ອງການຂໍ້ມູນສະເພາະໃນການສະແດງຜົນ "
+#~ "ຈຶ່ງບໍ່ສາມາດແກ້ໄຂໄດ້ໂດຍ Studio."
+
+#~ msgid "Three Columns"
+#~ msgstr "ສາມຖັນ"
+
+#~ msgid "Title Block"
+#~ msgstr "ຫົວຂໍ້ບລັອກ"
+
+#~ msgid "To edit this document please create a record first"
+#~ msgstr "ເພື່ອແກ້ໄຂເອກະສານນີ້ ກະລຸນາສ້າງຂໍ້ມູນກ່ອນ"
+
+#~ msgid "Two Columns"
+#~ msgstr "ສອງຖັນ"
+
+#~ msgid "Underline"
+#~ msgstr "ຂີດກ້ອງ"
+
+#~ msgid "Visible for"
+#~ msgstr "ໃຫ້ເຫັນສຳລັບ"
+
+#~ msgid "Visible if"
+#~ msgstr "ໃຫ້ເຫັນຖ້າຫາກ"
+
+#~ msgid "Want more fun? Let’s create more <b>views</b>."
+#~ msgstr "ຕ້ອງການຄວາມມ່ວນກວ່ານີ້ບໍ? ມາສ້າງ <b>ມຸມເບິ່ງ</b> ເພີ່ມເຕີມນຳກັນ."
+
+#~ msgid "Want to customize the background? Let’s activate <b>Odoo Studio</b>."
+#~ msgstr "ຕ້ອງການປັບແຕ່ງພື້ນຫຼັງບໍ? ມາເປີດໃຊ້ <b>Odoo Studio</b> ກັນເລີຍ."
+
+#~ msgid "Width"
+#~ msgstr "ຄວາມກວ້າງ"
+
+#~ msgid ""
+#~ "Wow, nice! And I’m sure you can make it even better! Use this icon to "
+#~ "open <b>Odoo Studio</b> and customize any screen."
+#~ msgstr ""
+#~ "ວ້າວ, ສຸດຍອດ! ແລະ ຂ້ອຍໝັ້ນໃຈວ່າທ່ານສາມາດເຮັດໃຫ້ມັນດີກວ່ານີ້ໄດ້! ໃຊ້ໄອຄອນນີ້ເພື່ອເປີດ <b>Odoo "
+#~ "Studio</b> ແລະ ປັບແຕ່ງໜ້າຈໍໃດກໍໄດ້."
+
+#~ msgid "You can only display a user or a partner"
+#~ msgstr "ທ່ານສາມາດສະແດງໄດ້ພຽງແຕ່ຜູ້ໃຊ້ ຫຼື ຄູ່ຄ້າເທົ່ານັ້ນ"
+
+#~ msgid "You cannot cancel an approval you didn't set yourself."
+#~ msgstr "ທ່ານບໍ່ສາມາດຍົກເລີກການອະນຸມັດທີ່ທ່ານບໍ່ໄດ້ເປັນຜູ້ຕັ້ງຄ່າເອງ."
+
+#~ msgid "You cannot modify this view, it is part of the generic layout"
+#~ msgstr "ທ່ານບໍ່ສາມາດແກ້ໄຂມຸມເບິ່ງນີ້ໄດ້ ເພາະມັນເປັນສ່ວນໜຶ່ງຂອງຮູບແບບທົ່ວໄປ (generic layout)"
+
+#~ msgid "You must have at least one option set"
+#~ msgstr "ທ່ານຕ້ອງມີການຕັ້ງຄ່າຢ່າງໜ້ອຍໜຶ່ງທາງເລືອກ"
+
+#~ msgid "You must select a related field"
+#~ msgstr "ທ່ານຕ້ອງເລືອກຫ້ອງຂໍ້ມູນທີ່ກ່ຽວຂ້ອງ"
+
+#~ msgid "You must select a relation"
+#~ msgstr "ທ່ານຕ້ອງເລືອກຄວາມສຳພັນ"
+
+#~ msgid "You need to be part of these groups to see this field:"
+#~ msgstr "ທ່ານຕ້ອງຢູ່ໃນກຸ່ມເຫຼົ່ານີ້ເພື່ອທີ່ຈະເຫັນຫ້ອງຂໍ້ມູນນີ້:"
+
+#~ msgid ""
+#~ "You need to use a many2many or one2many field to display a list of items"
+#~ msgstr "ທ່ານຈຳເປັນຕ້ອງໃຊ້ຫ້ອງຂໍ້ມູນ many2many ຫຼື one2many ເພື່ອສະແດງລາຍການຕ່າງໆ"
+
+#~ msgid "bottom"
+#~ msgstr "ລຸ່ມ"
+
+#~ msgid "dropdown"
+#~ msgstr "ລາຍການເລືອກລົງ (dropdown)"
+
+#~ msgid "left"
+#~ msgstr "ຊ້າຍ"
+
+#~ msgid "px"
+#~ msgstr "px"
+
+#~ msgid "reset color"
+#~ msgstr "ລ້າງສີໃໝ່"
+
+#~ msgid "right"
+#~ msgstr "ຂວາ"
+
+#~ msgid "tabsDisplay.new.title"
+#~ msgstr "ເພີ່ມໃໝ່"
+
+#~ msgid "tabsDisplay.properties.title"
+#~ msgstr "ຄຸນສົມບັດ"
+
+#~ msgid "tabsDisplay.view.title"
+#~ msgstr "ມຸມເບິ່ງ"
+
+#~ msgid "top"
+#~ msgstr "ເທິງ"

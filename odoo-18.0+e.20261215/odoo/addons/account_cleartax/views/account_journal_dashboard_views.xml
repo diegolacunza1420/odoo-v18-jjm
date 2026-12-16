@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="account_journal_dashboard_kanban_view" model="ir.ui.view">
+        <field name="name">account.journal.dashboard.kanban.inherit.account.cleartax</field>
+        <field name="model">account.journal</field>
+        <field name="inherit_id" ref="account.account_journal_dashboard_kanban_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//kanban" position="inside">
+                <field name="cleartax_setting_account_cleartax"/>
+                <field name="cleartax_is_purchase_journal"/>
+            </xpath>
+            <xpath expr="//t[@id='account.JournalBodySalePurchase']" position="inside">
+                <t t-if="record.cleartax_setting_account_cleartax.raw_value">
+                    <div t-if="journal_type == 'sale'" class="w-100">
+                        <a type="object" name="cleartax_get_documents_status" groups="account.group_account_invoice">Fetch ClearTax invoice status</a>
+                    </div>
+                    <div t-elif="journal_type == 'purchase' and record.cleartax_is_purchase_journal.raw_value" class="w-100">
+                        <a type="object" name="cleartax_get_new_documents" groups="account.group_account_invoice">Fetch from ClearTax</a>
+                    </div>
+                </t>
+            </xpath>
+        </field>
+    </record>
+</odoo>

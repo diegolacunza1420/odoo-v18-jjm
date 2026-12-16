@@ -1,0 +1,116 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_pl_reports_account_saft
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-20 19:04+0000\n"
+"PO-Revision-Date: 2026-11-01 17:33+0000\n"
+"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"Language-Team: Polish <https://translate.odoo.com/projects/odoo-18/"
+"l10n_pl_reports_account_saft/pl/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"Language: pl\n"
+"X-Generator: Weblate 2026.8.1\n"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "Building Number"
+msgstr "Numer budynku"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "City"
+msgstr "Miasto"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "Company"
+msgstr "Firma"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "Company Details"
+msgstr "Dane firmy"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "JPK KR PD"
+msgstr "JPK KR PD"
+
+#. module: l10n_pl_reports_account_saft
+#: model_terms:ir.ui.view,arch_db:l10n_pl_reports_account_saft.jpk_kr_pd_template
+msgid "JPK_KR_PD"
+msgstr "JPK_KR_PD"
+
+#. module: l10n_pl_reports_account_saft
+#: model:ir.model,name:l10n_pl_reports_account_saft.model_account_general_ledger_report_handler
+msgid "Polish JPK KR PD Custom Handler"
+msgstr "Polski JPK KR PD Niestandardowy moduł obsługi"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "Settings"
+msgstr "Ustawienia"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "State"
+msgstr "Stan"
+
+#. module: l10n_pl_reports_account_saft
+#: model_terms:ir.ui.view,arch_db:l10n_pl_reports_account_saft.jpk_kr_pd_template
+msgid "System"
+msgstr "System"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "The company’s tax office is missing. Please update it in Settings."
+msgstr ""
+"Brakuje danych dotyczących urzędu skarbowego firmy. Proszę zaktualizować je "
+"w Ustawieniach."
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid ""
+"The following information is missing from the company configuration:\n"
+"- %(missing_fields)s\n"
+"Please update the company details."
+msgstr ""
+"W konfiguracji firmy brakuje następujących informacji:\n"
+"- %(missing_fields)s\n"
+"Proszę zaktualizować dane firmy."
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "VAT Number"
+msgstr "Numer NIP"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "XML"
+msgstr "XML"
+
+#. module: l10n_pl_reports_account_saft
+#. odoo-python
+#: code:addons/l10n_pl_reports_account_saft/models/saft_income_tax_report.py:0
+msgid "Zip Code"
+msgstr "Kod pocztowy"
