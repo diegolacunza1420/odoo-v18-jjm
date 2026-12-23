@@ -1,0 +1,2361 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * social
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 17:48+0000\n"
+"PO-Revision-Date: 2026-12-12 18:45+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/social/"
+"fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__accounts_count
+msgid "# Accounts"
+msgstr "# حساب‌ها"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "+ Add"
+msgstr "+ افزودن"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_http_error_view
+msgid "<b>An error occurred while trying to link your account</b>"
+msgstr "<b>هنگام تلاش برای لینک کردن حساب شما خطایی رخ داد</b>"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_http_authentication_redirect
+msgid "<b>Connecting your account...</b>"
+msgstr "<b>در حال اتصال حساب شما...</b>"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "<i class=\"oi oi-filled me-2\" data-icon=\"share\" title=\"Shares\"/>"
+msgstr ""
+"<i class=\"oi oi-filled me-2\" data-icon=\"share\" title=\"اشتراک‌گذاری‌ها\"/>"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "<i class=\"oi oi-filled me-2\" data-icon=\"thumb_up\" title=\"Likes\"/>"
+msgstr ""
+"<i class=\"oi oi-filled me-2\" data-icon=\"thumb_up\" title=\"پسندها\"/>"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_http_error_view
+msgid "<i class=\"oi\" data-icon=\"west\"/> Go back to Odoo"
+msgstr "<i class=\"oi\" data-icon=\"west\"/> بازگشت به اودوو"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid ""
+"<span invisible=\"min_calendar_date\" class=\"fw-bold d-inline-block ms-"
+"auto\">-</span>"
+msgstr ""
+"<span invisible=\"min_calendar_date\" class=\"fw-bold d-inline-block ms-"
+"auto\">-</span>"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+msgid ""
+"<span invisible=\"not is_livechat_webhook_registered\" class=\"badge rounded-"
+"pill text-bg-success\">\n"
+"                                                        Connected\n"
+"                                                    </span>"
+msgstr ""
+"<span invisible=\"not is_livechat_webhook_registered\" class=\"badge rounded-"
+"pill text-bg-success\">\n"
+"                                                        متصل\n"
+"                                                    </span>"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid ""
+"<span>\n"
+"                            Your Post is being published...\n"
+"                        </span>"
+msgstr ""
+"<span>\n"
+"                            پست شما در حال انتشار است...\n"
+"                        </span>"
+
+#. module: social
+#: model_terms:web_tour.tour,rainbow_man_message:social.social_tour
+msgid ""
+"<strong>Congrats! Come back in a few minutes to check your statistics.</"
+"strong>"
+msgstr ""
+"<strong>تبریک! چند دقیقه دیگر برگردید و آمار خود را بررسی کنید.</strong>"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__account_link
+msgid "Account Link"
+msgstr "لینک حساب"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Accounts"
+msgstr "حساب‌ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_needaction
+#: model:ir.model.fields,field_description:social.field_social_post__message_needaction
+msgid "Action Needed"
+msgstr "اقدام مورد نیاز است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__active
+msgid "Active"
+msgstr "فعال"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_ids
+msgid "Activities"
+msgstr "فعالیت‌ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "نمای استثنایی فعالیت"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_plans_ids
+msgid "Activity Plans"
+msgstr "برنامه‌های فعالیت"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_state
+msgid "Activity State"
+msgstr "وضعیت فعالیت"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "آیکون نوع فعالیت"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Add Media"
+msgstr "افزودن رسانه"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Add a Stream from an existing account"
+msgstr "افزودن استریم از یک حساب موجود"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Add an image"
+msgstr "افزودن یک تصویر"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "All Companies"
+msgstr "همه شرکت‌ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_marketing_campaign__social_post_ids
+#: model:ir.model.fields,field_description:social.field_utm_campaign__social_post_ids
+msgid "All related social media posts"
+msgstr "همه پست‌های رسانه‌های اجتماعی مرتبط"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__account_allowed_ids
+msgid "Allowed Accounts"
+msgstr "حساب‌های مجاز"
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid "Almost ready! Just select which accounts you'd like to post from."
+msgstr ""
+"تقریباً آماده است! فقط حساب‌هایی را که می‌خواهید از آن‌ها پست کنید انتخاب کنید."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_search
+msgid "Archived"
+msgstr "بایگانی شده"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__has_active_accounts
+#: model:ir.model.fields,field_description:social.field_social_post__has_active_accounts
+#: model:ir.model.fields,field_description:social.field_social_post_template__has_active_accounts
+msgid "Are Accounts Available?"
+msgstr "آیا حساب‌ها در دسترس هستند؟"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/add_stream_modal.js:0
+msgid "Are you sure you want to delete this account?"
+msgstr "آیا مطمئن هستید که می‌خواهید این حساب را حذف کنید؟"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__image_ids
+#: model:ir.model.fields,field_description:social.field_social_post_template__image_ids
+msgid "Attach Images"
+msgstr "پیوست تصاویر"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__image_ids
+msgid "Attached Images"
+msgstr "تصاویر پیوست شده"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post_image__attachment_id
+msgid "Attachment"
+msgstr "پیوست"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__attachment_content_type
+msgid "Attachment Content Type"
+msgstr "نوع محتوای پیوست"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_attachment_count
+#: model:ir.model.fields,field_description:social.field_social_post__message_attachment_count
+msgid "Attachment Count"
+msgstr "تعداد پیوست ها"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_stream_post__stream_post_attachment_ids
+msgid "Attachments shared with this post."
+msgstr "پیوست‌هایی که با این پست به اشتراک گذاشته شده‌اند."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model:ir.model.fields,field_description:social.field_social_account__audience
+msgid "Audience"
+msgstr "مخاطبان"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__audience_trend
+msgid "Audience Trend"
+msgstr "روند مخاطبان"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__author_link
+msgid "Author Link"
+msgstr "لینک نویسنده"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__author_name
+msgid "Author Name"
+msgstr "نویسنده"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_stream_post__author_link
+msgid "Author link to the external social.media (ex: link to the X Account)."
+msgstr "لینک نویسنده در رسانه اجتماعی خارجی (مثال: لینک به حساب X)."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+msgid "Auto-reply message for when operators are offline."
+msgstr "پیام پاسخ خودکار برای زمانی که اپراتورها آفلاین هستند."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+msgid "Away Message"
+msgstr "پیام غیبت"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Before posting, links will be converted to be trackable."
+msgstr "قبل از ارسال، لینک‌ها به لینک‌های قابل رهگیری تبدیل می‌شوند."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_stream_post_view_search
+msgid "By Stream"
+msgstr "بر اساس استریم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__csrf_token
+msgid "CSRF Token"
+msgstr "توکن CSRF"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_search
+msgid "Calendar Date"
+msgstr "تاریخ تقویم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__utm_campaign_id
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_search
+#: model_terms:ir.ui.view,arch_db:social.utm_campaign_view_form_quick_create_social
+msgid "Campaign"
+msgstr "کمپین"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.action_view_utm_campaigns
+#: model:ir.ui.menu,name:social.menu_social_campaign
+msgid "Campaigns"
+msgstr "کمپین‌ها"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_view_utm_campaigns
+msgid ""
+"Campaigns are used to centralize your marketing efforts and track their "
+"results."
+msgstr ""
+"کمپین‌ها برای متمرکز کردن تلاش‌های بازاریابی شما و پیگیری نتایج آن‌ها استفاده "
+"می‌شوند."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__can_link_accounts
+msgid "Can link accounts?"
+msgstr "امکان لینک کردن حساب‌ها"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Cancel"
+msgstr "لغو"
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_live_post__state__cancel
+msgid "Cancelled"
+msgstr "لغو شده"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.im_livechat_channel_action_social
+#: model:ir.ui.menu,name:social.social_live_channels
+msgid "Channels"
+msgstr "کانال‌ها"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/tours/social.js:0
+msgid "Choose which <b>account</b> you would like to link first."
+msgstr "انتخاب کنید ابتدا کدام <b>حساب</b> را می‌خواهید لینک کنید."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Click to refresh."
+msgstr "برای به‌روزرسانی کلیک کنید."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Clicks"
+msgstr "کلیک‌ها"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Clicks:"
+msgstr "کلیک‌ها:"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Comment GIF"
+msgstr "GIF نظر"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Comment Image"
+msgstr "تصویر نظر"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid ""
+"Comment your own post to get the conversation going or share some extra "
+"content."
+msgstr ""
+"برای شروع گفتگو یا اشتراک‌گذاری محتوای بیشتر، زیر پست خودتان نظر بگذارید."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__comments_count
+#: model:ir.model.fields,field_description:social.field_social_post__comments_count
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Comments"
+msgstr "نظرها"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Comments:"
+msgstr "نظرها:"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__company_id
+#: model:ir.model.fields,field_description:social.field_social_live_post__company_id
+#: model:ir.model.fields,field_description:social.field_social_post__company_id
+#: model:ir.model.fields,field_description:social.field_social_stream__company_id
+#: model:ir.model.fields,field_description:social.field_social_stream_post__company_id
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_search
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_search
+#: model_terms:ir.ui.view,arch_db:social.social_stream_view_search
+msgid "Company"
+msgstr "شرکت"
+
+#. module: social
+#: model:ir.model,name:social.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: social
+#: model:ir.ui.menu,name:social.menu_social_configuration
+msgid "Configuration"
+msgstr "پیکربندی"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/social_action_connect_account.js:0
+msgid "Connect Your Account"
+msgstr "حساب خود را متصل کنید"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Connect a new Account"
+msgstr "اتصال یک حساب جدید"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream_post
+msgid "Connect an Account"
+msgstr "اتصال یک حساب"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_list
+msgid "Connected By"
+msgstr "متصل‌شده توسط"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_search
+msgid "Connected to Social"
+msgstr "متصل به شبکه اجتماعی"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Connecting Problem"
+msgstr "مشکل در اتصال"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__social_account_handle
+msgid ""
+"Contains the social media handle of the person that created this account. "
+"E.g: '@odoo.official' for the 'Odoo' X account"
+msgstr ""
+"شناسه کاربری شبکه اجتماعی فردی که این حساب را ایجاد کرده است. مثال: "
+"'@odoo.official' برای حساب 'Odoo' در X"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__content_url
+msgid "Content URL"
+msgstr "نشانی محتوا"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_live_post__message
+msgid ""
+"Content of the social post message that is post-processed (links are "
+"shortened, UTMs, ...)"
+msgstr ""
+"محتوای پیام پست شبکه اجتماعی پس از پردازش (لینک‌های کوتاه‌شده، UTMها و ...)"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__has_streams
+msgid "Controls if social streams are handled on this social media."
+msgstr ""
+"مشخص می‌کند که آیا استریم‌های اجتماعی در این رسانه اجتماعی مدیریت می‌شوند یا "
+"خیر."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__can_link_accounts
+msgid "Controls if we can link accounts or not."
+msgstr "مشخص می‌کند که آیا امکان لینک کردن حساب‌ها وجود دارد یا خیر."
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_view_utm_campaigns
+msgid "Create a Campaign"
+msgstr "ایجاد کمپین"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_post
+#: model_terms:ir.actions.act_window,help:social.action_social_post_pivot
+msgid "Create a Post"
+msgstr "ایجاد یک پست"
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_account.py:0
+msgid ""
+"Create other accounts for %(media_names)s for this company or ask %"
+"(company_names)s to share their accounts"
+msgstr ""
+"برای این شرکت حساب‌های دیگری در %(media_names)s ایجاد کنید یا از %"
+"(company_names)s بخواهید حساب‌های خود را به اشتراک بگذارند"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__create_uid
+#: model:ir.model.fields,field_description:social.field_social_live_post__create_uid
+#: model:ir.model.fields,field_description:social.field_social_media__create_uid
+#: model:ir.model.fields,field_description:social.field_social_post__create_uid
+#: model:ir.model.fields,field_description:social.field_social_post_image__create_uid
+#: model:ir.model.fields,field_description:social.field_social_post_template__create_uid
+#: model:ir.model.fields,field_description:social.field_social_stream__create_uid
+#: model:ir.model.fields,field_description:social.field_social_stream_post__create_uid
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__create_uid
+#: model:ir.model.fields,field_description:social.field_social_stream_type__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__create_date
+#: model:ir.model.fields,field_description:social.field_social_live_post__create_date
+#: model:ir.model.fields,field_description:social.field_social_media__create_date
+#: model:ir.model.fields,field_description:social.field_social_post__create_date
+#: model:ir.model.fields,field_description:social.field_social_post_image__create_date
+#: model:ir.model.fields,field_description:social.field_social_post_template__create_date
+#: model:ir.model.fields,field_description:social.field_social_stream__create_date
+#: model:ir.model.fields,field_description:social.field_social_stream_post__create_date
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__create_date
+#: model:ir.model.fields,field_description:social.field_social_stream_type__create_date
+msgid "Created on"
+msgstr "ایجاد شده در"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__has_account_stats
+msgid ""
+"Defines whether this account has Audience/Engagements/Stories stats.\n"
+"        Account with stats are displayed on the dashboard."
+msgstr ""
+"مشخص می‌کند که آیا این حساب آمار مخاطبان/تعامل/استوری دارد یا خیر.\n"
+"        حساب‌های دارای آمار در داشبورد نمایش داده می‌شوند."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__has_trends
+msgid "Defines whether this account has statistics tends or not."
+msgstr "مشخص می‌کند که آیا این حساب روند آماری دارد یا خیر."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comment.js:0
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Delete"
+msgstr "حذف"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comment.js:0
+msgid "Delete Comment"
+msgstr "خذف کردن کامنت"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_form
+msgid "Delete Livechat Webhook"
+msgstr "حذف وب‌هوک گفتگوی زنده"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comments.js:0
+msgid "Delete Post"
+msgstr "حذف پست"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.res_config_settings_view_form
+msgid "Demo Mode"
+msgstr "حالت دمو"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__media_description
+msgid "Description"
+msgstr "توصیف"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.res_config_settings_view_form
+msgid "Developer Accounts"
+msgstr "حساب‌های توسعه‌دهنده"
+
+#. module: social
+#: model:ir.model,name:social.model_digest_digest
+msgid "Digest"
+msgstr "خلاصه"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Discard"
+msgstr "رها کردن"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_im_livechat_channel__social_discuss_channel_need_action_ids
+msgid "Discuss channel for which no operator could have been found"
+msgstr "کانال گفتگویی که هیچ اپراتوری برای آن پیدا نشد"
+
+#. module: social
+#: model:ir.model,name:social.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "کانال گفتگو"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__display_message
+#: model:ir.model.fields,field_description:social.field_social_post_template__display_message
+msgid "Display Message"
+msgstr "پیام نمایشی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_digest_digest__display_name
+#: model:ir.model.fields,field_description:social.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__display_name
+#: model:ir.model.fields,field_description:social.field_mail_message__display_name
+#: model:ir.model.fields,field_description:social.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:social.field_social_account__display_name
+#: model:ir.model.fields,field_description:social.field_social_live_post__display_name
+#: model:ir.model.fields,field_description:social.field_social_media__display_name
+#: model:ir.model.fields,field_description:social.field_social_post__display_name
+#: model:ir.model.fields,field_description:social.field_social_post_image__display_name
+#: model:ir.model.fields,field_description:social.field_social_post_template__display_name
+#: model:ir.model.fields,field_description:social.field_social_stream__display_name
+#: model:ir.model.fields,field_description:social.field_social_stream_post__display_name
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__display_name
+#: model:ir.model.fields,field_description:social.field_social_stream_type__display_name
+#: model:ir.model.fields,field_description:social.field_utm_campaign__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comment.js:0
+msgid ""
+"Do you really want to delete this %(comment)s?\n"
+"It will also be deleted from %(platform)s."
+msgstr ""
+"آیا واقعاً می‌خواهید این %(comment)s را حذف کنید؟\n"
+"از %(platform)s نیز حذف خواهد شد."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comments.js:0
+msgid ""
+"Do you really want to delete this Post? It will also be deleted from %"
+"(platform)s."
+msgstr ""
+"آیا واقعاً می‌خواهید این پست را حذف کنید؟ از %(platform)s نیز حذف خواهد شد."
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_post__state__draft
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Duplicate"
+msgstr "تکثیر"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Edit"
+msgstr "ویرایش"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Edit Your Post"
+msgstr "ویرایش پست"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_res_config_settings__module_social_demo
+msgid "Enable Demo Mode"
+msgstr "فعال‌سازی حالت دمو"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.res_config_settings_view_form
+msgid ""
+"Enable this option and load demo data to test the social module. This must "
+"never be used on a production database!"
+msgstr ""
+"این گزینه را فعال کنید و داده‌های دمو را برای آزمایش ماژول شبکه اجتماعی "
+"بارگذاری کنید. هرگز نباید از آن در پایگاه داده عملیاتی استفاده شود!"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model:ir.model.fields,field_description:social.field_social_account__engagement
+#: model_terms:ir.ui.view,arch_db:social.utm_campaign_view_form
+msgid "Engagement"
+msgstr "تعامل"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__engagement_trend
+msgid "Engagement Trend"
+msgstr "روند تعامل"
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_live_post__state__failed
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Failed"
+msgstr "ناموفق"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__failure_reason
+msgid "Failure Reason"
+msgstr "علت مشکل"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.action_social_stream_post
+#: model:ir.ui.menu,name:social.menu_social_stream_post
+msgid "Feed"
+msgstr "فید"
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Feed Posts"
+msgstr "پست‌های فید"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__stream_posts_count
+msgid "Feed Posts Count"
+msgstr "تعداد پست‌های فید"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post_image__file_size
+msgid "File Size"
+msgstr "حجم فایل"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__first_comment
+#: model:ir.model.fields,field_description:social.field_social_post_template__first_comment
+msgid "First Comment"
+msgstr "اولین نظر"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_follower_ids
+#: model:ir.model.fields,field_description:social.field_social_post__message_follower_ids
+msgid "Followers"
+msgstr "دنبال کنندگان"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_partner_ids
+#: model:ir.model.fields,field_description:social.field_social_post__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "پیروان (شرکاء)"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__formatted_published_date
+#: model:ir.model.fields,field_description:social.field_social_stream_post__formatted_published_date
+msgid "Formatted Published Date"
+msgstr "تاریخ انتشار قالب‌بندی‌شده"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__audience
+msgid ""
+"General audience of the Social Account (Page Likes, Account Follows, ...)."
+msgstr ""
+"مخاطبان عمومی حساب رسانه اجتماعی (پسندهای صفحه، دنبال‌کنندگان حساب و ...)."
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream
+msgid "Go to the"
+msgstr "وارد"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__social_account_handle
+msgid "Handle / Short Name"
+msgstr "شناسه کاربری / نام کوتاه"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/tours/social.js:0
+msgid "Happy with the result? Let's post it!"
+msgstr "از نتیجه راضی هستید؟ آن را پست کنید!"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__has_account_stats
+msgid "Has Account Stats"
+msgstr "دارای آمار حساب است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__has_comments
+msgid "Has Comments"
+msgstr "دارای نظر است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__has_likes
+msgid "Has Likes"
+msgstr "دارای پسند است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__has_livechat
+#: model:ir.model.fields,field_description:social.field_social_media__has_livechat
+msgid "Has Livechat"
+msgstr "دارای گفتگوی زنده است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__has_message
+#: model:ir.model.fields,field_description:social.field_social_post__has_message
+msgid "Has Message"
+msgstr "آیا دارای پیام است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__has_shares
+msgid "Has Shares"
+msgstr "دارای اشتراک‌گذاری است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__has_scheduled_date
+msgid "Has Specific Date"
+msgstr "دارای تاریخ مشخص است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__has_trends
+msgid "Has Trends?"
+msgstr "روند دارد؟"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__is_hatched
+msgid "Hatched"
+msgstr "هچ شده"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_digest_digest__id
+#: model:ir.model.fields,field_description:social.field_discuss_channel__id
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__id
+#: model:ir.model.fields,field_description:social.field_mail_message__id
+#: model:ir.model.fields,field_description:social.field_res_config_settings__id
+#: model:ir.model.fields,field_description:social.field_social_account__id
+#: model:ir.model.fields,field_description:social.field_social_live_post__id
+#: model:ir.model.fields,field_description:social.field_social_media__id
+#: model:ir.model.fields,field_description:social.field_social_post__id
+#: model:ir.model.fields,field_description:social.field_social_post_image__id
+#: model:ir.model.fields,field_description:social.field_social_post_template__id
+#: model:ir.model.fields,field_description:social.field_social_stream__id
+#: model:ir.model.fields,field_description:social.field_social_stream_post__id
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__id
+#: model:ir.model.fields,field_description:social.field_social_stream_type__id
+#: model:ir.model.fields,field_description:social.field_utm_campaign__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_exception_icon
+msgid "Icon"
+msgstr "آیکون"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "آیکون برای نشان دادن یک فعالیت استثنا."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__message_needaction
+#: model:ir.model.fields,help:social.field_social_post__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+"اگر این گزینه را انتخاب کنید، پیام‌های جدید به توجه شما نیاز خواهند داشت."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__message_has_error
+#: model:ir.model.fields,help:social.field_social_media__message_has_sms_error
+#: model:ir.model.fields,help:social.field_social_post__message_has_error
+#: model:ir.model.fields,help:social.field_social_post__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "اگر علامت زده شود، برخی از پیام ها دارای خطای تحویل هستند."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__image
+#: model:ir.model.fields,field_description:social.field_social_media__image
+#: model:ir.model.fields.selection,name:social.selection__social_stream_post_attachment__attachment_content_type__image
+msgid "Image"
+msgstr "تصویر"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Image Url"
+msgstr "آدرس URL تصویر"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__image_urls
+#: model:ir.model.fields,field_description:social.field_social_post_template__image_urls
+msgid "Images URLs"
+msgstr "آدرس URL تصاویر"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Immediately"
+msgstr "فوراً"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Insights"
+msgstr "اطلاعات آماری"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__is_author
+msgid "Is Author"
+msgstr "نویسنده است"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_is_follower
+#: model:ir.model.fields,field_description:social.field_social_post__message_is_follower
+msgid "Is Follower"
+msgstr "آیا دنبال می کند"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__is_livechat_webhook_registered
+msgid "Is Livechat Webhook Registered"
+msgstr "وب‌هوک گفتگوی زنده ثبت شده است"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid ""
+"It appears there is an issue with the Social Media link, click here to link "
+"the account again"
+msgstr ""
+"به نظر می‌رسد اتصال به رسانه اجتماعی با مشکل مواجه شده است؛ برای لینک مجدد "
+"حساب اینجا کلیک کنید"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_kanban_controller.js:0
+msgid "It will appear in the Feed once it has posts to display."
+msgstr "به محض اینکه پستی برای نمایش داشته باشد، در فید ظاهر می‌شود."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_digest_digest__kpi_nbr_of_clicks_value
+msgid "Kpi Nbr Of Clicks Value"
+msgstr "مقدار شاخص تعداد کلیک‌ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__write_uid
+#: model:ir.model.fields,field_description:social.field_social_live_post__write_uid
+#: model:ir.model.fields,field_description:social.field_social_media__write_uid
+#: model:ir.model.fields,field_description:social.field_social_post__write_uid
+#: model:ir.model.fields,field_description:social.field_social_post_image__write_uid
+#: model:ir.model.fields,field_description:social.field_social_post_template__write_uid
+#: model:ir.model.fields,field_description:social.field_social_stream__write_uid
+#: model:ir.model.fields,field_description:social.field_social_stream_post__write_uid
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__write_uid
+#: model:ir.model.fields,field_description:social.field_social_stream_type__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__write_date
+#: model:ir.model.fields,field_description:social.field_social_live_post__write_date
+#: model:ir.model.fields,field_description:social.field_social_media__write_date
+#: model:ir.model.fields,field_description:social.field_social_post__write_date
+#: model:ir.model.fields,field_description:social.field_social_post_image__write_date
+#: model:ir.model.fields,field_description:social.field_social_post_template__write_date
+#: model:ir.model.fields,field_description:social.field_social_stream__write_date
+#: model:ir.model.fields,field_description:social.field_social_stream_post__write_date
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__write_date
+#: model:ir.model.fields,field_description:social.field_social_stream_type__write_date
+msgid "Last Updated on"
+msgstr "آخرین به روز رسانی در"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/tours/social.js:0
+msgid "Let's <b>connect</b> to Facebook, LinkedIn or X."
+msgstr "به فیسبوک، لینکدین یا X <b>متصل</b> شوید!"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/tours/social.js:0
+msgid "Let's create your own <b>social media</b> dashboard."
+msgstr "داشبورد <b>رسانه‌های اجتماعی</b> خود را ایجاد کنید."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/tours/social.js:0
+msgid "Let's start posting."
+msgstr "ارسال پست را شروع کنید."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Like"
+msgstr "پسند"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model:ir.model.fields,field_description:social.field_social_live_post__likes_count
+#: model:ir.model.fields,field_description:social.field_social_post__likes_count
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Likes"
+msgstr "پسندها"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Likes:"
+msgstr "پسندها:"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_media_view_kanban
+msgid "Link Account"
+msgstr "اتصال حساب"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__link_description
+msgid "Link Description"
+msgstr "توضیح لینک"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model_terms:ir.ui.view,arch_db:social.social_stream_post_view_kanban
+msgid "Link Image"
+msgstr "تصویر لینک"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__link_image_url
+msgid "Link Image URL"
+msgstr "URL تصویر لینک"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.im_livechat_channel_action_social
+msgid ""
+"Link Live Chat channels to your social media accounts to respond to messages "
+"directly from Odoo."
+msgstr ""
+"کانال‌های گفتگوی زنده را به حساب‌های رسانه اجتماعی خود متصل کنید تا مستقیماً از "
+"اودوو به پیام‌ها پاسخ دهید."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__link_title
+msgid "Link Title"
+msgstr "عنوان لینک"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__link_url
+msgid "Link URL"
+msgstr "نشانی لینک"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_account
+msgid "Link an Account"
+msgstr "حسابی را متصل کنید"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__company_id
+#: model:ir.model.fields,help:social.field_social_live_post__company_id
+#: model:ir.model.fields,help:social.field_social_stream__company_id
+#: model:ir.model.fields,help:social.field_social_stream_post__company_id
+msgid ""
+"Link an account to a company to restrict its usage or keep empty to let all "
+"companies use it."
+msgstr ""
+"حساب کاربری را به یک شرکت متصل کنید تا استفاده از آن محدود به آن شرکت شود. "
+"با خالی گذاشتن فیلد همه شرکت‌ها می‌توانند از حساب استفاده کنند."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_live_post__live_post_link
+msgid "Link of the live post on the target media."
+msgstr "لینک پست زنده در رسانه مقصد."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Link social accounts"
+msgstr "حساب‌های کاربری خود را متصل کنید"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__stats_link
+msgid "Link to the external Social Account statistics"
+msgstr "لینک به آمار حساب رسانه‌های اجتماعی خارجی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__is_media_disconnected
+msgid "Link with external Social Media is broken"
+msgstr "ارتباط با رسانه‌های اجتماعی خارجی قطع شده است"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__account_allowed_ids
+msgid "List of the accounts which can be selected for this post."
+msgstr "لیست حساب‌هایی که می‌توان برای این پست انتخاب کرد."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__live_posts_by_media
+msgid "Live Posts by Social Media"
+msgstr "پست‌های زنده بر اساس رسانه‌های اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__livechat_awaiting_discuss_channel_ids
+msgid "Livechat Awaiting Discuss Channels"
+msgstr "کانال‌های گفتگوی زنده در انتظار"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__livechat_awaiting_discuss_channel_count
+msgid "Livechat Awaiting Discuss Channels Count"
+msgstr "تعداد کانال‌های گفتگوی زنده در انتظار"
+
+#. module: social
+#: model:ir.model,name:social.model_im_livechat_channel
+#: model:ir.model.fields,field_description:social.field_social_account__livechat_channel_id
+msgid "Livechat Channel"
+msgstr "کانال گفتگوی زنده"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Load more comments..."
+msgstr "بارگذاری نظرات بیشتر..."
+
+#. module: social
+#: model:ir.module.module,description:base.module_social
+#: model:ir.module.module,summary:base.module_social
+msgid "Manage your social media and website visitors"
+msgstr "رسانه‌های اجتماعی و بازدیدکنندگان وب‌سایت خود را مدیریت کنید"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "آیکون Material Symbols، برای مثال checklist"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__max_calendar_date
+msgid "Max Calendar Date"
+msgstr "حداکثر تاریخ تقویم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__max_post_length
+msgid "Max Post Length"
+msgstr "حداکثر طول پست"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__max_post_length_per_media
+#: model:ir.model.fields,field_description:social.field_social_post_template__max_post_length_per_media
+msgid "Max Post Length Per Media"
+msgstr "حداکثر طول پست به ازای هر رسانه"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model:ir.model.fields,field_description:social.field_social_live_post__media_id
+#: model:ir.model.fields,field_description:social.field_social_post__media_ids
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Media"
+msgstr "مدیا"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__media_type
+#: model:ir.model.fields,field_description:social.field_social_live_post__media_type
+#: model:ir.model.fields,field_description:social.field_social_media__media_type
+msgid "Media Type"
+msgstr "نوع رسانه"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_post_message_field.xml:0
+msgid "Mention"
+msgstr "منشن"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__social_post_mentions
+#: model:ir.model.fields,field_description:social.field_social_post_template__social_post_mentions
+msgid "Mentions by Media"
+msgstr "منشن‌ها بر اساس رسانه"
+
+#. module: social
+#: model:ir.model,name:social.model_mail_message
+#: model:ir.model.fields,field_description:social.field_social_live_post__message
+#: model:ir.model.fields,field_description:social.field_social_post__message
+#: model:ir.model.fields,field_description:social.field_social_post_template__message
+#: model:ir.model.fields,field_description:social.field_social_stream_post__message
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Message"
+msgstr "پیام"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_has_error
+#: model:ir.model.fields,field_description:social.field_social_post__message_has_error
+msgid "Message Delivery error"
+msgstr "خطای تحویل پیام"
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid "Message posted"
+msgstr "پیام پست شد."
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid "Message posted partially. These are the ones that couldn't be posted:%s"
+msgstr "پیام به‌صورت ناقص ارسال شد. موارد زیر ارسال نشدند: %s"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_ids
+#: model:ir.model.fields,field_description:social.field_social_post__message_ids
+msgid "Messages"
+msgstr "پیام ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post_image__mimetype
+msgid "Mimetype"
+msgstr "نوع MIME"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__min_calendar_date
+msgid "Min Calendar Date"
+msgstr "حداقل تاریخ تقویم"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_live_post__state
+msgid ""
+"Most social.live.posts directly go from Ready to Posted/Failed since they "
+"result of a single call to the third party API.\n"
+"        A 'Posting' state is also available for those that are sent through "
+"batching (like push notifications) or scheduled."
+msgstr ""
+"بیشتر social.live.post‌ها مستقیماً از وضعیت «آماده» به «ارسال شده/ناموفق» "
+"می‌روند، چون حاصل یک فراخوانی واحد به API شخص ثالث هستند.\n"
+"        وضعیت «در حال ارسال» نیز برای پست‌هایی وجود دارد که به‌صورت دسته‌ای "
+"(مانند اعلان‌های push) یا زمان‌بندی‌شده ارسال می‌شوند."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "موعد فعالیت من"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_search
+msgid "My Posts"
+msgstr "پست‌های من"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_stream_post_view_search
+msgid "My Streams"
+msgstr "استریم‌های من"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__name
+#: model:ir.model.fields,field_description:social.field_social_media__name
+#: model:ir.model.fields,field_description:social.field_social_post_image__name
+#: model:ir.model.fields,field_description:social.field_social_stream_type__name
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_form
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_search
+msgid "Name"
+msgstr "نام"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_kanban_controller.js:0
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model_terms:ir.ui.view,arch_db:social.utm_campaign_view_form
+msgid "New Post"
+msgstr "پست جدید"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "New comments are disabled"
+msgstr "نظرات جدید غیرفعال هستند"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "New content available"
+msgstr "محتوای جدید در دسترس است"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Next"
+msgstr "بعدی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "رویداد تقویم فعالیت بعدی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "موعد فعالیت بعدی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_summary
+msgid "Next Activity Summary"
+msgstr "خلاصه فعالیت بعدی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع فعالیت بعدی"
+
+#. module: social
+#: model:res.groups.privilege,placeholder:social.res_groups_privilege_social_marketing
+msgid "No"
+msgstr "خیر"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.im_livechat_channel_action_social
+msgid "No Live Chat channel found"
+msgstr "هیچ کانال گفتگوی زنده‌ای یافت نشد"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_account
+msgid "No Social Account yet!"
+msgstr "هنوز هیچ حساب اجتماعی‌ای وجود ندارد!"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream
+msgid "No Social Streams yet!"
+msgstr "هنوز هیچ استریم اجتماعی‌ای وجود ندارد!"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "No comments yet."
+msgstr "هنوز نظری وجود ندارد."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_kanban_controller.js:0
+msgid "No social accounts configured, please contact your administrator."
+msgstr "هیچ حساب اجتماعی‌ای پیکربندی نشده است. لطفاً با مدیر سیستم تماس بگیرید."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_needaction_counter
+#: model:ir.model.fields,field_description:social.field_social_post__message_needaction_counter
+msgid "Number of Actions"
+msgstr "تعداد اقدامات"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Number of Followers of your channel"
+msgstr "تعداد دنبال‌کنندگان کانال شما"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__click_count
+msgid "Number of clicks"
+msgstr "تعداد کلیک‌ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_has_error_counter
+#: model:ir.model.fields,field_description:social.field_social_post__message_has_error_counter
+msgid "Number of errors"
+msgstr "تعداد خطاها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_marketing_campaign__social_engagement
+#: model:ir.model.fields,field_description:social.field_utm_campaign__social_engagement
+msgid ""
+"Number of interactions (likes, comments and shares) with the social posts"
+msgstr ""
+"تعداد تعامل‌ها (پسندها، نظرها و اشتراک‌گذاری‌ها) با پست‌های شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__message_needaction_counter
+#: model:ir.model.fields,help:social.field_social_post__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "تعداد پیام ها که نیاز به عمل"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__message_has_error_counter
+#: model:ir.model.fields,help:social.field_social_post__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "تعداد پیامهای با خطای تحویل"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__engagement
+msgid "Number of people engagements with your posts (Likes, Comments, ...)."
+msgstr "تعداد تعامل‌های افراد با پست‌های شما (پسند، نظر و ...)."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__stories
+msgid "Number of stories created from your posts (Shares, Reposts, ...)."
+msgstr ""
+"تعداد استوری‌های ایجاد شده از پست‌های شما (اشتراک‌گذاری‌ها، بازپست‌ها و...)."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid ""
+"Number of times people have engaged with your posts (likes, comments, "
+"shares,...)"
+msgstr ""
+"تعداد دفعاتی که افراد با پست‌های شما تعامل داشته‌اند (پسند، نظر، اشتراک‌گذاری و "
+"...)"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid ""
+"Number of times people who have engaged with your channel have created "
+"stories on their friends' or followers' feed (Shares, Reposts...)"
+msgstr ""
+"تعداد دفعاتی که افراد دارای تعامل با کانال شما، استوری‌هایی در فید دوستان یا "
+"دنبال‌کنندگان‌شان ایجاد کرده‌اند (اشتراک‌گذاری‌ها، بازنشرها و ...)."
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_account.py:0
+msgid "Only social manager can register webhook."
+msgstr "فقط مدیر شبکه اجتماعی می‌تواند وب‌هوک را ثبت کند."
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid "Oops! Your post is a bit too long. Try shortening it to fit the limit."
+msgstr ""
+"متأسفیم! پست شما کمی طولانی است. آن را کوتاه‌تر کنید تا در محدودیت مجاز جا شود."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__audience_trend
+msgid "Percentage of increase/decrease of the audience over a defined period."
+msgstr "درصد افزایش/کاهش مخاطبان در یک بازه زمانی مشخص."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__engagement_trend
+msgid ""
+"Percentage of increase/decrease of the engagement over a defined period."
+msgstr "درصد افزایش/کاهش تعامل در یک بازه زمانی مشخص."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__stories_trend
+msgid "Percentage of increase/decrease of the stories over a defined period."
+msgstr "درصد افزایش/کاهش استوری‌ها در یک بازه زمانی مشخص."
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post_template.py:0
+msgid "Please specify either a message or upload some images."
+msgstr "لطفاً یک پیام وارد کنید یا چند تصویر بارگذاری کنید."
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid "Post"
+msgstr "ارسال"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model_terms:ir.ui.view,arch_db:social.social_stream_post_view_kanban
+msgid "Post Attachment"
+msgstr "پیوست پست"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_many2many_images.xml:0
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Post Image"
+msgstr "تصویر پست"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_many2many_images.js:0
+#: code:addons/social/static/src/js/post_kanban_view.js:0
+#: model_terms:ir.ui.view,arch_db:social.social_post_image_view_kanban
+msgid "Post Images"
+msgstr "تصاویر پست"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Post Info"
+msgstr "اطلاعات پست"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__live_post_link
+#: model:ir.model.fields,field_description:social.field_social_stream_post__post_link
+msgid "Post Link"
+msgstr "لینک پست"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comments.js:0
+#: code:addons/social/static/src/js/stream_post_kanban_renderer.js:0
+msgid "Post Medias"
+msgstr "رسانه‌های پست"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_search
+#: model_terms:ir.ui.view,arch_db:social.social_stream_post_view_search
+msgid "Post Message"
+msgstr "پیام پست"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Post Now"
+msgstr "ارسال فوری"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Post On"
+msgstr "انتشار در"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Post Video"
+msgstr "ویدیوی پست"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_stream_post__post_link
+msgid ""
+"Post link to the external social.media (ex: link to the actual Facebook "
+"Post)."
+msgstr "لینک پست در رسانه اجتماعی خارجی (مثال: لینک به پست واقعی در فیسبوک)."
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_live_post__state__posted
+#: model:ir.model.fields.selection,name:social.selection__social_post__state__posted
+msgid "Posted"
+msgstr "سند ثبت شد"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Posted:"
+msgstr "منتشر شده:"
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_live_post__state__posting
+#: model:ir.model.fields.selection,name:social.selection__social_post__state__posting
+msgid "Posting"
+msgstr "در حال ارسال"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream__stream_post_ids
+#: model:ir.ui.menu,name:social.menu_social_post
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+#: model_terms:ir.ui.view,arch_db:social.utm_campaign_view_form
+#: model_terms:ir.ui.view,arch_db:social.utm_campaign_view_kanban
+msgid "Posts"
+msgstr "پستها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__live_post_ids
+msgid "Posts By Account"
+msgstr "پست‌ها بر اساس حساب"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Posts Preview"
+msgstr "پیش‌نمایش پست‌ها"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Press Enter to edit. Press Shift+Enter to insert a Line Break."
+msgstr "برای ویرایش Enter و برای درج سطر جدید Shift+Enter را بزنید."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Press Enter to post. Press Shift+Enter to insert a Line Break."
+msgstr "برای ارسال پست Enter و برای درج سطر جدید Shift+Enter را بزنید."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Preview your post"
+msgstr "پیش‌نمایش پست"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Publish all Posts now?"
+msgstr "همه پست‌ها اکنون منتشر شوند؟"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Publish all now"
+msgstr "انتشار فوری همه"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_search
+msgid "Published By"
+msgstr "منتشر شده توسط"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__published_date
+msgid "Published Date"
+msgstr "تاریخ انتشار"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__published_date
+msgid "Published date"
+msgstr "تاریخ انتشار"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__rating_ids
+#: model:ir.model.fields,field_description:social.field_social_post__rating_ids
+msgid "Ratings"
+msgstr "رتبه بندی مشتری در وظیفه"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post_image__raw
+msgid "Raw"
+msgstr "خام"
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_live_post__state__ready
+msgid "Ready"
+msgstr "آماده"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Refresh"
+msgstr "به‌روزرسانی"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_form
+msgid "Register Webhook"
+msgstr "ثبت وب‌هوک"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__media_type
+msgid "Related Social Media"
+msgstr "رسانه‌های اجتماعی مرتبط"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__media_id
+#: model:ir.model.fields,help:social.field_social_live_post__media_id
+msgid "Related Social Media (Facebook, X, ...)."
+msgstr "رسانه‌های اجتماعی مرتبط (فیسبوک، X و...)."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__account_id
+msgid "Related social Account"
+msgstr "حساب اجتماعی مرتبط"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Remove the account"
+msgstr "حذف حساب"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Reply"
+msgstr "پاسخ"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Reset to Draft"
+msgstr "بازگشت به پیش‌نویس"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__activity_user_id
+msgid "Responsible User"
+msgstr "کاربر مسئول"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_live_post_view_form
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Retry"
+msgstr "تلاش مجدد"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__message_has_sms_error
+#: model:ir.model.fields,field_description:social.field_social_post__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطای تحویل پیامک"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Schedule"
+msgstr "زمان‌بندی"
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_post__state__scheduled
+msgid "Scheduled"
+msgstr "برنامه ریزی شد"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__scheduled_date
+#: model:ir.model.fields,field_description:social.field_social_post__scheduled_date
+msgid "Scheduled Date"
+msgstr "تاریخ برنامه ریزی شده"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Scheduled first comment"
+msgstr "اولین نظر زمان‌بندی‌شده"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Scheduled:"
+msgstr "زمان‌بندی‌شده:"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_post_message_field.js:0
+msgid "Searching..."
+msgstr "در حال جستجو..."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "See Error Details"
+msgstr "مشاهده جزئیات خطا"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Select Accounts to start preparing your post..."
+msgstr "برای شروع آماده‌سازی پست، حساب‌ها را انتخاب کنید..."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Select a Campaign..."
+msgstr "یک کمپین انتخاب کنید..."
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid ""
+"Selected accounts (%(account_list)s) do not match the selected company (%"
+"(company)s)"
+msgstr ""
+"حساب‌های انتخاب شده (%(account_list)s) با شرکت انتخاب شده (%(company)s) "
+"مطابقت ندارند"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post_image__sequence
+#: model:ir.model.fields,field_description:social.field_social_stream__sequence
+msgid "Sequence"
+msgstr "دنباله"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_stream__sequence
+msgid "Sequence used to order streams (mainly for the 'Feed' kanban view)"
+msgstr ""
+"دنباله مورد استفاده برای مرتب‌سازی استریم‌ها (عمدتاً برای نمای کانبان «فید»)"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__max_post_length
+msgid ""
+"Set a maximum number of characters can be posted in post. 0 for no limit."
+msgstr ""
+"حداکثر تعداد کاراکترهای قابل استفاده در یک پست را تنظیم کنید. صفر به معنی "
+"نداشتن محدودیت است."
+
+#. module: social
+#: model:ir.actions.act_window,name:social.action_social_global_settings
+#: model:ir.ui.menu,name:social.menu_social_global_settings
+msgid "Settings"
+msgstr "تنظیمات"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__shares_count
+#: model:ir.model.fields,field_description:social.field_social_post__shares_count
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Shares"
+msgstr "اشتراک‌گذاری‌ها"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_card
+msgid "Shares:"
+msgstr "اشتراک‌گذاری‌ها:"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_post_split_per_media.xml:0
+msgid "Show all options"
+msgstr "نمایش همه گزینه‌ها"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+msgid "Social"
+msgstr "شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_account
+#: model:ir.model.fields,field_description:social.field_discuss_channel__livechat_social_account_id
+#: model:ir.model.fields,field_description:social.field_social_live_post__account_id
+#: model:ir.model.fields,field_description:social.field_social_stream__account_id
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_form
+msgid "Social Account"
+msgstr "حساب کاربری رسانه اجتماعی"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.action_social_account
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__social_account_ids
+#: model:ir.model.fields,field_description:social.field_social_media__account_ids
+#: model:ir.model.fields,field_description:social.field_social_post__account_ids
+#: model:ir.model.fields,field_description:social.field_social_post_template__account_ids
+#: model:ir.ui.menu,name:social.menu_social_account
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_list
+msgid "Social Accounts"
+msgstr "حساب‌های کاربری رسانه اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__social_away_message
+msgid "Social Away Message"
+msgstr "پیام غیبت شبکه اجتماعی"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_kanban
+msgid "Social Chats awaiting"
+msgstr "گفتگوهای شبکه اجتماعی در انتظار"
+
+#. module: social
+#: model:ir.actions.client,name:social.action_social_connect_account
+msgid "Social Connect Account"
+msgstr "اتصال حساب شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_live_post
+msgid "Social Live Post"
+msgstr "پست زنده شبکه اجتماعی"
+
+#. module: social
+#: model:res.groups,name:social.group_social_manager
+msgid "Social Manager"
+msgstr "مدیر"
+
+#. module: social
+#: model:ir.module.module,shortdesc:base.module_social
+#: model:ir.ui.menu,name:social.menu_social_global
+#: model:res.groups.privilege,name:social.res_groups_privilege_social_marketing
+#: model_terms:ir.ui.view,arch_db:social.res_config_settings_view_form
+msgid "Social Marketing"
+msgstr "رسانه‌های اجتماعی"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/discuss/composer.xml:0
+#: code:addons/social/static/src/xml/discuss/thread_icon.xml:0
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model:ir.actions.act_window,name:social.action_social_media
+#: model:ir.model,name:social.model_social_media
+#: model:ir.model.fields,field_description:social.field_social_account__media_id
+#: model:ir.model.fields,field_description:social.field_social_stream__media_id
+#: model:ir.model.fields,field_description:social.field_social_stream_type__media_id
+#: model:ir.ui.menu,name:social.menu_social_media
+#: model_terms:ir.ui.view,arch_db:social.social_media_view_kanban
+#: model_terms:ir.ui.view,arch_db:social.utm_campaign_view_form
+msgid "Social Media"
+msgstr "رسانه های اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_digest_digest__kpi_nbr_of_clicks
+msgid "Social Media Clicks"
+msgstr "کلیک‌های رسانه‌های اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_marketing_campaign__social_posts_count
+#: model:ir.model.fields,field_description:social.field_utm_campaign__social_posts_count
+msgid "Social Media Posts"
+msgstr "پست‌های شبکه‌های اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__social_discuss_channel_need_action_ids
+msgid "Social Need Action"
+msgstr "نیازمند اقدام در شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_im_livechat_channel__social_discuss_channel_need_action_count
+msgid "Social Need Action Count"
+msgstr "تعداد موارد نیازمند اقدام در شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_post
+#: model:ir.model.fields,field_description:social.field_social_live_post__post_id
+#: model_terms:ir.ui.view,arch_db:social.social_live_post_view_form
+msgid "Social Post"
+msgstr "پست شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_post_image
+msgid "Social Post Image"
+msgstr "تصویر پست شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_post_template
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "Social Post Template"
+msgstr "قالب پست شبکه اجتماعی"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.social_post_template_action
+msgid "Social Post Templates"
+msgstr "قالب‌های پست شبکه اجتماعی"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.action_social_post
+#: model:ir.actions.act_window,name:social.action_social_post_pivot
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_calendar
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_pivot
+msgid "Social Posts"
+msgstr "پست‌های رسانه‌های اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_stream
+#: model:ir.model.fields,field_description:social.field_social_stream_post__stream_id
+#: model_terms:ir.ui.view,arch_db:social.social_stream_view_form
+msgid "Social Stream"
+msgstr "استریم شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_stream_post
+#: model:ir.model,name:social.model_social_stream_type
+msgid "Social Stream Post"
+msgstr "پست استریم شبکه اجتماعی"
+
+#. module: social
+#: model:ir.model,name:social.model_social_stream_post_attachment
+msgid "Social Stream Post Attachment"
+msgstr "پیوست پست استریم شبکه اجتماعی"
+
+#. module: social
+#: model:ir.actions.act_window,name:social.action_social_stream
+#: model:ir.ui.menu,name:social.menu_social_stream
+msgid "Social Streams"
+msgstr "استریم‌ها"
+
+#. module: social
+#: model:res.groups,name:social.group_social_user
+msgid "Social User"
+msgstr "کاربر برنامه شبکه اجتماعی"
+
+#. module: social
+#: model:ir.actions.server,name:social.ir_cron_post_scheduled_ir_actions_server
+msgid "Social: Publish Scheduled Posts"
+msgstr "شبکه اجتماعی: انتشار پست‌های زمان‌بندی‌شده"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comments_reply.js:0
+msgid "Something went wrong while posting the comment."
+msgstr "هنگام ارسال نظر مشکلی پیش آمد."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_kanban_dashboard.js:0
+msgid ""
+"Sorry, you're not allowed to re-link this account, please contact your "
+"administrator."
+msgstr ""
+"با عرض پوزش، شما مجاز به لینک مجدد این حساب نیستید، لطفاً با مدیر سیستم تماس "
+"بگیرید."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__live_posts_by_media
+msgid ""
+"Special technical field that holds a dict containing the live posts names by "
+"media ids (used for kanban view)."
+msgstr ""
+"فیلد فنی ویژه که حاوی نام پست‌های زنده بر اساس شناسه‌های رسانه است (برای نمای "
+"کانبان استفاده می‌شود)."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__is_split_per_media
+#: model:ir.model.fields,field_description:social.field_social_post_template__is_split_per_media
+msgid "Split Per Network"
+msgstr "تفکیک به ازای هر شبکه"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_post_message_field.js:0
+msgid "Split per media to add mentions"
+msgstr "برای افزودن منشن، پست را به ازای هر رسانه تفکیک کنید"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+msgid "Start by connecting your accounts"
+msgstr "با اتصال حساب‌های خود شروع کنید"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__stats_link
+msgid "Stats Link"
+msgstr "لینک آمار"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_live_post__state
+#: model:ir.model.fields,field_description:social.field_social_post__state
+msgid "Status"
+msgstr "وضعیت"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"وضعیت بر اساس فعالیت‌ها\n"
+"سررسید شده: تاریخ سررسید گذشته است\n"
+"امروز: تاریخ فعالیت امروز است\n"
+"برنامه‌ریزی شده: فعالیت‌های آینده."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+#: model:ir.model.fields,field_description:social.field_social_account__stories
+msgid "Stories"
+msgstr "استوری‌ها"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__stories_trend
+msgid "Stories Trend"
+msgstr "روند استوری‌ها"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_kanban_controller.js:0
+msgid "Stream Added (%s)"
+msgstr "استریم اضافه شد (%s)"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__stream_post_id
+msgid "Stream Post"
+msgstr "پست استریم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__stream_post_attachment_ids
+msgid "Stream Post Attachments"
+msgstr "پیوست‌های پست استریم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post__stream_post_content_json
+msgid "Stream Post Attachments data"
+msgstr "داده‌های پیوست‌های پست استریم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__stream_type_ids
+msgid "Stream Types"
+msgstr "انواع استریم"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream__stream_type_type
+#: model:ir.model.fields,field_description:social.field_social_stream_type__stream_type
+msgid "Stream type name (technical)"
+msgstr "نام نوع استریم (فنی)"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_media__has_streams
+msgid "Streams Enabled"
+msgstr "استریم فعال است"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__live_post_ids
+msgid "Sub-posts that will be published on each selected social accounts."
+msgstr ""
+"پست‌های زیرشاخه‌ای که در هر یک از حساب‌های اجتماعی انتخاب‌شده منتشر خواهند شد."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.im_livechat_channel_view_form
+msgid "Test & Confirm"
+msgstr "آزمایش و تأیید"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__account_ids
+#: model:ir.model.fields,help:social.field_social_post_template__account_ids
+msgid "The accounts on which this post will be published."
+msgstr "حساب‌هایی که این پست در آنها منتشر خواهد شد."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_stream_post__author_name
+msgid "The post author name based on third party information (ex: 'John Doe')."
+msgstr "نام نویسنده پست بر اساس اطلاعات شخص ثالث (مثال: 'علی داوودی')."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__state
+msgid ""
+"The post is considered as 'Posted' when all its sub-posts (one per social "
+"account) are either 'Failed' or 'Posted'"
+msgstr ""
+"پست وقتی «ارسال شده» در نظر گرفته می‌شود که همه پست‌های زیرشاخه آن «ناموفق» یا "
+"«ارسال شده» باشند"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_stream_post__published_date
+msgid "The post published date based on third party information."
+msgstr "تاریخ انتشار پست بر اساس اطلاعات شخص ثالث."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_live_post__failure_reason
+msgid ""
+"The reason why a post is not successfully posted on the Social Media (eg: "
+"connection error, duplicated post, ...)."
+msgstr ""
+"دلیل عدم موفقیت ارسال پست در رسانه‌های اجتماعی (مثال: خطای اتصال، پست تکراری "
+"و غیره)."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream__media_image
+msgid "The related Social Media's image"
+msgstr "تصویر رسانه‌های اجتماعی مرتبط"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__media_ids
+msgid "The social medias linked to the selected social accounts."
+msgstr "رسانه‌های اجتماعی متصل به حساب‌های اجتماعی انتخاب‌شده."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_post__has_post_errors
+msgid "There are post errors on sub-posts"
+msgstr "در پست‌های زیرشاخه خطای ارسال وجود دارد"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_media__csrf_token
+msgid ""
+"This token can be used to verify that an incoming request from a social "
+"provider has not been forged."
+msgstr ""
+"از این توکن می‌توان برای اطمینان از جعلی نبودن درخواست‌های ورودی از ارائه‌دهنده "
+"شبکه اجتماعی استفاده کرد."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__first_comment
+#: model:ir.model.fields,help:social.field_social_post_template__first_comment
+msgid "This will be posted as a comment right after publishing"
+msgstr "این متن بلافاصله پس از انتشار به‌صورت نظر ارسال می‌شود"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid ""
+"This will immediately publish all Posts, regardless of their scheduled dates."
+msgstr ""
+"با این کار همه پست‌ها، صرف‌نظر از تاریخ‌های زمان‌بندی‌شده‌شان، بلافاصله منتشر "
+"می‌شوند."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream_post_attachment__thumbnail_url
+msgid "Thumbnail URL"
+msgstr "نشانی تصویر بندانگشتی"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream__name
+msgid "Title"
+msgstr "عنوان"
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_stream__stream_type_id
+msgid "Type"
+msgstr "نوع"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع فعالیت استثنایی برای رکورد."
+
+#. module: social
+#: model:ir.model,name:social.model_utm_campaign
+msgid "UTM Campaign"
+msgstr "کمپین UTM"
+
+#. module: social
+#. odoo-python
+#: code:addons/social/controllers/main.py:0
+msgid "Uh-oh! It looks like this message has been deleted from X."
+msgstr "به نظر می‌رسد این پیام از X حذف شده است."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comments.js:0
+msgid "Unknown"
+msgstr "ناشناخته"
+
+#. module: social
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+msgid "Unknown error"
+msgstr "خطای ناشناخته"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.res_config_settings_view_form
+msgid ""
+"Use your own Developer Accounts on our Social app. Those credentials are "
+"provided in the developer section of your professional social media account."
+msgstr ""
+"از حساب توسعه‌دهنده خود در برنامه شبکه اجتماعی استفاده کنید. این اطلاعات در "
+"بخش توسعه‌دهنده حساب شبکه اجتماعی حرفه‌ای شما ارائه شده است."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_account__media_type
+#: model:ir.model.fields,help:social.field_social_live_post__media_type
+#: model:ir.model.fields,help:social.field_social_media__media_type
+#: model:ir.model.fields,help:social.field_social_stream_post__media_type
+msgid ""
+"Used to make comparisons when we need to restrict some features to a "
+"specific media ('facebook', 'x', ...)."
+msgstr ""
+"برای مقایسه در مواردی استفاده می‌شود که باید برخی ویژگی‌ها را به یک رسانه خاص "
+"(مانند «facebook»، «x» و ...) محدود کنیم."
+
+#. module: social
+#: model:ir.model.fields,field_description:social.field_social_account__user_link
+msgid "User Link"
+msgstr "لینک کاربر"
+
+#. module: social
+#: model:ir.model.fields.selection,name:social.selection__social_stream_post_attachment__attachment_content_type__video
+msgid "Video"
+msgstr "ویدیو"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Video Url"
+msgstr "آدرس URL ویدیو"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "View"
+msgstr "نما"
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_account_view_form
+#: model_terms:ir.ui.view,arch_db:social.social_post_view_form
+msgid "Visible to all"
+msgstr "قابل مشاهده برای همه"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream_post
+msgid "Welcome to Odoo Social!"
+msgstr "به شبکه اجتماعی اودوو خوش آمدید!"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/fields/social_post_message_field.js:0
+msgid "What do you want to say?"
+msgstr "چه می‌خواهید بگویید؟"
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__published_date
+msgid ""
+"When the global post was published. The actual sub-posts published dates may "
+"be different depending on the media."
+msgstr ""
+"زمان انتشار پست کلی. تاریخ انتشار واقعی پست‌های زیرشاخه ممکن است بسته به "
+"رسانه متفاوت باشد."
+
+#. module: social
+#: model:ir.model.fields,help:social.field_social_post__image_ids
+#: model:ir.model.fields,help:social.field_social_post_template__image_ids
+msgid "Will attach images to your posts (if the social media supports it)."
+msgstr "در صورت پشتیبانی رسانه اجتماعی، تصاویر را به پست‌های شما پیوست می‌کند."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Write a comment..."
+msgstr "نظرتان را بنویسید..."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/tours/social.js:0
+msgid "Write a message to get a preview of your post."
+msgstr "برای مشاهده پیش‌نمایش پست، پیامی بنویسید."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "Write a reply..."
+msgstr "یک پاسخ بنویسید..."
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_post
+#: model_terms:ir.actions.act_window,help:social.action_social_post_pivot
+msgid ""
+"Write an enticing post, add images and schedule it to be posted later on "
+"multiple platforms at once."
+msgstr ""
+"یک پست جذاب بنویسید، تصویر اضافه کنید و آن را زمان‌بندی کنید تا بعداً به‌طور "
+"همزمان در چند پلتفرم منتشر شود."
+
+#. module: social
+#. odoo-javascript
+#. odoo-python
+#: code:addons/social/models/social_post.py:0
+#: code:addons/social/static/src/js/social_post_calendar_controller.js:0
+msgid "You cannot schedule a post in the past."
+msgstr "نمی‌توانید پست را برای گذشته زمان‌بندی کنید."
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream_post
+msgid ""
+"Your place to monitor discussions, schedule posts, and track their results.\n"
+"                <br>\n"
+"                Connect your accounts to get started."
+msgstr ""
+"جایی برای پیگیری گفتگوها، زمان‌بندی پست‌ها و رصد نتایج آن‌ها.\n"
+"                <br>\n"
+"                برای شروع، حساب‌های خود را متصل کنید."
+
+#. module: social
+#: model_terms:ir.ui.view,arch_db:social.social_post_template_view_form
+msgid "before posting."
+msgstr "تا بتوانید پست ارسال کنید."
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/js/stream_post_comment.js:0
+msgid "comment"
+msgstr "نظر"
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream
+msgid "dashboard"
+msgstr "داشبورد"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "for"
+msgstr "برای"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "or add an already connected account"
+msgstr "یا یک حساب متصل‌شده را اضافه کنید"
+
+#. module: social
+#. odoo-javascript
+#: code:addons/social/static/src/xml/social_templates.xml:0
+msgid "replies..."
+msgstr "پاسخ‌ها..."
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_stream
+msgid "to link your accounts and start posting."
+msgstr "شوید، حساب‌های خود را لینک کنید و ارسال پست را شروع کنید."
+
+#. module: social
+#: model_terms:ir.actions.act_window,help:social.action_social_account
+msgid "to start posting from Odoo."
+msgstr "و ارسال پست از اودوو را شروع کنید."
+
+#~ msgid "Add"
+#~ msgstr "افزودن"
+
+#~ msgid "Website Messages"
+#~ msgstr "پیام های وب سایت"
+
+#~ msgid "Website communication history"
+#~ msgstr "تاریخچه ارتباط با وبسایت"
+
+#~ msgid "When"
+#~ msgstr "زمانی که"

@@ -1,0 +1,175 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * payment_aps
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+# "Kira Petersen François (peti)" <peti@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:44+0000\n"
+"PO-Revision-Date: 2026-12-03 11:30+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"payment_aps/da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_access_code
+msgid "APS Access Code"
+msgstr "APS-adgangskode"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_merchant_identifier
+msgid "APS Merchant Identifier"
+msgstr "APS-forhandler-ID"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_sha_request
+msgid "APS SHA Request Phrase"
+msgstr "APS SHA-anmodningsfrase"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_sha_response
+msgid "APS SHA Response Phrase"
+msgstr "APS SHA-svarfrase"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "Access Code"
+msgstr "Adgangskode"
+
+#. module: payment_aps
+#: model:ir.model.fields.selection,name:payment_aps.selection__payment_provider__code__aps
+msgid "Amazon Payment Services"
+msgstr "Amazon Payment Services"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_amex
+msgid "American Express"
+msgstr "American Express"
+
+#. module: payment_aps
+#: model:ir.module.module,summary:base.module_payment_aps
+msgid "An Amazon payment provider covering the MENA region."
+msgstr "En Amazon-betalingsudbyder, der dækker MENA-regionen."
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_benefit
+msgid "Benefit"
+msgstr "Fordel"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__display_name
+#: model:ir.model.fields,field_description:payment_aps.field_payment_transaction__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__id
+#: model:ir.model.fields,field_description:payment_aps.field_payment_transaction__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_knet
+msgid "KNET"
+msgstr "KNET"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_mada
+msgid "Mada"
+msgstr "Mada"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_mastercard
+msgid "MasterCard"
+msgstr "MasterCard"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_meeza
+msgid "Meeza"
+msgstr "Meeza"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "Merchant Identifier"
+msgstr "Forhandler-ID"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_naps
+msgid "NAPS"
+msgstr "NAPS"
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_omannet
+msgid "OmanNet"
+msgstr "OmanNet"
+
+#. module: payment_aps
+#: model:ir.model,name:payment_aps.model_payment_provider
+msgid "Payment Provider"
+msgstr "Betalingsudbyder"
+
+#. module: payment_aps
+#: model:ir.module.module,shortdesc:base.module_payment_aps
+msgid "Payment Provider: Amazon Payment Services"
+msgstr "Betalingsudbyder: Amazon Payment Services"
+
+#. module: payment_aps
+#: model:ir.model,name:payment_aps.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Betalingstransaktion"
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+msgid "Received data with missing payment state."
+msgstr "Modtog data uden betalingsstatus."
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+msgid "Received invalid transaction status %(status)s and reason '%(reason)s'."
+msgstr "Modtog ugyldig transaktionsstatus %(status)s med årsagen '%(reason)s'."
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "SHA Request Phrase"
+msgstr "SHA-anmodningsfrase"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "SHA Response Phrase"
+msgstr "SHA-svarfrase"
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__aps_access_code
+msgid "The access code associated with the merchant account."
+msgstr "Adgangskoden, der er knyttet til forhandlerkontoen."
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__aps_merchant_identifier
+msgid "The code of the merchant account to use with this provider."
+msgstr "Koden for den forhandlerkonto, der skal bruges med denne udbyder."
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "Denne betalingsudbyders tekniske kode."
+
+#. module: payment_aps
+#: model:payment.method,name:payment_aps.payment_method_visa
+msgid "VISA"
+msgstr "VISA"

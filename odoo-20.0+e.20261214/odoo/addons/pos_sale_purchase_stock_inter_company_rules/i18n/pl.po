@@ -1,0 +1,58 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_sale_purchase_stock_inter_company_rules
+#
+# "Marta (wacm)" <wacm@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:51+0000\n"
+"PO-Revision-Date: 2026-11-26 10:16+0000\n"
+"Last-Translator: \"Marta (wacm)\" <wacm@odoo.com>\n"
+"Language-Team: Polish <https://translate.odoo.com/projects/odoo-20/"
+"pos_sale_purchase_stock_inter_company_rules/pl/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"Language: pl\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:pos_sale_purchase_stock_inter_company_rules.field_purchase_order__display_name
+msgid "Display Name"
+msgstr "Nazwa wyświetlana"
+
+#. module: pos_sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:pos_sale_purchase_stock_inter_company_rules.field_purchase_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_sale_purchase_stock_inter_company_rules
+#: model:ir.module.module,shortdesc:base.module_pos_sale_purchase_stock_inter_company_rules
+msgid ""
+"Inter Company Module for Pos & Sale/Purchase Orders (with Inventory link)"
+msgstr ""
+
+#. module: pos_sale_purchase_stock_inter_company_rules
+#: model:ir.module.module,summary:base.module_pos_sale_purchase_stock_inter_company_rules
+msgid "Intercompany SO/PO with Pos"
+msgstr ""
+
+#. module: pos_sale_purchase_stock_inter_company_rules
+#: model:ir.module.module,description:base.module_pos_sale_purchase_stock_inter_company_rules
+msgid ""
+"Module for synchronization of Inventory Documents between several companies.\n"
+"   For example, this allows you to have a delivery receipt created automatically in the receiving company when another company of the system confirms a delivery order.\n"
+msgstr ""
+"Moduł do synchronizacji dokumentów zapasów pomiędzy kilkoma firmami.\n"
+"   Pozwala np. na automatyczne tworzenie potwierdzenia odbioru w firmie "
+"odbierającej, podczas gdy inna firma w systemie potwierdza zamówienie "
+"dostawy.\n"
+
+#. module: pos_sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:pos_sale_purchase_stock_inter_company_rules.model_purchase_order
+msgid "Purchase Order"
+msgstr "Zlecenie zakupu"

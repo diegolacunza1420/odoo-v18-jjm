@@ -1,0 +1,737 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_cleartax
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:52+0000\n"
+"PO-Revision-Date: 2026-12-07 18:12+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"account_cleartax/lo/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: lo\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<i title=\"Get ClearTax Credentials\" role=\"img\" aria-label=\"Get ClearTax Credentials\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    Get ClearTax Credentials"
+msgstr ""
+"<i title=\"ຮັບຂໍ້ມູນຢືນຢັນຕົວຕົນ ClearTax\" role=\"img\" aria-label=\"ຮັບຂໍ້ມູນຢືນຢັນຕົວຕົນ "
+"ClearTax\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    ຮັບຂໍ້ມູນຢືນຢັນຕົວຕົນ ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<i title=\"Login ClearTax Account\" role=\"img\" aria-label=\"Login ClearTax Account\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    Login ClearTax Account"
+msgstr ""
+"<i title=\"ເຂົ້າສູ່ລະບົບບັນຊີ ClearTax\" role=\"img\" aria-label=\"ເຂົ້າສູ່ລະບົບບັນຊີ "
+"ClearTax\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    ເຂົ້າສູ່ລະບົບບັນຊີ ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<i title=\"Test connection\" role=\"img\" aria-label=\"Test connection\" class=\"oi oi-fw\" data-icon=\"power\"/>\n"
+"                                    Test connection"
+msgstr ""
+"<i title=\"ທົດສອບການເຊື່ອມຕໍ່\" role=\"img\" aria-label=\"ທົດສອບການເຊື່ອມຕໍ່\" "
+"class=\"oi oi-fw\" data-icon=\"power\"/>\n"
+"                                    ທົດສອບການເຊື່ອມຕໍ່"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<span invisible=\"account_cleartax_edi_mode != 'test'\">Connected to ClearTax's sandbox.</span>\n"
+"                            <span invisible=\"account_cleartax_edi_mode != 'demo'\">Nothing is sent to ClearTax.</span>"
+msgstr ""
+"<span invisible=\"account_cleartax_edi_mode != 'test'\">ເຊື່ອມຕໍ່ກັບສະພາບແວດລ້ອມທົດສ"
+"ອບ (Sandbox) ຂອງ ClearTax ແລ້ວ.</span>\n"
+"                            <span invisible=\"account_cleartax_edi_mode != "
+"'demo'\">ບໍ່ມີການສົ່ງຂໍ້ມູນໄປຫາ ClearTax.</span>"
+
+#. module: account_cleartax
+#: model:ir.model.constraint,message:account_cleartax.constraint_account_move_uniq_cleartax_document_id
+msgid "A ClearTax document can only be imported once per company."
+msgstr "ເອກະສານ ClearTax ສາມາດນຳເຂົ້າໄດ້ພຽງຄັ້ງດຽວຕໍ່ບໍລິສັດເທົ່ານັ້ນ."
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Activate to generate and receive e-invoices through ClearTax"
+msgstr "ເປີດໃຊ້ງານເພື່ອສ້າງ ແລະ ຮັບໃບເກັບເງິນເອເລັກໂຕຣນິກຜ່ານ ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "An error has occurred when trying to verify your subscription."
+msgstr "ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ພະຍາຍາມກວດສອບການສະໝັກໃຊ້ບໍລິການຂອງທ່ານ."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__accepted
+msgid "Authority Accepted"
+msgstr "ໜ່ວຍງານຮັບຮອງແລ້ວ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__failed
+msgid "Authority Failed"
+msgstr "ໜ່ວຍງານດຳເນີນການລົ້ມເຫຼວ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__not_submitted
+msgid "Authority Not Submitted"
+msgstr "ຍັງບໍ່ທັນສົ່ງໃຫ້ໜ່ວຍງານ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__processing
+msgid "Authority Processing"
+msgstr "ໜ່ວຍງານກຳລັງດຳເນີນການ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__rejected
+msgid "Authority Rejected"
+msgstr "ໜ່ວຍງານປະຕິເສດ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Authority Reporting Error: Invoice reporting failed"
+msgstr "ຂໍ້ຜິດພາດການລາຍງານຕໍ່ໜ່ວຍງານ: ການລາຍງານໃບເກັບເງິນລົ້ມເຫຼວ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Authority Reporting Error: Test Invoice reporting failed"
+msgstr "ຂໍ້ຜິດພາດການລາຍງານຕໍ່ໜ່ວຍງານ: ການລາຍງານໃບເກັບເງິນທົດສອບລົ້ມເຫຼວ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_authority_state
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_authority_state
+msgid "Authority Reporting Status"
+msgstr "ສະຖານະການລາຍງານຕໍ່ໜ່ວຍງານ"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.view_invoice_tree
+msgid "Authority Status"
+msgstr "ສະຖານະໜ່ວຍງານ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__withdrawn
+msgid "Authority Withdrawn"
+msgstr "ໜ່ວຍງານຖອນຄືນແລ້ວ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "Check Companies"
+msgstr "ກວດສອບບໍລິສັດ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_partner.py:0
+msgid "Check VAT on Partner(s)"
+msgstr "ກວດສອບອາກອນມູນຄ່າເພີ່ມຂອງຄູ່ຄ້າ"
+
+#. module: account_cleartax
+#: model:ir.module.module,shortdesc:base.module_account_cleartax
+msgid "ClearTax"
+msgstr "ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_access_token
+msgid "ClearTax Access Token"
+msgstr "ໂທເຄັນເຂົ້າເຖິງ ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_client_secret
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__cleartax_client_secret
+msgid "ClearTax Client Secret"
+msgstr "ລະຫັດລັບລູກຂ່າຍ ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "ClearTax Electronic Invoicing"
+msgstr "ການອອກໃບເກັບເງິນເອເລັກໂຕຣນິກ ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Error: %(document)s failed to be sent"
+msgstr "ຂໍ້ຜິດພາດ ClearTax: ສົ່ງ %(document)s ບໍ່ສຳເລັດ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Error: Unable to Retrieve Status from ClearTax\n"
+msgstr "ຂໍ້ຜິດພາດ ClearTax: ບໍ່ສາມາດດຶງສະຖານະຈາກ ClearTax ໄດ້\n"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_json_file
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_json_file
+msgid "ClearTax JSON"
+msgstr "ClearTax JSON"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_last_fetched_date
+msgid "ClearTax Last Fetched Date"
+msgstr "ວັນທີດຶງຂໍ້ມູນ ClearTax ຫຼ້າສຸດ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__account_cleartax_edi_mode
+msgid "ClearTax Mode"
+msgstr "ໂໝດ ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_purchase_journal_id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__cleartax_purchase_journal_id
+msgid "ClearTax Purchase Journal"
+msgstr "ປຶ້ມບັນຊີປະຈຳວັນການຊື້ ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.view_invoice_tree
+msgid "ClearTax Status"
+msgstr "ສະຖານະ ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Success: %(document)s received by the buyer successfully."
+msgstr "ClearTax ສຳເລັດ: ຜູ້ຊື້ໄດ້ຮັບ %(document)s ສຳເລັດແລ້ວ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Success: %(document)s received by the seller successfully."
+msgstr "ClearTax ສຳເລັດ: ຜູ້ຂາຍໄດ້ຮັບ %(document)s ສຳເລັດແລ້ວ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax Success: Invoice delivered to the pre-defined endpoint, "
+"%(endpoint)s successfully."
+msgstr ""
+"ClearTax ສຳເລັດ: ສົ່ງໃບເກັບເງິນໄປຍັງຈຸດເຊື່ອມຕໍ່ປາຍທາງທີ່ກຳນົດໄວ້, %(endpoint)s ສຳເລັດແລ້ວ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax Success: Test Invoice delivered to the pre-defined endpoint, "
+"%(endpoint)s successfully. This is not a legal document."
+msgstr ""
+"ClearTax ສຳເລັດ: ສົ່ງໃບເກັບເງິນທົດສອບໄປຍັງຈຸດເຊື່ອມຕໍ່ປາຍທາງທີ່ກຳນົດໄວ້, %(endpoint)s ສຳເລັດແລ້"
+"ວ. ນີ້ບໍ່ແມ່ນເອກະສານທີ່ມີຜົນທາງກົດໝາຍ."
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_is_test_invoice
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_is_test_invoice
+msgid "ClearTax Test Invoice"
+msgstr "ໃບເກັບເງິນທົດສອບ ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_token_valid_till
+msgid "ClearTax Token Valid Till"
+msgstr "ໂທເຄັນ ClearTax ໃຊ້ໄດ້ຈົນຮອດ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_uuid
+msgid "ClearTax UUID"
+msgstr "ClearTax UUID"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax already had this invoice: it returned the earlier submission."
+msgstr ""
+"ClearTax ມີໃບເກັບເງິນນີ້ຢູ່ແລ້ວ: ລະບົບໄດ້ສົ່ງຂໍ້ມູນການສົ່ງຄັ້ງກ່ອນກັບຄືນມາ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax already has an invoice numbered %(number)s: this one was not sent. "
+"Please send this invoice under another sequence number."
+msgstr ""
+"ClearTax ມີໃບເກັບເງິນເລກທີ %(number)s ຢູ່ແລ້ວ: ສະບັບນີ້ຈຶ່ງບໍ່ໄດ້ຖືກສົ່ງ. ກະລຸນາສົ່ງໃບເກັບເງິນນີ້ໂດຍໃຊ້"
+"ເລກລຳດັບອື່ນ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "ClearTax could not be reached. Please try again later."
+msgstr "ບໍ່ສາມາດຕິດຕໍ່ຫາ ClearTax ໄດ້. ກະລຸນາລອງໃໝ່ອີກຄັ້ງໃນພາຍຫຼັງ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax could not return a status for this document."
+msgstr "ClearTax ບໍ່ສາມາດສົ່ງຄືນສະຖານະສຳລັບເອກະສານນີ້ໄດ້."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax did not answer, the document may not have been received. Please try"
+" again later."
+msgstr ""
+"ClearTax ບໍ່ຕອບສະໜອງ, ເອກະສານອາດຈະຍັງບໍ່ໄດ້ຮັບ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງໃນພາຍຫຼັງ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "ClearTax did not return an access token (HTTP status %s)."
+msgstr "ClearTax ບໍ່ໄດ້ສົ່ງໂທເຄັນເຂົ້າເຖິງກັບຄືນມາ (ສະຖານະ HTTP %s)."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax document has been received successfully"
+msgstr "ໄດ້ຮັບເອກະສານ ClearTax ສຳເລັດແລ້ວ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "ClearTax refused the sign-up. Please contact the Odoo support."
+msgstr "ClearTax ປະຕິເສດການລົງທະບຽນ. ກະລຸນາຕິດຕໍ່ຝ່າຍຊ່ວຍເຫຼືອຂອງ Odoo."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax rejected the document without a specific error message."
+msgstr "ClearTax ປະຕິເສດເອກະສານໂດຍບໍ່ມີຂໍ້ຄວາມແຈ້ງຂໍ້ຜິດພາດສະເພາະ."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_document_id
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_document_id
+msgid ""
+"ClearTax's document ID: of a sent document, to fetch its status, or of a "
+"received one."
+msgstr ""
+"ລະຫັດເອກະສານຂອງ ClearTax: ຂອງເອກະສານທີ່ສົ່ງອອກ ເພື່ອດຶງສະຖານະ ຫຼື ຂອງເອກະສານທີ່ໄດ້ຮັບ."
+
+#. module: account_cleartax
+#: model:ir.actions.server,name:account_cleartax.ir_cron_cleartax_get_document_status_ir_actions_server
+msgid "ClearTax: retrieve document status"
+msgstr "ClearTax: ດຶງສະຖານະເອກະສານ"
+
+#. module: account_cleartax
+#: model:ir.actions.server,name:account_cleartax.ir_cron_cleartax_get_new_purchase_documents_ir_actions_server
+msgid "ClearTax: retrieve new purchase documents"
+msgstr "ClearTax: ດຶງເອກະສານການຊື້ໃໝ່"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_document_id
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_document_id
+msgid "Cleartax Document"
+msgstr "ເອກະສານ ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_is_settled
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_is_settled
+msgid "Cleartax Is Settled"
+msgstr "ClearTax ດຳເນີນການສຳເລັດແລ້ວ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_predefined_endpoint
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_predefined_endpoint
+msgid "Cleartax Predefined Endpoint"
+msgstr "ຈຸດເຊື່ອມຕໍ່ປາຍທາງ ClearTax ທີ່ກຳນົດໄວ້"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_send_state
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_send_state
+msgid "Cleartax Send State"
+msgstr "ສະຖານະການສົ່ງ ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_res_company
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_res_config_settings
+msgid "Config Settings"
+msgstr "ການຕັ້ງຄ່າລະບົບ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Connected to ClearTax's production successfully."
+msgstr "ເຊື່ອມຕໍ່ກັບລະບົບໃຊ້ງານຈິງຂອງ ClearTax ສຳເລັດແລ້ວ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Connected to ClearTax's sandbox successfully."
+msgstr "ເຊື່ອມຕໍ່ກັບສະພາບແວດລ້ອມທົດສອບ (Sandbox) ຂອງ ClearTax ສຳເລັດແລ້ວ."
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_res_partner
+msgid "Contact"
+msgstr "ຜູ້ຕິດຕໍ່"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid ""
+"Could not authenticate with ClearTax:\n"
+"%s"
+msgstr ""
+"ບໍ່ສາມາດຢືນຢັນຕົວຕົນກັບ ClearTax ໄດ້:\n"
+"%s"
+
+#. module: account_cleartax
+#: model:ir.model,website_form_label:account_cleartax.model_res_partner
+msgid "Create a Customer"
+msgstr "ສ້າງລູກຄ້າ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__delivered
+msgid "Delivered to Buyer"
+msgstr "ສົ່ງໃຫ້ຜູ້ຊື້ແລ້ວ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__sent
+msgid "Delivered to Buyer Network"
+msgstr "ສົ່ງໄປຍັງເຄືອຂ່າຍຜູ້ຊື້ແລ້ວ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__res_config_settings__account_cleartax_edi_mode__demo
+msgid "Demo"
+msgstr "ສາທິດ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_journal__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_res_partner__display_name
+msgid "Display Name"
+msgstr "ຊື່ສະແດງ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Download JSON"
+msgstr "ດາວໂຫຼດ JSON"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__failed
+msgid "Failed"
+msgstr "ລົ້ມເຫຼວ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_journal.py:0
+msgid "Go to the Accounting Settings"
+msgstr "ໄປທີ່ການຕັ້ງຄ່າບັນຊີ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_journal__id
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_partner__id
+msgid "ID"
+msgstr "ລະຫັດ"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Incoming Accounting Journal"
+msgstr "ປຶ້ມບັນຊີປະຈຳວັນຂາເຂົ້າ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Invoice"
+msgstr "ໃບເກັບເງິນ"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__is_cleartax_eligible
+msgid "Is Cleartax Eligible"
+msgstr "ມີສິດໃຊ້ ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_account_journal
+msgid "Journal"
+msgstr "ປຶ້ມບັນຊີປະຈຳວັນ"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_account_move
+msgid "Journal Entry"
+msgstr "ລາຍການບັນທຶກບັນຊີ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_journal.py:0
+msgid "Nothing is received from ClearTax in demo mode."
+msgstr "ບໍ່ມີການຮັບຂໍ້ມູນຈາກ ClearTax ໃນໂໝດສາທິດ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"Odoo could not fetch %(document)s's status from ClearTax:\n"
+"%(message)s"
+msgstr ""
+"Odoo ບໍ່ສາມາດດຶງສະຖານະຂອງ %(document)s ຈາກ ClearTax ໄດ້:\n"
+"%(message)s"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid ""
+"Odoo could not start the ClearTax sign-up:\n"
+"%(message)s"
+msgstr ""
+"Odoo ບໍ່ສາມາດເລີ່ມການລົງທະບຽນ ClearTax ໄດ້:\n"
+"%(message)s"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__pending
+msgid "Pending"
+msgstr "ລໍຖ້າດຳເນີນການ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"Please check that the company's VAT (TRN) and the ClearTax Client Secret "
+"belong to the same ClearTax account."
+msgstr ""
+"ກະລຸນາກວດສອບວ່າເລກອາກອນມູນຄ່າເພີ່ມ (TRN) ຂອງບໍລິສັດ ແລະ ລະຫັດລັບລູກຂ່າຍ ClearTax ເປັນຂອງບັນ"
+"ຊີ ClearTax ດຽວກັນ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_journal.py:0
+msgid "Please configure your ClearTax client secret"
+msgstr "ກະລຸນາຕັ້ງຄ່າລະຫັດລັບລູກຂ່າຍ ClearTax ຂອງທ່ານ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "Please configure your ClearTax client secret."
+msgstr "ກະລຸນາຕັ້ງຄ່າລະຫັດລັບລູກຂ່າຍ ClearTax ຂອງທ່ານ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Please contact the Odoo support, with this error: %(code)s"
+msgstr "ກະລຸນາຕິດຕໍ່ຝ່າຍຊ່ວຍເຫຼືອຂອງ Odoo ພ້ອມລະຫັດຂໍ້ຜິດພາດນີ້: %(code)s"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_partner.py:0
+msgid "Please set the VAT number on the partner(s)."
+msgstr "ກະລຸນາກຳນົດເລກອາກອນມູນຄ່າເພີ່ມໃຫ້ຄູ່ຄ້າ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Please set the tax ID of %(company)s before sending to ClearTax."
+msgstr "ກະລຸນາກຳນົດເລກປະຈຳຕົວຜູ້ເສຍອາກອນຂອງ %(company)s ກ່ອນສົ່ງໄປຍັງ ClearTax."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__res_config_settings__account_cleartax_edi_mode__prod
+msgid "Production"
+msgstr "ໃຊ້ງານຈິງ"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Secret"
+msgstr "ລະຫັດລັບ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Self-billed invoice"
+msgstr "ໃບເກັບເງິນທີ່ອອກໂດຍຜູ້ຊື້"
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_is_test_invoice
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_is_test_invoice
+msgid ""
+"Sent while the company's ClearTax mode was Test or Demo: not a real "
+"e-invoice."
+msgstr ""
+"ສົ່ງໃນຂະນະທີ່ໂໝດ ClearTax ຂອງບໍລິສັດແມ່ນ ທົດສອບ ຫຼື ສາທິດ: ບໍ່ແມ່ນໃບເກັບເງິນເອເລັກໂຕຣນິກແທ້."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__submitted
+msgid "Submitted to Exchange Network"
+msgstr "ສົ່ງໄປຍັງເຄືອຂ່າຍແລກປ່ຽນແລ້ວ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Success"
+msgstr "ສຳເລັດ"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__res_config_settings__account_cleartax_edi_mode__test
+msgid "Test"
+msgstr "ທົດສອບ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Test Invoice"
+msgstr "ໃບເກັບເງິນທົດສອບ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Test self-billed invoice"
+msgstr "ໃບເກັບເງິນທົດສອບທີ່ອອກໂດຍຜູ້ຊື້"
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_res_config_settings__cleartax_client_secret
+msgid "The API client secret generated in the ClearTax portal."
+msgstr "ລະຫັດລັບລູກຂ່າຍ API ທີ່ສ້າງຂຶ້ນໃນພອດທໍຂອງ ClearTax."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_json_file
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_json_file
+msgid "The JSON last sent to ClearTax, without its PDF."
+msgstr "ໄຟລ໌ JSON ທີ່ສົ່ງໄປຫາ ClearTax ຫຼ້າສຸດ, ໂດຍບໍ່ມີໄຟລ໌ PDF."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_res_company__cleartax_purchase_journal_id
+#: model:ir.model.fields,help:account_cleartax.field_res_config_settings__cleartax_purchase_journal_id
+msgid "The journal the documents received through ClearTax are imported in."
+msgstr "ປຶ້ມບັນຊີປະຈຳວັນທີ່ໃຊ້ນຳເຂົ້າເອກະສານທີ່ໄດ້ຮັບຜ່ານ ClearTax."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_predefined_endpoint
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_predefined_endpoint
+msgid ""
+"The predefined endpoint the document was sent to instead of the buyer's, as "
+"it was when sending."
+msgstr ""
+"ຈຸດເຊື່ອມຕໍ່ປາຍທາງທີ່ກຳນົດໄວ້ເຊິ່ງເອກະສານຖືກສົ່ງໄປແທນປາຍທາງຂອງຜູ້ຊື້, ຕາມທີ່ເປັນໃນເວລາສົ່ງ."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_res_company__cleartax_last_fetched_date
+msgid "The received documents are imported from this date on."
+msgstr "ເອກະສານທີ່ໄດ້ຮັບຈະຖືກນຳເຂົ້າຕັ້ງແຕ່ວັນທີນີ້ເປັນຕົ້ນໄປ."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_authority_state
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_authority_state
+msgid ""
+"The reporting of the document to the tax authority (5C model), as ClearTax "
+"reports it."
+msgstr ""
+"ການລາຍງານເອກະສານຕໍ່ໜ່ວຍງານສ່ວຍສາອາກອນ (ຮູບແບບ 5C), ຕາມທີ່ ClearTax ລາຍງານ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "This document has not been sent to ClearTax yet."
+msgstr "ເອກະສານນີ້ຍັງບໍ່ທັນໄດ້ສົ່ງໄປຍັງ ClearTax ເທື່ອ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"This document was sent in production: switch ClearTax back to production to "
+"fetch its status."
+msgstr ""
+"ເອກະສານນີ້ຖືກສົ່ງໃນໂໝດໃຊ້ງານຈິງ: ໃຫ້ປ່ຽນ ClearTax ກັບຄືນເປັນໂໝດໃຊ້ງານຈິງເພື່ອດຶງສະຖານະ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"This document was sent in test mode: switch ClearTax back to test mode to "
+"fetch its status."
+msgstr ""
+"ເອກະສານນີ້ຖືກສົ່ງໃນໂໝດທົດສອບ: ໃຫ້ປ່ຽນ ClearTax ກັບຄືນເປັນໂໝດທົດສອບເພື່ອດຶງສະຖານະ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "This is not a legal document."
+msgstr "ນີ້ບໍ່ແມ່ນເອກະສານທີ່ມີຜົນທາງກົດໝາຍ."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__not_sent
+msgid "To Send"
+msgstr "ລໍຖ້າສົ່ງ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"To preserve accounting integrity, invoices sent to ClearTax cannot be reset "
+"to draft: %(moves)s. Please create new invoices instead."
+msgstr ""
+"ເພື່ອຮັກສາຄວາມຖືກຕ້ອງຄົບຖ້ວນທາງບັນຊີ, ໃບເກັບເງິນທີ່ສົ່ງໄປຍັງ ClearTax ແລ້ວບໍ່ສາມາດກັບຄືນເປັນສະບັບຮ່າງ"
+"ໄດ້: %(moves)s. ກະລຸນາສ້າງໃບເກັບເງິນໃໝ່ແທນ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Too many attempts. Please try again in a moment."
+msgstr "ພະຍາຍາມຫຼາຍຄັ້ງເກີນໄປ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງໃນອີກຈັກໜ່ອຍ."
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_setting_account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_setting_account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__setting_account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__setting_account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Use ClearTax"
+msgstr "ໃຊ້ ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "View Companies"
+msgstr "ເບິ່ງບໍລິສັດ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_partner.py:0
+msgid "View Partner(s)"
+msgstr "ເບິ່ງຄູ່ຄ້າ"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "You do not have an Odoo Enterprise subscription."
+msgstr "ທ່ານບໍ່ມີການສະໝັກໃຊ້ງານ Odoo Enterprise."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Your database UUID does not exist."
+msgstr "ບໍ່ພົບ UUID ຖານຂໍ້ມູນຂອງທ່ານ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Your database is not used for a production environment."
+msgstr "ຖານຂໍ້ມູນຂອງທ່ານບໍ່ໄດ້ໃຊ້ສຳລັບສະພາບແວດລ້ອມໃຊ້ງານຈິງ."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Your database is not yet activated."
+msgstr "ຖານຂໍ້ມູນຂອງທ່ານຍັງບໍ່ທັນໄດ້ເປີດໃຊ້ງານ."
+
+#. module: account_cleartax
+#: model:ir.module.module,summary:base.module_account_cleartax
+msgid "e-Invoicing integration with ClearTax"
+msgstr "ການເຊື່ອມໂຍງລະບົບໃບເກັບເງິນເອເລັກໂຕຣນິກກັບ ClearTax"

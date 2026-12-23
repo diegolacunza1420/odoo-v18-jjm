@@ -1,0 +1,56 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* website_sale_collect_renting
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:59+0000\n"
+"PO-Revision-Date: 2026-12-10 06:06+0000\n"
+"Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://translate.odoo.com/projects/odoo-20/"
+"website_sale_collect_renting/lo/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: lo\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: website_sale_collect_renting
+#: model:ir.module.module,description:base.module_website_sale_collect_renting
+msgid "Allows customers to check in-store stock for rental products"
+msgstr "ອະນຸຍາດໃຫ້ລູກຄ້າກວດສອບສິນຄ້າຄົງຄັງໃນຮ້ານສຳລັບຜະລິດຕະພັນໃຫ້ເຊົ່າ"
+
+#. module: website_sale_collect_renting
+#: model:ir.module.module,summary:base.module_website_sale_collect_renting
+msgid "Click and Collect for rental products on the eCommerce website."
+msgstr "ກົດສັ່ງ ແລະ ຮັບດ້ວຍຕົນເອງ ສຳລັບຜະລິດຕະພັນໃຫ້ເຊົ່າໃນເວັບໄຊອີຄອມເມີຊ."
+
+#. module: website_sale_collect_renting
+#: model:ir.model.fields,field_description:website_sale_collect_renting.field_product_template__display_name
+#: model:ir.model.fields,field_description:website_sale_collect_renting.field_sale_order__display_name
+msgid "Display Name"
+msgstr "ຊື່ທີ່ສະແດງ"
+
+#. module: website_sale_collect_renting
+#: model:ir.model.fields,field_description:website_sale_collect_renting.field_product_template__id
+#: model:ir.model.fields,field_description:website_sale_collect_renting.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_sale_collect_renting
+#: model:ir.model,name:website_sale_collect_renting.model_product_template
+msgid "Product"
+msgstr "ຜະລິດຕະພັນ"
+
+#. module: website_sale_collect_renting
+#: model:ir.model,name:website_sale_collect_renting.model_sale_order
+msgid "Sales Order"
+msgstr "ໃບສັ່ງຂາຍ"
+
+#. module: website_sale_collect_renting
+#: model:ir.module.module,shortdesc:base.module_website_sale_collect_renting
+msgid "eCommerce Rental with Click and Collect"
+msgstr "ການເຊົ່າຜ່ານອີຄອມເມີຊ ພ້ອມກົດສັ່ງ ແລະ ຮັບດ້ວຍຕົນເອງ"

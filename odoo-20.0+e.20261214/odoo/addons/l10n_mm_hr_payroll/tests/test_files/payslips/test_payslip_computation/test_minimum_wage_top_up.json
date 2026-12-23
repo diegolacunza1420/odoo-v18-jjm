@@ -1,0 +1,30 @@
+{
+    "october_2026": {
+        "BASIC": 150000.0,
+        "MW_TOPUP": 91800.0,
+        "GROSS": 241800.0,
+        "SSB_EMP": -4836.0,
+        "SSB_EMPLR": 7254.0,
+        "TAXABLE_SALARY": 241800.0,
+        "PIT_ANNUAL_INCOME": 991800.0,
+        "PIT_RELIEFS": 227376.0,
+        "PIT_ANNUAL_TAXABLE": 0.0,
+        "PIT_ANNUAL_TAX": 0.0,
+        "PAYE": 0.0,
+        "NET": 236964.0
+    },
+    "fewer_than_10_workers": {
+        "BASIC": 150000.0,
+        "MW_TOPUP": 0.0,
+        "GROSS": 150000.0,
+        "SSB_EMP": -3000.0,
+        "SSB_EMPLR": 4500.0,
+        "TAXABLE_SALARY": 150000.0,
+        "PIT_ANNUAL_INCOME": 900000.0,
+        "PIT_RELIEFS": 198000.0,
+        "PIT_ANNUAL_TAXABLE": 0.0,
+        "PIT_ANNUAL_TAX": 0.0,
+        "PAYE": 0.0,
+        "NET": 147000.0
+    }
+}

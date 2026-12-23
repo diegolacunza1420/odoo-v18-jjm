@@ -1,0 +1,164 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* planning_field_service_worksheet
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 17:54+0000\n"
+"PO-Revision-Date: 2026-12-12 18:43+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"planning_field_service_worksheet/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: planning_field_service_worksheet
+#: model:ir.module.module,description:base.module_planning_field_service_worksheet
+msgid ""
+"\n"
+"Create Reports for Field Service\n"
+"================================\n"
+"\n"
+msgstr ""
+"\n"
+"ایجاد گزارش برای سرویس در محل\n"
+"================================\n"
+"\n"
+
+#. module: planning_field_service_worksheet
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_worksheet_properties_display
+msgid "Binary file"
+msgstr "فایل باینری"
+
+#. module: planning_field_service_worksheet
+#: model:ir.module.module,summary:base.module_planning_field_service_worksheet
+msgid "Create Reports for Field service technicians"
+msgstr "ایجاد گزارش برای تکنسین‌های سرویس در محل"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model,website_form_label:planning_field_service_worksheet.model_planning_slot
+msgid "Create a Shift"
+msgstr "ایجاد شیفت"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,help:planning_field_service_worksheet.field_planning_slot__worksheet_template_id
+msgid ""
+"Create templates for each type of intervention you have and customize their "
+"content with your own custom fields."
+msgstr ""
+"برای هر نوع خدمات در محل که ارائه می‌دهید قالب ایجاد کنید و محتوای آن را با "
+"فیلدهای سفارشی خودتان شخصی‌سازی کنید."
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_analysis_report__display_name
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot_template__display_name
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_worksheet_template__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: planning_field_service_worksheet
+#: model:ir.module.module,shortdesc:base.module_planning_field_service_worksheet
+msgid "Field Service Reports"
+msgstr "گزارش‌های سرویس در محل"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot__has_studio_worksheet_fields
+msgid "Has Studio Worksheet Fields"
+msgstr "دارای فیلدهای برگه کار Studio"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_analysis_report__id
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot__id
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot_template__id
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_worksheet_template__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: planning_field_service_worksheet
+#: model_terms:ir.actions.act_window,help:planning_field_service_worksheet.fsm_worksheets_action_settings
+msgid "No worksheet templates found. Let's create one!"
+msgstr "هیچ قالب برگه کاری یافت نشد. یک قالب ایجاد کنید!"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot__photo_ids
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_view_form_in_gantt
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.portal_my_field_service_report_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.worksheet_custom_page
+msgid "Photos"
+msgstr "عکس‌ها"
+
+#. module: planning_field_service_worksheet
+#. odoo-javascript
+#: code:addons/planning_field_service_worksheet/static/src/components/planning_slot_photos_widget/planning_slot_photos_widget.js:0
+msgid "Photos added"
+msgstr "عکس‌ها اضافه شدند"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model,name:planning_field_service_worksheet.model_planning_analysis_report
+msgid "Planning Analysis Report"
+msgstr "گزارش تحلیل برنامه‌ریزی"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model,name:planning_field_service_worksheet.model_planning_slot
+msgid "Planning Shift"
+msgstr "شیفت برنامه‌ریزی"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model,name:planning_field_service_worksheet.model_planning_slot_template
+msgid "Shift Template"
+msgstr "قالب شیفت"
+
+#. module: planning_field_service_worksheet
+#: model_terms:ir.actions.act_window,help:planning_field_service_worksheet.fsm_worksheets_action_settings
+msgid ""
+"Tailor worksheet templates to your specific needs. Easily share worksheet "
+"content with customers and request their signatures to validate the "
+"completed work.<br>"
+msgstr ""
+"قالب‌های برگه کار را مطابق نیازهای خاص خود تنظیم کنید. محتوای برگه کار را "
+"به‌سادگی با مشتریان به اشتراک بگذارید و برای تأیید کار انجام‌شده، امضای آن‌ها "
+"را درخواست کنید.<br>"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot__worksheet_template_id
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot_template__worksheet_template_id
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_template_view_kanban
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_template_view_search
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_view_card
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_view_search
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_view_search_service_requests
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_slot_worksheet_properties_display
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.planning_view_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.portal_my_field_service_report_form
+#: model_terms:ir.ui.view,arch_db:planning_field_service_worksheet.worksheet_template_properties_display
+msgid "Worksheet"
+msgstr "برگه کار"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_slot__worksheet_properties
+msgid "Worksheet Properties"
+msgstr "ویژگی‌های برگه کار"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model.fields,field_description:planning_field_service_worksheet.field_planning_analysis_report__worksheet_template_id
+msgid "Worksheet Template"
+msgstr "قالب برگه کار"
+
+#. module: planning_field_service_worksheet
+#: model:ir.actions.act_window,name:planning_field_service_worksheet.fsm_worksheets_action_settings
+#: model:ir.ui.menu,name:planning_field_service_worksheet.field_service_settings_worksheets
+msgid "Worksheet Templates"
+msgstr "قالب‌های برگه کار"
+
+#. module: planning_field_service_worksheet
+#: model:ir.model,name:planning_field_service_worksheet.model_worksheet_template
+msgid "Worksheet template using properties field"
+msgstr "قالب برگه کار با استفاده از فیلد ویژگی‌ها"

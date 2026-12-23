@@ -1,0 +1,153 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ae_cleartax
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 18:18+0000\n"
+"PO-Revision-Date: 2026-12-04 18:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid ""
+"%(vendor)s is not registered on Peppol: a self-billed invoice is delivered "
+"to the vendor, who must be on Peppol to receive it."
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid ""
+"A self-billed invoice is delivered to the vendor, who must be on Peppol to "
+"receive it. Please check the Peppol registration of the vendor(s)."
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model:ir.model,name:l10n_ae_cleartax.model_account_move_send
+msgid "Account Move Send"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model_terms:ir.ui.view,arch_db:l10n_ae_cleartax.account_peppol_view_account_invoice_filter
+msgid "Authority Status"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "ClearTax Error: Could not reach ClearTax"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model_terms:ir.ui.view,arch_db:l10n_ae_cleartax.account_peppol_view_account_invoice_filter
+#: model_terms:ir.ui.view,arch_db:l10n_ae_cleartax.view_move_form
+msgid "ClearTax Status"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model:ir.model,name:l10n_ae_cleartax.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model:ir.model,name:l10n_ae_cleartax.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move.py:0
+msgid "Discount"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "Error while sending e-invoice to ClearTax:"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move.py:0
+msgid ""
+"Final invoice, advance payment(s) %(invoices)s deducted as paid amount."
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move.py:0
+msgid "General upsell"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model:ir.model,name:l10n_ae_cleartax.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/res_company.py:0
+msgid ""
+"Please either set the TRN of your company if it is VAT Registered (IBT-031),"
+" or the TIN in \"Peppol Endpoint\" if not (IBT-032)."
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "Please set a positive price on the invoice line(s) (IBR-027)."
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/res_partner.py:0
+msgid ""
+"Please set on the partner(s) either the TRN, or TIN in the \"Peppol "
+"Endpoint\" if located within the United Arab Emirates, else any equivalent "
+"identifier in the \"TRN\" if located outside the United Arab Emirates "
+"(IBT-048)."
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#: model_terms:ir.ui.view,arch_db:l10n_ae_cleartax.view_move_form
+msgid "Synchronize with ClearTax"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "View Invoice(s)"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "View Partner(s)"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "by ClearTax"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "by ClearTax (Demo)"
+msgstr ""
+
+#. module: l10n_ae_cleartax
+#. odoo-python
+#: code:addons/l10n_ae_cleartax/models/account_move_send.py:0
+msgid "by ClearTax (Test)"
+msgstr ""

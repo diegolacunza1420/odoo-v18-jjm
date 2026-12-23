@@ -1,0 +1,901 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * databases
+#
+# Odoo Translation Bot <c3p@odoo.com>, 2025.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-04 18:02+0000\n"
+"PO-Revision-Date: 2026-12-12 17:34+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"databases/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: databases
+#: model:ir.module.module,description:base.module_databases
+msgid ""
+"\n"
+"Connect and manage all your client databases\n"
+"============================================\n"
+"\n"
+"The Databases app lets you connect and manage all your client databases from "
+"a\n"
+"single Odoo workspace. Whether you are an accounting firm or an Odoo "
+"partner,\n"
+"you can easily track who manages each database, follow up on timesheets, "
+"tasks\n"
+"and more.\n"
+msgstr ""
+"\n"
+"اتصال و مدیریت همه پایگاه‌های داده مشتریان\n"
+"============================================\n"
+"\n"
+"برنامه «پایگاه‌های داده» به شما امکان می‌دهد همه پایگاه‌های داده مشتریان خود "
+"را\n"
+"از یک فضای کاری واحد در اودو متصل و مدیریت کنید. چه یک شرکت حسابداری باشید\n"
+"و چه همکار اودو، به‌راحتی می‌توانید ببینید چه کسی هر پایگاه داده را مدیریت "
+"می‌کند\n"
+"و برگه‌های ساعت کارکرد، وظایف و موارد دیگر را پیگیری کنید.\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid "%(nb_failed_dbs)s databases could not be synchronized.\n"
+msgstr "همگام‌سازی %(nb_failed_dbs)s پایگاه داده انجام نشد.\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid "%(nb_new_dbs)s new databases, %(nb_updated_dbs)s updated."
+msgstr ""
+"%(nb_new_dbs)s پایگاه داده جدید، %(nb_updated_dbs)s مورد به‌روزرسانی شد."
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid "- … and %(nb_dbs)d more!\n"
+msgstr "- … و %(nb_dbs)d مورد دیگر!\n"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_users_form_databases_inherit
+msgid ""
+"<span class=\"o_form_label\">\n"
+"                                Manage access:\n"
+"                            </span>\n"
+"                            <span class=\"text-muted\">\n"
+"                                useful to cut all access at once\n"
+"                            </span>"
+msgstr ""
+"<span class=\"o_form_label\">\n"
+"                                مدیریت دسترسی:\n"
+"                            </span>\n"
+"                            <span class=\"text-muted\">\n"
+"                                برای قطع همه دسترسی‌ها به‌یک‌باره\n"
+"                            </span>"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+#: model_terms:ir.ui.view,arch_db:databases.project_project_view_form_simplified_template
+msgid ""
+"<span class=\"o_wrap_label\"><span class=\"o_form_label\">Fetch</span></span>"
+msgstr ""
+"<span class=\"o_wrap_label\"><span class=\"o_form_label\">دریافت</span></"
+"span>"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+#: model_terms:ir.ui.view,arch_db:databases.project_project_view_form_simplified_template
+msgid "<span>Documents</span>"
+msgstr "<span>اسناد</span>"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+#: model_terms:ir.ui.view,arch_db:databases.project_project_view_form_simplified_template
+msgid "<span>Draft Journal Entries</span>"
+msgstr "<span>اسناد حسابداری پیش‌نویس</span>"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+#: model_terms:ir.ui.view,arch_db:databases.project_project_view_form_simplified_template
+msgid "<span>Tax Returns</span>"
+msgstr "<span>اظهارنامه‌های مالیاتی</span>"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid "API credentials to Odoo.com"
+msgstr "اطلاعات اعتبارسنجی API برای Odoo.com"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+msgid "Add a user"
+msgstr "افزودن کاربر"
+
+#. module: databases
+#: model:res.groups,name:databases.group_databases_manager
+msgid "Administrator"
+msgstr "مدیر"
+
+#. module: databases
+#: model:res.groups,comment:databases.group_databases_manager
+msgid "Administrator can manage the client databases"
+msgstr "مدیر می‌تواند پایگاه‌های داده مشتریان را مدیریت کند"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_nb_users
+msgid "Amount of Users"
+msgstr "تعداد کاربران"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_nb_documents
+msgid "Amount of documents in Inbox"
+msgstr "تعداد اسناد در صندوق ورودی"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "An error occurred: %s"
+msgstr "خطایی رخ داد: %s"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid ""
+"Automatically connect to SaaS databases using Odoo.com as an OAuth provider."
+msgstr ""
+"اتصال خودکار به پایگاه‌های داده SaaS با استفاده از Odoo.com به عنوان "
+"ارائه‌دهنده OAuth."
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.databases_manage_users_wizard_view_form
+msgid "Close"
+msgstr "بستن"
+
+#. module: databases
+#: model:ir.model,name:databases.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: databases
+#: model:ir.ui.menu,name:databases.menu_configuration
+msgid "Configuration"
+msgstr "پیکربندی"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Connect"
+msgstr "اتصال"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.databases_synchronization_wizard_view_form
+msgid "Continue"
+msgstr "ادامه"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__created_database_ids
+msgid "Created Database"
+msgstr "پایگاه داده ایجادشده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__create_uid
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__create_uid
+#: model:ir.model.fields,field_description:databases.field_databases_user__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__create_date
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__create_date
+#: model:ir.model.fields,field_description:databases.field_databases_user__create_date
+msgid "Created on"
+msgstr "ایجاد شده در"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__database_ids
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__database_ids
+#: model:ir.model.fields,field_description:databases.field_databases_user__project_id
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+msgid "Database"
+msgstr "پایگاه داده"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/api.py:0
+msgid "Database \"%s\" not found"
+msgstr "پایگاه داده \"%s\" پیدا نشد"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_api_key
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_api_key
+msgid "Database API Key"
+msgstr "کلید API پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_api_login
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_api_login
+msgid "Database API Login"
+msgstr "نام کاربری API پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_api_key_to_use
+msgid "Database Api Key To Use"
+msgstr "کلید API مورد استفاده برای پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_can_access
+msgid "Database Can Access"
+msgstr "امکان دسترسی به پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_kpi_base_definition_id
+msgid "Database Kpi Base Definition"
+msgstr "تعریف پایه KPI پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_name
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_name
+msgid "Database Name"
+msgstr "نام پایگاه داده"
+
+#. module: databases
+#: model:ir.model,name:databases.model_databases_synchronization_wizard
+msgid "Database Synchronization Wizard"
+msgstr "ویزارد همگام‌سازی پایگاه داده"
+
+#. module: databases
+#: model:project.project,name:databases.database_default_template
+msgid "Database Template"
+msgstr "قالب پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_url
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_url
+msgid "Database URL"
+msgstr "نشانی URL پایگاه داده"
+
+#. module: databases
+#: model:ir.model,name:databases.model_databases_user
+#: model:ir.model.fields,field_description:databases.field_res_users__database_user_ids
+msgid "Database User"
+msgstr "کاربر پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_user_ids
+msgid "Database Users"
+msgstr "کاربران پایگاه داده"
+
+#. module: databases
+#: model:ir.model,name:databases.model_databases_manage_users_wizard
+msgid "Database Users Invitation Wizard"
+msgstr "ویزارد دعوت کاربران پایگاه داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_version
+msgid "Database Version"
+msgstr "نسخه پایگاه داده"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid ""
+"Database synchronization is running in the background. You will be notified "
+"upon completion."
+msgstr ""
+"همگام‌سازی پایگاه داده در پس‌زمینه در حال انجام است. پس از پایان، به شما اطلاع "
+"داده می‌شود."
+
+#. module: databases
+#: model:ir.actions.act_window,name:databases.action_view_databases_all
+#: model:ir.module.module,shortdesc:base.module_databases
+#: model:ir.ui.menu,name:databases.menu_databases
+#: model:ir.ui.menu,name:databases.menu_main_databases
+#: model:res.groups.privilege,name:databases.res_groups_privilege_databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:databases.view_users_form_databases_inherit
+msgid "Databases"
+msgstr "پایگاه‌های داده"
+
+#. module: databases
+#: model:ir.actions.server,name:databases.ir_cron_synchronize_databases_with_odoocom_ir_actions_server
+msgid "Databases: pull databases from Odoo.com and synchronize"
+msgstr "پایگاه‌های داده: دریافت پایگاه‌های داده از Odoo.com و همگام‌سازی"
+
+#. module: databases
+#: model:ir.actions.server,name:databases.ir_cron_synchronize_databases_ir_actions_server
+msgid "Databases: synchronize"
+msgstr "پایگاه‌های داده: همگام‌سازی"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__display_name
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__display_name
+#: model:ir.model.fields,field_description:databases.field_databases_user__display_name
+#: model:ir.model.fields,field_description:databases.field_project_project__display_name
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__display_name
+#: model:ir.model.fields,field_description:databases.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:databases.field_res_users__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__databases_manage_users_wizard__state__done
+#: model:project.task.type,name:databases.stage_done
+msgid "Done"
+msgstr "انجام شده"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__databases_manage_users_wizard__state__draft
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+#. module: databases
+#. odoo-javascript
+#: code:addons/databases/static/src/views/databases_project_list/databases_project_list_renderer.js:0
+msgid "Draft entries in journal %(journal_name)s"
+msgstr "اسناد پیش‌نویس در دفتر روزنامه %(journal_name)s"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__error_message
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__error_message
+msgid "Error Message"
+msgstr "پیام خطا"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid ""
+"Error while connecting to %(url)s: We are missing the database name, the api "
+"login or the api key\n"
+msgstr ""
+"خطا هنگام اتصال به %(url)s: نام پایگاه داده، نام کاربری API یا کلید API مشخص "
+"نشده است\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid "Error while creating an API key on %(nb_dbs)d databases:\n"
+msgstr "خطا هنگام ایجاد کلید API در %(nb_dbs)d پایگاه داده:\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "Error while creating users on %(dbname)s: %(message)s\n"
+msgstr "خطا هنگام ایجاد کاربران در %(dbname)s: %(message)s\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid ""
+"Error while fetching information from %(host_names)s on %(ip)s: %(message)s\n"
+msgstr "خطا هنگام دریافت اطلاعات از %(host_names)s روی %(ip)s: %(message)s\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid "Error while listing databases from %(dbname)s: %(message)s\n"
+msgstr "خطا هنگام فهرست کردن پایگاه‌های داده از %(dbname)s: %(message)s\n"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "Error while removing users from %(dbname)s: %(message)s\n"
+msgstr "خطا هنگام حذف کاربران از %(dbname)s: %(message)s\n"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__everywhere_user_ids
+msgid "Everywhere User"
+msgstr "کاربر همه پایگاه‌ها"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_fetch_documents
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_fetch_documents
+msgid "Fetch Documents"
+msgstr "دریافت اسناد"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_fetch_draft_entries
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_fetch_draft_entries
+msgid "Fetch Draft Journal Entries"
+msgstr "دریافت اسناد حسابداری پیش‌نویس"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_fetch_tax_returns
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_fetch_tax_returns
+msgid "Fetch Tax Returns"
+msgstr "دریافت اظهارنامه‌های مالیاتی"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__fetched_values
+msgid "Fetched Values"
+msgstr "مقادیر دریافت‌شده"
+
+#. module: databases
+#: model_terms:ir.actions.act_window,help:databases.action_view_databases_all
+msgid ""
+"Get all your Odoo databases summarized, and perform mass action like "
+"inviting users."
+msgstr ""
+"خلاصه همه پایگاه‌های داده اودوی خود را یک‌جا ببینید و اقدامات گروهی مانند دعوت "
+"کاربران را انجام دهید."
+
+#. module: databases
+#: model:ir.model.constraint,message:databases.constraint_project_project_database_url_unique
+msgid "Hey, this URL is already hooked up to a database!"
+msgstr "این URL قبلاً به یک پایگاه داده متصل شده است!"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_hosting
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__database_hosting
+msgid "Hosting"
+msgstr "میزبانی"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__id
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__id
+#: model:ir.model.fields,field_description:databases.field_databases_user__id
+#: model:ir.model.fields,field_description:databases.field_project_project__id
+#: model:ir.model.fields,field_description:databases.field_project_template_create_wizard__id
+#: model:ir.model.fields,field_description:databases.field_res_config_settings__id
+#: model:ir.model.fields,field_description:databases.field_res_users__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: databases
+#: model:project.task.type,name:databases.stage_progress
+msgid "In Progress"
+msgstr "در جریان"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Inbox"
+msgstr "صندوق پستی"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__databases_manage_users_wizard__mode__invite
+msgid "Invitation"
+msgstr "دعوت‌نامه"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "Invitation is done"
+msgstr "دعوت انجام شد"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.databases_manage_users_wizard_view_form
+msgid "Invite"
+msgstr "دعوت"
+
+#. module: databases
+#: model:ir.actions.server,name:databases.action_invite_users
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Invite Users"
+msgstr "دعوت کاربران"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+msgid "KPIs"
+msgstr "شاخاص‌های کلیدی عملکرد"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_last_synchro
+msgid "Last Synchronization"
+msgstr "آخرین همگام‌سازی"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__write_uid
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__write_uid
+#: model:ir.model.fields,field_description:databases.field_databases_user__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__write_date
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__write_date
+#: model:ir.model.fields,field_description:databases.field_databases_user__write_date
+msgid "Last Updated on"
+msgstr "آخرین به روز رسانی در"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_user__latest_authentication
+msgid "Latest Authentication"
+msgstr "آخرین احراز هویت"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_user__local_user_id
+msgid "Local User"
+msgstr "کاربر محلی"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_user__login
+msgid "Login"
+msgstr "ورود به سیستم"
+
+#. module: databases
+#: model:ir.module.module,summary:base.module_databases
+msgid "Manage a fleet of Odoo databases"
+msgstr "مدیریت مجموعه‌ای از پایگاه‌های داده اودو"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_kpi_properties
+msgid "Metrics"
+msgstr "شاخص‌ها"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__mode
+msgid "Mode"
+msgstr "حالت"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_res_config_settings__module_databases_auth
+msgid "Module Databases Auth"
+msgstr "ماژول احراز هویت پایگاه‌های داده"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_user__name
+msgid "Name"
+msgstr "نام"
+
+#. module: databases
+#: model:project.task.type,name:databases.stage_new
+msgid "New"
+msgstr "جدید"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__new_properties
+msgid "New KPIs to add:"
+msgstr "شاخص‌های کلیدی عملکرد جدید برای افزودن:"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid "New databases will be based on the selected project template."
+msgstr "پایگاه‌های داده جدید بر اساس قالب پروژه انتخاب‌شده ایجاد می‌شوند."
+
+#. module: databases
+#: model:res.groups.privilege,placeholder:databases.res_groups_privilege_databases
+msgid "No"
+msgstr "خیر"
+
+#. module: databases
+#: model_terms:ir.actions.act_window,help:databases.action_view_tasks_all
+msgid "No tasks found. Let's create one!"
+msgstr "هیچ وظیفه‌ای پیدا نشد. بیایید یکی ایجاد کنیم!"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__notify_user
+msgid "Notify User"
+msgstr "اطلاع‌رسانی به کاربر"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__project_project__database_hosting__saas
+#: model:ir.model.fields.selection,name:databases.selection__project_template_create_wizard__database_hosting__saas
+msgid "Odoo Online"
+msgstr "Odoo Online"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_res_config_settings__databases_apikey
+msgid "Odoo.com API Key"
+msgstr "کلید API ‏Odoo.com"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid ""
+"Odoo.com API keys are managed in the <em>Developer API Keys</em> section of "
+"your"
+msgstr "کلیدهای API ‏Odoo.com در بخش <em>Developer API Keys</em> در"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid "Odoo.com Connection &amp; Security page"
+msgstr "صفحه Connection &amp; Security حساب Odoo.com شما مدیریت می‌شوند"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__project_project__database_hosting__paas
+#: model:ir.model.fields.selection,name:databases.selection__project_template_create_wizard__database_hosting__paas
+msgid "Odoo.sh"
+msgstr "Odoo.sh"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__project_project__database_hosting__premise
+#: model:ir.model.fields.selection,name:databases.selection__project_template_create_wizard__database_hosting__premise
+msgid "On Premise"
+msgstr "میزبانی محلی"
+
+#. module: databases
+#: model_terms:ir.actions.act_window,help:databases.action_view_tasks_all
+msgid ""
+"Organize your tasks by dispatching them across the pipeline.<br>\n"
+"                Collaborate efficiently by chatting in real-time or via "
+"email."
+msgstr ""
+"وظایف خود را با توزیع آن‌ها در مراحل مختلف سازماندهی کنید.<br>\n"
+"                با گفتگوی هم‌زمان یا از طریق ایمیل، به‌طور مؤثر همکاری کنید."
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__project_project__database_hosting__other
+#: model:ir.model.fields.selection,name:databases.selection__project_template_create_wizard__database_hosting__other
+msgid "Outside of Odoo"
+msgstr "خارج از اودو"
+
+#. module: databases
+#. odoo-javascript
+#: code:addons/databases/static/src/views/databases_project_list/databases_project_list_renderer.js:0
+msgid "Planned activities of type %(return_name)s"
+msgstr "فعالیت‌های برنامه‌ریزی‌شده از نوع %(return_name)s"
+
+#. module: databases
+#: model:ir.model,name:databases.model_project_project
+msgid "Project"
+msgstr "پروژه"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid "Project Template"
+msgstr "قالب پروژه"
+
+#. module: databases
+#: model:ir.model,name:databases.model_project_template_create_wizard
+msgid "Project Template create Wizard"
+msgstr "ویزارد ایجاد قالب پروژه"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_res_config_settings__databases_project_template_id
+msgid "Project template"
+msgstr "قالب پروژه"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__property_definition
+msgid "Property Definition"
+msgstr "تعریف ویژگی"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+msgid "Regular Project"
+msgstr "پروژه عادی"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__removable_user_ids
+msgid "Removable User"
+msgstr "کاربر قابل حذف"
+
+#. module: databases
+#: model:ir.model.fields.selection,name:databases.selection__databases_manage_users_wizard__mode__remove
+msgid "Removal"
+msgstr "برداشت"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.databases_manage_users_wizard_view_form
+msgid "Remove"
+msgstr "حذف"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+#: model_terms:ir.ui.view,arch_db:databases.view_users_form_databases_inherit
+msgid "Remove User"
+msgstr "حذف کاربر"
+
+#. module: databases
+#: model:ir.actions.server,name:databases.action_remove_users
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Remove Users"
+msgstr "حذف کاربران"
+
+#. module: databases
+#: model:ir.ui.menu,name:databases.menu_reporting
+msgid "Reporting"
+msgstr "گزارش"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Responsible"
+msgstr "پاسخگو"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_users_form_databases_inherit
+msgid "Revoke all access"
+msgstr "لغو همه دسترسی‌ها"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.res_config_settings_view_form
+msgid "SaaS SSO Auto-login"
+msgstr "ورود خودکار SSO به SaaS"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_res_config_settings__databases_saas_single_sign_on
+msgid "Saas SSO"
+msgstr "SSO برای SaaS"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid ""
+"Select the users you want to invite to the %(nb_databases)s selected "
+"databases."
+msgstr ""
+"کاربرانی را که می‌خواهید به %(nb_databases)s پایگاه داده انتخاب‌شده دعوت کنید، "
+"انتخاب کنید."
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "Select the users you want to invite to the database %(database_name)s."
+msgstr ""
+"کاربرانی را که می‌خواهید به پایگاه داده %(database_name)s دعوت کنید، انتخاب "
+"کنید."
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid ""
+"Select the users you want to remove from the %(nb_databases)s selected "
+"databases."
+msgstr ""
+"کاربرانی را که می‌خواهید از %(nb_databases)s پایگاه داده انتخاب‌شده حذف کنید، "
+"انتخاب کنید."
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid ""
+"Select the users you want to remove from the database %(database_name)s."
+msgstr ""
+"کاربرانی را که می‌خواهید از پایگاه داده %(database_name)s حذف کنید، انتخاب "
+"کنید."
+
+#. module: databases
+#: model:ir.actions.act_window,name:databases.action_databases_configuration
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Settings"
+msgstr "تنظیمات"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__state
+msgid "State"
+msgstr "استان"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__summary_message
+#: model:ir.model.fields,field_description:databases.field_databases_synchronization_wizard__summary_message
+msgid "Summary Message"
+msgstr "پیام خلاصه"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__database_nb_synchro_errors
+msgid "Synchronization Errors Count"
+msgstr "تعداد خطاهای همگام‌سازی"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/models/project_project.py:0
+#: code:addons/databases/wizard/databases_synchronization_wizard.py:0
+msgid "Synchronization of %d databases"
+msgstr "همگام‌سازی %d پایگاه داده"
+
+#. module: databases
+#: model:ir.actions.server,name:databases.action_synchronize_database
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Synchronize"
+msgstr "همگام سازی"
+
+#. module: databases
+#: model:ir.actions.server,name:databases.action_synchronize_all_databases
+msgid "Synchronize all the Databases"
+msgstr "همگام‌سازی همه پایگاه‌های داده"
+
+#. module: databases
+#: model_terms:ir.actions.act_window,help:databases.action_view_databases_all
+msgid ""
+"Synchronize to automatically fetch Odoo Online databases, or set an API Key "
+"to connect to On Premise or Odoo.sh ones."
+msgstr ""
+"همگام‌سازی کنید تا پایگاه‌های داده Odoo Online به‌طور خودکار دریافت شوند، یا "
+"برای اتصال به پایگاه‌های داده میزبانی محلی یا Odoo.sh یک کلید API تنظیم کنید."
+
+#. module: databases
+#: model:ir.actions.act_window,name:databases.action_view_tasks_all
+#: model:ir.ui.menu,name:databases.menu_tasks
+#: model:project.project,label_tasks:databases.database_default_template
+msgid "Tasks"
+msgstr "وظایف"
+
+#. module: databases
+#. odoo-javascript
+#: code:addons/databases/static/src/views/databases_project_list/databases_project_list_renderer.js:0
+msgid "Tax return %(return_name)s"
+msgstr "اظهارنامه مالیاتی %(return_name)s"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "These users were successfully invited to %(nb_databases)s databases."
+msgstr "این کاربران با موفقیت به %(nb_databases)s پایگاه داده دعوت شدند."
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "These users were successfully removed from %(nb_databases)s databases."
+msgstr "این کاربران با موفقیت از %(nb_databases)s پایگاه داده حذف شدند."
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/models/res_users.py:0
+msgid "This user has no access to remove."
+msgstr "این کاربر هیچ دسترسی‌ای برای حذف ندارد."
+
+#. module: databases
+#: model:ir.model.constraint,message:databases.constraint_project_project_database_url_required
+msgid "Uh-oh! It seems we are missing a url for a database!"
+msgstr "اوه! به نظر می‌رسد URL یک پایگاه داده وارد نشده است!"
+
+#. module: databases
+#: model:project.tags,name:databases.project_tag_db_unreachable
+msgid "Unreachable"
+msgstr "غیرقابل دسترس"
+
+#. module: databases
+#: model:ir.model,name:databases.model_res_users
+#: model:ir.model.fields,field_description:databases.field_databases_manage_users_wizard__user_ids
+#: model:res.groups,name:databases.group_databases_user
+msgid "User"
+msgstr "کاربر"
+
+#. module: databases
+#: model:ir.model.fields,field_description:databases.field_project_project__user_is_database_user
+msgid "User Is Database User"
+msgstr "کاربر پایگاه داده است"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.edit_project
+msgid "User Management"
+msgstr "مدیریت کاربران"
+
+#. module: databases
+#: model:res.groups,comment:databases.group_databases_user
+msgid "User can access the client databases"
+msgstr "کاربر می‌تواند به پایگاه‌های داده مشتریان دسترسی داشته باشد"
+
+#. module: databases
+#. odoo-python
+#: code:addons/databases/wizard/databases_manage_users_wizard.py:0
+msgid "User removal is done"
+msgstr "حذف کاربران انجام شد"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Users"
+msgstr "کاربران"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_databases_list
+msgid "Version"
+msgstr "نگارش"
+
+#. module: databases
+#: model:ir.model.fields,help:databases.field_databases_synchronization_wizard__notify_user
+msgid ""
+"Whether the user should be notified once the cron has finished synchronizing "
+"the databases"
+msgstr ""
+"آیا پس از پایان همگام‌سازی پایگاه‌های داده توسط کار زمان‌بندی‌شده، به کاربر اطلاع "
+"داده شود"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_users_form_databases_inherit
+msgid ""
+"You can't revoke your own access. You wouldn't want to lock yourself out!"
+msgstr ""
+"نمی‌توانید دسترسی خودتان را لغو کنید. نمی‌خواهید که خودتان را از سیستم بیرون "
+"بیندازید!"
+
+#. module: databases
+#: model_terms:ir.ui.view,arch_db:databases.view_users_form_databases_inherit
+msgid "remote user"
+msgstr "کاربر راه دور"

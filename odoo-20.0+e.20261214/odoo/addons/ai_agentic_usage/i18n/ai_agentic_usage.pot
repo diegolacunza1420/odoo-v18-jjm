@@ -1,0 +1,51 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ai_agentic_usage
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 17:48+0000\n"
+"PO-Revision-Date: 2026-12-11 17:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ai_agentic_usage
+#: model:ir.module.module,shortdesc:base.module_ai_agentic_usage
+msgid "AI Agents Usage"
+msgstr ""
+
+#. module: ai_agentic_usage
+#. odoo-javascript
+#: code:addons/ai_agentic_usage/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_patch.xml:0
+msgid "Current Session"
+msgstr ""
+
+#. module: ai_agentic_usage
+#. odoo-javascript
+#: code:addons/ai_agentic_usage/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_patch.xml:0
+msgid "Running low on balance?"
+msgstr ""
+
+#. module: ai_agentic_usage
+#: model:ir.module.module,summary:base.module_ai_agentic_usage
+msgid "Show the cost of the AI sessions in the agent panel"
+msgstr ""
+
+#. module: ai_agentic_usage
+#. odoo-javascript
+#: code:addons/ai_agentic_usage/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_patch.xml:0
+msgid "Top up"
+msgstr ""
+
+#. module: ai_agentic_usage
+#. odoo-javascript
+#: code:addons/ai_agentic_usage/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_patch.xml:0
+#: model:ir.ui.menu,name:ai_agentic_usage.ai_usage_menu_action
+msgid "Usage"
+msgstr ""

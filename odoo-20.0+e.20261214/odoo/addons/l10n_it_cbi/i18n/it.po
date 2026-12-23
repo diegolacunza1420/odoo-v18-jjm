@@ -1,0 +1,193 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_it_cbi
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 18:26+0000\n"
+"PO-Revision-Date: 2026-12-02 08:26+0000\n"
+"Last-Translator: \"Marianna Ciofani (cima)\" <cima@odoo.com>\n"
+"Language-Team: Italian <https://translate.odoo.com/projects/odoo-20/"
+"l10n_it_cbi/it/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: it\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_it_cbi
+#: model:ir.module.module,description:base.module_l10n_it_cbi
+msgid ""
+"\n"
+"Generates CBI XML files for SEPA Credit Transfers in Italy.\n"
+msgstr ""
+"\n"
+"Genera file XML CBI per i bonifici SEPA in Italia.\n"
+
+#. module: l10n_it_cbi
+#: model_terms:ir.ui.view,arch_db:l10n_it_cbi.l10n_it_cbi_payment_request_xml
+msgid "ADE"
+msgstr "ADE"
+
+#. module: l10n_it_cbi
+#: model:ir.model,name:l10n_it_cbi.model_account_batch_payment
+msgid "Batch Payment"
+msgstr "Pagamenti in modalità batch"
+
+#. module: l10n_it_cbi
+#: model_terms:ir.ui.view,arch_db:l10n_it_cbi.l10n_it_cbi_payment_request_xml
+msgid "CBI"
+msgstr "CBI"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_journal.py:0
+msgid "Cannot generate a CBI Payment Request for an empty batch."
+msgstr "Impossibile generare una richiesta di pagamento CBI per un batch vuoto."
+
+#. module: l10n_it_cbi
+#: model:ir.model,name:l10n_it_cbi.model_res_partner
+msgid "Contact"
+msgstr "Contatto"
+
+#. module: l10n_it_cbi
+#: model:ir.model,website_form_label:l10n_it_cbi.model_res_partner
+msgid "Create a Customer"
+msgstr "Crea un cliente"
+
+#. module: l10n_it_cbi
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_batch_payment__display_name
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_journal__display_name
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_payment__display_name
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_payment_method__display_name
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_batch_payment.py:0
+msgid "Execution date must be today or in the future."
+msgstr "La data di esecuzione deve essere odierna o futura."
+
+#. module: l10n_it_cbi
+#: model:ir.model.fields.selection,name:l10n_it_cbi.selection__account_batch_payment__l10n_it_cbi_priority__high
+msgid "HIGH - High"
+msgstr "ALTA - Alta"
+
+#. module: l10n_it_cbi
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_batch_payment__id
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_journal__id
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_payment__id
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_payment_method__id
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_it_cbi
+#: model:account.payment.method,name:l10n_it_cbi.account_payment_method_cbi_ct
+msgid "Italian CBI Credit Transfer"
+msgstr "Bonifico CBI"
+
+#. module: l10n_it_cbi
+#: model:ir.module.module,shortdesc:base.module_l10n_it_cbi
+msgid "Italy - CBI Credit Transfer"
+msgstr "Italia - Bonifico CBI"
+
+#. module: l10n_it_cbi
+#: model:ir.model,name:l10n_it_cbi.model_account_journal
+msgid "Journal"
+msgstr "Registro"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_journal.py:0
+msgid "Missing address: %s"
+msgstr "Indirizzo mancante: %s"
+
+#. module: l10n_it_cbi
+#: model:ir.model.fields.selection,name:l10n_it_cbi.selection__account_batch_payment__l10n_it_cbi_priority__norm
+msgid "NORM - Normal"
+msgstr "NORM - Normale"
+
+#. module: l10n_it_cbi
+#: model:ir.model,name:l10n_it_cbi.model_account_payment
+msgid "Payment"
+msgstr "Pagamento"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_journal.py:0
+msgid "Payment %s is missing a destination bank account or IBAN."
+msgstr "Al pagamento %s manca un conto bancario di destinazione o un IBAN."
+
+#. module: l10n_it_cbi
+#: model:ir.model,name:l10n_it_cbi.model_account_payment_method
+msgid "Payment Method"
+msgstr "Metodo di pagamento"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_journal.py:0
+msgid "Payments must all be in EUR"
+msgstr "Tutti i pagamenti devono essere in EUR"
+
+#. module: l10n_it_cbi
+#: model:ir.model.fields,field_description:l10n_it_cbi.field_account_batch_payment__l10n_it_cbi_priority
+msgid "Priority"
+msgstr "Priorità"
+
+#. module: l10n_it_cbi
+#: model:ir.model.fields,help:l10n_it_cbi.field_account_batch_payment__l10n_it_cbi_priority
+msgid "Priority of the CBI Batch Payment"
+msgstr "Priorità del pagamento raggruppato CBI"
+
+#. module: l10n_it_cbi
+#: model_terms:ir.ui.view,arch_db:l10n_it_cbi.l10n_it_cbi_payment_request_xml
+msgid "SEPA"
+msgstr "SEPA"
+
+#. module: l10n_it_cbi
+#: model_terms:ir.ui.view,arch_db:l10n_it_cbi.l10n_it_cbi_payment_request_xml
+msgid "SLEV"
+msgstr "SLEV"
+
+#. module: l10n_it_cbi
+#: model_terms:ir.ui.view,arch_db:l10n_it_cbi.l10n_it_cbi_payment_request_xml
+msgid "SUPP"
+msgstr "SUPP"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_batch_payment.py:0
+msgid ""
+"Set a bank account on the journal %(journal)s to generate the CBI file."
+msgstr ""
+"Per generare il file CBI è necessario impostare un conto bancario nel "
+"registro %(journal)s."
+
+#. module: l10n_it_cbi
+#: model_terms:ir.ui.view,arch_db:l10n_it_cbi.l10n_it_cbi_payment_request_xml
+msgid "TRF"
+msgstr "TRF"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_batch_payment.py:0
+msgid "The Company CUC code is required to generate the CBI file."
+msgstr "Per generare il file CBI è necessario il codice CUC dell'azienda."
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_batch_payment.py:0
+msgid "Update Company"
+msgstr "Aggiorna azienda"
+
+#. module: l10n_it_cbi
+#. odoo-python
+#: code:addons/l10n_it_cbi/models/account_batch_payment.py:0
+msgid "Update journal"
+msgstr "Aggiorna registro"

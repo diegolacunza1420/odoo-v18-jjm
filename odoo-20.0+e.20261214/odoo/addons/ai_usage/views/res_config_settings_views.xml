@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.ai.usage</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='module_auth_oauth']" position="before">
+                <setting id="odoo_ai" string="Odoo AI"
+                    help="A powerful suite of AI tools and agents integrated directly into your Odoo environment">
+                    <div class="content-group">
+                        <div class="mt8">
+                            <widget name="iap_buy_more_credits" service_name="odoo_ai" hide_service="1" label="Manage Service &amp; Top Up Balance"/>
+                        </div>
+                        <div class="mt8">
+                            <a href="https://www.odoo.com/documentation/latest/applications/productivity/ai.html"
+                                target="_blank" role="button" class="btn btn-link p-0 text-nowrap">
+                                <i class="oi" data-icon="east"/> Read our Documentation
+                            </a>
+                        </div>
+                        <div class="mt8">
+                            <a href="https://iap.odoo.com/privacy#agents"
+                                target="_blank" role="button" class="btn btn-link p-0 text-nowrap">
+                                <i class="oi" data-icon="east"/> Learn about Privacy
+                            </a>
+                        </div>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

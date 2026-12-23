@@ -1,0 +1,1441 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * sale_lazada
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 17:47+0000\n"
+"PO-Revision-Date: 2026-12-12 18:43+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"sale_lazada/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: sale_lazada
+#: model:ir.module.module,description:base.module_sale_lazada
+msgid ""
+"\n"
+"Import your Lazada orders in Odoo and synchronize deliveries\n"
+"============================================================\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Import orders from multiple shops\n"
+"* Orders are matched with Odoo products based on their internal reference "
+"(SKU in Lazada)\n"
+"* Support for both Fulfillment by Lazada (FBL), Fulfillment by Merchant "
+"(FBM):\n"
+"* FBL: Importing the completed orders\n"
+"* FBM: Delivery information is fetched from Lazada, track and synchronize "
+"the stock level to Lazada.\n"
+msgstr ""
+"\n"
+"سفارش‌های Lazada خود را در Odoo وارد کنید و تحویل‌ها را همگام‌سازی کنید\n"
+"===========================================================================\n"
+"\n"
+"ویژگی‌های کلیدی\n"
+"---------------\n"
+"* وارد کردن سفارش‌ها از چند فروشگاه\n"
+"* تطبیق سفارش‌ها با محصولات Odoo بر اساس مرجع داخلی آن‌ها (SKU در Lazada)\n"
+"* پشتیبانی از هر دو روش انجام سفارش توسط Lazada (FBL) و انجام سفارش توسط "
+"فروشنده (FBM):\n"
+"* FBL: وارد کردن سفارش‌های تکمیل‌شده\n"
+"* FBM: اطلاعات تحویل از Lazada دریافت می‌شود و سطح موجودی با Lazada ردیابی و "
+"همگام‌سازی می‌شود.\n"
+
+#. module: sale_lazada
+#: model:mail.template,body_html:sale_lazada.order_sync_failure
+msgid ""
+"<div>\n"
+"                <p>The synchronization of the Lazada order with reference <t "
+"t-out=\"ctx.get('lazada_order_ref') or ''\">REF</t> encountered an error and "
+"was not completed.</p>\n"
+"                <p>Unless the order is cancelled in Lazada, no other "
+"synchronization will be attempted.</p>\n"
+"                <p>To schedule a new synchronization attempt, proceed as "
+"follows:\n"
+"                    </p><ol>\n"
+"                        <li>Enter the Developer Tools.</li>\n"
+"                        <li>Open the form of the Lazada Shop on which the "
+"order was placed.</li>\n"
+"                        <li>Navigate to the Order Follow-up tab.</li>\n"
+"                        <li>Set a date for <em>Last Order Synchronization "
+"Date</em> that is anterior to the last status update of the order.</li>\n"
+"                        <li>Save the changes and click on the <em>SYNC "
+"ORDERS</em> button.</li>\n"
+"                    </ol>\n"
+"                \n"
+"                <p>If the problem persists, contact <a href=\"https://"
+"www.odoo.com/help/\">Odoo support</a>.</p>\n"
+"            </div>\n"
+"        "
+msgstr ""
+"<div>\n"
+"                <p>همگام‌سازی سفارش Lazada با مرجع <t t-out=\"ctx.get"
+"('lazada_order_ref') or ''\">REF</t> با خطا مواجه شد و تکمیل نشد.</p>\n"
+"                <p>تا زمانی که سفارش در Lazada لغو نشود، تلاش دیگری برای "
+"همگام‌سازی آن انجام نخواهد شد.</p>\n"
+"                <p>برای زمان‌بندی تلاش دوباره برای همگام‌سازی، مراحل زیر را "
+"انجام دهید:\n"
+"                    </p><ol>\n"
+"                        <li>حالت توسعه‌دهنده را فعال کنید.</li>\n"
+"                        <li>فرم فروشگاه Lazada را که سفارش در آن ثبت شده است "
+"باز کنید.</li>\n"
+"                        <li>به زبانه «پیگیری سفارش» بروید.</li>\n"
+"                        <li>در فیلد <em>تاریخ آخرین همگام‌سازی سفارش‌ها</em> "
+"تاریخی پیش از آخرین به‌روزرسانی وضعیت سفارش وارد کنید.</li>\n"
+"                        <li>تغییرات را ذخیره کنید و روی دکمه <em>همگام‌سازی "
+"سفارش‌ها</em> کلیک کنید.</li>\n"
+"                    </ol>\n"
+"                \n"
+"                <p>اگر مشکل همچنان ادامه داشت، با <a href=\"https://"
+"www.odoo.com/help/\">پشتیبانی Odoo</a> تماس بگیرید.</p>\n"
+"            </div>\n"
+"        "
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid ""
+"<strong>Authorization Failed: </strong>\n"
+"                    An unexpected error occurred during authorization. "
+"Please try again."
+msgstr ""
+"<strong>مجوزدهی ناموفق بود: </strong>\n"
+"                    هنگام مجوزدهی خطای غیرمنتظره‌ای رخ داد. لطفاً دوباره تلاش "
+"کنید."
+
+#. module: sale_lazada
+#: model:mail.template,body_html:sale_lazada.inventory_sync_failure
+msgid ""
+"<style>\n"
+"                .lazada_table {\n"
+"                    width: 100%;\n"
+"                    max-width: 900px;\n"
+"                    border-collapse: collapse;\n"
+"                }\n"
+"\n"
+"                .lazada_table th,\n"
+"                .lazada_table td {\n"
+"                    border: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .lazada_table th {\n"
+"                    white-space: nowrap;\n"
+"                }\n"
+"\n"
+"                .lazada_table thead th {\n"
+"                    padding: 0.5em 0.5em;\n"
+"                    text-align: center;\n"
+"                    border-bottom: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .lazada_table tbody th,\n"
+"                .lazada_table tbody td {\n"
+"                    padding: 0.5em 0.5em 1em;\n"
+"                    vertical-align: top;\n"
+"                }\n"
+"            </style>\n"
+"            <body><div>\n"
+"                <p>The synchronization of the inventory for Lazada Shop\n"
+"                    <b><t t-out=\"ctx.get('lazada_shop') or ''\">REF</t></"
+"b>\n"
+"                    encountered some errors and was not completed.</p>\n"
+"                <p>Here are the errors sent by Lazada: </p>\n"
+"                <table class=\"lazada_table\">\n"
+"                    <thead>\n"
+"                        <tr>\n"
+"                            <th>Product Internal Reference(s)</th>\n"
+"                            <th>Message</th>\n"
+"                        </tr>\n"
+"                    </thead>\n"
+"                    <tbody>\n"
+"                        <tr t-foreach=\"ctx.get('error_messages')\" t-"
+"as=\"error\">\n"
+"                            <th><t t-out=\"', '.join(error['default_codes'])"
+"\"></t></th>\n"
+"                            <td>\n"
+"                                <t t-if=\"error['message']\" t-"
+"out=\"error['message']\"></t>\n"
+"                                <t t-else=\"\">An unknown error occurred "
+"during the synchronisation with Lazada.\n"
+"                                    Unfortunately you need to manually check "
+"if the available quantity for the product is correct or not.\n"
+"                                    If the problem persists, contact <a "
+"href=\"https://www.odoo.com/help/\">Odoo support </a>.\n"
+"                                </t>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                    </tbody>\n"
+"                </table>\n"
+"            </div>\n"
+"        </body>"
+msgstr ""
+"<style>\n"
+"                .lazada_table {\n"
+"                    width: 100%;\n"
+"                    max-width: 900px;\n"
+"                    border-collapse: collapse;\n"
+"                }\n"
+"\n"
+"                .lazada_table th,\n"
+"                .lazada_table td {\n"
+"                    border: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .lazada_table th {\n"
+"                    white-space: nowrap;\n"
+"                }\n"
+"\n"
+"                .lazada_table thead th {\n"
+"                    padding: 0.5em 0.5em;\n"
+"                    text-align: center;\n"
+"                    border-bottom: 1px solid #888;\n"
+"                }\n"
+"\n"
+"                .lazada_table tbody th,\n"
+"                .lazada_table tbody td {\n"
+"                    padding: 0.5em 0.5em 1em;\n"
+"                    vertical-align: top;\n"
+"                }\n"
+"            </style>\n"
+"            <body><div>\n"
+"                <p>همگام‌سازی موجودی فروشگاه Lazada\n"
+"                    <b><t t-out=\"ctx.get('lazada_shop') or ''\">REF</t></b>"
+"\n"
+"                    با چند خطا مواجه شد و تکمیل نشد.</p>\n"
+"                <p>خطاهای ارسال‌شده از سوی Lazada به شرح زیر است: </p>\n"
+"                <table class=\"lazada_table\">\n"
+"                    <thead>\n"
+"                        <tr>\n"
+"                            <th>مرجع داخلی محصول(ها)</th>\n"
+"                            <th>پیام</th>\n"
+"                        </tr>\n"
+"                    </thead>\n"
+"                    <tbody>\n"
+"                        <tr t-foreach=\"ctx.get('error_messages')\" t-"
+"as=\"error\">\n"
+"                            <th><t t-out=\"', '.join(error['default_codes'])"
+"\"></t></th>\n"
+"                            <td>\n"
+"                                <t t-if=\"error['message']\" t-"
+"out=\"error['message']\"></t>\n"
+"                                <t t-else=\"\">هنگام همگام‌سازی با Lazada "
+"خطای ناشناخته‌ای رخ داد.\n"
+"                                    متأسفانه لازم است درستی مقدار موجود محصول "
+"را به‌صورت دستی بررسی کنید.\n"
+"                                    اگر مشکل همچنان ادامه داشت، با <a "
+"href=\"https://www.odoo.com/help/\">پشتیبانی Odoo </a> تماس بگیرید.\n"
+"                                </t>\n"
+"                            </td>\n"
+"                        </tr>\n"
+"                    </tbody>\n"
+"                </table>\n"
+"            </div>\n"
+"        </body>"
+
+#. module: sale_lazada
+#: model:ir.model.constraint,message:sale_lazada.constraint_lazada_shop_unique_shop_extern_id_company
+msgid ""
+"A shop with this external identifier already exists in this company. The "
+"same Lazada shop cannot be linked twice to the same company."
+msgstr ""
+"فروشگاهی با این شناسه خارجی از قبل در این شرکت وجود دارد. یک فروشگاه Lazada "
+"را نمی‌توان دو بار به یک شرکت متصل کرد."
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "API Credentials"
+msgstr "اطلاعات اعتبارسنجی API"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "API Credentials & Tokens"
+msgstr "اطلاعات اعتبارسنجی و توکن‌های API"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__api_endpoint
+msgid "API Endpoint"
+msgstr "نقطه پایانی API"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__access_token
+msgid "Access Token"
+msgstr "توکن دسترسی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__access_token_expiration_date
+msgid "Access Token Expiration Date"
+msgstr "تاریخ انقضای توکن دسترسی"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Access Tokens"
+msgstr "توکن‌های دسترسی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__active
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_search
+msgid "Active"
+msgstr "فعال"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__synchronize_inventory
+msgid "Allow inventory synchronization"
+msgstr "اجازه همگام‌سازی موجودی"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/controllers/onboarding.py:0
+msgid "An unexpected error occurred during authorization."
+msgstr "هنگام مجوزدهی خطای غیرمنتظره‌ای رخ داد."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__app_key
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__app_key
+msgid "App Key"
+msgstr "کلید برنامه (App Key)"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "App Key and App Secret are required for authorization."
+msgstr "برای مجوزدهی، App Key و App Secret الزامی هستند."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__app_secret
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__app_secret
+msgid "App Secret"
+msgstr "رمز برنامه (App Secret)"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Archived"
+msgstr "بایگانی شده"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_order_item__status__canceled
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_order_status__canceled
+msgid "Canceled"
+msgstr "لغو شده"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__stock_picking__lazada_package_status__canceled
+msgid "Canceled on Lazada"
+msgstr "لغوشده در Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/utils.py:0
+msgid "Cannot determine the API endpoint for the operation."
+msgstr "تعیین نقطه پایانی API برای این عملیات ممکن نیست."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__company_id
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__company_id
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_order_item__status__confirmed
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_order_status__confirmed
+msgid "Confirmed"
+msgstr "تایید شده"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_list
+msgid "Connect New Shop"
+msgstr "اتصال فروشگاه جدید"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_create_wizard_form
+msgid "Connect Shop"
+msgstr "اتصال فروشگاه"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_res_partner
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Could not allocate the shop identifier"
+msgstr "تخصیص شناسه فروشگاه ممکن نشد"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Could not find country with code %(code)s"
+msgstr "کشوری با کد %(code)s یافت نشد"
+
+#. module: sale_lazada
+#: model:ir.actions.act_window,name:sale_lazada.action_lazada_shop_create_wizard
+msgid "Create Lazada Shop"
+msgstr "ایجاد فروشگاه Lazada"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_create_wizard_form
+msgid "Create New Lazada Shop"
+msgstr "ایجاد فروشگاه جدید Lazada"
+
+#. module: sale_lazada
+#: model:ir.model,website_form_label:sale_lazada.model_res_partner
+msgid "Create a Customer"
+msgstr "ایجاد مشتری"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__create_uid
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__create_uid
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__create_uid
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__create_date
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__create_date
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__create_date
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__team_id
+msgid "Default Sales Team"
+msgstr "تیم فروش پیش‌فرض"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__user_id
+msgid "Default Salesperson"
+msgstr "فروشنده پیش‌فرض"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_order_item__status__delivered
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_order_status__delivered
+msgid "Delivered"
+msgstr "تحویل‌شده"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__stock_picking__lazada_package_status__delivered
+msgid "Delivered on Lazada"
+msgstr "تحویل‌شده در Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_product_product__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_move__display_name
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.stock_picking_form
+msgid "Download Shipping Label (Lazada)"
+msgstr "دانلود برچسب ارسال (Lazada)"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_order_item__status__draft
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_order_status__draft
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_item__sync_lazada_inventory
+msgid ""
+"Enable this to allow pushing the product inventory quantities from Odoo to "
+"Lazada."
+msgstr ""
+"با فعال کردن این گزینه، ارسال مقادیر موجودی محصول از Odoo به Lazada مجاز "
+"می‌شود."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__synchronize_inventory
+msgid ""
+"Enable this to automatically sync your Odoo inventory quantities to Lazada. "
+"When enabled, product stock levels in Odoo will be pushed to Lazada for FBM "
+"(Fulfilled by Merchant) items. This ensures your Lazada listings show "
+"accurate stock availability."
+msgstr ""
+"با فعال کردن این گزینه، مقادیر موجودی Odoo به‌طور خودکار با Lazada همگام‌سازی "
+"می‌شوند. در این حالت، سطح موجودی محصولات در Odoo برای آیتم‌های FBM (انجام سفارش "
+"توسط فروشنده) به Lazada ارسال می‌شود تا فهرست‌های شما در Lazada موجودی دقیق را "
+"نشان دهند."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__manage_fbl_inventory
+msgid ""
+"Enable this to track inventory for FBL (Fulfilled by Lazada) items in Odoo. "
+"When enabled, stock in the FBL location will be deducted from your available "
+"FBM stock. The FBL location is automatically created when you set up the "
+"shop."
+msgstr ""
+"با فعال کردن این گزینه، موجودی آیتم‌های FBL (انجام سفارش توسط Lazada) در Odoo "
+"ردیابی می‌شود. در این حالت، موجودی مکان FBL از موجودی در دسترس FBM شما کسر "
+"می‌شود. مکان FBL هنگام راه‌اندازی فروشگاه به‌طور خودکار ایجاد می‌شود."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__fbl_location_id
+msgid "FBL Stock Location"
+msgstr "مکان موجودی FBL"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__fbm_warehouse_id
+msgid "FBM Warehouse"
+msgstr "انبار FBM"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid ""
+"Failed to download shipping label for picking %(picking_id)s: HTTP Status "
+"Code %(error_code)s"
+msgstr ""
+"دانلود برچسب ارسال برای انتقال %(picking_id)s ناموفق بود: کد وضعیت HTTP %"
+"(error_code)s"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid ""
+"Failed to get shipment provider for order: %(order_id)s. Error: %(error_msg)s"
+msgstr ""
+"دریافت ارائه‌دهنده حمل برای سفارش %(order_id)s ناموفق بود. خطا: %(error_msg)s"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "Failed to get shipment provider."
+msgstr "دریافت ارائه‌دهنده حمل ناموفق بود."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Failed to get token from Lazada."
+msgstr "دریافت توکن از Lazada ناموفق بود."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid ""
+"Failed to set Ready to Ship status for pickings:\n"
+"%(error_msg)s"
+msgstr ""
+"تنظیم وضعیت «آماده ارسال» برای انتقال‌های زیر ناموفق بود:\n"
+"%(error_msg)s"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid ""
+"Failed to synchronize Lazada product catalog for shop: %(shop)d.\n"
+"The total number of products in Lazada changed during synchronization. "
+"Please re-run the synchronization."
+msgstr ""
+"همگام‌سازی کاتالوگ محصولات Lazada برای فروشگاه %(shop)d ناموفق بود.\n"
+"تعداد کل محصولات در Lazada در حین همگام‌سازی تغییر کرد. لطفاً همگام‌سازی را "
+"دوباره اجرا کنید."
+
+#. module: sale_lazada
+#: model:ir.actions.server,name:sale_lazada.action_fetch_shipping_label
+msgid "Fetch Shipping Label (Lazada)"
+msgstr "دریافت برچسب ارسال (Lazada)"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__fulfillment_type
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_item_search
+msgid "Fulfillment Type"
+msgstr "نوع انجام سفارش"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_item__fulfillment_type__fbl
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_fulfillment_type__fbl
+msgid "Fulfillment by Lazada"
+msgstr "انجام سفارش توسط Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_item__fulfillment_type__fbm
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_fulfillment_type__fbm
+msgid "Fulfillment by Merchant"
+msgstr "انجام سفارش توسط فروشنده"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__id
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__id
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__id
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__id
+#: model:ir.model.fields,field_description:sale_lazada.field_product_product__id
+#: model:ir.model.fields,field_description:sale_lazada.field_res_partner__id
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_move__id
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.view_order_form
+msgid ""
+"If the sale is locked, you can not modify it anymore. However, you will "
+"still be able to invoice or deliver."
+msgstr ""
+"اگر فروش قفل باشد، دیگر نمی‌توانید آن را تغییر دهید. با این حال، همچنان "
+"می‌توانید فاکتور صادر کنید یا تحویل دهید."
+
+#. module: sale_lazada
+#: model:ir.module.module,summary:base.module_sale_lazada
+msgid "Import Lazada orders and sync deliveries"
+msgstr "وارد کردن سفارش‌های Lazada و همگام‌سازی تحویل‌ها"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/utils.py:0
+msgid ""
+"In Lazada Shop '%(shop_name)s', an error %(error_code)s occurred during the "
+"Lazada API operation '%(operation)s' with request ID '%(request_id)s':\n"
+"%(error_message)s"
+msgstr ""
+"در فروشگاه Lazada با نام '%(shop_name)s'، هنگام عملیات API با نام '%"
+"(operation)s' و شناسه درخواست '%(request_id)s' خطای %(error_code)s رخ داد:\n"
+"%(error_message)s"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_search
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "Invalid Lazada document URL"
+msgstr "نشانی سند Lazada نامعتبر است"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/controllers/onboarding.py:0
+msgid "Invalid OAuth state"
+msgstr "وضعیت OAuth نامعتبر است"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Inventory Synchronization"
+msgstr "همگام‌سازی موجودی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__lazada_item_count
+msgid "Item Count"
+msgstr "تعداد آیتم‌ها"
+
+#. module: sale_lazada
+#: model:ir.model.constraint,message:sale_lazada.constraint_lazada_item_unique_lazada_item_extern_id
+msgid "Item External IDs must be unique for a given shop."
+msgstr "شناسه‌های خارجی آیتم‌ها باید برای هر فروشگاه یکتا باشند."
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Items"
+msgstr "آیتم‌ها"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__last_product_catalog_sync_date
+msgid "Last Catalog Synchronization"
+msgstr "آخرین همگام‌سازی کاتالوگ"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__last_inventory_sync_date
+msgid "Last Inventory Sync Date"
+msgstr "تاریخ آخرین همگام‌سازی موجودی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__last_lazada_picking_sync_date
+msgid "Last Lazada Picking Sync Date"
+msgstr "تاریخ آخرین همگام‌سازی انتقال Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__last_orders_sync_date
+msgid "Last Order Synchronization Date"
+msgstr "تاریخ آخرین همگام‌سازی سفارش‌ها"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__write_uid
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__write_uid
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__write_uid
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخرین بروز رسانی توسط"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__write_date
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__write_date
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__write_date
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop_create_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: sale_lazada
+#: model:ir.ui.menu,name:sale_lazada.root_menu
+msgid "Lazada"
+msgstr "Lazada"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_create_wizard_form
+msgid "Lazada API Credentials"
+msgstr "اطلاعات اعتبارسنجی API در Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "Lazada API rate limit reached. Please try again later."
+msgstr ""
+"محدودیت تعداد درخواست‌های API در Lazada پر شده است. لطفاً بعداً دوباره تلاش کنید."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+#: model:product.template,name:sale_lazada.default_adjustment_product_product_template
+msgid "Lazada Amount Adjustment"
+msgstr "تعدیل مبلغ Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_res_partner__lazada_buyer_extern_id
+#: model:ir.model.fields,field_description:sale_lazada.field_res_users__lazada_buyer_extern_id
+msgid "Lazada Buyer ID"
+msgstr "شناسه خریدار Lazada"
+
+#. module: sale_lazada
+#: model:ir.module.module,shortdesc:base.module_sale_lazada
+msgid "Lazada Connector"
+msgstr "رابط Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Lazada FBL Stock - %(shop)s"
+msgstr "موجودی FBL در Lazada - %(shop)s"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order__lazada_fulfillment_type
+msgid "Lazada Fulfillment Type"
+msgstr "نوع انجام سفارش Lazada"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_lazada_item
+msgid "Lazada Item"
+msgstr "آیتم Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__lazada_item_extern_id
+msgid "Lazada Item ID"
+msgstr "شناسه آیتم Lazada"
+
+#. module: sale_lazada
+#: model:ir.actions.act_window,name:sale_lazada.action_lazada_item_list
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__lazada_item_ids
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_item_list
+msgid "Lazada Items"
+msgstr "آیتم‌های Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "Lazada Label"
+msgstr "برچسب Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__lazada_label_attachment_ids
+msgid "Lazada Label Attachment"
+msgstr "پیوست برچسب Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__lazada_oauth_state
+msgid "Lazada OAuth State"
+msgstr "وضعیت OAuth در Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Lazada Order %(lazada_order_ref)s at %(name)s"
+msgstr "سفارش Lazada با شماره %(lazada_order_ref)s در %(name)s"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+#: model:product.template,name:sale_lazada.default_discount_product_product_template
+msgid "Lazada Order Discount"
+msgstr "تخفیف سفارش Lazada"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_lazada_order_item
+msgid "Lazada Order Item"
+msgstr "آیتم سفارش Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__order_item_extern_id
+msgid "Lazada Order Item ID"
+msgstr "شناسه آیتم سفارش Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order_line__lazada_order_item_ids
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_move__lazada_order_item_ids
+msgid "Lazada Order Items"
+msgstr "آیتم‌های سفارش Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__package_extern_id
+msgid "Lazada Package ID"
+msgstr "شناسه بسته Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__lazada_package_status
+msgid "Lazada Package Status"
+msgstr "وضعیت بسته Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order__lazada_order_ref
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__lazada_order_ref
+msgid "Lazada Reference"
+msgstr "مرجع Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__lazada_sku
+msgid "Lazada SKU"
+msgstr "SKU در Lazada"
+
+#. module: sale_lazada
+#: model:product.template,name:sale_lazada.default_sale_product_product_template
+msgid "Lazada Sale"
+msgstr "فروش Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__shop_extern_id
+msgid "Lazada Seller ID"
+msgstr "شناسه فروشنده در Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+#: model:product.template,name:sale_lazada.default_shipping_product_product_template
+msgid "Lazada Shipping"
+msgstr "ارسال Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_stock_picking__lazada_shipping_allocate_type
+msgid "Lazada Shipping Allocate Type"
+msgstr "نوع تخصیص ارسال Lazada"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_lazada_shop
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order__lazada_shop_id
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_item_search
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Lazada Shop"
+msgstr "فروشگاه Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/controllers/onboarding.py:0
+msgid "Lazada Shop - %(name)s"
+msgstr "فروشگاه Lazada - %(name)s"
+
+#. module: sale_lazada
+#: model:ir.actions.act_window,name:sale_lazada.action_lazada_shop_authorization_error
+msgid "Lazada Shop Authorization Error"
+msgstr "خطای مجوزدهی فروشگاه Lazada"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_lazada_shop_create_wizard
+msgid "Lazada Shop Creation Wizard"
+msgstr "ویزارد ایجاد فروشگاه Lazada"
+
+#. module: sale_lazada
+#: model:ir.actions.act_window,name:sale_lazada.action_lazada_shop_list
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_list
+msgid "Lazada Shops"
+msgstr "فروشگاه‌های Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_sale_order__lazada_order_status
+msgid "Lazada Status"
+msgstr "وضعیت در Lazada"
+
+#. module: sale_lazada
+#: model:mail.template,name:sale_lazada.inventory_sync_failure
+msgid "Lazada: Inventory Synchronization Failure"
+msgstr "Lazada: خطا در همگام‌سازی موجودی"
+
+#. module: sale_lazada
+#: model:mail.template,name:sale_lazada.order_sync_failure
+msgid "Lazada: Order Synchronization Failure"
+msgstr "Lazada: خطا در همگام‌سازی سفارش‌ها"
+
+#. module: sale_lazada
+#: model:ir.actions.server,name:sale_lazada.ir_cron_sync_lazada_inventory_ir_actions_server
+msgid "Lazada: sync inventory"
+msgstr "Lazada: همگام‌سازی موجودی"
+
+#. module: sale_lazada
+#: model:ir.actions.server,name:sale_lazada.ir_cron_sync_lazada_orders_ir_actions_server
+msgid "Lazada: sync orders"
+msgstr "Lazada: همگام‌سازی سفارش‌ها"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.view_order_form
+msgid "Lock"
+msgstr "قفل"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__refresh_token
+msgid ""
+"Long-term refresh token used to automatically obtain new access tokens. This "
+"token expires after 30 days. If it expires, you'll need to re-authorize the "
+"connection by clicking the authorization button in the Lazada shop view."
+msgstr ""
+"توکن تازه‌سازی بلندمدت که برای دریافت خودکار توکن‌های دسترسی جدید استفاده "
+"می‌شود. این توکن پس از ۳۰ روز منقضی می‌شود. در صورت انقضا، باید با کلیک روی "
+"دکمه مجوزدهی در صفحه فروشگاه Lazada، اتصال را دوباره مجوزدهی کنید."
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_order_item__status__manual
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_order_status__manual
+msgid "Manual"
+msgstr "دستی"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__stock_picking__lazada_package_status__manual
+msgid "Manual handling required"
+msgstr "نیازمند رسیدگی دستی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__name
+msgid "Name"
+msgstr "نام"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/wizard/lazada_shop_create_wizard.py:0
+msgid "New Lazada Shop"
+msgstr "فروشگاه جدید Lazada"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "No Lazada order item found to pack."
+msgstr "هیچ آیتم سفارش Lazada برای بسته‌بندی یافت نشد."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "No Lazada order reference found."
+msgstr "هیچ مرجع سفارش Lazada یافت نشد."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/utils.py:0
+msgid "No authorization code or refresh token found for shop %(shop_name)s."
+msgstr "هیچ کد مجوز یا توکن تازه‌سازی برای فروشگاه %(shop_name)s یافت نشد."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_item.py:0
+msgid "Only FBM items can be synced to Lazada."
+msgstr "فقط آیتم‌های FBM را می‌توان با Lazada همگام‌سازی کرد."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_item.py:0
+msgid "Only goods are supported with Lazada."
+msgstr "Lazada فقط از کالاها پشتیبانی می‌کند."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__order_count
+msgid "Order Count"
+msgstr "تعداد سفارش"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Order Discount"
+msgstr "تخفیف سفارش"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Order Synchronization"
+msgstr "همگام‌سازی سفارش‌ها"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__order_ids
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Orders"
+msgstr "سفارش‌ها"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.stock_picking_form
+msgid "Pack Lazada Package"
+msgstr "بسته‌بندی بسته Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__stock_picking__lazada_package_status__confirmed
+msgid "Package Confirmed on Lazada"
+msgstr "بسته در Lazada تأیید شد"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__stock_picking__lazada_package_status__draft
+msgid "Package Pending on Lazada"
+msgstr "بسته در Lazada در انتظار است"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__lazada_order_item__status__processing
+#: model:ir.model.fields.selection,name:sale_lazada.selection__sale_order__lazada_order_status__processing
+msgid "Processing"
+msgstr "در حال پردازش"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__product_id
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_item_search
+msgid "Product"
+msgstr "محصول"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__product_tmpl_id
+msgid "Product Template"
+msgstr "قالب محصول"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_product_product
+msgid "Product Variant"
+msgstr "گونه محصول"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Re-authorize Shop"
+msgstr "مجوزدهی مجدد فروشگاه"
+
+#. module: sale_lazada
+#: model:ir.model.fields.selection,name:sale_lazada.selection__stock_picking__lazada_package_status__processing
+msgid "Ready to Ship on Lazada"
+msgstr "آماده ارسال در Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__refresh_token
+msgid "Refresh Token"
+msgstr "توکن تازه‌سازی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__refresh_token_expiration_date
+msgid "Refresh Token Expiration Date"
+msgstr "تاریخ انقضای توکن تازه‌سازی"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__sale_order_line_id
+msgid "Sale Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Shipping"
+msgstr "حمل و نقل"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "Shipping: %(carrier)s"
+msgstr "حمل و نقل: %(carrier)s"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__shop_id
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_search
+msgid "Shop"
+msgstr "فروشگاه"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Shop Information"
+msgstr "اطلاعات فروشگاه"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Shop Name"
+msgstr "نام فروشگاه"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__country_id
+msgid "Shop Region"
+msgstr "منطقه فروشگاه"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Shop Settings"
+msgstr "تنظیمات فروشگاه"
+
+#. module: sale_lazada
+#: model:ir.ui.menu,name:sale_lazada.shops_menu
+msgid "Shops"
+msgstr "فروشگاه‌ها"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__last_orders_sync_date
+msgid ""
+"Shows when orders were last synchronized from Lazada. Only orders that have "
+"changed since this date will be imported or updated in Odoo."
+msgstr ""
+"زمان آخرین همگام‌سازی سفارش‌ها از Lazada را نشان می‌دهد. فقط سفارش‌هایی که از "
+"این تاریخ به بعد تغییر کرده‌اند در Odoo وارد یا به‌روزرسانی می‌شوند."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__last_product_catalog_sync_date
+msgid ""
+"Shows when the product catalog was last synchronized from Lazada to Odoo. "
+"Only products updated in Lazada after this date will be fetched in the next "
+"synchronization. This is automatically updated after each sync. To re-"
+"initialize the full catalog, clear this value."
+msgstr ""
+"زمان آخرین همگام‌سازی کاتالوگ محصولات از Lazada به Odoo را نشان می‌دهد. در "
+"همگام‌سازی بعدی فقط محصولاتی دریافت می‌شوند که پس از این تاریخ در Lazada "
+"به‌روزرسانی شده‌اند. این مقدار پس از هر همگام‌سازی به‌طور خودکار به‌روزرسانی "
+"می‌شود. برای راه‌اندازی مجدد کل کاتالوگ، این مقدار را پاک کنید."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__status
+msgid "Status"
+msgstr "وضعیت"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_stock_move
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_order_item__stock_move_id
+msgid "Stock Move"
+msgstr "انتقال موجودی"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Sync Catalog"
+msgstr "همگام‌سازی کاتالوگ"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Sync Inventory"
+msgstr "همگام‌سازی موجودی"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Sync Orders"
+msgstr "همگام‌سازی سفارش‌ها"
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "Synchronization Information"
+msgstr "اطلاعات همگام‌سازی"
+
+#. module: sale_lazada
+#: model:mail.template,subject:sale_lazada.inventory_sync_failure
+msgid "Synchronization of Lazada inventory has failed"
+msgstr "همگام‌سازی موجودی Lazada ناموفق بود"
+
+#. module: sale_lazada
+#: model:mail.template,subject:sale_lazada.order_sync_failure
+msgid ""
+"Synchronization of Lazada order {{ ctx.get('lazada_order_ref') }} has failed"
+msgstr "همگام‌سازی سفارش Lazada {{ ctx.get('lazada_order_ref') }} ناموفق بود"
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_item__sync_lazada_inventory
+msgid "Synchronize Inventory to Lazada"
+msgstr "همگام‌سازی موجودی با Lazada"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__access_token
+msgid ""
+"Temporary access token provided by Lazada for API authentication. This token "
+"expires after 4 hours and is automatically refreshed using the refresh "
+"token. You don't need to manage this manually."
+msgstr ""
+"توکن دسترسی موقتی که Lazada برای احراز هویت API ارائه می‌کند. این توکن پس از "
+"۴ ساعت منقضی می‌شود و با استفاده از توکن تازه‌سازی به‌طور خودکار تمدید می‌شود. "
+"نیازی به مدیریت دستی آن نیست."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid "The API Endpoint for the country %(country)s is not supported."
+msgstr "نقطه پایانی API برای کشور %(country)s پشتیبانی نمی‌شود."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/stock_picking.py:0
+msgid "The Lazada order reference is required to get the shipment provider."
+msgstr "برای دریافت ارائه‌دهنده حمل، مرجع سفارش Lazada الزامی است."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_sale_order__lazada_shop_id
+msgid "The Lazada shop from which the order was placed."
+msgstr "فروشگاه Lazada که سفارش از آن ثبت شده است."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_sale_order__lazada_order_ref
+#: model:ir.model.fields,help:sale_lazada.field_stock_picking__lazada_order_ref
+msgid "The Lazada-defined order reference."
+msgstr "مرجع سفارش تعریف‌شده توسط Lazada."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_item__lazada_sku
+msgid ""
+"The SKU of the item in Lazada. Odoo can match the product when the Lazada "
+"SKU is equivalent to the default code of the product."
+msgstr ""
+"SKU آیتم در Lazada. وقتی SKU در Lazada با کد پیش‌فرض محصول یکسان باشد، Odoo "
+"می‌تواند محصول را تطبیق دهد."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_stock_picking__lazada_label_attachment_ids
+msgid "The attachments that are related to the Lazada label."
+msgstr "پیوست‌های مربوط به برچسب Lazada."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__access_token_expiration_date
+msgid ""
+"The date and time when the current access token will expire. The system "
+"automatically refreshes the token before expiration, so no action is "
+"required."
+msgstr ""
+"تاریخ و زمان انقضای توکن دسترسی فعلی. سیستم پیش از انقضا توکن را به‌طور "
+"خودکار تمدید می‌کند، بنابراین نیازی به اقدام نیست."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__refresh_token_expiration_date
+msgid ""
+"The date and time when the refresh token will expire. If this date passes, "
+"you'll need to re-authorize the connection to continue synchronizing with "
+"Lazada."
+msgstr ""
+"تاریخ و زمان انقضای توکن تازه‌سازی. اگر این تاریخ بگذرد، برای ادامه همگام‌سازی "
+"با Lazada باید اتصال را دوباره مجوزدهی کنید."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__team_id
+msgid ""
+"The default Sales Team assigned to orders imported from this Lazada shop"
+msgstr ""
+"تیم فروش پیش‌فرض که به سفارش‌های واردشده از این فروشگاه Lazada اختصاص داده "
+"می‌شود"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__user_id
+msgid ""
+"The default Salesperson assigned to orders imported from this Lazada shop"
+msgstr ""
+"فروشنده پیش‌فرض که به سفارش‌های واردشده از این فروشگاه Lazada اختصاص داده می‌شود"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_stock_picking__last_lazada_picking_sync_date
+msgid "The last time the picking was synchronized with Lazada."
+msgstr "آخرین زمانی که انتقال با Lazada همگام‌سازی شد."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_stock_picking__package_extern_id
+msgid "The package identifier for the picking."
+msgstr "شناسه بسته برای انتقال."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/controllers/onboarding.py:0
+msgid "The request is expired."
+msgstr "درخواست منقضی شده است."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/controllers/onboarding.py:0
+msgid "The request signature is not valid."
+msgstr "امضای درخواست معتبر نیست."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_stock_picking__lazada_shipping_allocate_type
+msgid "The shipping allocate type for the picking."
+msgstr "نوع تخصیص ارسال برای انتقال."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__lazada_oauth_state
+msgid "The state of the OAuth flow for this shop."
+msgstr "وضعیت فرایند OAuth برای این فروشگاه."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_order_item__status
+msgid ""
+"The status of the order item on Lazada:\n"
+"- Draft: The order item is in draft status by default.\n"
+"- Confirmed: The order item has been packed.\n"
+"- Processing: The order item is ready to ship.\n"
+"- Delivered: The order item has been shipped or delivered.\n"
+"- Canceled: The order item has been canceled.\n"
+"- Manual: The order item has to be processed manually on Lazada."
+msgstr ""
+"وضعیت آیتم سفارش در Lazada:\n"
+"- پیش‌نویس: آیتم سفارش به‌طور پیش‌فرض در وضعیت پیش‌نویس است.\n"
+"- تأییدشده: آیتم سفارش بسته‌بندی شده است.\n"
+"- در حال پردازش: آیتم سفارش آماده ارسال است.\n"
+"- تحویل‌شده: آیتم سفارش ارسال یا تحویل شده است.\n"
+"- لغوشده: آیتم سفارش لغو شده است.\n"
+"- دستی: آیتم سفارش باید به‌صورت دستی در Lazada پردازش شود."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__fbl_location_id
+msgid ""
+"The stock location representing inventory managed by Lazada under the FBL "
+"(Fulfilled by Lazada) program. This location is automatically created when "
+"you set up the shop. Stock moves to this location represent items sent to "
+"Lazada warehouses for fulfillment."
+msgstr ""
+"مکان موجودی که نمایانگر موجودی تحت مدیریت Lazada در برنامه FBL (انجام سفارش "
+"توسط Lazada) است. این مکان هنگام راه‌اندازی فروشگاه به‌طور خودکار ایجاد می‌شود. "
+"انتقال‌های موجودی به این مکان نشان‌دهنده آیتم‌هایی است که برای انجام سفارش به "
+"انبارهای Lazada فرستاده شده‌اند."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_order_item.py:0
+msgid ""
+"The stock move must be related to the same sale order line as the Lazada "
+"order item."
+msgstr ""
+"انتقال موجودی باید به همان سطر سفارش فروشِ آیتم سفارش Lazada مربوط باشد."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_item__lazada_item_extern_id
+msgid ""
+"The unique identifier for an item in Lazada. An item in Lazada is equivalent "
+"to a product variant in Odoo."
+msgstr ""
+"شناسه یکتای یک آیتم در Lazada. هر آیتم در Lazada معادل یک گونه محصول در Odoo "
+"است."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__fbm_warehouse_id
+msgid ""
+"The warehouse containing inventory that will be synchronized to Lazada for "
+"FBM (Fulfilled by Merchant) orders. Select the warehouse where you store "
+"products that you ship directly to customers. If not set, your company's "
+"default warehouse will be used."
+msgstr ""
+"انباری که موجودی آن برای سفارش‌های FBM (انجام سفارش توسط فروشنده) با Lazada "
+"همگام‌سازی می‌شود. انباری را انتخاب کنید که محصولاتی را که مستقیماً برای مشتریان "
+"ارسال می‌کنید در آن نگهداری می‌کنید. اگر تنظیم نشود، انبار پیش‌فرض شرکت شما "
+"استفاده می‌شود."
+
+#. module: sale_lazada
+#: model:ir.model.constraint,message:sale_lazada.constraint_sale_order_unique_lazada_order_ref_lazada_shop_id
+msgid ""
+"There can only exist one sale order for a given Lazada Order Reference per "
+"Shop."
+msgstr ""
+"برای هر مرجع سفارش Lazada در هر فروشگاه فقط یک سفارش فروش می‌تواند وجود داشته "
+"باشد."
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.view_order_form
+msgid ""
+"This order contains unsupported Lazada order status.\n"
+"                    Please process the order manually on Lazada."
+msgstr ""
+"وضعیت این سفارش در Lazada پشتیبانی نمی‌شود.\n"
+"                    لطفاً سفارش را به‌صورت دستی در Lazada پردازش کنید."
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.stock_picking_form
+msgid ""
+"This order contains unsupported order status.\n"
+"                    Please process the order manually on Lazada."
+msgstr ""
+"وضعیت این سفارش پشتیبانی نمی‌شود.\n"
+"                    لطفاً سفارش را به‌صورت دستی در Lazada پردازش کنید."
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_item.py:0
+msgid ""
+"This product does not track inventory and can not be synchronized with "
+"Lazada."
+msgstr ""
+"این محصول موجودی را ردیابی نمی‌کند و نمی‌توان آن را با Lazada همگام‌سازی کرد."
+
+#. module: sale_lazada
+#: model:ir.model.fields,field_description:sale_lazada.field_lazada_shop__manage_fbl_inventory
+msgid "Track FBL Inventory"
+msgstr "ردیابی موجودی FBL"
+
+#. module: sale_lazada
+#: model:ir.model,name:sale_lazada.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: sale_lazada
+#. odoo-python
+#: code:addons/sale_lazada/models/lazada_shop.py:0
+msgid ""
+"Voucher id: %(voucher_id)s\n"
+"Original price: %(price)s"
+msgstr ""
+"شناسه کوپن: %(voucher_id)s\n"
+"قیمت اصلی: %(price)s"
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__app_key
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop_create_wizard__app_key
+msgid ""
+"Your Lazada application key (App Key). You can find this in your Lazada "
+"Service Provider Center after creating an application. Enter this before "
+"authorizing the connection."
+msgstr ""
+"کلید برنامه Lazada شما (App Key). پس از ایجاد برنامه، می‌توانید آن را در "
+"Lazada Service Provider Center پیدا کنید. پیش از مجوزدهی اتصال، آن را وارد "
+"کنید."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__app_secret
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop_create_wizard__app_secret
+msgid ""
+"Your Lazada application secret (App Secret). This is provided alongside your "
+"App Key in the Lazada Service Provider Center. Keep this confidential and "
+"enter it before authorizing the connection."
+msgstr ""
+"رمز برنامه Lazada شما (App Secret). این مقدار همراه با App Key در Lazada "
+"Service Provider Center ارائه می‌شود. آن را محرمانه نگه دارید و پیش از "
+"مجوزدهی اتصال وارد کنید."
+
+#. module: sale_lazada
+#: model:ir.model.fields,help:sale_lazada.field_lazada_shop__shop_extern_id
+msgid ""
+"Your unique seller ID assigned by Lazada. This is automatically set during "
+"authorization and ensures the same Lazada shop cannot be linked twice to the "
+"same company."
+msgstr ""
+"شناسه یکتای فروشنده شما که Lazada اختصاص می‌دهد. این مقدار هنگام مجوزدهی "
+"به‌طور خودکار تنظیم می‌شود و تضمین می‌کند که یک فروشگاه Lazada دو بار به یک "
+"شرکت متصل نشود."
+
+#. module: sale_lazada
+#: model_terms:ir.ui.view,arch_db:sale_lazada.lazada_shop_form
+msgid "e.g. Indonesian Shop"
+msgstr "مثلاً فروشگاه اندونزی"

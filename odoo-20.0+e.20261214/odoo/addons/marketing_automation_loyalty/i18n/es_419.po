@@ -1,0 +1,138 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * marketing_automation_loyalty
+#
+# "Fernanda Alvarez (mfar)" <mfar@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:50+0000\n"
+"PO-Revision-Date: 2026-12-01 21:33+0000\n"
+"Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
+"Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
+"odoo-20/marketing_automation_loyalty/es_419/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: es_419\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: marketing_automation_loyalty
+#: model_terms:ir.ui.view,arch_db:marketing_automation_loyalty.marketing_activity_view_form_coupon
+msgid ""
+"<i class=\"oi oi-2x mb-auto p-2 bg-300 rounded\" data-icon=\"card_giftcard\""
+" title=\"Coupon icon\"/>"
+msgstr ""
+"<i class=\"oi oi-2x mb-auto p-2 bg-300 rounded\" data-icon=\"card_giftcard\" "
+"title=\"Icono de cupón\"/>"
+
+#. module: marketing_automation_loyalty
+#. odoo-python
+#: code:addons/marketing_automation_loyalty/models/marketing_activity.py:0
+msgid ""
+"A Coupon Program is required for coupon-based activity %(activity_name)s"
+msgstr ""
+"Necesitas un programa de cupones para la actividad %(activity_name)s basada "
+"en cupones"
+
+#. module: marketing_automation_loyalty
+#: model:ir.actions.act_window,name:marketing_automation_loyalty.marketing_activity_open_coupon_form_view
+msgid "Activity"
+msgstr "Actividad"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_activity__activity_type
+msgid "Activity Type"
+msgstr "Tipo de actividad"
+
+#. module: marketing_automation_loyalty
+#. odoo-javascript
+#: code:addons/marketing_automation_loyalty/static/src/components/campaign_trace_flow_view/campaign_trace_flow_view.xml:0
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: marketing_automation_loyalty
+#. odoo-javascript
+#: code:addons/marketing_automation_loyalty/static/src/components/add_step_button/add_step_button.xml:0
+#: code:addons/marketing_automation_loyalty/static/src/components/campaign_flow_view/campaign_flow_view.xml:0
+#: code:addons/marketing_automation_loyalty/static/src/components/campaign_trace_flow_view/campaign_trace_flow_view.xml:0
+#: model:ir.model.fields.selection,name:marketing_automation_loyalty.selection__marketing_activity__activity_type__coupon
+#: model_terms:ir.ui.view,arch_db:marketing_automation_loyalty.marketing_activity_view_form_coupon
+msgid "Coupon"
+msgstr "Cupón"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_activity__loyalty_program_id
+msgid "Coupon Program"
+msgstr "Programa de cupones"
+
+#. module: marketing_automation_loyalty
+#. odoo-python
+#: code:addons/marketing_automation_loyalty/models/marketing_activity.py:0
+msgid ""
+"Coupon Program should be one of Coupons, Discounts or Next Order Coupons on "
+"%(activity_name)s"
+msgstr ""
+"El programa de cupones de %(activity_name)s debe ser uno de los siguientes: "
+"Cupones, Descuentos o Cupones para la próxima orden"
+
+#. module: marketing_automation_loyalty
+#. odoo-python
+#: code:addons/marketing_automation_loyalty/models/marketing_activity.py:0
+msgid "Coupon could not be sent to the customer"
+msgstr "No se pudo enviar el cupón al cliente"
+
+#. module: marketing_automation_loyalty
+#: model:ir.module.module,shortdesc:base.module_marketing_automation_loyalty
+msgid "Coupons & Loyalty"
+msgstr "Cupones y programas de lealtad"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_activity__display_name
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_campaign__display_name
+msgid "Display Name"
+msgstr "Nombre a mostrar"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_activity__id
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_campaign__id
+msgid "ID"
+msgstr "ID"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model.fields,field_description:marketing_automation_loyalty.field_marketing_activity__loyalty_mail_template_id
+msgid "Mail Template"
+msgstr "Plantilla de correo electrónico"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model,name:marketing_automation_loyalty.model_marketing_activity
+msgid "Marketing Activity"
+msgstr "Actividad de marketing"
+
+#. module: marketing_automation_loyalty
+#: model:ir.model,name:marketing_automation_loyalty.model_marketing_campaign
+msgid "Marketing Campaign"
+msgstr "Campaña de marketing"
+
+#. module: marketing_automation_loyalty
+#. odoo-javascript
+#: code:addons/marketing_automation_loyalty/static/src/components/campaign_trace_flow_view/campaign_trace_flow_view.xml:0
+msgid "Run"
+msgstr "Ejecutar"
+
+#. module: marketing_automation_loyalty
+#. odoo-python
+#: code:addons/marketing_automation_loyalty/models/marketing_activity.py:0
+msgid "Send Coupon: %(coupon_name)s"
+msgstr "Enviar cupón: %(coupon_name)s"
+
+#. module: marketing_automation_loyalty
+#: model:ir.module.module,summary:base.module_marketing_automation_loyalty
+msgid ""
+"Use discounts, gift cards, eWallets and loyalty programs in your sales "
+"channels"
+msgstr ""
+"Usa descuentos, tarjetas de regalo, monederos electrónicos y programas de "
+"lealtad en tus canales de venta"

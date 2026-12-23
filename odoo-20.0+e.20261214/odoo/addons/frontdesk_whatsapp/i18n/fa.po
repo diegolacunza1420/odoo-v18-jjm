@@ -1,0 +1,84 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* frontdesk_whatsapp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:53+0000\n"
+"PO-Revision-Date: 2026-12-12 17:37+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"frontdesk_whatsapp/fa/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Language: fa\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: frontdesk_whatsapp
+#. odoo-python
+#: code:addons/frontdesk_whatsapp/models/frontdesk_frontdesk.py:0
+msgid ""
+"%(host_names)s must have a valid work phone with a country code to receive "
+"visitor arrival notifications via WhatsApp."
+msgstr ""
+"%(host_names)s باید شماره تلفن کاری معتبر همراه با کد کشور داشته باشد تا "
+"اعلان ورود بازدیدکنندگان را از طریق واتس‌اپ دریافت کند."
+
+#. module: frontdesk_whatsapp
+#: model:ir.model.fields,field_description:frontdesk_whatsapp.field_frontdesk_frontdesk__display_name
+#: model:ir.model.fields,field_description:frontdesk_whatsapp.field_frontdesk_visitor__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: frontdesk_whatsapp
+#: model:ir.module.module,description:base.module_frontdesk_whatsapp
+msgid ""
+"Enable WhatsApp alerts to hosts when visitors check in, or when hosts are "
+"unavailable. This bridge module extends Frontdesk with WhatsApp delivery "
+"options, using host phone numbers and configurable templates."
+msgstr ""
+"ارسال هشدار واتس‌اپ به میزبانان هنگام ورود بازدیدکنندگان یا زمانی که میزبان "
+"در دسترس نیست را فعال کنید. این ماژول رابط، پنل پیشخوان را با گزینه‌های ارسال "
+"از طریق واتس‌اپ و با استفاده از شماره تلفن میزبانان و قالب‌های قابل پیکربندی "
+"گسترش می‌دهد."
+
+#. module: frontdesk_whatsapp
+#: model:ir.model,name:frontdesk_whatsapp.model_frontdesk_frontdesk
+msgid "Frontdesk"
+msgstr "پنل پیشخوان"
+
+#. module: frontdesk_whatsapp
+#: model:ir.module.module,shortdesc:base.module_frontdesk_whatsapp
+msgid "Frontdesk - WhatsApp"
+msgstr "پنل پیشخوان - واتس‌اپ"
+
+#. module: frontdesk_whatsapp
+#: model:ir.model,name:frontdesk_whatsapp.model_frontdesk_visitor
+msgid "Frontdesk Visitor"
+msgstr "بازدیدکننده پنل پیشخوان"
+
+#. module: frontdesk_whatsapp
+#: model:ir.model.fields,field_description:frontdesk_whatsapp.field_frontdesk_frontdesk__id
+#: model:ir.model.fields,field_description:frontdesk_whatsapp.field_frontdesk_visitor__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: frontdesk_whatsapp
+#: model:ir.model.fields,field_description:frontdesk_whatsapp.field_frontdesk_frontdesk__notify_whatsapp
+#: model_terms:ir.ui.view,arch_db:frontdesk_whatsapp.frontdesk_frontdesk_view_form
+msgid "Notify by WhatsApp"
+msgstr "اطلاع‌رسانی از طریق واتس‌اپ"
+
+#. module: frontdesk_whatsapp
+#: model:ir.module.module,summary:base.module_frontdesk_whatsapp
+msgid "Send WhatsApp notifications for visitor check-ins"
+msgstr "ارسال اعلان واتس‌اپ برای ورود بازدیدکنندگان"
+
+#. module: frontdesk_whatsapp
+#: model:ir.model.fields,field_description:frontdesk_whatsapp.field_frontdesk_frontdesk__whatsapp_template_id
+msgid "WhatsApp Template"
+msgstr "قالب واتس‌اپ"

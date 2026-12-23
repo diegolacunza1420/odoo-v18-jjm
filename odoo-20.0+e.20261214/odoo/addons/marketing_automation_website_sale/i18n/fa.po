@@ -1,0 +1,599 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * marketing_automation_website_sale
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:50+0000\n"
+"PO-Revision-Date: 2026-12-12 17:33+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"marketing_automation_website_sale/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "! It's been a few days since your purchase. We hope you like it!"
+msgstr "! چند روز از خرید شما گذشته است. امیدواریم از آن راضی باشید!"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"-\n"
+"            <span style=\"color: rgb(183, 191, 199); font-size: "
+"12.25px\">September 10 2024</span>"
+msgstr ""
+"-\n"
+"            <span style=\"color: rgb(183, 191, 199); font-size: 12.25px\">10 "
+"سپتامبر 2024</span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"<br/>\n"
+"            <span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">To unsubscribe,</"
+"font></span>"
+msgstr ""
+"<br/>\n"
+"            <span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">برای لغو اشتراک،</"
+"font></span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid "<em>\" Cheers to more great years ahead!</em><br/>\""
+msgstr "<em>\" به امید سال‌های پربار دیگر در کنار هم!</em><br/>\""
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid "<font class=\"text-o-color-1\">HBD20</font>"
+msgstr "<font class=\"text-o-color-1\">HBD20</font>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "<font style=\"color: rgb(0, 0, 255)\">How's everything going?</font>"
+msgstr "<font style=\"color: rgb(0, 0, 255)\">همه چیز چطور پیش می‌رود؟</font>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "<font style=\"color: rgb(255, 0, 0)\">THANK YOU FOR CHOOSING US</font>"
+msgstr ""
+"<font style=\"color: rgb(255, 0, 0)\">از اینکه ما را انتخاب کردید "
+"سپاسگزاریم</font>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid ""
+"<span style=\"font-size: 0.857143rem;\"><font style=\"color: inherit;"
+"\"><strong>BUY YOURSELF A GIFT</strong></font></span><span style=\"font-"
+"size: 0.857143rem;\"> !</span><br/>"
+msgstr ""
+"<span style=\"font-size: 0.857143rem;\"><font style=\"color: inherit;\">"
+"<strong>برای خودتان هدیه‌ای بخرید</strong></font></span><span style=\"font-"
+"size: 0.857143rem;\"> !</span><br/>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "<span style=\"font-size: 1.07143rem\">THANKS FOR YOUR PURCHASE</span>"
+msgstr "<span style=\"font-size: 1.07143rem\">از خرید شما سپاسگزاریم</span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid ""
+"<span style=\"font-size: 1.07143rem\">YOU MAKE OUR SUCCESS POSSIBLE</span>\n"
+"              <font style=\"font-size: 12px\"/><br/>"
+msgstr ""
+"<span style=\"font-size: 1.07143rem\">موفقیت ما مدیون شماست</span>\n"
+"              <font style=\"font-size: 12px\"/><br/>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"<span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">8000 Marina Blvd, "
+"Suite 300</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\"><font style=\"color: rgb(183, "
+"191, 199)\">Brisbane, California 94005</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">You received this "
+"email from</font>\n"
+"            </span>"
+msgstr ""
+"<span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">8000 Marina Blvd, "
+"Suite 300</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\"><font style=\"color: rgb(183, "
+"191, 199)\">Brisbane, California 94005</font></span>\n"
+"            <br/>\n"
+"            <span style=\"font-size: 12px\">\n"
+"              <font style=\"color: rgb(183, 191, 199)\">این ایمیل از طرف این "
+"نشانی برای شما ارسال شده است:</font>\n"
+"            </span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"<span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, 199)\">.</"
+"font></span>"
+msgstr ""
+"<span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, 199)\">.</"
+"font></span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"<span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, "
+"199)\">click here</font></span>"
+msgstr ""
+"<span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, 199)\">"
+"اینجا کلیک کنید</font></span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"<span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, "
+"199)\">info@mycompany.com</font></span>"
+msgstr ""
+"<span style=\"font-size: 12px\"><font style=\"color: rgb(183, 191, 199)\">"
+"info@mycompany.com</font></span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid ""
+"<span style=\"font-size: 14px\"><strong>John DOE</strong> • CEO of "
+"MyCompany</span>"
+msgstr ""
+"<span style=\"font-size: 14px\"><strong>John DOE</strong> • مدیرعامل "
+"MyCompany</span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid ""
+"<span style=\"font-size: 1rem;\">You've been with us for a whole year—thank "
+"you for being here! 🎈</span>"
+msgstr ""
+"<span style=\"font-size: 1rem;\">یک سال کامل است که همراه ما هستید؛ از "
+"حضورتان سپاسگزاریم! 🎈</span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid "<span style=\"font-size: 3.5rem;\">Happy Non-birthday!</span>"
+msgstr "<span style=\"font-size: 3.5rem;\">روز غیرتولدت مبارک!</span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+msgid "<strong>VISIT STORE</strong>"
+msgstr "<strong>مشاهده فروشگاه</strong>"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Add Coupon Recipient Tag"
+msgstr "افزودن برچسب دریافت‌کننده کوپن"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Anniversary Discount"
+msgstr "تخفیف سالگرد"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Anniversary Discount Coupon Recipient"
+msgstr "دریافت‌کننده کوپن تخفیف سالگرد"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+msgid "CHECK OUT OUR LATEST ARRIVALS"
+msgstr "جدیدترین محصولات ما را ببینید"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Celebrate contacts that registered one year ago."
+msgstr "به مناسبت یک‌سالگی ثبت‌نام مخاطبان، به آن‌ها تبریک بگویید."
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Check out these new arrivals!"
+msgstr "این محصولات تازه را ببینید!"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "Cheers,"
+msgstr "با سپاس،"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Create Repeat Customers"
+msgstr "تبدیل مشتریان به مشتریان وفادار"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model.fields,field_description:marketing_automation_website_sale.field_marketing_campaign__display_name
+#: model:ir.model.fields,field_description:marketing_automation_website_sale.field_sale_order__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: marketing_automation_website_sale
+#: model:ir.module.module,shortdesc:base.module_marketing_automation_website_sale
+msgid "E-Commerce Marketing Automation"
+msgstr "اتوماسیون بازاریابی فروشگاه اینترنتی"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model.fields,field_description:marketing_automation_website_sale.field_marketing_campaign__enroll_action_type
+msgid "Enroll Action Type"
+msgstr "نوع کنش ثبت‌نام"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "Facebook"
+msgstr "فیسبوک"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Happy non-birthday!"
+msgstr "روز غیرتولدت مبارک!"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "Hey"
+msgstr "سلام"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "How is everything going?"
+msgstr "همه چیز چطور پیش می‌رود؟"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model.fields,field_description:marketing_automation_website_sale.field_marketing_campaign__id
+#: model:ir.model.fields,field_description:marketing_automation_website_sale.field_sale_order__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid ""
+"If you have any questions or concerns about your product, please\n"
+"              don’t hesitate to reach out. We’re always here to help."
+msgstr ""
+"اگر درباره محصول خود سؤال یا نگرانی دارید، لطفاً\n"
+"              بی‌درنگ با ما تماس بگیرید. ما همیشه آماده کمک هستیم."
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"If you need a hand or have any questions, please don't hesitate to\n"
+"                get in touch with our awesome customer service team. They "
+"are here\n"
+"                to help you with any inquiries or concerns you may have. "
+"Just\n"
+"                reach out to them, and they will be more than happy to "
+"assist you."
+msgstr ""
+"اگر به کمک نیاز دارید یا سؤالی دارید، لطفاً بی‌درنگ\n"
+"                با تیم خدمات مشتریان فوق‌العاده ما تماس بگیرید. آن‌ها برای "
+"پاسخ\n"
+"                به هرگونه پرسش یا نگرانی شما اینجا هستند. کافی است\n"
+"                با آن‌ها تماس بگیرید تا با کمال میل به شما کمک کنند."
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "Instagram"
+msgstr "اینستاگرام"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "John Doe, from all of us at MyCompany"
+msgstr "John Doe، از طرف همه ما در MyCompany"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "LinkedIn"
+msgstr "لینکدین"
+
+#. module: marketing_automation_website_sale
+#: model:ir.module.module,summary:base.module_marketing_automation_website_sale
+msgid "Marketing Automation Templates for E-Commerce"
+msgstr "قالب‌های اتوماسیون بازاریابی برای فروشگاه اینترنتی"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model,name:marketing_automation_website_sale.model_marketing_campaign
+msgid "Marketing Campaign"
+msgstr "کمپین بازاریابی"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid ""
+"Michael Fletcher<br/>\n"
+"              <span style=\"font-size: 12px\"><strong>CEO</strong></span>"
+msgstr ""
+"Michael Fletcher<br/>\n"
+"              <span style=\"font-size: 12px\"><strong>مدیرعامل</strong></"
+"span>"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "Need anything?"
+msgstr "به چیزی نیاز دارید؟"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "New Arrivals"
+msgstr "محصولات تازه"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model.fields,field_description:marketing_automation_website_sale.field_marketing_campaign__product_ids
+msgid "Product"
+msgstr "محصول"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model.fields.selection,name:marketing_automation_website_sale.selection__marketing_campaign__enroll_action_type__product_bought
+msgid "Product Bought"
+msgstr "محصول خریداری‌شده"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model.fields.selection,name:marketing_automation_website_sale.selection__marketing_campaign__enroll_action_type__product_cart
+msgid "Product in Cart"
+msgstr "محصول در سبد خرید"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Purchase Follow-up"
+msgstr "پیگیری پس از خرید"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Purchase Thanks"
+msgstr "تشکر از خرید"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "READ MORE"
+msgstr "بیشتر بخوانید"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Recent Purchase Follow-up"
+msgstr "پیگیری خرید اخیر"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid "Redeem coupon now"
+msgstr "همین حالا از کوپن استفاده کنید"
+
+#. module: marketing_automation_website_sale
+#: model:ir.model,name:marketing_automation_website_sale.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Send Anniversary Email"
+msgstr "ارسال ایمیل سالگرد"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid ""
+"Send an email to customers that bought a specific product after their "
+"purchase."
+msgstr ""
+"پس از خرید یک محصول خاص، برای مشتریانی که آن را خریده‌اند ایمیل ارسال کنید."
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "Signature"
+msgstr "امضا"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "So...<strong>Thank you once again for choosing us</strong>."
+msgstr "پس...<strong>باز هم از اینکه ما را انتخاب کردید سپاسگزاریم</strong>."
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Tag User With Promotion"
+msgstr "برچسب‌گذاری کاربر با پیشنهاد ویژه"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "Thank you again for choosing us!"
+msgstr "باز هم از اینکه ما را انتخاب کردید سپاسگزاریم!"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Thank you for your purchase"
+msgstr "از خرید شما سپاسگزاریم"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "TikTok"
+msgstr "تیک‌تاک"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+msgid "To celebrate, here's a little something for you."
+msgstr "به همین مناسبت، هدیه‌ای کوچک برای شما داریم."
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "Turn one-time visitors into repeat buyers."
+msgstr "بازدیدکنندگان یک‌باره را به خریداران همیشگی تبدیل کنید."
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "Unsubscribe"
+msgstr "لغو اشتراک"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid "View in Browser"
+msgstr "مشاهده در مرورگر"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "Warm regards,"
+msgstr "با احترام،"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+msgid ""
+"We are thrilled to announce that we have just received some\n"
+"              amazing new arrivals in our store that we know you're going "
+"to\n"
+"              love! 🎉 From trendy fashion pieces to must-have accessories,\n"
+"              we've got something special just for you. Come on in and check "
+"out\n"
+"              our latest collection - we can't wait to see you! Happy "
+"shopping!\n"
+"              🛍️✨"
+msgstr ""
+"با خوشحالی اعلام می‌کنیم که به‌تازگی محصولات جدید و فوق‌العاده‌ای\n"
+"              به فروشگاه ما رسیده است که مطمئنیم عاشقشان خواهید شد! 🎉\n"
+"              از اقلام مد روز گرفته تا اکسسوری‌های ضروری،\n"
+"              چیزی ویژه برای شما داریم. سری به ما بزنید و جدیدترین\n"
+"              مجموعه ما را ببینید - مشتاق دیدار شما هستیم! خرید خوبی داشته "
+"باشید!\n"
+"              🛍️✨"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "We look forward to seeing you again soon!"
+msgstr "مشتاقانه منتظر دیدار دوباره شما هستیم!"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+msgid ""
+"We sincerely hope that you are delighted with your recent\n"
+"              purchase. Your satisfaction is our top priority, and we are\n"
+"              here to assist you with any questions or concerns you may\n"
+"              have."
+msgstr ""
+"صمیمانه امیدواریم از خرید اخیر خود\n"
+"              راضی باشید. رضایت شما اولویت اول ماست و\n"
+"              ما اینجا هستیم تا به هر سؤال یا نگرانی که\n"
+"              داشته باشید پاسخ دهیم."
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid ""
+"We’re absolutely thrilled to welcome you to the MyCompany family.\n"
+"              We can’t wait for you to experience our product/service and "
+"hear\n"
+"              how it went! Don’t hesitate to share your thoughts online "
+"using\n"
+"              our hashtag #MyCompany. We’re genuinely excited to see what "
+"you\n"
+"              have to say. After all, making people happy is what drives us\n"
+"              at MyCompany."
+msgstr ""
+"بسیار خوشحالیم که به خانواده MyCompany می‌پیوندید و به شما خوش‌آمد می‌گوییم.\n"
+"              مشتاقیم محصول/خدمات ما را تجربه کنید و بشنویم\n"
+"              که تجربه‌تان چگونه بود! نظرات خود را با\n"
+"              هشتگ #MyCompany به‌صورت آنلاین به اشتراک بگذارید. واقعاً مشتاق "
+"شنیدن\n"
+"              نظرات شما هستیم. هرچه باشد، انگیزه ما\n"
+"              در MyCompany شاد کردن مردم است."
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid ""
+"What started as a small project in my garage has grown into a\n"
+"              global venture, shipping packages around the world. And what "
+"an\n"
+"              incredible journey it’s been... A journey that wouldn’t have "
+"been\n"
+"              possible without the support of customers like you."
+msgstr ""
+"آنچه به‌عنوان یک پروژه کوچک در گاراژ من آغاز شد، اکنون به یک\n"
+"              کسب‌وکار جهانی تبدیل شده که بسته‌ها را به سراسر دنیا ارسال "
+"می‌کند. و چه\n"
+"              سفر شگفت‌انگیزی بوده است... سفری که بدون حمایت مشتریانی مانند "
+"شما\n"
+"              ممکن نبود."
+
+#. module: marketing_automation_website_sale
+#. odoo-javascript
+#: code:addons/marketing_automation_website_sale/static/src/components/campaign_flow_view/campaign_flow_view.js:0
+msgid "When Product(s) Bought"
+msgstr "هنگام خرید محصول(ها)"
+
+#. module: marketing_automation_website_sale
+#. odoo-javascript
+#: code:addons/marketing_automation_website_sale/static/src/components/campaign_flow_view/campaign_flow_view.js:0
+msgid "When Product(s) in Cart"
+msgstr "هنگام افزودن محصول(ها) به سبد خرید"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_purchase_followup_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "X"
+msgstr "X"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "eCommerce"
+msgstr "تجارت الکترونیکی"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_anniversary_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_purchase_arch
+msgid "© 2024 All Rights Reserved"
+msgstr "© 2024 تمامی حقوق محفوظ است"
+
+#. module: marketing_automation_website_sale
+#. odoo-python
+#: code:addons/marketing_automation_website_sale/models/marketing_campaign.py:0
+msgid "✨ We have a surprise for you ✨"
+msgstr "✨ یک غافلگیری برایتان داریم ✨"
+
+#. module: marketing_automation_website_sale
+#: model_terms:ir.ui.view,arch_db:marketing_automation_website_sale.mailing_repeat_customer_new_arrivals_arch
+msgid "🌟 Exciting News Alert! 🌟"
+msgstr "🌟 خبر هیجان‌انگیز! 🌟"

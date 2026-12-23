@@ -1,0 +1,26 @@
+{
+    "one_day_worked": {
+        "BASIC": 3846.15,
+        "GROSS": 3846.15,
+        "SSB_EMP": -2880.0,
+        "SSB_EMPLR": 4320.0,
+        "TAXABLE_SALARY": 3846.15,
+        "PIT_ANNUAL_INCOME": 1103846.15,
+        "PIT_RELIEFS": 255329.23,
+        "PIT_ANNUAL_TAXABLE": 0.0,
+        "PIT_ANNUAL_TAX": 0.0,
+        "PAYE": 0.0,
+        "NET": 966.15
+    },
+    "no_work": {
+        "BASIC": 0.0,
+        "GROSS": 0.0,
+        "TAXABLE_SALARY": 0.0,
+        "PIT_ANNUAL_INCOME": 1000000.0,
+        "PIT_RELIEFS": 200000.0,
+        "PIT_ANNUAL_TAXABLE": 0.0,
+        "PIT_ANNUAL_TAX": 0.0,
+        "PAYE": 0.0,
+        "NET": 0.0
+    }
+}

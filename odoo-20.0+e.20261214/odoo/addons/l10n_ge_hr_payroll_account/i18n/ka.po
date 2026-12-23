@@ -1,0 +1,69 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_ge_hr_payroll_account
+#
+# Ekaterine Papava <papava.e@gtu.ge>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 18:30+0000\n"
+"PO-Revision-Date: 2026-12-03 04:33+0000\n"
+"Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
+"Language-Team: Georgian <https://translate.odoo.com/projects/odoo-20/"
+"l10n_ge_hr_payroll_account/ka/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: ka\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_ge_hr_payroll_account
+#: model:ir.module.module,description:base.module_l10n_ge_hr_payroll_account
+msgid ""
+"\n"
+"Accounting Data for Georgia Payroll Rules\n"
+"=========================================\n"
+"Salary journal and default accounts of the Georgian chart of accounts: salaries and wages (720100), allowances and\n"
+"bonuses (720110), commissions (720200), termination and severance benefits (720700), other personnel costs\n"
+"(720900), pension contributions (721000), employer payroll taxes (721100) for the income tax and pension borne by\n"
+"the employer, employee personal income tax accrued (331310), pension contribution accrued (332010), salaries\n"
+"payable (310310), payroll advances (150310), receivables from employees (140310), other short-term liabilities\n"
+"(310990).\n"
+msgstr ""
+"\n"
+"ბუღალტრული მონაცემები საქართველოს სახელფასო წესებისთვის\n"
+"=========================================\n"
+"\n"
+"სახელფასო ჟურნალი და საქართველოს ანგარიშთა გეგმის ნაგულისხმევი ანგარიშები: "
+"ხელფასები და შრომის ანაზღაურება (720100), დანამატები და პრემიები (720110),\n"
+"საკომისიოები (720200), შრომითი ურთიერთობის შეწყვეტისა და კომპენსაციის "
+"თანხები (720700), პერსონალის სხვა ხარჯები (720900), საპენსიო შენატანები "
+"(721000), \n"
+"დამსაქმებლის სახელფასო გადასახადები (721100) — დამსაქმებლის მიერ გადასახდელი "
+"საშემოსავლო გადასახადისა და საპენსიო შენატანებისთვის, დასაქმებულის \n"
+"საშემოსავლო გადასახდელი (331310), საპენსიო შენატანის დარიცხვა (332010), "
+"გასაცემი ხელფასები (310310), სახელფასო ავანსები (150310), დასაქმებულებისგან "
+"მისაღები \n"
+"თანხები (140310), სხვა მოკლევადიანი ვალდებულებები (310990).\n"
+
+#. module: l10n_ge_hr_payroll_account
+#: model:ir.model,name:l10n_ge_hr_payroll_account.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "ანგარიშთა გეგმის შაბლონი"
+
+#. module: l10n_ge_hr_payroll_account
+#: model:ir.model.fields,field_description:l10n_ge_hr_payroll_account.field_account_chart_template__display_name
+msgid "Display Name"
+msgstr "საჩვენებელი სახელი"
+
+#. module: l10n_ge_hr_payroll_account
+#: model:ir.module.module,shortdesc:base.module_l10n_ge_hr_payroll_account
+msgid "Georgia - Payroll with Accounting"
+msgstr "საქართველო — სახელფასო აღრიცხვა ბუღალტერიასთან ინტეგრაციით"
+
+#. module: l10n_ge_hr_payroll_account
+#: model:ir.model.fields,field_description:l10n_ge_hr_payroll_account.field_account_chart_template__id
+msgid "ID"
+msgstr "ID"

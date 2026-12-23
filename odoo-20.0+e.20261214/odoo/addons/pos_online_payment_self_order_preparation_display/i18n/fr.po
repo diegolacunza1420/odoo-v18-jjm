@@ -1,0 +1,33 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_online_payment_self_order_preparation_display
+#
+# "Manon Rondou (ronm)" <ronm@odoo.com>, 2026.
+# "Cécile Collart (cco)" <cco@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.1a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:55+0000\n"
+"PO-Revision-Date: 2026-11-23 11:35+0000\n"
+"Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
+"pos_online_payment_self_order_preparation_display/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_online_payment_self_order_preparation_display
+#: model:ir.module.module,summary:base.module_pos_online_payment_self_order_preparation_display
+msgid "Link between self orders paid online and the preparation display"
+msgstr ""
+"Lien entre les commandes autonomes payées en ligne et l'écran de préparation"
+
+#. module: pos_online_payment_self_order_preparation_display
+#: model:ir.module.module,shortdesc:base.module_pos_online_payment_self_order_preparation_display
+msgid "POS Self-Order / Online Payment / Preparation Display"
+msgstr ""
+"Point de Vente - Commande autonome / Paiement en ligne / Écran de préparation"

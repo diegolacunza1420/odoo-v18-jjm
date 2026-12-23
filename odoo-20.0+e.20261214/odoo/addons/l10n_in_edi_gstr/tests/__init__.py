@@ -1,0 +1,4 @@
+# Part of Odoo. See LICENSE file for full copyright and licensing details.
+
+from . import test_edi_irn_number
+from . import test_gstr1_missing_gstin

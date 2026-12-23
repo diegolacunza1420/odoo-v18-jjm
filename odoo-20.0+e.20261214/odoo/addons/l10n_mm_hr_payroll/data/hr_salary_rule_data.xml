@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+    <record id="l10n_mm_salary_rule_section_contractual" model="hr.salary.rule.section">
+        <field name="name">Contractual Allowances (Social Security Base)</field>
+        <field name="sequence">1</field>
+        <field name="struct_ids" eval="[(4, ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary'))]"/>
+    </record>
+
+    <record id="l10n_mm_salary_rule_section_allowances" model="hr.salary.rule.section">
+        <field name="name">Other Allowances and Benefits</field>
+        <field name="sequence">2</field>
+        <field name="struct_ids" eval="[(4, ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary'))]"/>
+    </record>
+
+    <record id="l10n_mm_salary_rule_section_payments" model="hr.salary.rule.section">
+        <field name="name">Bonuses and Other Payments</field>
+        <field name="sequence">3</field>
+        <field name="struct_ids" eval="[(4, ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary'))]"/>
+    </record>
+
+    <record id="l10n_mm_salary_rule_section_deductions" model="hr.salary.rule.section">
+        <field name="name">Deductions and Tax Reliefs</field>
+        <field name="sequence">4</field>
+        <field name="struct_ids" eval="[(4, ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary'))]"/>
+    </record>
+
+    <!-- Basic salary: the paid time types feed the remuneration, social security and taxable bases, the rule only
+         displays the remuneration base before any other rule. -->
+    <record id="l10n_mm_rule_basic" model="hr.salary.rule">
+        <field name="name">Basic Salary</field>
+        <field name="code">BASIC</field>
+        <field name="sequence">1</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = categories['MM_REMUNERATION_BASE']
+        </field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Monthly allowances agreed in the contract: wages bearing the social security contributions, taxable -->
+    <record id="l10n_mm_rule_other_monthly_allowance" model="hr.salary.rule">
+        <field name="name">Other Monthly Allowance</field>
+        <field name="code">OTHER_MONTHLY_ALW</field>
+        <field name="sequence">14</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_SSB_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_RECURRING'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="True"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_contractual"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Additional daily allowance paid on top of the wages for each working day, paid leave and public holiday
+         (National Committee Notification 1/2025), not due by the employers with fewer than 10 workers. Archived by
+         default: restore it when the company pays the allowance on top of the wages of every worker. -->
+    <record id="l10n_mm_rule_minimum_wage_allowance" model="hr.salary.rule">
+        <field name="name">Minimum Wage Additional Allowance</field>
+        <field name="code">MW_ALLOWANCE</field>
+        <field name="sequence">15</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_SSB_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_RECURRING'),
+        ])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = not payroll_config.l10n_mm_fewer_than_10_workers</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._rule_parameter('l10n_mm_minimum_wage_allowance_daily')
+result_qty = payslip._l10n_mm_get_paid_days()
+        </field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Other allowances -->
+    <!-- Cash housing allowance or rent paid for the employee: taxable (IRD Interpretation Statement 1/2023, para
+         6). Free housing in a building owned or leased by the employer is not salary and is not recorded on the
+         payslip. -->
+    <record id="l10n_mm_rule_housing_allowance" model="hr.salary.rule">
+        <field name="name">Housing Allowance</field>
+        <field name="code">HOUSING_ALW</field>
+        <field name="sequence">20</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_SSB_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="True"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_meal_allowance" model="hr.salary.rule">
+        <field name="name">Meal Allowance</field>
+        <field name="code">MEAL_ALW</field>
+        <field name="sequence">21</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_SSB_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="True"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Travelling allowances are not wages for the social security contributions (Social Security Law, s.2(j);
+         Social Security Rules, r.60(c)). -->
+    <record id="l10n_mm_rule_transport_allowance" model="hr.salary.rule">
+        <field name="name">Transport Allowance</field>
+        <field name="code">TRANSPORT_ALW</field>
+        <field name="sequence">22</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="True"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_other_taxable_allowance" model="hr.salary.rule">
+        <field name="name">Other Taxable Allowance</field>
+        <field name="code">OTHER_TAXABLE_ALW</field>
+        <field name="sequence">23</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Casual and non-recurring receipts, compensation for death or injury (Income Tax Law, s.5(a)). -->
+    <record id="l10n_mm_rule_other_exempt_allowance" model="hr.salary.rule">
+        <field name="name">Other Non-taxable Payment</field>
+        <field name="code">OTHER_EXEMPT_ALW</field>
+        <field name="sequence">24</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_EXEMPT'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Refund of the expenses incurred for the work: neither wages nor salary. -->
+    <record id="l10n_mm_rule_reimbursement" model="hr.salary.rule">
+        <field name="name">Expense Reimbursement</field>
+        <field name="code">REIMBURSEMENT</field>
+        <field name="sequence">25</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('hr_payroll.ALW'),
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Wages of the paid days topped up to the minimum wage and, unless the employer has fewer than 10 workers,
+         its additional daily allowance (Minimum Wages Law, s.12; Notification 1/2025). Overtime does not count
+         towards the minimum wage. Archived by default: restore it to guarantee the minimum wage on the payslips. -->
+    <record id="l10n_mm_rule_minimum_wage_top_up" model="hr.salary.rule">
+        <field name="name">Minimum Wage Top-up</field>
+        <field name="code">MW_TOPUP</field>
+        <field name="sequence">45</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_SSB_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+floor = payslip._l10n_mm_get_minimum_wage_floor()
+# Wages of the paid time and monthly allowances, overtime and occasional payments excluded
+result = max(floor - result_rules['BASIC']['total'] - categories['MM_PIT_RECURRING'], 0)
+        </field>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Bonuses: taxable salary, outside the social security wages (Social Security Rules, r.61(c)) -->
+    <record id="l10n_mm_rule_performance_bonus" model="hr.salary.rule">
+        <field name="name">Performance Bonus</field>
+        <field name="code">PERFORMANCE_BONUS</field>
+        <field name="sequence">60</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_annual_bonus" model="hr.salary.rule">
+        <field name="name">Annual Bonus</field>
+        <field name="code">ANNUAL_BONUS</field>
+        <field name="sequence">61</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_festival_bonus" model="hr.salary.rule">
+        <field name="name">Festival (Thingyan) Bonus</field>
+        <field name="code">FESTIVAL_BONUS</field>
+        <field name="sequence">62</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_other_bonus" model="hr.salary.rule">
+        <field name="name">Other Bonus</field>
+        <field name="code">OTHER_BONUS</field>
+        <field name="sequence">63</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Termination payments -->
+    <!-- Untaken earned leave, accumulated leave included, paid at the average daily wages of the last 30 days
+         before the end of the second working day after the termination (Leave and Holidays Act, s.4(5)). -->
+    <record id="l10n_mm_rule_unused_leave_payout" model="hr.salary.rule">
+        <field name="name">Payment of the Untaken Earned Leave</field>
+        <field name="code">UNUSED_LEAVE_PAYOUT</field>
+        <field name="sequence">70</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Due on a termination by the employer (Employment and Skill Development Law, s.5(d)): months of the last
+         monthly salary excluding overtime per the length of service (Ministry Notification 84/2015). Leave the
+         amount empty to apply the scale. Not salary for the income tax (IRD Income Tax FAQ). -->
+    <record id="l10n_mm_rule_severance" model="hr.salary.rule">
+        <field name="name">Severance Pay</field>
+        <field name="code">SEVERANCE</field>
+        <field name="sequence">71</field>
+        <field name="category_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE')])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'SEVERANCE' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+monthly_salary = version.wage + categories['MM_PIT_RECURRING']
+result = inputs['SEVERANCE'].amount or monthly_salary * payslip._l10n_mm_get_severance_months()
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_notice_pay" model="hr.salary.rule">
+        <field name="name">Payment in Lieu of Notice</field>
+        <field name="code">NOTICE_PAY</field>
+        <field name="sequence">72</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_other_termination_payment" model="hr.salary.rule">
+        <field name="name">Other Termination Payment</field>
+        <field name="code">TERMINATION_OTHER</field>
+        <field name="sequence">74</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('l10n_mm_hr_payroll.MM_PIT_TAXABLE'),
+        ])]"/>
+        <field name="condition_select">property_input</field>
+        <field name="amount_select">property_input</field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_default_value" eval="0.0"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments"/>
+        <field name="appears_on_payslip">non_zero</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Gross income: everything paid to the employee so far, the deductions come after. Not printed on the
+         payslip (the same as the net salary without deductions), it feeds the gross wage of the payslip. -->
+    <record id="l10n_mm_rule_gross" model="hr.salary.rule">
+        <field name="name">Gross Income</field>
+        <field name="code">GROSS</field>
+        <field name="sequence">80</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = categories['MM_REMUNERATION_BASE']
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Social security: Health and Social Care insurance withheld from the employee, Health and Social Care and
+         Employment Injury insurance borne by the employer, on the monthly wages between the minimum wage
+         (Social Security Rules, r.60(a)) and the ceiling. The contribution of the whole month is due when the
+         employee works at least one day (r.55, r.58 and r.64(a)). -->
+    <record id="l10n_mm_rule_ssb_employee" model="hr.salary.rule">
+        <field name="name">SSB Contribution (Employee)</field>
+        <field name="code">SSB_EMP</field>
+        <field name="sequence">90</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('hr_payroll.DED'),
+        ])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = payslip._l10n_mm_is_ssb_insured()</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_mm_get_ssb_base(categories['MM_SSB_BASE'])
+result_rate = -payslip._l10n_mm_get_ssb_rates()[0]
+        </field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_ssb_employer" model="hr.salary.rule">
+        <field name="name">SSB Contribution (Employer)</field>
+        <field name="code">SSB_EMPLR</field>
+        <field name="sequence">95</field>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.COMP')])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = payslip._l10n_mm_is_ssb_insured()</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_mm_get_ssb_base(categories['MM_SSB_BASE'])
+result_rate = payslip._l10n_mm_get_ssb_rates()[1]
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_skills_development_fund" model="hr.salary.rule">
+        <field name="name">Skills Development Fund (Employer)</field>
+        <field name="code">SKILLS_FUND</field>
+        <field name="sequence">97</field>
+        <field name="category_ids" eval="[(6, 0, [ref('hr_payroll.COMP')])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = payroll_config.l10n_mm_skills_development_fund</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = categories['MM_PIT_TAXABLE']
+result_rate = payslip._rule_parameter('l10n_mm_skills_development_fund_rate')
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="note">At least 0.5% of the payroll of the workers up to the supervisor level, borne by the employer (Employment and Skill Development Law, s.30).</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Personal income tax: yearly estimate over the income year, spread over the remaining instalments -->
+    <record id="l10n_mm_rule_previous_employer_salary" model="hr.salary.rule">
+        <field name="name">Salary Paid by the Previous Employer</field>
+        <field name="code">PREV_EMPLOYER_SALARY</field>
+        <field name="sequence">110</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'PREV_EMPLOYER_SALARY' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = inputs['PREV_EMPLOYER_SALARY'].amount
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions"/>
+        <field name="appears_on_payslip">never</field>
+        <field name="note">Salary of the income year paid by the previous employer, from the PAYE certificate (Form IRD(IT)-15(a)) handed over by the employee: it joins the yearly estimate of the salary.</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_previous_employer_paye" model="hr.salary.rule">
+        <field name="name">Tax Withheld by the Previous Employer</field>
+        <field name="code">PREV_EMPLOYER_PAYE</field>
+        <field name="sequence">111</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'PREV_EMPLOYER_PAYE' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = inputs['PREV_EMPLOYER_PAYE'].amount
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions"/>
+        <field name="appears_on_payslip">never</field>
+        <field name="note">Tax of the income year withheld by the previous employer, from the PAYE certificate (Form IRD(IT)-15(a)).</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_life_insurance" model="hr.salary.rule">
+        <field name="name">Life Insurance Premium (Yearly)</field>
+        <field name="code">LIFE_INSURANCE</field>
+        <field name="sequence">112</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'LIFE_INSURANCE' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = inputs['LIFE_INSURANCE'].amount
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions"/>
+        <field name="appears_on_payslip">never</field>
+        <field name="note">Life insurance premium paid in the income year for the employee and the spouse, entered once on the payslip of the month of the payment and deducted from the total income for the rest of the income year (Income Tax Law, s.6(c)(ii)(cc)). Health insurance does not qualify.</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_taxable_salary" model="hr.salary.rule">
+        <field name="name">Taxable Salary</field>
+        <field name="code">TAXABLE_SALARY</field>
+        <field name="sequence">120</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = categories['MM_PIT_TAXABLE']
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_pit_annual_income" model="hr.salary.rule">
+        <field name="name">Estimated Yearly Salary</field>
+        <field name="code">PIT_ANNUAL_INCOME</field>
+        <field name="sequence">121</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+projected_monthly_salary = version.wage + categories['MM_PIT_RECURRING']
+result = payslip._l10n_mm_get_ytd_line_total(['TAXABLE_SALARY', 'PREV_EMPLOYER_SALARY'])
+result += result_rules['TAXABLE_SALARY']['total'] + result_rules['PREV_EMPLOYER_SALARY']['total']
+result += projected_monthly_salary * (payslip._l10n_mm_get_remaining_instalments() - 1)
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="note">Salary already paid in the income year (1 April - 31 March), salary of the month and monthly salary of the remaining months (Income Tax Law, s.16(a)).</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_pit_reliefs" model="hr.salary.rule">
+        <field name="name">Yearly Reliefs</field>
+        <field name="code">PIT_RELIEFS</field>
+        <field name="sequence">122</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+annual_income = result_rules['PIT_ANNUAL_INCOME']['total']
+ssb = -result_rules['SSB_EMP']['total']
+annual_ssb = -payslip._l10n_mm_get_ytd_line_total(['SSB_EMP']) + ssb * payslip._l10n_mm_get_remaining_instalments()
+life_insurance = payslip._l10n_mm_get_ytd_line_total(['LIFE_INSURANCE']) + result_rules['LIFE_INSURANCE']['total']
+result = payslip._l10n_mm_get_pit_reliefs(annual_income, annual_ssb, life_insurance)
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="note">Basic relief (20%, capped), spouse, children and parents reliefs, life insurance premium and employee social security contributions.</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_pit_annual_taxable" model="hr.salary.rule">
+        <field name="name">Yearly Taxable Income</field>
+        <field name="code">PIT_ANNUAL_TAXABLE</field>
+        <field name="sequence">123</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+annual_income = result_rules['PIT_ANNUAL_INCOME']['total']
+if annual_income &lt;= payslip._rule_parameter('l10n_mm_pit_exemption_threshold'):
+    result = 0
+elif version.l10n_mm_tax_residency == 'non_resident_foreigner':
+    result = annual_income
+else:
+    result = max(annual_income - result_rules['PIT_RELIEFS']['total'], 0)
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_pit_annual_tax" model="hr.salary.rule">
+        <field name="name">Yearly Income Tax</field>
+        <field name="code">PIT_ANNUAL_TAX</field>
+        <field name="sequence">124</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = payslip._l10n_mm_compute_annual_tax(result_rules['PIT_ANNUAL_INCOME']['total'], result_rules['PIT_RELIEFS']['total'])
+        </field>
+        <field name="appears_on_payslip">never</field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Yearly tax not withheld yet, spread in equal instalments over the remaining months of the income year
+         (Income Tax Law, s.16(a)). To be paid to the IRD within 15 days of the deduction. -->
+    <record id="l10n_mm_rule_paye" model="hr.salary.rule">
+        <field name="name">Income Tax (PAYE)</field>
+        <field name="code">PAYE</field>
+        <field name="sequence">130</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('hr_payroll.DED'),
+        ])]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+withheld = -payslip._l10n_mm_get_ytd_line_total(['PAYE']) + payslip._l10n_mm_get_ytd_line_total(['PREV_EMPLOYER_PAYE'])
+withheld += result_rules['PREV_EMPLOYER_PAYE']['total']
+result = -payslip._l10n_mm_compute_paye(result_rules['PIT_ANNUAL_TAX']['total'], withheld)
+        </field>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Other deductions: together with the income tax, at most 50% of the wages, absences excluded (Payment of Wages Law, s.9) -->
+    <record id="l10n_mm_rule_advance_recovery" model="hr.salary.rule">
+        <field name="name">Salary Advance Recovery</field>
+        <field name="code">ADVANCE_RECOVERY</field>
+        <field name="sequence">150</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('hr_payroll.DED'),
+        ])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'ADVANCE_RECOVERY' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = -inputs['ADVANCE_RECOVERY'].amount
+result_name = inputs['ADVANCE_RECOVERY'].name
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Only the fines approved beforehand by the inspection department, at most 5% of the monthly wages and never
+         for workers under 16 (Payment of Wages Law, s.10). -->
+    <record id="l10n_mm_rule_fine" model="hr.salary.rule">
+        <field name="name">Fine Deduction</field>
+        <field name="code">FINE</field>
+        <field name="sequence">151</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('hr_payroll.DED'),
+        ])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'FINE' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+cap = version.wage * payslip._rule_parameter('l10n_mm_fine_cap_rate') / 100
+result = -min(inputs['FINE'].amount, cap)
+result_name = inputs['FINE'].name
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_attachment_of_salary" model="hr.salary.rule">
+        <field name="name">Attachment of Salary</field>
+        <field name="code">ATTACH_SALARY</field>
+        <field name="sequence">152</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('hr_payroll.DED'),
+        ])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'ATTACH_SALARY' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = -inputs['ATTACH_SALARY'].amount
+result_name = inputs['ATTACH_SALARY'].name
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <!-- Accommodation, meals, utilities, savings or contributions requested by the worker (Payment of Wages Law,
+         s.7). -->
+    <record id="l10n_mm_rule_deduction" model="hr.salary.rule">
+        <field name="name">Other Deduction</field>
+        <field name="code">DEDUCTION</field>
+        <field name="sequence">160</field>
+        <field name="category_ids" eval="[(6, 0, [
+            ref('l10n_mm_hr_payroll.MM_REMUNERATION_BASE'),
+            ref('hr_payroll.DED'),
+        ])]"/>
+        <field name="condition_select">python</field>
+        <field name="condition_python">result = 'DEDUCTION' in inputs</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = -inputs['DEDUCTION'].amount
+result_name = inputs['DEDUCTION'].name
+        </field>
+        <field name="input_usage_employee" eval="False"/>
+        <field name="input_usage_payslip" eval="True"/>
+        <field name="input_section" ref="l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    <record id="l10n_mm_rule_net" model="hr.salary.rule">
+        <field name="name">Net Salary</field>
+        <field name="code">NET</field>
+        <field name="sequence">200</field>
+        <field name="category_ids" eval="[(5, 0, 0)]"/>
+        <field name="condition_select">none</field>
+        <field name="amount_select">code</field>
+        <field name="amount_python_compute">
+result = categories['MM_REMUNERATION_BASE']
+        </field>
+        <field name="appears_on_employee_cost_dashboard" eval="True"/>
+        <field name="struct_ids" eval="[(6, 0, [ref('l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary')])]"/>
+        <field name="country_id" ref="base.mm"/>
+    </record>
+
+    </data>
+
+    <!-- Most employers pay at least the minimum wage and its additional allowance in the agreed wage: the minimum wage
+         rules are archived on installation only, so that an employer can restore them. -->
+    <data noupdate="1">
+        <function model="hr.salary.rule" name="write">
+            <value eval="[ref('l10n_mm_hr_payroll.l10n_mm_rule_minimum_wage_allowance'), ref('l10n_mm_hr_payroll.l10n_mm_rule_minimum_wage_top_up')]"/>
+            <value eval="{'active': False}"/>
+        </function>
+    </data>
+</odoo>

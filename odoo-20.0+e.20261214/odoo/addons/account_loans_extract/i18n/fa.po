@@ -1,0 +1,231 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_loans_extract
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.1a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:51+0000\n"
+"PO-Revision-Date: 2026-12-12 17:34+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"account_loans_extract/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: account_loans_extract
+#: model:ir.module.module,shortdesc:base.module_account_loans_extract
+msgid "Account Loans Extract"
+msgstr "استخراج تسهیلات حسابداری"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_needaction
+msgid "Action Needed"
+msgstr "اقدام مورد نیاز است"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_attachment_count
+msgid "Attachment Count"
+msgstr "تعداد پیوست‌ها"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_can_show_send_button
+msgid "Can show the ocr send button"
+msgstr "امکان نمایش دکمه ارسال OCR"
+
+#. module: account_loans_extract
+#: model:ir.model,name:account_loans_extract.model_res_company
+msgid "Company"
+msgstr "شرکت"
+
+#. module: account_loans_extract
+#: model:ir.model,name:account_loans_extract.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_res_company__extract_loan_digitalization_mode
+msgid "Digitization mode on loans"
+msgstr "حالت دیجیتالی‌سازی تسهیلات"
+
+#. module: account_loans_extract
+#: model:ir.model.fields.selection,name:account_loans_extract.selection__res_company__extract_loan_digitalization_mode__auto_send
+msgid "Digitize automatically"
+msgstr "دیجیتالی‌سازی خودکار"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_res_company__display_name
+#: model:ir.model.fields,field_description:account_loans_extract.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_loans_extract
+#: model:ir.model.fields.selection,name:account_loans_extract.selection__res_company__extract_loan_digitalization_mode__no_send
+msgid "Do not digitize"
+msgstr "دیجیتالی نشود"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_error_message
+msgid "Error message"
+msgstr "پیام خطا"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_attachment_id
+msgid "Extract Attachment"
+msgstr "پیوست استخراج"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_state_processed
+msgid "Extract State Processed"
+msgstr "وضعیت استخراج پردازش‌شده"
+
+#. module: account_loans_extract
+#: model:ir.module.module,summary:base.module_account_loans_extract
+msgid "Extract data from loan scans to fill them automatically"
+msgstr "استخراج داده از اسکن اسناد تسهیلات برای تکمیل خودکار آن‌ها"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_state
+msgid "Extract state"
+msgstr "وضعیت استخراج"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_status
+msgid "Extract status"
+msgstr "وضعیت استخراج"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extracted_dates
+msgid "Extracted Dates"
+msgstr "تاریخ‌های استخراج‌شده"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extracted_numbers
+msgid "Extracted Numbers"
+msgstr "اعداد استخراج‌شده"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extracted_words
+msgid "Extracted Words"
+msgstr "کلمات استخراج‌شده"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_follower_ids
+msgid "Followers"
+msgstr "دنبال‌کنندگان"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "دنبال‌کنندگان (همکاران)"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__has_message
+msgid "Has Message"
+msgstr "دارای پیام است"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__id
+#: model:ir.model.fields,field_description:account_loans_extract.field_res_company__id
+#: model:ir.model.fields,field_description:account_loans_extract.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__extract_document_uuid
+msgid "ID of the request to IAP-OCR"
+msgstr "شناسه‌ی درخواست به IAP-OCR"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,help:account_loans_extract.field_account_loan__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "اگر علامت زده شود، پیام‌های جدید نیازمند توجه شما خواهند بود."
+
+#. module: account_loans_extract
+#: model:ir.model.fields,help:account_loans_extract.field_account_loan__message_has_error
+#: model:ir.model.fields,help:account_loans_extract.field_account_loan__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "اگر علامت زده شود، برخی از پیام‌ها دارای خطای تحویل هستند."
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_is_follower
+msgid "Is Follower"
+msgstr "دنبال می‌کند"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__is_in_extractable_state
+msgid "Is In Extractable State"
+msgstr "در وضعیت قابل استخراج است"
+
+#. module: account_loans_extract
+#: model:ir.model,name:account_loans_extract.model_account_loan
+msgid "Loan"
+msgstr "تسهیلات"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__display_name
+msgid "Loan name"
+msgstr "نام تسهیلات"
+
+#. module: account_loans_extract
+#. odoo-python
+#: code:addons/account_loans_extract/models/account_loan.py:0
+#: model:ir.model.fields,field_description:account_loans_extract.field_res_config_settings__extract_loan_digitalization_mode
+msgid "Loans"
+msgstr "تسهیلات"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "پیوست اصلی"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_has_error
+msgid "Message Delivery error"
+msgstr "خطای تحویل پیام"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_ids
+msgid "Messages"
+msgstr "پیام‌ها"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_needaction_counter
+msgid "Number of Actions"
+msgstr "تعداد اقدامات"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_has_error_counter
+msgid "Number of errors"
+msgstr "تعداد خطاها"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,help:account_loans_extract.field_account_loan__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "تعداد پیام‌های نیازمند اقدام"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,help:account_loans_extract.field_account_loan__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "تعداد پیام‌های دارای خطای تحویل"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__rating_ids
+msgid "Ratings"
+msgstr "رتبه‌ها"
+
+#. module: account_loans_extract
+#: model:ir.model.fields,field_description:account_loans_extract.field_account_loan__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطای تحویل پیامک"
+
+#. module: account_loans_extract
+#. odoo-python
+#: code:addons/account_loans_extract/models/account_loan.py:0
+msgid "Uploaded file"
+msgstr "فایل بارگذاری‌شده"

@@ -1,0 +1,169 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* whatsapp_identifiers
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:59+0000\n"
+"PO-Revision-Date: 2026-12-12 19:12+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"whatsapp_identifiers/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.constraint,message:whatsapp_identifiers.constraint_whatsapp_partner_bsuid_uniq_account_bsuid
+msgid ""
+"A Business-Scoped User ID must be unique per WhatsApp account per partner."
+msgstr ""
+"شناسه کاربری اختصاصی کسب‌وکار باید برای هر همکار در هر حساب واتس‌اپ یکتا باشد."
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__bsuid
+msgid "Business-Scoped User ID"
+msgstr "شناسه کاربری اختصاصی کسب‌وکار"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_res_partner
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,website_form_label:whatsapp_identifiers.model_res_partner
+msgid "Create a Customer"
+msgstr "ایجاد مشتری"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__create_date
+msgid "Created on"
+msgstr "ایجاد شده در"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "کانال پیام‌رسان"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_account__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__display_name
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_discuss_channel__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_account__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__write_uid
+msgid "Last Updated by"
+msgstr "آخرین به‌روزرسانی توسط"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__write_date
+msgid "Last Updated on"
+msgstr "آخرین به‌روزرسانی در"
+
+#. module: whatsapp_identifiers
+#: model:ir.module.module,summary:base.module_whatsapp_identifiers
+msgid "Mandatory Support for WhatsApp Business-Scoped User IDs (BSUID)"
+msgstr "پشتیبانی الزامی از شناسه‌های کاربری اختصاصی کسب‌وکار (BSUID) در واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__partner_id
+msgid "Partner"
+msgstr "همکار"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,help:whatsapp_identifiers.field_res_partner__wa_id
+#: model:ir.model.fields,help:whatsapp_identifiers.field_res_users__wa_id
+msgid "Phone number as stored by WhatsApp"
+msgstr "شماره تلفن به همان صورتی که در واتس‌اپ ذخیره شده است"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__recipient_wa_bsuid
+msgid "Recipient Business-Scoped User ID"
+msgstr "شناسه کاربری اختصاصی کسب‌وکار گیرنده"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_message__recipient_wa_id
+msgid "Recipient WhatsApp ID"
+msgstr "شناسه واتس‌اپ گیرنده"
+
+#. module: whatsapp_identifiers
+#: model:ir.module.module,description:base.module_whatsapp_identifiers
+msgid ""
+"Retroactively add support for Business-Scoped User IDs added to Whatsapp in "
+"June 2026 as part of the username update. These allow users to contact your "
+"business without sharing their phone number.\n"
+"\n"
+"This module MUST be installed to be able to reply to incoming messages."
+msgstr ""
+"افزودن پشتیبانی عطف به ماسبق از شناسه‌های کاربری اختصاصی کسب‌وکار که در ژوئن "
+"2026 به‌عنوان بخشی از به‌روزرسانی نام کاربری به واتس‌اپ اضافه شدند. این شناسه‌ها "
+"به کاربران امکان می‌دهند بدون اشتراک‌گذاری شماره تلفن خود با کسب‌وکار شما تماس "
+"بگیرند.\n"
+"\n"
+"برای پاسخ دادن به پیام‌های دریافتی، نصب این ماژول الزامی است."
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_whatsapp_partner_bsuid__wa_account_id
+msgid "WhatsApp Account"
+msgstr "حساب واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_whatsapp_account
+msgid "WhatsApp Business Account"
+msgstr "حساب تجاری واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_whatsapp_partner_bsuid
+msgid "WhatsApp Business-Scoped User ID"
+msgstr "شناسه کاربری اختصاصی کسب‌وکار واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__wa_bsuid_ids
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_users__wa_bsuid_ids
+msgid "WhatsApp Business-Scoped User IDs"
+msgstr "شناسه‌های کاربری اختصاصی کسب‌وکار واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.module.module,shortdesc:base.module_whatsapp_identifiers
+msgid "WhatsApp Identifiers"
+msgstr "شناسه‌های واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model,name:whatsapp_identifiers.model_whatsapp_message
+msgid "WhatsApp Message"
+msgstr "پیام واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__wa_id
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_users__wa_id
+msgid "WhatsApp number identifier"
+msgstr "شناسه شماره واتس‌اپ"
+
+#. module: whatsapp_identifiers
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_partner__wa_bsuid
+#: model:ir.model.fields,field_description:whatsapp_identifiers.field_res_users__wa_bsuid
+msgid "Whatsapp Business-Scoped User ID"
+msgstr "شناسه کاربری اختصاصی کسب‌وکار واتس‌اپ"

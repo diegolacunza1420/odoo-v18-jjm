@@ -1,0 +1,305 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_tyro
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:56+0000\n"
+"PO-Revision-Date: 2026-12-12 18:44+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/pos_tyro/"
+"fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/payment_tyro.js:0
+msgid ""
+"A tip was added on the Tyro terminal, but tipping is not enabled for this "
+"Point of Sale. It will instead be recorded as a surcharge."
+msgstr ""
+"روی پایانه Tyro انعام اضافه شد، اما انعام برای این پایانه فروش فعال نیست. "
+"به‌جای آن به‌عنوان هزینه اضافی ثبت می‌شود."
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_always_print_merchant_receipt
+msgid "Always print merchant receipts"
+msgstr "همیشه رسید فروشنده چاپ شود"
+
+#. module: pos_tyro
+#: model:ir.model.fields,help:pos_tyro.field_pos_payment_method__tyro_always_print_merchant_receipt
+msgid ""
+"By default, merchant copies are only printed when a signature is required. "
+"Enable this setting to always print the merchant copy."
+msgstr ""
+"به‌طور پیش‌فرض، نسخه فروشنده فقط زمانی چاپ می‌شود که امضا لازم باشد. با فعال "
+"کردن این تنظیم، نسخه فروشنده همیشه چاپ می‌شود."
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/overrides/app/services/pos_store.js:0
+msgid "Cannot cancel order"
+msgstr "لغو سفارش امکان‌پذیر نیست"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.xml:0
+#: code:addons/pos_tyro/static/src/actions/pair_tyro_terminal.xml:0
+msgid "Close"
+msgstr "بستن"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.xml:0
+msgid "Detailed"
+msgstr "تفصیلی"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment__display_name
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment__id
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_tyro
+#: model:ir.model.fields,help:pos_tyro.field_pos_payment_method__tyro_integrated_receipts
+msgid ""
+"If enabled, the Tyro receipt will be embedded in the Odoo receipt. Otherwise "
+"the terminal will print a separate payment receipt."
+msgstr ""
+"در صورت فعال بودن، رسید Tyro داخل رسید Odoo قرار می‌گیرد. در غیر این صورت، "
+"پایانه یک رسید پرداخت جداگانه چاپ می‌کند."
+
+#. module: pos_tyro
+#: model:ir.module.module,summary:base.module_pos_tyro
+msgid "Integrate your POS with a Tyro payment terminal (AU)"
+msgstr "پایانه فروش خود را با پایانه پرداخت Tyro یکپارچه کنید (استرالیا)"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_integrated_receipts
+msgid "Integrated Receipts"
+msgstr "رسیدهای یکپارچه"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_integration_key
+msgid "Integration Key"
+msgstr "کلید یکپارچه‌سازی"
+
+#. module: pos_tyro
+#: model_terms:ir.ui.view,arch_db:pos_tyro.pos_payment_method_view_form_inherit_pos_tyro
+msgid "Logs"
+msgstr "گزارشات"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.js:0
+#: code:addons/pos_tyro/static/src/actions/pair_tyro_terminal.js:0
+msgid "Merchant ID and/or Terminal ID are not configured."
+msgstr "شناسه فروشنده و/یا شناسه پایانه پیکربندی نشده است."
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/components/failure_dialog.xml:0
+msgid "OK"
+msgstr "تأیید"
+
+#. module: pos_tyro
+#: model:ir.module.module,shortdesc:base.module_pos_tyro
+msgid "POS Tyro"
+msgstr "پایانه فروش Tyro"
+
+#. module: pos_tyro
+#: model_terms:ir.ui.view,arch_db:pos_tyro.pos_payment_method_view_form_inherit_pos_tyro
+msgid "Pair Terminal"
+msgstr "جفت کردن پایانه"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/pair_tyro_terminal.js:0
+msgid "Pairing timed out."
+msgstr "زمان جفت‌سازی به پایان رسید."
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/overrides/app/order_tabs/order_tabs.js:0
+#: code:addons/pos_tyro/static/src/overrides/app/services/pos_store.js:0
+msgid "Payment in progress"
+msgstr "پرداخت در حال انجام"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/overrides/screens/payment_screen/payment_lines/payment_lines.xml:0
+msgid "Payments available to refund:"
+msgstr "پرداخت‌های قابل بازپرداخت:"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/overrides/app/order_tabs/order_tabs.js:0
+#: code:addons/pos_tyro/static/src/overrides/app/services/pos_store.js:0
+msgid "Please complete or cancel the payment before navigatating away."
+msgstr "لطفاً پیش از خروج از این صفحه، پرداخت را تکمیل یا لغو کنید."
+
+#. module: pos_tyro
+#: model:ir.model,name:pos_tyro.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "پیکربندی پایانه فروش"
+
+#. module: pos_tyro
+#: model:ir.model,name:pos_tyro.model_pos_payment
+msgid "Point of Sale Payment"
+msgstr "پرداخت پایانه فروش"
+
+#. module: pos_tyro
+#: model:ir.model,name:pos_tyro.model_pos_payment_method
+msgid "Point of Sale Payment Method"
+msgstr "روش پرداخت پایانه فروش"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/components/failure_dialog.xml:0
+msgid "Print Receipt"
+msgstr "چاپ رسید"
+
+#. module: pos_tyro
+#: model:ir.model.fields.selection,name:pos_tyro.selection__pos_payment_method__tyro_mode__prod
+msgid "Production Mode"
+msgstr "حالت عملیاتی"
+
+#. module: pos_tyro
+#: model_terms:ir.ui.view,arch_db:pos_tyro.pos_payment_method_view_form_inherit_pos_tyro
+msgid "Reports"
+msgstr "گزارش‌ها"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.js:0
+msgid "Requesting Tyro Reconciliation Report"
+msgstr "درخواست گزارش تطبیق Tyro"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.xml:0
+msgid "Select a report type..."
+msgstr "یک نوع گزارش انتخاب کنید..."
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.xml:0
+msgid "Select date"
+msgstr "انتخاب تاریخ"
+
+#. module: pos_tyro
+#: model:ir.model.fields.selection,name:pos_tyro.selection__pos_payment_method__tyro_mode__simulator
+msgid "Simulator Mode"
+msgstr "حالت شبیه‌ساز"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/actions/get_tyro_report.xml:0
+msgid "Summary"
+msgstr "خلاصه"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_surcharge_product_id
+msgid "Surcharge Product"
+msgstr "محصول هزینه اضافی"
+
+#. module: pos_tyro
+#: model:ir.model.fields.selection,name:pos_tyro.selection__pos_payment_method__tyro_mode__test
+msgid "Test Mode"
+msgstr "حالت آزمایشی"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/overrides/app/services/pos_store.js:0
+msgid ""
+"This order has one or more completed payments, please refund them before "
+"cancelling."
+msgstr ""
+"این سفارش یک یا چند پرداخت تکمیل‌شده دارد، لطفاً پیش از لغو، آن‌ها را بازپرداخت "
+"کنید."
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/components/question_dialog.xml:0
+msgid "Tyro"
+msgstr "Tyro"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/payment_tyro.js:0
+msgid "Tyro Error"
+msgstr "خطای Tyro"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_merchant_id
+msgid "Tyro Merchant ID"
+msgstr "شناسه فروشنده Tyro"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment__tyro_merchant_receipt
+msgid "Tyro Merchant Receipt"
+msgstr "رسید فروشنده Tyro"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_mode
+msgid "Tyro Mode"
+msgstr "حالت Tyro"
+
+#. module: pos_tyro
+#: model_terms:ir.ui.view,arch_db:pos_tyro.pos_payment_method_view_form_inherit_pos_tyro
+msgid "Tyro Settings"
+msgstr "تنظیمات Tyro"
+
+#. module: pos_tyro
+#: model:product.template,name:pos_tyro.product_product_tyro_surcharge_product_template
+msgid "Tyro Surcharge"
+msgstr "هزینه اضافی Tyro"
+
+#. module: pos_tyro
+#: model:ir.model.fields,field_description:pos_tyro.field_pos_payment_method__tyro_terminal_id
+msgid "Tyro Terminal ID"
+msgstr "شناسه پایانه Tyro"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/payment_tyro.js:0
+msgid "Tyro Warning"
+msgstr "هشدار Tyro"
+
+#. module: pos_tyro
+#: model_terms:ir.ui.view,arch_db:pos_tyro.pos_payment_method_view_form_inherit_pos_tyro
+msgid "Tyro logs"
+msgstr "لاگ‌های Tyro"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/components/failure_dialog.xml:0
+msgid "Tyro payment failed"
+msgstr "پرداخت Tyro ناموفق بود"
+
+#. module: pos_tyro
+#: model_terms:ir.ui.view,arch_db:pos_tyro.pos_payment_method_view_form_inherit_pos_tyro
+msgid "View Reports"
+msgstr "مشاهده گزارش‌ها"
+
+#. module: pos_tyro
+#. odoo-javascript
+#: code:addons/pos_tyro/static/src/app/payment_tyro.js:0
+msgid "You cannot refund more than the original amount."
+msgstr "نمی‌توانید بیش از مبلغ اصلی بازپرداخت کنید."

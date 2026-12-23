@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The computation date, the entry date and the working schedule are not printed on the Myanmar payslips -->
+    <template id="report_payslip" inherit_id="hr_payroll.report_payslip">
+        <div id="computed_on" position="attributes">
+            <attribute name="t-if">o.country_code != 'MM'</attribute>
+        </div>
+        <div id="contract_start" position="attributes">
+            <attribute name="t-if">o.country_code != 'MM'</attribute>
+        </div>
+        <div id="working_schedule" position="attributes">
+            <attribute name="t-if">o.country_code != 'MM'</attribute>
+        </div>
+    </template>
+</odoo>

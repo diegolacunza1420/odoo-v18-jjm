@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t t-name="l10n_es_reports.mod349_unattributed_credit_notes_warning">
+        These credit notes can't be attributed to the invoices they correct, as they have no link to the original invoice:
+        <t t-out="warningParams.credit_notes"/>.
+        They are netted with the operations of their period: link them to their original invoice, or reconcile them
+        with the invoices they correct (with several operation keys, a credit note can only be reconciled with a single
+        invoice), or fix the BOE file before submitting it.
+    </t>
+</templates>

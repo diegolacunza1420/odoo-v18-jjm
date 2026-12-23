@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t t-name="l10n_be_reports.PartnerVatListingLineName" t-inherit="account_reports.AccountReportLineNameCustomizable">
+        <xpath expr="//AccountReviewStateSelectionBadge" position="before">
+            <span
+                t-if="this.props.line.partner_vat_listing_excluded?.()"
+                class="badge rounded-pill text-bg-warning ms-2"
+                title="This partner has the 'Excluded from Partner VAT Listing' tag"
+            >
+                Excluded
+            </span>
+        </xpath>
+    </t>
+</templates>

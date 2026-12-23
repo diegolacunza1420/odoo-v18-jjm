@@ -1,0 +1,411 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_event
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-23 17:41+0000\n"
+"PO-Revision-Date: 2026-12-12 15:25+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"pos_event/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid " for this slot"
+msgstr " برای این بازه زمانی"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "%s limit exceeded"
+msgstr "ظرفیت %s تکمیل است"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "--- Select ---"
+msgstr "--- انتخاب کنید ---"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.pos_order_form_view_inherit
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/"
+">Print Event Badges"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/>چاپ "
+"نشان‌های رویداد"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.pos_order_form_view_inherit
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/"
+">Print Event Tickets"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/>چاپ "
+"بلیت‌های رویداد"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.event_registration_ticket_view_form
+msgid "<span class=\"o_stat_text\">PoS Order</span>"
+msgstr "<span class=\"o_stat_text\">سفارش پایانه فروش</span>"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.event_event_view_form_inherit_pos_event
+msgid "<span class=\"o_stat_text\">PoS Sales</span>"
+msgstr "<span class=\"o_stat_text\">فروش پایانه فروش</span>"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_pos_order__attendee_count
+msgid "Attendee Count"
+msgstr "تعداد شرکت‌کنندگان"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.pos_order_form_view_inherit
+msgid "Attendees"
+msgstr "شرکت‌کنندگان"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/print_popup/print_popup.js:0
+msgid "Badge"
+msgstr "نشان"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.xml:0
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+#: code:addons/pos_event/static/src/app/components/popup/event_slot_selection_popup/event_slot_selection_popup.xml:0
+msgid "Confirm"
+msgstr "تأیید"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.xml:0
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+#: code:addons/pos_event/static/src/app/components/popup/event_slot_selection_popup/event_slot_selection_popup.xml:0
+msgid "Discard"
+msgstr "رها کردن"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_event__display_name
+#: model:ir.model.fields,field_description:pos_event.field_event_event_ticket__display_name
+#: model:ir.model.fields,field_description:pos_event.field_event_question__display_name
+#: model:ir.model.fields,field_description:pos_event.field_event_question_answer__display_name
+#: model:ir.model.fields,field_description:pos_event.field_event_registration__display_name
+#: model:ir.model.fields,field_description:pos_event.field_event_registration_answer__display_name
+#: model:ir.model.fields,field_description:pos_event.field_event_slot__display_name
+#: model:ir.model.fields,field_description:pos_event.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_event.field_pos_order__display_name
+#: model:ir.model.fields,field_description:pos_event.field_pos_order_line__display_name
+#: model:ir.model.fields,field_description:pos_event.field_pos_session__display_name
+msgid "Display Name"
+msgstr "نام نمایش داده شده"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_slot_selection_popup/event_slot_selection_popup.js:0
+msgid "Error"
+msgstr "خطا"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+#: model:ir.model,name:pos_event.model_event_event
+msgid "Event"
+msgstr "رویداد"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_question
+msgid "Event Question"
+msgstr "سؤال رویداد"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_question_answer
+msgid "Event Question Answer"
+msgstr "پاسخ سؤال رویداد"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_registration
+msgid "Event Registration"
+msgstr "ثبت نام رویداد"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_registration_answer
+msgid "Event Registration Answer"
+msgstr "پاسخ ثبت‌نام رویداد"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_pos_order_line__event_registration_ids
+msgid "Event Registrations"
+msgstr "ثبت‌ نام‌های رویداد"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_slot
+msgid "Event Slot"
+msgstr "بازه زمانی رویداد"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_event_event_ticket
+#: model:ir.model.fields,field_description:pos_event.field_pos_order_line__event_ticket_id
+msgid "Event Ticket"
+msgstr "بلیط رویداد"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/screens/product_screen/order_summary/order_summary.xml:0
+msgid "Event name"
+msgstr "نام رویداد"
+
+#. module: pos_event
+#: model:pos.category,name:pos_event.pos_category_event
+msgid "Events"
+msgstr "رویدادها"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/print_popup/print_popup.js:0
+msgid "Full Page Ticket"
+msgstr "بلیت تمام‌صفحه"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "Global questions"
+msgstr "سؤالات عمومی"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_event__id
+#: model:ir.model.fields,field_description:pos_event.field_event_event_ticket__id
+#: model:ir.model.fields,field_description:pos_event.field_event_question__id
+#: model:ir.model.fields,field_description:pos_event.field_event_question_answer__id
+#: model:ir.model.fields,field_description:pos_event.field_event_registration__id
+#: model:ir.model.fields,field_description:pos_event.field_event_registration_answer__id
+#: model:ir.model.fields,field_description:pos_event.field_event_slot__id
+#: model:ir.model.fields,field_description:pos_event.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_event.field_pos_order__id
+#: model:ir.model.fields,field_description:pos_event.field_pos_order_line__id
+#: model:ir.model.fields,field_description:pos_event.field_pos_session__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_event
+#: model:ir.module.module,summary:base.module_pos_event
+msgid "Link module between Point of Sale and Event"
+msgstr "ماژول پیوند بین پایانه فروش و رویداد"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_slot_selection_popup/event_slot_selection_popup.xml:0
+msgid "No Slot Selected"
+msgstr "هیچ بازه زمانی انتخاب نشده است"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/screens/product_screen/product_screen.js:0
+msgid "No more seats available for this event"
+msgstr "ظرفیت دیگری برای این رویداد باقی نمانده است"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/product_card/product_card.xml:0
+msgid "No slots"
+msgstr "بدون بازه زمانی"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.js:0
+msgid "Oh snap !"
+msgstr "ای وای!"
+
+#. module: pos_event
+#: model:ir.module.module,shortdesc:base.module_pos_event
+msgid "POS - Event"
+msgstr "پایانه فروش - رویداد"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.js:0
+msgid "Please fill in all required fields"
+msgstr "لطفاً همه فیلدهای الزامی را پر کنید"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_slot_selection_popup/event_slot_selection_popup.js:0
+msgid "Please select a slot."
+msgstr "لطفاً یک بازه زمانی انتخاب کنید."
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_event__image_1024
+msgid "PoS Image"
+msgstr "تصویر پایانه فروش"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_registration__pos_order_id
+msgid "PoS Order"
+msgstr "سفارش فروش نقطه فروش"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_registration__pos_order_line_id
+msgid "PoS Order Line"
+msgstr "خط سفارش فروش نقطه‌ای"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_event__pos_price_total
+msgid "PoS Total (Tax Included)"
+msgstr "جمع پایانه فروش (با احتساب مالیات)"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "پیکربندی پایانه فروش"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_pos_order
+msgid "Point of Sale Order"
+msgstr "سفارش پایانه فروش"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_pos_order_line
+msgid "Point of Sale Order Line"
+msgstr "سطر سفارش پایانه فروش"
+
+#. module: pos_event
+#: model:ir.model,name:pos_event.model_pos_session
+msgid "Point of Sale Session"
+msgstr "جلسه پایانه فروش"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_slot_selection_popup/event_slot_selection_popup.js:0
+msgid "Select a slot for %(event)s"
+msgstr "یک بازه زمانی برای %(event)s انتخاب کنید"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "Select tickets for %(event)s"
+msgstr "بلیت‌های %(event)s را انتخاب کنید"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "Select tickets for %(event)s (%(seats)s seats available%(suffix)s)"
+msgstr "بلیت‌های %(event)s را انتخاب کنید (%(seats)s جای خالی%(suffix)s)"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "Slot"
+msgstr "بازه زمانی"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.xml:0
+#: code:addons/pos_event/static/src/app/components/product_card/product_card.xml:0
+msgid "Sold out"
+msgstr "ناموجود"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid ""
+"The selected ticket (%s) is not available. Please select a different ticket."
+msgstr "بلیت انتخاب‌شده (%s) در دسترس نیست. لطفاً بلیت دیگری انتخاب کنید."
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "Ticket #"
+msgstr "بلیت #"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/models/pos_order_line.js:0
+msgid "Ticket error"
+msgstr "خطای بلیت"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid "Ticket limit exceeded"
+msgstr "ظرفیت بلیت تکمیل است"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "Tickets"
+msgstr "تیکت ها"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.event_event_view_form_inherit_pos_event
+msgid "Total sales for this event from PoS"
+msgstr "مجموع فروش این رویداد از پایانه فروش"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.xml:0
+msgid "Unlimited"
+msgstr "نامحدود"
+
+#. module: pos_event
+#: model:ir.model.fields,field_description:pos_event.field_event_registration__uuid
+#: model:ir.model.fields,field_description:pos_event.field_event_registration_answer__uuid
+msgid "Uuid"
+msgstr "Uuid"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/models/pos_order_line.js:0
+msgid "You cannot change quantity for a line linked with an event registration"
+msgstr "نمی‌توانید مقدار سطری را که به ثبت‌نام رویداد مرتبط است تغییر دهید"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0
+msgid ""
+"You selected more tickets than available seats (max %s). Please select a "
+"smaller amount."
+msgstr ""
+"تعداد بلیت‌های انتخابی شما بیشتر از جای خالی موجود است (حداکثر %s). لطفاً "
+"تعداد کمتری انتخاب کنید."
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_registration_popup/event_registration_popup.xml:0
+msgid "for"
+msgstr "برای"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.xml:0
+msgid "left"
+msgstr "باقی‌مانده"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/product_card/product_card.xml:0
+msgid "seats"
+msgstr "جای خالی"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/product_card/product_card.xml:0
+msgid "slot"
+msgstr "<span>اسلات</span>"
+
+#. module: pos_event
+#. odoo-javascript
+#: code:addons/pos_event/static/src/app/components/product_card/product_card.xml:0
+msgid "slots"
+msgstr "بازه‌های زمانی"

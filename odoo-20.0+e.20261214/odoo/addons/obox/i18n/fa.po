@@ -1,0 +1,856 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* obox
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:50+0000\n"
+"PO-Revision-Date: 2026-12-12 17:37+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/obox/fa/>"
+"\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: obox
+#: model:ir.model,name:obox.model_obox_queue
+msgid ""
+"\n"
+"        Queue is just a model to store actions to be performed by the Obox\n"
+"        devices. The devices will fetch the next action to perform using\n"
+"        the get_next_action method, which will return the action and mark\n"
+"        it as processed in an atomic way to avoid conflicts.\n"
+"    "
+msgstr ""
+"\n"
+"        صف صرفاً مدلی برای ذخیره اقداماتی است که باید توسط دستگاه‌های Obox\n"
+"        انجام شوند. دستگاه‌ها اقدام بعدی را با استفاده از متد "
+"get_next_action\n"
+"        دریافت می‌کنند؛ این متد اقدام را برمی‌گرداند و آن را به‌صورت اتمیک\n"
+"        به‌عنوان پردازش‌شده علامت می‌زند تا از تداخل جلوگیری شود.\n"
+"    "
+
+#. module: obox
+#: model:ir.module.module,description:base.module_obox
+msgid ""
+"\n"
+"This module provides management of your Odoo IoT Boxes (Obox) inside Odoo.\n"
+"Obox are Odoo IoT Boxes, hardware devices that can be used to connect "
+"external\n"
+"devices (like printers, scales, payment terminals, etc.) to Odoo.\n"
+"\n"
+"This module allows you to manage your Obox devices, their certificates,\n"
+"and their connections to your Odoo databases.\n"
+msgstr ""
+"\n"
+"این ماژول امکان مدیریت باکس‌های IoT اودو (Obox) را درون اودو فراهم می‌کند.\n"
+"Obox باکس‌های IoT اودو هستند؛ دستگاه‌های سخت‌افزاری که برای اتصال دستگاه‌های\n"
+"جانبی (مانند چاپگرها، ترازوها، پایانه‌های پرداخت و غیره) به اودو به کار "
+"می‌روند.\n"
+"\n"
+"با این ماژول می‌توانید دستگاه‌های Obox، گواهی‌های آن‌ها\n"
+"و اتصالاتشان به پایگاه‌های داده اودو را مدیریت کنید.\n"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_queue.py:0
+msgid "%s devices found"
+msgstr "%s دستگاه یافت شد"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_offline_connect_wizard_view_form
+msgid "192.168.1.x"
+msgstr "192.168.1.x"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_view_kanban
+msgid "<i class=\"oi\" data-icon=\"power\" title=\"Devices\"/>"
+msgstr "<i class=\"oi\" data-icon=\"power\" title=\"دستگاه‌ها\"/>"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__action_type__action
+msgid "Action"
+msgstr "اقدام"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_form
+msgid "Action Queue"
+msgstr "صف اقدامات"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.view_obox_queue_search
+msgid "Action Type"
+msgstr "نوع اقدام"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__active
+msgid "Active"
+msgstr "فعال"
+
+#. module: obox
+#: model:res.groups,comment:obox.group_obox_user
+msgid "Allows the management of Obox devices"
+msgstr "امکان مدیریت دستگاه‌های Obox را فراهم می‌کند"
+
+#. module: obox
+#: model:ir.model.constraint,message:obox.constraint_obox_obox_unique_serial_number
+msgid "An Obox must have a unique serial number."
+msgstr "هر Obox باید شماره سریال یکتا داشته باشد."
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+msgid "Are you sure that you want to restart this Obox?"
+msgstr "آیا مطمئن هستید که می‌خواهید این Obox را راه‌اندازی مجدد کنید؟"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+msgid "Are you sure that you want to test the connection with this Obox?"
+msgstr "آیا مطمئن هستید که می‌خواهید اتصال این Obox را آزمایش کنید؟"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid "Be careful:"
+msgstr "مراقب باشید:"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_device__type__camera
+msgid "Camera"
+msgstr "دوربین"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_offline_connect_wizard_view_form
+msgid "Cancel"
+msgstr "لغو"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/pairing_code_dialog.xml:0
+msgid "Code"
+msgstr "کد"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/pairing_code_dialog.xml:0
+#: model_terms:ir.ui.view,arch_db:obox.obox_list
+#: model_terms:ir.ui.view,arch_db:obox.obox_offline_connect_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:obox.obox_view_kanban
+msgid "Connect"
+msgstr "اتصال"
+
+#. module: obox
+#: model:ir.model,name:obox.model_obox_offline_connect_wizard
+msgid "Connect Obox Offline"
+msgstr "اتصال آفلاین Obox"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__connection_type
+msgid "Connection Type"
+msgstr "نوع اتصال"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/offline_connect_wizard.js:0
+msgid "Could not find any Obox with this IP address"
+msgstr "هیچ Obox با این آدرس IP یافت نشد"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/discover_obox.js:0
+msgid ""
+"Couldn't reach Odoo's discovery service (iot-proxy.odoo.com). Try again "
+"later, or connect your Obox manually with its serial number and IP address."
+msgstr ""
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__create_uid
+#: model:ir.model.fields,field_description:obox.field_obox_obox__create_uid
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__create_uid
+#: model:ir.model.fields,field_description:obox.field_obox_queue__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__create_date
+#: model:ir.model.fields,field_description:obox.field_obox_obox__create_date
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__create_date
+#: model:ir.model.fields,field_description:obox.field_obox_queue__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.view_obox_queue_search
+msgid "Creation Date"
+msgstr "تاریخ ایجاد"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__device_ids
+msgid "Device"
+msgstr "دستگاه"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__device_count
+msgid "Device Count"
+msgstr "تعداد دستگاه"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_device_view_kanban
+msgid "Device type is {{0}}"
+msgstr "نوع دستگاه {{0}} است"
+
+#. module: obox
+#: model:ir.actions.act_window,name:obox.action_obox_device_list
+#: model:ir.ui.menu,name:obox.menu_obox_device
+#: model_terms:ir.ui.view,arch_db:obox.obox_form
+msgid "Devices"
+msgstr "دستگاه‌ها"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid "Disable"
+msgstr "غیرفعال کردن"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/pairing_code_dialog.xml:0
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid "Discard"
+msgstr "رها کردن"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__action_type__disconnect
+msgid "Disconnect"
+msgstr "قطع اتصال"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__action_type__discover_devices
+msgid "Discover Devices"
+msgstr "شناسایی دستگاه‌ها"
+
+#. module: obox
+#: model:ir.actions.client,name:obox.action_discover_obox
+msgid "Discover Obox"
+msgstr "شناسایی Obox"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:obox.field_obox_device__display_name
+#: model:ir.model.fields,field_description:obox.field_obox_obox__display_name
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__display_name
+#: model:ir.model.fields,field_description:obox.field_obox_queue__display_name
+#: model:ir.model.fields,field_description:obox.field_printer_printer__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__status__done
+msgid "Done"
+msgstr "انجام شده"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid "Enable"
+msgstr "فعال کردن"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/pairing_code_dialog.xml:0
+msgid "Enter the code shown on the Obox screen."
+msgstr "کدی را که روی صفحه Obox نمایش داده شده است وارد کنید."
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Error reading scale: %s"
+msgstr "خطا در خواندن ترازو: %s"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Error taking photo: %s"
+msgstr "خطا در گرفتن عکس: %s"
+
+#. module: obox
+#: model:ir.model.constraint,message:obox.constraint_obox_device_unique_identifier
+msgid "Every device connected to an Obox must have a unique identifier."
+msgstr "هر دستگاه متصل به Obox باید شناسه یکتا داشته باشد."
+
+#. module: obox
+#: model:ir.model,name:obox.model_printer_printer
+msgid "External Printer"
+msgstr "چاپگر خارجی"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/discover_obox.js:0
+msgid "Failed to pair Obox %s"
+msgstr "جفت‌سازی Obox %s ناموفق بود"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+msgid "Failed to perform the action on Obox"
+msgstr "انجام اقدام روی Obox ناموفق بود"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Failed to reach device"
+msgstr "دسترسی به دستگاه ناموفق بود"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_queue.py:0
+msgid "Failed to toggle remote debug"
+msgstr "تغییر وضعیت اشکال‌زدایی از راه دور ناموفق بود"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__finished_queue_ids
+msgid "Finished Actions"
+msgstr "اقدامات انجام‌شده"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:obox.field_obox_device__id
+#: model:ir.model.fields,field_description:obox.field_obox_obox__id
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__id
+#: model:ir.model.fields,field_description:obox.field_obox_queue__id
+#: model:ir.model.fields,field_description:obox.field_printer_printer__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__ip_address
+msgid "IP Address"
+msgstr "آدرس IP"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__identifier
+msgid "Identifier"
+msgstr "شناسه"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/pairing_code_dialog.js:0
+msgid "Invalid code."
+msgstr "کد نامعتبر است."
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__write_uid
+#: model:ir.model.fields,field_description:obox.field_obox_obox__write_uid
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__write_uid
+#: model:ir.model.fields,field_description:obox.field_obox_queue__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__write_date
+#: model:ir.model.fields,field_description:obox.field_obox_obox__write_date
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__write_date
+#: model:ir.model.fields,field_description:obox.field_obox_queue__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/printer.py:0
+msgid "Linked Obox device is not a printer"
+msgstr "دستگاه Obox پیوندشده چاپگر نیست"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__local_ip
+#: model:ir.model.fields,field_description:obox.field_obox_obox__local_ip
+msgid "Local IP"
+msgstr "IP محلی"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_status.js:0
+msgid "Local Network reachable"
+msgstr "شبکه محلی در دسترس است"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_status.js:0
+msgid "Local Network unreachable"
+msgstr "شبکه محلی در دسترس نیست"
+
+#. module: obox
+#: model:ir.ui.menu,name:obox.menu_obox_queue
+msgid "Logs"
+msgstr "گزارش‌ها"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_offline_connect_wizard_view_form
+msgid ""
+"Make sure your Obox is <b>powered on</b> and <b>connected to the same "
+"network</b> as this device.\n"
+"                    <br/>\n"
+"                    Then, close this window and retry, or fill in the "
+"details below to connect manually."
+msgstr ""
+"مطمئن شوید Obox شما <b>روشن</b> و <b>به همان شبکه‌ای متصل است</b> که این "
+"دستگاه به آن متصل است.\n"
+"                    <br/>\n"
+"                    سپس این پنجره را ببندید و دوباره تلاش کنید، یا جزئیات زیر "
+"را برای اتصال دستی وارد کنید."
+
+#. module: obox
+#: model:ir.ui.menu,name:obox.menu_obox_manage_printers
+msgid "Manage Printers"
+msgstr "مدیریت چاپگرها"
+
+#. module: obox
+#: model:res.groups,name:obox.group_obox_user
+msgid "Management of Obox devices"
+msgstr "مدیریت دستگاه‌های Obox"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/printer.py:0
+msgid "Must be an Obox printer"
+msgstr "باید یک چاپگر Obox باشد"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__name
+#: model:ir.model.fields,field_description:obox.field_obox_obox__name
+#: model:ir.model.fields,field_description:obox.field_obox_queue__name
+msgid "Name"
+msgstr "نام"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_device__connection_type__network
+msgid "Network"
+msgstr "شبکه"
+
+#. module: obox
+#: model:res.groups.privilege,placeholder:obox.privilege_obox
+msgid "No"
+msgstr "خیر"
+
+#. module: obox
+#: model_terms:ir.actions.act_window,help:obox.action_obox_list
+msgid "No Obox device found"
+msgstr "هیچ دستگاه Obox یافت نشد"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_form
+msgid "No payload available"
+msgstr "محتوای داده‌ای موجود نیست"
+
+#. module: obox
+#: model_terms:ir.actions.act_window,help:obox.action_obox_queue_list
+msgid "No recent action found"
+msgstr "هیچ اقدام اخیری یافت نشد"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_offline_connect_wizard_view_form
+msgid "ODO010000xx"
+msgstr "ODO010000xx"
+
+#. module: obox
+#: model:ir.actions.act_window,name:obox.action_obox_list
+#: model:ir.model,name:obox.model_obox_obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__obox_id
+#: model:ir.model.fields,field_description:obox.field_obox_queue__obox_id
+#: model:ir.model.fields.selection,name:obox.selection__printer_printer__type__obox
+#: model:ir.ui.menu,name:obox.menu_obox_obox
+#: model:ir.ui.menu,name:obox.menu_obox_root
+#: model:res.groups.privilege,name:obox.privilege_obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_form
+#: model_terms:ir.ui.view,arch_db:obox.view_obox_queue_search
+msgid "Obox"
+msgstr "Obox"
+
+#. module: obox
+#: model:ir.module.module,shortdesc:base.module_obox
+msgid "Obox - Odoo IoT management"
+msgstr "Obox - مدیریت IoT اودو"
+
+#. module: obox
+#: model:ir.model,name:obox.model_obox_device
+msgid "Obox Device"
+msgstr "دستگاه Obox"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_printer_printer__obox_device_id
+msgid "Obox Printer Device"
+msgstr "دستگاه چاپگر Obox"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_form
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_list
+#: model_terms:ir.ui.view,arch_db:obox.view_obox_queue_search
+msgid "Obox Queue"
+msgstr "صف Obox"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__serial_number
+#: model:ir.model.fields,field_description:obox.field_obox_queue__obox_serial_number
+msgid "Obox Serial Number"
+msgstr "شماره سریال Obox"
+
+#. module: obox
+#: model:ir.model.fields,help:obox.field_obox_queue__obox_id
+msgid "Obox id"
+msgstr "شناسه Obox"
+
+#. module: obox
+#: model:ir.actions.act_window,name:obox.action_obox_queue_list
+msgid "Obox queue"
+msgstr "صف Obox"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_queue.py:0
+msgid "Only one pending action of this type is allowed per device."
+msgstr "برای هر دستگاه فقط یک اقدام در انتظار از این نوع مجاز است."
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "PDF report"
+msgstr "گزارش PDF"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_obox__state__02_paired
+msgid "Paired"
+msgstr "جفت‌شده"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_obox__state__01_pairing
+msgid "Pairing"
+msgstr "در حال جفت‌سازی"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/pairing_code_dialog.xml:0
+msgid "Pairing Code"
+msgstr "کد جفت‌سازی"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__payload
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_form
+msgid "Payload"
+msgstr "محتوای داده"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__payload_length
+msgid "Payload Length"
+msgstr "طول محتوای داده"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_form
+msgid "Payload of the action will be displayed here if available."
+msgstr "در صورت وجود، محتوای داده اقدام در اینجا نمایش داده می‌شود."
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__status__pending
+msgid "Pending"
+msgstr "در انتظار"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__pending_queue_ids
+msgid "Pending Actions"
+msgstr "اقدامات در انتظار"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__pending_queue_count
+msgid "Pending Count"
+msgstr "تعداد در انتظار"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_device__type__printer
+msgid "Printer"
+msgstr "چاپگر"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__status__processing
+msgid "Processing"
+msgstr "در حال پردازش"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_obox.py:0
+msgid "Queue"
+msgstr "صف"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Receipt"
+msgstr "رسید"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.js:0
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__action_type__remote_debug
+msgid "Remote Debug"
+msgstr "اشکال‌زدایی از راه دور"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__remote_debug_enabled
+msgid "Remote Debug Enabled"
+msgstr "اشکال‌زدایی از راه دور فعال است"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_queue.py:0
+msgid "Remote debug is disabled"
+msgstr "اشکال‌زدایی از راه دور غیرفعال است"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_queue.py:0
+msgid "Remote debug is enabled"
+msgstr "اشکال‌زدایی از راه دور فعال است"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid ""
+"Remote debug is enabled, the owner of the token you provided has access to "
+"both your Obox\n"
+"                and local network. If this is unintended, click on "
+"\"Disable\" below."
+msgstr ""
+"اشکال‌زدایی از راه دور فعال است؛ صاحب توکنی که وارد کرده‌اید به Obox شما\n"
+"                و شبکه محلی‌تان دسترسی دارد. اگر این مورد ناخواسته است، روی «"
+"غیرفعال کردن» در پایین کلیک کنید."
+
+#. module: obox
+#: model:ir.model,name:obox.model_ir_actions_report
+msgid "Report Action"
+msgstr "اکشن گزارش"
+
+#. module: obox
+#: model:ir.ui.menu,name:obox.menu_obox_reporting_section
+msgid "Reporting"
+msgstr "گزارش‌گیری"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__action_type
+msgid "Request type"
+msgstr "نوع درخواست"
+
+#. module: obox
+#: model:ir.ui.menu,name:obox.menu_obox_reset_printers
+msgid "Reset Linked Printers"
+msgstr "بازنشانی چاپگرهای پیوندشده"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__action_type__restart
+msgid "Restart"
+msgstr "راه‌اندازی مجدد"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__result
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_form
+msgid "Result"
+msgstr "نتیجه"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_queue_view_form
+msgid "Result of the action will be displayed here."
+msgstr "نتیجه اقدام در اینجا نمایش داده می‌شود."
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__retry
+msgid "Retry"
+msgstr "تلاش مجدد"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_device__type__scale
+msgid "Scale"
+msgstr "ترازو"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Scale reads %skg"
+msgstr "ترازو %skg را نشان می‌دهد"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.xml:0
+msgid "Select test print type"
+msgstr "نوع چاپ آزمایشی را انتخاب کنید"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__serial_number
+msgid "Serial Number"
+msgstr "شماره سریال"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__services
+msgid "Services"
+msgstr "سرویس‌ها"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/obox_printer_handler.js:0
+msgid "Started printing operation on printer %s..."
+msgstr "عملیات چاپ روی چاپگر %s آغاز شد..."
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__state
+msgid "State"
+msgstr "وضعیت"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__status
+#: model_terms:ir.ui.view,arch_db:obox.view_obox_queue_search
+msgid "Status"
+msgstr "وضعیت"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.xml:0
+#: model:ir.model.fields.selection,name:obox.selection__obox_queue__action_type__test
+msgid "Test"
+msgstr "آزمایش"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+msgid "Test Connection"
+msgstr "آزمایش اتصال"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Test print failed: %s"
+msgstr "چاپ آزمایشی ناموفق بود: %s"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "Test print successful"
+msgstr "چاپ آزمایشی با موفقیت انجام شد"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_action_button.js:0
+msgid ""
+"This action will scan for any new devices connected to the Obox. It can take "
+"up to a minute to complete."
+msgstr ""
+"این اقدام دستگاه‌های جدید متصل به Obox را جست‌وجو می‌کند. انجام آن ممکن است تا "
+"یک دقیقه طول بکشد."
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+#: model:ir.model.fields,field_description:obox.field_obox_obox__token
+#: model:ir.model.fields,field_description:obox.field_obox_offline_connect_wizard__token
+msgid "Token"
+msgstr "توکن"
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_queue.py:0
+msgid "Token is invalid"
+msgstr "توکن نامعتبر است"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/client_actions/offline_connect_wizard.js:0
+msgid ""
+"Too many wrong codes. Open the manual pairing on the Obox again, then retry."
+msgstr ""
+"تعداد کدهای اشتباه بیش از حد مجاز است. جفت‌سازی دستی را دوباره روی Obox باز "
+"کنید و سپس دوباره تلاش کنید."
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_device__type
+#: model:ir.model.fields,field_description:obox.field_printer_printer__type
+msgid "Type"
+msgstr "نوع"
+
+#. module: obox
+#: model:ir.model.fields.selection,name:obox.selection__obox_device__connection_type__usb
+msgid "USB"
+msgstr "USB"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_queue__uuid
+msgid "UUID"
+msgstr "UUID"
+
+#. module: obox
+#: model:ir.actions.act_window,name:obox.action_obox_offline_connect_offline
+#: model_terms:ir.ui.view,arch_db:obox.obox_offline_connect_wizard_view_form
+msgid "We couldn't automatically pair your Obox"
+msgstr "جفت‌سازی خودکار Obox شما ممکن نشد"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_status.js:0
+msgid "WebSocket connected"
+msgstr "WebSocket متصل شد"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_status.js:0
+msgid "WebSocket disconnected"
+msgstr "اتصال WebSocket قطع شد"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__external_websocket_channel
+msgid "Websocket Channel for the device"
+msgstr "کانال WebSocket برای دستگاه"
+
+#. module: obox
+#: model:ir.model.fields,field_description:obox.field_obox_obox__internal_websocket_channel
+msgid "Websocket Channel within Odoo"
+msgstr "کانال WebSocket درون اودو"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid ""
+"You can enable remote debug on your Obox by providing a Tailscale token."
+msgstr ""
+"می‌توانید با وارد کردن یک توکن Tailscale، اشکال‌زدایی از راه دور را روی Obox "
+"خود فعال کنید."
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/test_obox_device.js:0
+msgid "ZPL label"
+msgstr "برچسب ZPL"
+
+#. module: obox
+#: model_terms:ir.ui.view,arch_db:obox.obox_device_view_kanban
+msgid "connection_type"
+msgstr "نوع اتصال"
+
+#. module: obox
+#. odoo-javascript
+#: code:addons/obox/static/src/widgets/obox_remote_debug.xml:0
+msgid ""
+"it enables remote access to your local network to the owner of the token."
+msgstr "این کار دسترسی راه دور به شبکه محلی شما را برای صاحب توکن فعال می‌کند."
+
+#. module: obox
+#. odoo-python
+#: code:addons/obox/models/obox_obox.py:0
+msgid "obox_id"
+msgstr "obox_id"

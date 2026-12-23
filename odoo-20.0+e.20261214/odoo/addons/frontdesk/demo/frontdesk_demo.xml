@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="base.user_demo" model="res.users">
+            <field name="group_ids" eval="[
+                (3, ref('frontdesk.frontdesk_group_user')),
+                (3, ref('frontdesk.frontdesk_group_administrator')),
+            ]"/>
+        </record>
+
+        <record id="base.default_user_group" model="res.groups">
+            <field name="implied_ids" eval="[(4, ref('frontdesk.frontdesk_group_administrator'))]"/>
+        </record>
+    </data>
+    <data noupdate="0">
+        <!-- Stations -->
+        <record model="frontdesk.frontdesk" id="frontdesk_frontdesk_1">
+            <field name="name">Frontdesk</field>
+            <field name="responsible_ids" eval="[(4, ref('base.user_admin'))]"/>
+            <field name="self_check_in">True</field>
+            <field name="host_selection">True</field>
+            <field name="host_ids" eval="[(6, 0, [ref('hr.employee_qdp'), ref('hr.employee_ngh'), ref('hr.employee_mit')])]"/>
+            <field name="auto_checkout_hours">1.0</field>
+            <field name="description" type="html">
+                <p>Enjoy our Wi-fi!</p>
+                <p>
+                    <span>Connect with:- my company</span>
+                    <br/>
+                    <span>Password:- My@1234</span>
+                </p>
+            </field>
+            <field name="privacy_notice">We respect your privacy and protect your data.</field>
+            <field name="privacy_notice_details">Who We Are
+YourCompany (“we,” “us,” “our”) is the data controller responsible for your personal data. Our registered address is 123 Example Street, Sample City, 00000.
+
+Data We Collect
+When you register at our front desk, we collect your name and phone number. We do not collect any other personal information through this registration.
+
+How We Use Your Data
+We use your name and phone number to record your visit, notify the person you are visiting of your arrival, contact you if needed during your visit (for example, for safety or security reasons), and meet our legal and security obligations. We do not use your data for marketing.
+
+Legal Basis for Processing
+We process your data based on our legitimate interests in managing site access and ensuring the safety and security of our premises, visitors, and staff.
+
+Sharing Your Data
+We do not sell your personal data. Your information is accessible only to authorized reception and security staff. We may share it with trusted service providers who host our visitor management system under contract, or with authorities where required by law, for example in an emergency or investigation.
+
+Storage and Security
+Your data is stored in a secure visitor management system with access restricted to authorized personnel. We use encryption and access controls to protect it against unauthorized access, loss, or misuse.
+
+Your Rights
+Depending on where you live, you may have the right to access, correct, or delete your data, to object to or restrict its processing, and to lodge a complaint with your local data protection authority. To exercise these rights, ask at the front desk or contact us using the details below. We respond within 30 days.
+
+Providing Your Data
+Providing your name and phone number is required to enter our premises. If you choose not to provide it, we may be unable to grant you access.
+
+Changes to This Notice
+We may update this notice from time to time. The latest version is always available at the front desk.
+
+Contact Us
+YourCompany
+Email: info@yourcompany.com
+</field>
+        </record>
+
+        <!-- Visitors  -->
+        <record model="frontdesk.visitor" id="frontdesk_visitor_1">
+            <field name="name">John Smith</field>
+            <field name="phone">(644)-169-1353</field>
+            <field name="email">johnsmith@example.com</field>
+            <field name="check_in" eval="datetime.now()"/>
+            <field name="host_id" ref="hr.employee_qdp"/>
+            <field name="company">Smith LLP</field>
+            <field name="station_id" ref="frontdesk.frontdesk_frontdesk_1"/>
+        </record>
+    </data>
+</odoo>

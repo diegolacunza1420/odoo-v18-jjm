@@ -1,0 +1,8 @@
+.o-mail-Composer {
+    --mail-Composer-bg: #{mix($white, $o-webclient-background-color, 15%)};
+    --mail-Composer-inputContainerUnfocusedBorderOpacity: .15;
+}
+
+.o-mail-Composer-actions {
+    --mail-Composer-actionHoverColor: white;
+}

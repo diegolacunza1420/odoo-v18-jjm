@@ -1,0 +1,585 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * account_base_import
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:52+0000\n"
+"PO-Revision-Date: 2026-12-12 17:33+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"account_base_import/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: account_base_import
+#: model:ir.module.module,description:base.module_account_base_import
+msgid ""
+"\n"
+"Accounting Import\n"
+"==================\n"
+msgstr ""
+"\n"
+"ورود اطلاعات حسابداری\n"
+"==================\n"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.res_config_settings_import_view_form
+msgid "<span class=\"text-muted ms-1\">(end of year balances)</span>"
+msgstr "<span class=\"text-muted ms-1\">(مانده‌های پایان سال)</span>"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.res_config_settings_import_view_form
+msgid "<span class=\"text-muted ms-1\">(for full history)</span>"
+msgstr "<span class=\"text-muted ms-1\">(برای سابقه کامل)</span>"
+
+#. module: account_base_import
+#: model:ir.model,name:account_base_import.model_account_account
+msgid "Account"
+msgstr "حساب"
+
+#. module: account_base_import
+#: model:ir.model,name:account_base_import.model_account_import_summary
+msgid "Account import summary view"
+msgstr "نمای خلاصه ورود اطلاعات حسابداری"
+
+#. module: account_base_import
+#: model:ir.module.module,shortdesc:base.module_account_base_import
+msgid "Accounting Import"
+msgstr "ورودی حسابداری"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_guide.js:0
+#: model:ir.actions.client,name:account_base_import.action_open_import_guide
+msgid "Accounting Import Guide"
+msgstr "دستورالعمل واردکردن سند حسابداری"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Accounting Import Options"
+msgstr "گزینه‌های ورود اطلاعات حسابداری"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.res_config_settings_import_view_form
+msgid "Accounting import"
+msgstr "ورود اطلاعات حسابداری"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_action.js:0
+msgid "Assets"
+msgstr "دارایی‌ها"
+
+#. module: account_base_import
+#: model:ir.model,name:account_base_import.model_base_import_import
+msgid "Base Import"
+msgstr "وارد کردن پایه"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_action.js:0
+#: model:ir.actions.act_window,name:account_base_import.action_open_coa_setup
+msgid "Chart of Accounts"
+msgstr "جدول حساب ها"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.res_config_settings_import_view_form
+msgid "Choose how you want to setup your CoA"
+msgstr "روش راه‌اندازی CoA خود را انتخاب کنید"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_action.js:0
+msgid "Customers"
+msgstr "مشتریان"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_action.js:0
+msgid "Depreciation Models"
+msgstr "مدل‌های استهلاک"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_account__display_name
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__display_name
+#: model:ir.model.fields,field_description:account_base_import.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:account_base_import.field_base_import_import__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Download"
+msgstr "دانلود"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Excel Import"
+msgstr "وارد کردن فایل اکسل"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"Export the masters and the transactions of your company from Tally in XML.\n"
+"                            Use the"
+msgstr ""
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "FEC"
+msgstr "FEC"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "FEC Import module"
+msgstr "ماژول وارد کردن FEC"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_account__id
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__id
+#: model:ir.model.fields,field_description:account_base_import.field_account_move_line__id
+#: model:ir.model.fields,field_description:account_base_import.field_base_import_import__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.res_config_settings_import_view_form
+#: model_terms:ir.ui.view,arch_db:account_base_import.view_account_base_import_list
+#: model_terms:ir.ui.view,arch_db:account_base_import.view_account_setup_base_import_list
+msgid "Import"
+msgstr "ورود"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+#: model:ir.actions.client,name:account_base_import.action_asset_import
+msgid "Import Assets"
+msgstr "وارد کردن دارایی‌ها"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import Assets & Depreciation Models"
+msgstr "وارد کردن دارایی‌ها و مدل‌های استهلاک"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+#: model:ir.actions.client,name:account_base_import.action_account_import
+msgid "Import Chart of Accounts"
+msgstr "وارد کردن جدول حساب‌ها"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import CoA"
+msgstr "وارد کردن CoA"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import Contacts"
+msgstr "وارد کردن مخاطبین"
+
+#. module: account_base_import
+#: model:ir.actions.client,name:account_base_import.action_depreciation_model_import
+msgid "Import Depreciation Model"
+msgstr "وارد کردن مدل استهلاک"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import Depreciation Models"
+msgstr "وارد کردن مدل‌های استهلاک"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+#: model:ir.actions.client,name:account_base_import.action_account_move_line_import
+msgid "Import Journal Items"
+msgstr "وارد کردن آیتم‌های دفتر روزنامه"
+
+#. module: account_base_import
+#: model:ir.actions.client,name:account_base_import.action_partner_import
+msgid "Import Partners"
+msgstr "وارد کردن همکاران"
+
+#. module: account_base_import
+#. odoo-python
+#: code:addons/account_base_import/wizard/account_import_summary.py:0
+msgid "Import Summary"
+msgstr "خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__import_summary_account_ids
+msgid "Import Summary Account"
+msgstr "حساب خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__import_summary_journal_ids
+msgid "Import Summary Journal"
+msgstr "دفتر روزنامه خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__import_summary_move_ids
+msgid "Import Summary Move"
+msgstr "سند خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__import_summary_name
+msgid "Import Summary Name"
+msgstr "نام خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__import_summary_partner_ids
+msgid "Import Summary Partner"
+msgstr "همکار خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__import_summary_tax_ids
+msgid "Import Summary Tax"
+msgstr "مالیات خلاصه ورود اطلاعات"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import contacts"
+msgstr "وارد کردن مخاطبین"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import customers or suppliers (partners) and their contacts using a"
+msgstr "وارد کردن مشتریان یا فروشندگان (همکاران) و مخاطبین آن‌ها با استفاده از"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Import the Chart of Accounts and initial balances using a"
+msgstr "وارد کردن جدول حساب‌ها و مانده‌های اولیه با استفاده از"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"Import your fixed assets and their opening depreciation values or "
+"depreciation models using a"
+msgstr ""
+"وارد کردن دارایی‌های ثابت و ارزش استهلاک اولیه آن‌ها یا مدل‌های استهلاک با "
+"استفاده از"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "Imported Data"
+msgstr "داده‌های وارد شده"
+
+#. module: account_base_import
+#: model:ir.module.module,summary:base.module_account_base_import
+msgid "Improved Import in Accounting"
+msgstr "بهبود ورود اطلاعات در حسابداری"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_guide.js:0
+msgid "Install a module"
+msgstr "نصب یک ماژول"
+
+#. module: account_base_import
+#: model:ir.model,name:account_base_import.model_account_move_line
+msgid "Journal Item"
+msgstr "آیتم روزنامه"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/js/account_import_action.js:0
+msgid "Journal Items"
+msgstr "آیتم های روزنامه"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: account_base_import
+#: model:ir.model.fields,field_description:account_base_import.field_account_import_summary__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"Most accounting software in Europe support exporting SAF-T file for audit "
+"purposes.\n"
+"                            Use the"
+msgstr ""
+"بیشتر نرم‌افزارهای حسابداری در اروپا از خروجی گرفتن فایل SAF-T برای حسابرسی "
+"پشتیبانی می‌کنند. از"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"Most accounting software in France support exporting FEC file for audit "
+"purposes.\n"
+"                            Use the"
+msgstr ""
+"بیشتر نرم‌افزارهای حسابداری در فرانسه از خروجی گرفتن فایل FEC برای حسابرسی "
+"پشتیبانی می‌کنند. از"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "No data was imported."
+msgstr "هیچ داده‌ای وارد نشد."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Optional, but useful to import open receivables & payables using a"
+msgstr ""
+"اختیاری، اما برای وارد کردن حساب‌های دریافتنی و پرداختنی باز مفید است؛ با "
+"استفاده از"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+#: model_terms:ir.ui.view,arch_db:account_base_import.res_config_settings_import_view_form
+msgid "Review Manually"
+msgstr "مرور دستی"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "SAF-T"
+msgstr "SAF-T"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "SAF-T Import module"
+msgstr "ماژول وارد کردن SAF-T"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "SIE 4 Import module"
+msgstr "ماژول وارد کردن SIE 4"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "SIE 4/5"
+msgstr "SIE 4/5"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "SIE 5 Import module"
+msgstr "ماژول وارد کردن SIE 5"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Tally"
+msgstr ""
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Tally Import module"
+msgstr ""
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"The SIE standard file format is very common in Sweden for several purposes "
+"such as auditing, importing and exporting data\n"
+"                            from and to other accounting applications. Odoo "
+"support importing data from both type 4 and 5 of SIE."
+msgstr ""
+"فرمت فایل استاندارد SIE در سوئد برای مقاصد مختلفی مانند حسابرسی و ورود و "
+"خروج داده به/از سایر نرم‌افزارهای حسابداری بسیار رایج است. اودو از وارد کردن "
+"داده‌های هر دو نوع ۴ و ۵ SIE پشتیبانی می‌کند."
+
+#. module: account_base_import
+#. odoo-python
+#: code:addons/account_base_import/models/account_move_line.py:0
+msgid "The import file is missing the following required columns: %s"
+msgstr "فایل وارد شده فاقد ستون‌های مورد نیاز زیر است: %s"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"Tip: we recommend importing your initial balances using the Chart of Account "
+"import. Only use the Journal Items import for unreconciled entries in your "
+"Payable and Receivable Accounts."
+msgstr ""
+"نکته: توصیه می‌کنیم ترازهای اولیه‌ی خود را با استفاده از نمودار وارد کردن "
+"حساب، وارد کنید. تنها از آیتم‌های دفتر روزنامه برای اسناد تطبیق داده نشده در "
+"حساب‌های دریافتی و پرداختی خود استفاده کنید."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Use predefined format to import your data faster."
+msgstr ""
+"برای وارد کردن سریع‌تر داده‌ها، از فرمت‌های از پیش تعریف‌شده استفاده کنید."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "Use templates to import CSV or Excel for your accounting setup."
+msgstr ""
+"برای راه‌اندازی حسابداری، از قالب‌ها برای وارد کردن فایل CSV یا اکسل استفاده "
+"کنید."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"We will setup your charts of accounts and the history of journal entries, "
+"that will stay in draft."
+msgstr ""
+"جدول حساب‌ها و تاریخچه اسناد حسابداری شما را راه‌اندازی می‌کنیم؛ این اسناد در "
+"وضعیت پیش‌نویس باقی می‌مانند."
+
+#. module: account_base_import
+#. odoo-python
+#: code:addons/account_base_import/models/account_account.py:0
+msgid ""
+"You must provide both the `code_mapping_ids/company_id` and the "
+"`code_mapping_ids/code` columns."
+msgstr ""
+"باید هر دو ستون code_mapping_ids/company_id و code_mapping_ids/code را ارائه "
+"کنید."
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "accounts imported"
+msgstr "حساب وارد شد"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"is required to import the SIE 4 files.\n"
+"                                    By design, it's also backward compatible "
+"with previous SIE versions (version 1 up to 3).\n"
+"                                    This import will not validate the "
+"correctness of the file."
+msgstr ""
+"برای وارد کردن فایل‌های SIE 4 الزامی است.\n"
+"این ماژول طوری طراحی شده که با نسخه‌های قبلی SIE (نسخه ۱ تا ۳) نیز سازگار "
+"باشد.\n"
+"این فرایند ورود، صحت فایل را بررسی نمی‌کند."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"is required to import the SIE 5 and SIE 5 entry files.\n"
+"                                    For general SIE 5, we will set up your "
+"charts of accounts balances, journals, partners, and the history of journal "
+"entries\n"
+"                                    (journals data must be present in the "
+"file).\n"
+"                                    For the SIE 5 entry, only entries and "
+"partners will be created, the rest must already be present in the system."
+msgstr ""
+"برای وارد کردن فایل‌های SIE 5 و SIE 5 entry الزامی است.\n"
+"برای SIE 5 عمومی، جدول حساب‌ها، مانده‌ها، دفاتر روزنامه، همکاران و تاریخچه "
+"اسناد حسابداری شما را راه‌اندازی می‌کنیم (داده‌های دفاتر روزنامه باید در فایل "
+"موجود باشد).\n"
+"برای SIE 5 entry، فقط اسناد و همکاران ایجاد می‌شوند و بقیه موارد باید از قبل "
+"در سیستم موجود باشند."
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "journals imported"
+msgstr "دفتر روزنامه وارد شد"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "moves imported"
+msgstr "سند حسابداری وارد شد"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "or"
+msgstr "یا"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "partners imported"
+msgstr "همکار وارد شد"
+
+#. module: account_base_import
+#: model_terms:ir.ui.view,arch_db:account_base_import.account_import_summary_form
+msgid "taxes imported"
+msgstr "مالیات وارد شد"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "template"
+msgstr "قالب"
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "template."
+msgstr "قالب."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"to import the FEC file. We will setup your charts of accounts and the "
+"history of journal entries."
+msgstr ""
+"برای وارد کردن فایل FEC استفاده کنید. جدول حساب‌ها و تاریخچه اسناد حسابداری "
+"شما را راه‌اندازی می‌کنیم."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid "to import the SAF-T file."
+msgstr "برای وارد کردن فایل SAF-T استفاده کنید."
+
+#. module: account_base_import
+#. odoo-javascript
+#: code:addons/account_base_import/static/src/xml/account_import.xml:0
+msgid ""
+"to import them. We will setup your charts of accounts, your partners, the "
+"opening balances and the history of journal entries."
+msgstr ""
+
+#~ msgid "Initial Setup"
+#~ msgstr "راه‌اندازی اولیه"

@@ -1,0 +1,2959 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * timesheet_grid
+#
+# Translators:
+# Pernille Kristensen <pernillekristensen1994@gmail.com>, 2022
+# Sanne Kristensen <sanne@vkdata.dk>, 2022
+# Mads Søndergaard, 2022
+# Martin Trigaux, 2022
+# lhmflexerp <lhm@flexerp.dk>, 2022
+# Mads Søndergaard, 2022
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# "Kira Petersen François (peti)" <peti@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 17:45+0000\n"
+"PO-Revision-Date: 2026-12-07 18:11+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"timesheet_grid/da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: timesheet_grid
+#: model:ir.module.module,description:base.module_timesheet_grid
+msgid ""
+"\n"
+"* Timesheet submission and validation\n"
+"* Activate grid view for timesheets\n"
+msgstr ""
+"\n"
+"* Indsendelse og validering af tidsregistreringer\n"
+"* Aktivér gittervisning for tidsregistreringer\n"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid " from %(people)s"
+msgstr " fra %(people)s"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid " to %(people)s"
+msgstr " til %(people)s"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "\" since"
+msgstr "\" siden"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "\"Test Connection\""
+msgstr "\"Test forbindelse\""
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/utils/timer.js:0
+msgid "%(hours)sh %(minutes)sm"
+msgstr "%(hours)sh %(minutes)sm"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/utils/timer.js:0
+msgid "%(minutes)sm"
+msgstr "%(minutes)sm"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "%(person1)s, %(person2)s, and %(count)s more"
+msgstr "%(person1)s, %(person2)s og %(count)s mere"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "'Install ActivityWatch'"
+msgstr "'Installér ActivityWatch'"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "(Step"
+msgstr "(Trin"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "(example)"
+msgstr "(eksempel)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "(recommended)"
+msgstr "(anbefalet)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "(required)"
+msgstr "(påkrævet)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "/ No Task"
+msgstr "/ Ingen opgave"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "07m"
+msgstr "07m"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "12m"
+msgstr "12m"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "1h 21m"
+msgstr "1h 21m"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "2h 22m"
+msgstr "2h 22m"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "42m"
+msgstr "42m"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Add a description</b> <br/> <i>Briefly summarize your activity, e.g., "
+"\"Meeting with the customer.\"</i>"
+msgstr ""
+"<b>Tilføj en beskrivelse</b> <br/> <i>Opsummér kort din aktivitet, f.eks. "
+"\"Møde med kunden.\"</i>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Add time in the Grid view</b> <br/> <i>Click a cell to enter hours. Press "
+"Tab or Enter to navigate easily.</i>"
+msgstr ""
+"<b>Tilføj tid i gittervisningen</b> <br/> <i>Klik på en celle for at "
+"indtaste timer. Tryk på Tab eller Enter for at navigere.</i>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Create the timesheet</b> <br/> <i>Once saved, the timer automatically "
+"restarts for your next activity.</i>"
+msgstr ""
+"<b>Opret tidsregistreringen</b> <br/> <i>Når den er gemt, starter timeren "
+"automatisk igen til din næste aktivitet.</i>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Select a project</b> <br/> <i>Choose the relevant project, such as a "
+"customer or team project.</i>"
+msgstr ""
+"<b>Vælg et projekt</b> <br/> <i>Vælg det relevante projekt, f.eks. et kunde- "
+"eller teamprojekt.</i>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Start managing your timesheets</b> <br/> <i>Everything you track begins "
+"here.</i>"
+msgstr ""
+"<b>Kom i gang med dine tidsregistreringer</b> <br/> <i>Alt, hvad du "
+"registrerer, starter her.</i>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Start your session</b> <br/> <i>A session must be running to log a "
+"timesheet.</i>"
+msgstr ""
+"<b>Start din session</b> <br/> <i>En session skal være i gang, før du kan "
+"registrere tid.</i>"
+
+#. module: timesheet_grid
+#: model_terms:digest.tip,tip_description:timesheet_grid.digest_tip_timesheet_grid_0
+msgid "<b>Tip: Let the Timesheets Assistant do the hard work</b>"
+msgstr "<b>Tip: Lad tidsregistreringsassistenten gøre det hårde arbejde</b>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/tours/timesheet_grid.js:0
+msgid ""
+"<b>Use the timer to track your activities</b> <br/> <i>Start the timer, then "
+"log a timesheet when your activity ends. It restarts automatically for the "
+"next task.</i>"
+msgstr ""
+"<b>Brug timeren til at registrere dine aktiviteter</b> <br/> <i>Start "
+"timeren, og registrér tiden, når aktiviteten er slut. Den starter automatisk "
+"igen til næste opgave.</i>"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid "<span class=\"col-auto ms-2\">min</span>"
+msgstr "<span class=\"col-auto ms-2\">min.</span>"
+
+#. module: timesheet_grid
+#: model_terms:web_tour.tour,rainbow_man_message:timesheet_grid.timesheet_tour
+msgid ""
+"<span><b>You're all set!</b>\n"
+"            <br>\n"
+"            <i>You're ready to track your time like a pro.</i>\n"
+"        </span>"
+msgstr ""
+"<span><b>Du er klar!</b> <br> <i>Nu kan du registrere din tid som en "
+"professionel.</i> </span>"
+
+#. module: timesheet_grid
+#: model:mail.template,body_html:timesheet_grid.mail_template_timesheet_reminder_user
+msgid ""
+"<t>\n"
+"<t t-set=\"timesheet_hours\" t-value=\"ctx.get('timesheet_hours', 0)\"></t>\n"
+"<t t-set=\"working_hours\" t-value=\"ctx.get('working_hours', 0)\"></t>\n"
+"Hello <t t-out=\"object.name or ''\">Abigail Peterson</t>,<br><br>\n"
+"This is a friendly reminder to log your hours for the following period: <t t-"
+"out=\"ctx.get('date_start') or ''\">05/05/2021</t> <i class=\"oi\" data-"
+"icon=\"east\"></i> <t t-out=\"ctx.get('date_stop') or ''\">05/06/2021</t>.\n"
+"For the time being, you <t t-if=\"timesheet_hours != 0\">only</t> logged <t "
+"t-out=\"'%d' %int(timesheet_hours)\">2</t><t t-if=\"timesheet_hours % 1 != "
+"0\" t-out=\"':%02d' % (round(timesheet_hours % 1 * 60))\">:30</t> hours on "
+"the <t t-out=\"'%d' %int(working_hours)\">8</t><t t-if=\"working_hours % 1 !"
+"= 0\" t-out=\"':%02d' % (round(working_hours % 1 * 60))\">:30</t> requested."
+"<br>\n"
+"<div t-if=\"ctx.get('action_url')\" style=\"margin: 16px 0px 16px 0px;\">\n"
+"    <a t-att-href=\"ctx.get('action_url')\" t-attf-style=\"background-color: "
+"{{object.company_id.email_secondary_color or '#875A7B'}};; padding: 8px 16px "
+"8px 16px; text-decoration: none; color: "
+"{{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 5px; "
+"font-size: 13px;\">Fill in your timesheet</a>\n"
+"</div>\n"
+"<br>Thank you,<br>\n"
+"<t t-if=\"user.signature\">\n"
+"    <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"><t t-"
+"out=\"user.signature or ''\">Mitchell Admin</t></div>\n"
+"</t>\n"
+"            </t>"
+msgstr ""
+"<t> <t t-set=\"timesheet_hours\" t-value=\"ctx.get('timesheet_hours', 0)\"></"
+"t> <t t-set=\"working_hours\" t-value=\"ctx.get('working_hours', 0)\"></t> "
+"Hej <t t-out=\"object.name or ''\">Abigail Peterson</t>,<br><br> Dette er en "
+"venlig påmindelse om at registrere dine timer for perioden: <t t-"
+"out=\"ctx.get('date_start') or ''\">05/05/2021</t> <i class=\"oi\" data-"
+"icon=\"east\"></i> <t t-out=\"ctx.get('date_stop') or ''\">05/06/2021</t>. "
+"Indtil videre har du <t t-if=\"timesheet_hours != 0\">kun</t> registreret <t "
+"t-out=\"'%d' %int(timesheet_hours)\">2</t><t t-if=\"timesheet_hours % 1 != "
+"0\" t-out=\"':%02d' % (round(timesheet_hours % 1 * 60))\">:30</t> timer ud "
+"af de forventede <t t-out=\"'%d' %int(working_hours)\">8</t><t t-"
+"if=\"working_hours % 1 != 0\" t-out=\"':%02d' % (round(working_hours % 1 * "
+"60))\">:30</t>.<br> <div t-if=\"ctx.get('action_url')\" style=\"margin: 16px "
+"0px 16px 0px;\"> <a t-att-href=\"ctx.get('action_url')\" t-attf-"
+"style=\"background-color: {{object.company_id.email_secondary_color or "
+"'#875A7B'}};; padding: 8px 16px 8px 16px; text-decoration: none; color: "
+"{{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 5px; "
+"font-size: 13px;\">Udfyld din tidsregistrering</a> </div> <br>Tak,<br> <t t-"
+"if=\"user.signature\"> <div data-o-mail-quote=\"1\">--<br data-o-mail-"
+"quote=\"1\"><t t-out=\"user.signature or ''\">Mitchell Admin</t></div> </t> "
+"</t>"
+
+#. module: timesheet_grid
+#: model:mail.template,body_html:timesheet_grid.mail_template_timesheet_reminder
+msgid ""
+"<t>\n"
+"Hello <t t-out=\"object.name or ''\">Abigail Peterson</t>,<br><br>\n"
+"This is a friendly reminder to approve your team's timesheets for the "
+"following period: <t t-out=\"ctx.get('date_start') or ''\">05/05/2021</t> - "
+"<t t-out=\"ctx.get('date_stop') or ''\">06/05/2021</t>.<br>\n"
+"<div t-if=\"ctx.get('action_url')\" style=\"margin: 16px 0px 16px 0px;\">\n"
+"    <a t-att-href=\"ctx.get('action_url')\" t-attf-style=\"background-color: "
+"{{object.company_id.email_secondary_color or '#875A7B'}}; padding: 8px 16px "
+"8px 16px; text-decoration: none; color: "
+"{{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 5px; "
+"font-size: 13px;\">Validate the Timesheets</a>\n"
+"</div>\n"
+"<br>Thank you,<br>\n"
+"<t t-if=\"user.signature\">\n"
+"    <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"><t t-"
+"out=\"user.signature or ''\">Mitchell Admin</t></div>\n"
+"</t>\n"
+"            </t>"
+msgstr ""
+"<t> Hej <t t-out=\"object.name or ''\">Abigail Peterson</t>,<br><br> Dette "
+"er en venlig påmindelse om at godkende dit teams tidsregistreringer for "
+"perioden: <t t-out=\"ctx.get('date_start') or ''\">05/05/2021</t> - <t t-"
+"out=\"ctx.get('date_stop') or ''\">06/05/2021</t>.<br> <div t-"
+"if=\"ctx.get('action_url')\" style=\"margin: 16px 0px 16px 0px;\"> <a t-att-"
+"href=\"ctx.get('action_url')\" t-attf-style=\"background-color: "
+"{{object.company_id.email_secondary_color or '#875A7B'}}; padding: 8px 16px "
+"8px 16px; text-decoration: none; color: "
+"{{object.company_id.email_primary_color or '#FFFFFF'}}; border-radius: 5px; "
+"font-size: 13px;\">Validér tidsregistreringerne</a> </div> <br>Tak,<br> <t t-"
+"if=\"user.signature\"> <div data-o-mail-quote=\"1\">--<br data-o-mail-"
+"quote=\"1\"><t t-out=\"user.signature or ''\">Mitchell Admin</t></div> </t> "
+"</t>"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "A document being written, scrolling"
+msgstr "Et dokument, der bliver skrevet, ruller"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "A terminal with code scrolling by"
+msgstr "En terminal, hvor kode ruller forbi"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "A video call with a participant on screen"
+msgstr "Et videoopkald med en deltager på skærmen"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_res_groups
+msgid "Access Groups"
+msgstr "Adgangsgrupper"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__active
+msgid "Active"
+msgstr "Aktiv"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "ActivityWatch"
+msgstr "ActivityWatch"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_aw_rule
+msgid "ActivityWatch Browser URL Rule"
+msgstr "ActivityWatch-regel for browser-URL"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "ActivityWatch is installed, but needs configuration."
+msgstr "ActivityWatch er installeret, men skal konfigureres."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/by_project/by_project.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "Add"
+msgstr "Tilføj"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/hooks/use_aw_suggestions_draggable.js:0
+msgid "Add %s suggestions"
+msgstr "Tilføj %s forslag"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+msgid "Advanced"
+msgstr "Avanceret"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "After installing ActivityWatch, a restart may be required."
+msgstr ""
+"Efter installation af ActivityWatch kan det være nødvendigt at genstarte."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"After restarting or logging back in, open the Assistant again to continue "
+"setup."
+msgstr ""
+"Når du har genstartet eller logget ind igen, skal du åbne assistenten igen "
+"for at fortsætte opsætningen."
+
+#. module: timesheet_grid
+#: model:ir.ui.menu,name:timesheet_grid.menu_timesheet_grid_validate_all_timesheets
+msgid "All Timesheets"
+msgstr "Alle tidsregistreringer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Allow Browser Access"
+msgstr "Tillad browseradgang"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Already installed? Make sure ActivityWatch is running, and enable “Apps on "
+"Device” in your browser settings."
+msgstr ""
+"Allerede installeret? Sørg for, at ActivityWatch kører, og slå \"Apps på "
+"enheden\" til i browserens indstillinger."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__always_active
+msgid "Always Active"
+msgstr "Altid aktiv"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_account_analytic_line__amount
+msgid "Amount"
+msgstr "Beløb"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "An inbox, with a message opening"
+msgstr "En indbakke, hvor en besked åbnes"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "Analytisk linje"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Animated illustration showing toggle for Apps on Device permission"
+msgstr "Animeret illustration af knappen til tilladelsen Apps på enheden"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+msgid "Applicability"
+msgstr "Anvendelse"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__applies_to
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_search
+msgid "Applies To"
+msgstr "Gælder for"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__reminder_allow
+msgid "Approver Reminder"
+msgstr "Påmindelse til godkendere"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__reminder_interval
+msgid "Approver Reminder Frequency"
+msgstr "Påmindelsesinterval for godkendere"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_search
+msgid "Archived"
+msgstr "Arkiveret"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+msgid "Assignment"
+msgstr "Tildeling"
+
+#. module: timesheet_grid
+#: model:ir.ui.menu,name:timesheet_grid.menu_activitywatch_sync
+msgid "Assistant"
+msgstr "Assistent"
+
+#. module: timesheet_grid
+#: model:ir.actions.client,name:timesheet_grid.action_aw_local_config
+msgid "Assistant Local Rules"
+msgstr "Lokale assistentregler"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+msgid "Assistant Rule"
+msgstr "Assistentregel"
+
+#. module: timesheet_grid
+#: model:ir.actions.act_window,name:timesheet_grid.action_aw_rule
+#: model:ir.ui.menu,name:timesheet_grid.menu_aw_rule
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_kanban
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_search
+msgid "Assistant Rules"
+msgstr "Assistentregler"
+
+#. module: timesheet_grid
+#: model_terms:digest.tip,tip_description:timesheet_grid.digest_tip_timesheet_grid_0
+msgid ""
+"Automatically track your device activity and convert it into timesheets — "
+"while keeping your data private."
+msgstr ""
+"Registrér automatisk aktiviteten på din enhed, og omdan den til "
+"tidsregistreringer – uden at dine data forlader enheden."
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid ""
+"Automatically track your device activity and turn it into timesheets. Your "
+"data remains private."
+msgstr ""
+"Registrér automatisk aktiviteten på din enhed, og omdan den til "
+"tidsregistreringer. Dine data forbliver private."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Available on Windows and Ubuntu-based Linux only. Support for other "
+"platforms is coming soon."
+msgstr ""
+"Kun tilgængelig på Windows og Ubuntu-baseret Linux. Understøttelse af andre "
+"platforme kommer snart."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Away"
+msgstr "Væk"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Bill 22% more of your time"
+msgstr "Fakturér 22 % mere af din tid"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Browser Permission Prompt"
+msgstr "Browserens anmodning om tilladelse"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Browser activity"
+msgstr "Browseraktivitet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Browser activity:"
+msgstr "Browseraktivitet:"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "By Project"
+msgstr "Pr. projekt"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "CORS Origins"
+msgstr "CORS-oprindelser"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "CORS Regex"
+msgstr "CORS-regex"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "CORS Settings in ActivityWatch"
+msgstr "CORS-indstillinger i ActivityWatch"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__call
+msgid "Call"
+msgstr "Opkald"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Call Marc"
+msgstr "Ring til Marc"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Captured today"
+msgstr "Registreret i dag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Check Installation"
+msgstr "Kontrollér installationen"
+
+#. module: timesheet_grid
+#: model_terms:ir.actions.act_window,help:timesheet_grid.timesheet_grid_to_validate_action
+#: model_terms:ir.actions.act_window,help:timesheet_grid.timesheet_grid_to_validate_all_timesheets_action
+msgid ""
+"Check that your employees correctly filled in their timesheets and that "
+"their time is billable."
+msgstr ""
+"Kontrollér, at dine medarbejdere har registreret deres arbejdstid korrekt, "
+"og at deres tidsregistreringer kan indgå i lønberegningen."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__type
+msgid ""
+"Choose the icon that will appear next to activities matched by this rule in "
+"the Timesheet Assistant list.\n"
+"\n"
+"Example: Call for a Google Meet meeting."
+msgstr ""
+"Vælg det ikon, der skal vises ud for aktiviteter, som matcher denne regel, i "
+"tidsregistreringsassistentens liste. Eksempel: Opkald for et Google Meet-"
+"møde."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Chronological"
+msgstr "Kronologisk"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Clear search"
+msgstr "Ryd søgning"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Click"
+msgstr "Klik på"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Click the"
+msgstr "Klik på"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Click the Odoo icon in your system tray (usually in the top bar of your "
+"screen), then restart the server."
+msgstr ""
+"Klik på Odoo-ikonet i systembakken (normalt i skærmens øverste bjælke), og "
+"genstart serveren."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Click the Odoo icon in your system tray (usually in the top bar or bottom "
+"right of your screen), then restart the server."
+msgstr ""
+"Klik på Odoo-ikonet i systembakken (normalt i skærmens øverste bjælke eller "
+"nederst til højre), og genstart serveren."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Close"
+msgstr "Luk"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_res_company
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__company_id
+msgid "Company"
+msgstr "Virksomhed"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Complete Setup"
+msgstr "Fuldfør opsætningen"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Composing email $1"
+msgstr "Skriver e-mail $1"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Composing email to $1"
+msgstr "Skriver e-mail til $1"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Composing email%(people)s%(subject)s"
+msgstr "Skriver e-mail%(people)s%(subject)s"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationsindstillinger"
+
+#. module: timesheet_grid
+#: model:ir.ui.menu,name:timesheet_grid.hr_timesheet_enterprise_menu_configuration
+msgid "Configuration"
+msgstr "Konfiguration"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Configure CORS"
+msgstr "Konfigurér CORS"
+
+#. module: timesheet_grid
+#: model:mail.template,description:timesheet_grid.mail_template_timesheet_reminder
+msgid ""
+"Configure reminders in timesheet settings to remind approvers to validate "
+"timesheets"
+msgstr ""
+"Opsæt påmindelser i indstillingerne for tidsregistrering, så godkendere "
+"bliver mindet om at godkende tidsregistreringer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid ""
+"Connected failed. Make sure ActivityWatch is running, and enable “Apps on "
+"Device” in your browser settings"
+msgstr ""
+"Forbindelsen mislykkedes. Sørg for, at ActivityWatch kører, og slå \"Apps på "
+"enheden\" til i browserens indstillinger"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Connection Successful"
+msgstr "Forbindelse oprettet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Connection successful! The assistant is tracking your activity."
+msgstr "Forbindelsen er oprettet! Assistenten registrerer nu din aktivitet."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Copied!"
+msgstr "Kopieret!"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Create"
+msgstr "Opret"
+
+#. module: timesheet_grid
+#: model:ir.model,website_form_label:timesheet_grid.model_project_task
+msgid "Create a Task"
+msgstr "Opret en opgave"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__create_uid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__create_uid
+msgid "Created by"
+msgstr "Oprettet af"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__create_date
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__create_date
+msgid "Created on"
+msgstr "Oprettet den"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_grid_my_timesheets/timesheet_grid_my_timesheets_renderer.xml:0
+msgid "Daily overtime"
+msgstr "Dagligt overarbejde"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__date
+msgid "Date"
+msgstr "Dato"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_employee
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_project
+msgid "Day"
+msgstr "Dag"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__reminder_delay
+msgid "Days to Remind Approver"
+msgstr "Dage til at påminde godkenderen"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__reminder_user_delay
+msgid "Days to Remind User"
+msgstr "Dage til at påminde brugeren"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Debug"
+msgstr "Fejlfinding"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.xml:0
+msgid "Delete"
+msgstr "Slet"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_hr_department
+msgid "Department"
+msgstr "Afdeling"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__department_ids
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__applies_to__departments
+msgid "Departments"
+msgstr "Afdelinger"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_merge_wizard_view_form
+msgid "Describe your activity"
+msgstr "Beskriv din aktivitet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.xml:0
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__description
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__name
+msgid "Description"
+msgstr "Beskrivelse"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Desktop activity"
+msgstr "Skrivebordsaktivitet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__development
+msgid "Development"
+msgstr "Udvikling"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Development Activity"
+msgstr "Udviklingsaktivitet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_overtime_indication/timesheet_overtime_indication.js:0
+msgid ""
+"Difference between the allocated %(uom)s (%(allocated_hours)s) and the %"
+"(uom)s spent (%(worked_hours)s) on the project"
+msgstr ""
+"Forskellen mellem de tildelte %(uom)s (%(allocated_hours)s) og de "
+"registrerede %(uom)s (%(worked_hours)s) på projektet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_overtime_indication/timesheet_overtime_indication.js:0
+msgid ""
+"Difference between the allocated %(uom)s (%(allocated_hours)s) and the %"
+"(uom)s spent (%(worked_hours)s) on the task"
+msgstr ""
+"Forskellen mellem de tildelte %(uom)s (%(allocated_hours)s) og de anvendte %"
+"(uom)s (%(worked_hours)s) på opgaven"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/employee_overtime_indication/employee_overtime_indication.js:0
+msgid ""
+"Difference between the number of days recorded (%(worked_hours)s) and the "
+"number of days the employee was supposed to work according to their contract "
+"(%(allocated_hours)s)"
+msgstr ""
+"Forskellen mellem antallet af registrerede dage (%(worked_hours)s) og "
+"antallet af dage, medarbejderen skulle arbejde ifølge sin kontrakt (%"
+"(allocated_hours)s)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/employee_overtime_indication/employee_overtime_indication.js:0
+msgid ""
+"Difference between the number of hours recorded (%(worked_hours)s) and the "
+"number of hours the employee was supposed to work according to their "
+"contract (%(allocated_hours)s)"
+msgstr ""
+"Forskellen mellem antallet af registrerede timer (%(worked_hours)s) og "
+"antallet af timer, medarbejderen skulle arbejde ifølge sin kontrakt (%"
+"(allocated_hours)s)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_overtime_indication/timesheet_overtime_indication.js:0
+msgid "Difference between the time allocated and the time recorded"
+msgstr "Forskellen mellem den tildelte og den registrerede tid"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.js:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_timer_inline_form/timesheet_timer_inline_form.js:0
+msgid "Discard"
+msgstr "Kassér"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_account_analytic_line__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_department__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee_public__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_ir_http__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_ir_module_module__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_ir_ui_menu__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_project_project__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_project_task__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_company__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_groups__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_users__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_timesheet_grid_mixin__display_name
+#: model:ir.model.fields,field_description:timesheet_grid.field_timesheets_analysis_report__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+msgid "Do you want to save your changes?"
+msgstr "Vil du gemme dine ændringer?"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__document
+msgid "Document"
+msgstr "Dokument"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Download for Linux"
+msgstr "Hent til Linux"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Download for Windows"
+msgstr "Hent til Windows"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_calendar_my_timesheets/timesheet_calendar_my_timesheets_side_panel.xml:0
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__account_analytic_line__validated_status__draft
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__timesheets_analysis_report__validated_status__draft
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_search
+msgid "Draft"
+msgstr "Kladde"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__email
+msgid "Email"
+msgstr "E-mail"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_hr_employee
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__employee_id
+msgid "Employee"
+msgstr "Medarbejder"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__reminder_user_allow
+msgid "Employee Reminder"
+msgstr "Påmindelse til medarbejdere"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__always_active
+msgid ""
+"Enable this to track activities even if you’re not moving the mouse or "
+"typing. This is useful for meetings, webinars, or any activity where you’re "
+"watching or listening without interacting.\n"
+"\n"
+"Example: A Google Meet meeting will still be tracked even if you’re idle for "
+"a few minutes."
+msgstr ""
+"Slå dette til for at registrere aktiviteter, selv om du ikke bevæger musen "
+"eller skriver. Det er nyttigt til møder, webinarer og andre aktiviteter, "
+"hvor du ser eller lytter uden at interagere. Eksempel: Et Google Meet-møde "
+"registreres stadig, selv om du er inaktiv i et par minutter."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Enable ‘Apps on Device’ Permission"
+msgstr "Slå tilladelsen \"Apps på enheden\" til"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "End Session"
+msgstr "Afslut session"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__applies_to__everyone
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_search
+msgid "Everyone"
+msgstr "Alle"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Feature XyZ"
+msgstr "Funktion XyZ"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Find the ActivityWatch extension and copy its"
+msgstr "Find ActivityWatch-udvidelsen, og kopiér dens"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Firefox extension (only if used)"
+msgstr "Firefox-udvidelse (kun hvis den bruges)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/frequency_viewer/frequency_viewer.js:0
+msgid "Freq"
+msgstr "Hyppighed"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid "Frequency"
+msgstr "Interval"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+msgid "General Information"
+msgstr "Generelle oplysninger"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Generate Sample Data"
+msgstr "Generér eksempeldata"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Get it on Chrome Web Store"
+msgstr "Hent den i Chrome Webshop"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Get the Firefox Add-on"
+msgstr "Hent Firefox-tilføjelsen"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__name
+msgid ""
+"Give your rule a clear name so you can easily recognize it later.\n"
+"\n"
+"Example: Customer Meeting."
+msgstr ""
+"Giv din regel et tydeligt navn, så du nemt kan genkende den senere. "
+"Eksempel: Kundemøde."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Group Assistant suggestion by Project"
+msgstr "Gruppér assistentens forslag efter projekt"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_grid/timesheet_grid_search_model.js:0
+msgid "Grouping by date is not supported"
+msgstr "Gruppering efter dato er ikke understøttet"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_ir_http
+msgid "HTTP Routing"
+msgstr "HTTP-routing"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/by_project/by_project.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "Hide this suggestion"
+msgstr "Skjul dette forslag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "How to enable this permission"
+msgstr "Sådan slår du tilladelsen til"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_account_analytic_line__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_department__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee_public__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_ir_http__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_ir_module_module__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_ir_ui_menu__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_project_project__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_project_task__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_company__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_groups__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_users__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_timesheet_grid_mixin__id
+#: model:ir.model.fields,field_description:timesheet_grid.field_timesheets_analysis_report__id
+msgid "ID"
+msgstr "ID"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"If prompted, allow access so the Assistant can detect and connect to "
+"ActivityWatch. Most browsers will prompt automatically when needed."
+msgstr ""
+"Hvis du bliver spurgt, skal du tillade adgang, så assistenten kan finde og "
+"oprette forbindelse til ActivityWatch. De fleste browsere spørger "
+"automatisk, når det er nødvendigt."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "If this isn’t the right installer, you can find other versions here."
+msgstr ""
+"Hvis det ikke er det rigtige installationsprogram, kan du finde andre "
+"versioner her."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"If you use the ActivityWatch Firefox extension, follow these steps to allow "
+"it to connect and track your activity."
+msgstr ""
+"Hvis du bruger ActivityWatch-udvidelsen til Firefox, skal du følge disse "
+"trin, så den kan oprette forbindelse og registrere din aktivitet."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"If you’re still having trouble, check our help guides or contact support."
+msgstr ""
+"Har du stadig problemer, kan du se vores vejledninger eller kontakte support."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Install Assistant"
+msgstr "Installér assistenten"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Install Timesheets Assistant"
+msgstr "Installér tidsregistreringsassistenten"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Install our activity tracker to automate your timesheet suggestions."
+msgstr ""
+"Installér vores aktivitetsregistrering for at automatisere dine forslag til "
+"tidsregistreringer."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/aw_rule.py:0
+msgid "Invalid regex: %(regex)s"
+msgstr "Ugyldigt regex: %(regex)s"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__is_my_department_rule
+msgid "Is My Department Rule"
+msgstr "Er min afdelings regel"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_grid/timesheet_grid_renderer.js:0
+msgid ""
+"Keep track of your working hours by project every day and bill your "
+"customers for that time."
+msgstr ""
+"Registrer dine arbejdstimer dagligt pr. projekt, og fakturér tiden til dine "
+"kunder."
+
+#. module: timesheet_grid
+#: model:ir.ui.menu,name:timesheet_grid.menu_timesheet_grid_validate_previous_week
+msgid "Last Period"
+msgstr "Sidste periode"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__write_uid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Sidst opdateret af"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__write_date
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__write_date
+msgid "Last Updated on"
+msgstr "Sidst opdateret den"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee__last_validated_timesheet_date
+msgid "Last Validated Timesheet Date"
+msgstr "Seneste validerede dato for tidsregistrering"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_calendar_my_timesheets/timesheet_calendar_my_timesheets_side_panel.xml:0
+msgid "Legend"
+msgstr "Forklaring"
+
+#. module: timesheet_grid
+#: model:ir.ui.menu,name:timesheet_grid.menu_aw_local_config
+msgid "Local Assistant Rules"
+msgstr "Lokale assistentregler"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Make sure ActivityWatch is installed."
+msgstr "Sørg for, at ActivityWatch er installeret."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Manifest URL"
+msgstr "Manifest-URL"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Matched to the right project, ready to confirm"
+msgstr "Matchet til det rigtige projekt og klar til bekræftelse"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__meeting
+msgid "Meeting"
+msgstr "Møde"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_ir_ui_menu
+msgid "Menu"
+msgstr "Menu"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_merge_wizard_view_form
+msgid "Merge"
+msgstr "Flet"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_merge_wizard_view_form
+msgid "Merge Timesheet"
+msgstr "Flet tidsregistrering"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+#: model:ir.actions.server,name:timesheet_grid.merge_timesheet_action
+#: model:ir.model,name:timesheet_grid.model_hr_timesheet_merge_wizard
+msgid "Merge Timesheets"
+msgstr "Flet tidsregistreringer"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__messaging
+msgid "Messaging"
+msgstr "Beskeder"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__timesheet_min_duration
+msgid "Minimal Duration"
+msgstr "Mindste varighed"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__threshold
+msgid "Minimum duration required for an activity to appear in suggestions"
+msgstr "Mindste varighed, før en aktivitet vises i forslagene"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_ir_module_module
+msgid "Module"
+msgstr "Modul"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_employee
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_project
+msgid "Month"
+msgstr "Måned"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "More information"
+msgstr "Flere oplysninger"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/project_task.py:0
+msgid ""
+"Moving this task to a project without timesheet support will retain "
+"timesheet drafts in the original project. Although they won't be visible "
+"here, you can still edit them using the Timesheets app."
+msgstr ""
+"Hvis du flytter denne opgave til et projekt uden tidsregistreringsfunktion, "
+"bevares udkastene til tidsregistreringer i det oprindelige projekt. Selvom "
+"de ikke er synlige her, kan de stadig redigeres i Tidsregistreringsappen."
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_search
+msgid "My Departments"
+msgstr "Mine afdelinger"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_search
+msgid "My Rules"
+msgstr "Mine regler"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_search
+msgid "My Team"
+msgstr "Mit team"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "My Timesheets"
+msgstr "Mine tidsregistreringer"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__name
+msgid "Name"
+msgstr "Navn"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Need Help"
+msgstr "Brug for hjælp"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Need Help?"
+msgstr "Brug for hjælp?"
+
+#. module: timesheet_grid
+#: model_terms:ir.actions.act_window,help:timesheet_grid.action_aw_rule
+msgid "Need help? See our documentation"
+msgstr "Brug for hjælp? Se vores dokumentation"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Never lose track of your time again"
+msgstr "Mist aldrig overblikket over din tid igen"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "New"
+msgstr "Ny"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Next"
+msgstr "Næste"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Next Day"
+msgstr "Næste dag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+msgid "No Project"
+msgstr "Intet projekt"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+msgid "No Task"
+msgstr "Ingen opgave"
+
+#. module: timesheet_grid
+#: model_terms:ir.actions.act_window,help:timesheet_grid.action_aw_rule
+msgid "No assistant rules found. Let's create one!"
+msgstr "Ingen assistentregler fundet. Lad os oprette en!"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "No data detected from the extension."
+msgstr "Ingen data registreret fra udvidelsen."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "No description"
+msgstr "Ingen beskrivelse"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "No group - Chronological order"
+msgstr "Ingen gruppering – kronologisk rækkefølge"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+msgid "No suggestions for %(boldStart)s%(day)s%(boldEnd)s."
+msgstr "Ingen forslag for %(boldStart)s%(day)s%(boldEnd)s."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+msgid "No suggestions for %(boldStart)sToday%(boldEnd)s."
+msgstr "Ingen forslag for %(boldStart)si dag%(boldEnd)s."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "No suggestions match \""
+msgstr "Ingen forslag matcher \""
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "No time recorded."
+msgstr "Ingen tid registreret."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_grid/timesheet_grid_renderer.js:0
+msgid "No timesheets found. Let's create one!"
+msgstr "Ingen tidsregistreringer fundet Lad os oprette en!"
+
+#. module: timesheet_grid
+#: model_terms:ir.actions.act_window,help:timesheet_grid.timesheet_grid_to_validate_action
+#: model_terms:ir.actions.act_window,help:timesheet_grid.timesheet_grid_to_validate_all_timesheets_action
+msgid "No timesheets to validate"
+msgstr "Ingen tidsregistreringer at validere"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_res_config_settings__reminder_delay
+msgid ""
+"Number of days after the end of the week/month after which an automatic "
+"email reminder will be sent to timesheet managers that still have timesheets "
+"to validate."
+msgstr ""
+"Antal dage efter ugens/månedens udløb, hvorefter der automatisk sendes en e-"
+"mailpåmindelse til ledere, der endnu ikke har godkendt tidsregistreringer."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_res_config_settings__reminder_user_delay
+msgid ""
+"Numbers of days after the end of the week/month after which an automatic "
+"email reminder will be sent to timesheet users that still have timesheets to "
+"encode (according to their working hours)."
+msgstr ""
+"Antal dage efter ugens/månedens udløb, hvorefter der automatisk sendes en e-"
+"mailpåmindelse til brugere af tidsregistreringer, som stadig mangler at "
+"registrere tid (afhængigt af deres arbejdstid)."
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__odoo
+msgid "Odoo"
+msgstr "Odoo"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Odoo Systray Icon"
+msgstr "Odoo-ikon i systembakken"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Odoo database URL"
+msgstr "Odoo-databasens URL"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"Only a Timesheets Approver or Manager is allowed to modify a validated entry."
+msgstr ""
+"Kun en tidsansvarlig eller en leder har tilladelse til at redigere en "
+"valideret postering."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Open Assistant"
+msgstr "Åbn assistenten"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "Open Form"
+msgstr "Åbn formular"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Open Settings"
+msgstr "Åbn indstillinger"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.js:0
+msgid "Open Timesheets Systray"
+msgstr "Åbn tidsregistrering i systembakken"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Open the ActivityWatch settings and paste the Manifest URL into the"
+msgstr "Åbn ActivityWatch-indstillingerne, og indsæt manifest-URL’en i"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Open the Firefox extensions page:"
+msgstr "Åbn Firefox’ side med udvidelser:"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__description
+msgid ""
+"Optional extra information for the Timesheet Assistant list. You can use "
+"($1), ($2), etc. from your regex to include dynamic details. Example: "
+"'Customer Meeting ($1) - Topic: $2' will appear as 'Customer Meeting "
+"(abc-123) - Topic: Project Kickoff'."
+msgstr ""
+"Valgfrie ekstra oplysninger til tidsregistreringsassistentens liste. Du kan "
+"bruge ($1), ($2) osv. fra dit regex til at medtage dynamiske detaljer. "
+"Eksempel: 'Kundemøde ($1) - Emne: $2' vises som 'Kundemøde (abc-123) - Emne: "
+"Projektopstart'."
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__other
+msgid "Other"
+msgstr "Andet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Other platforms"
+msgstr "Andre platforme"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Permissions Toggle"
+msgstr "Knap til tilladelser"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Permissions Toggle - Animated illustration"
+msgstr "Knap til tilladelser – animeret illustration"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__planning
+msgid "Planning"
+msgstr "Planlægning"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__presentation
+msgid "Presentation"
+msgstr "Præsentation"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Previous"
+msgstr "Forrige"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Previous Day"
+msgstr "Forrige dag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Privacy-friendly"
+msgstr "Privatlivsvenlig"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__applies_to__private
+msgid "Private"
+msgstr "Privat"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/frequency_viewer/frequency_viewer.js:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.xml:0
+#: model:ir.model,name:timesheet_grid.model_project_project
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__project_id
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__project_id
+msgid "Project"
+msgstr "Projekt"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_hr_employee_public
+msgid "Public Employee"
+msgstr "Offentlig medarbejder"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__unit_amount
+msgid "Quantity"
+msgstr "Mængde"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Read Agreement"
+msgstr "Læs aftale"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Reading Inbox"
+msgstr "Læser indbakke"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Reading email $1"
+msgstr "Læser e-mail $1"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Reading email from $1"
+msgstr "Læser e-mail fra $1"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Reading email%(people)s%(subject)s"
+msgstr "Læser e-mail%(people)s%(subject)s"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__regex
+msgid "Regex"
+msgstr "Regex"
+
+#. module: timesheet_grid
+#: model:mail.template,subject:timesheet_grid.mail_template_timesheet_reminder_user
+msgid "Reminder to log your timesheets"
+msgstr "Påmindelse om at logge dine tidsregistreringer"
+
+#. module: timesheet_grid
+#: model:mail.template,subject:timesheet_grid.mail_template_timesheet_reminder
+msgid "Reminder to validate your team's timesheets"
+msgstr "Påmindelse om at godkende dit teams tidsregistreringer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/by_project/by_project.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "Remove"
+msgstr "Fjern"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Remove /manifest.json from the URL so it looks like this:"
+msgstr "Fjern /manifest.json fra URL’en, så den ser sådan ud:"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_timer_inline_form/timesheet_timer_inline_form.js:0
+msgid "Reset"
+msgstr "Nulstil"
+
+#. module: timesheet_grid
+#: model:ir.actions.server,name:timesheet_grid.invalidate_timesheet_action
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_form_view
+msgid "Reset to draft"
+msgstr "Nulstil til kladde"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Restart Required"
+msgstr "Genstart påkrævet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Restart Server"
+msgstr "Genstart serveren"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Restart Your Computer"
+msgstr "Genstart din computer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Restart the Server"
+msgstr "Genstart serveren"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Review Specification"
+msgstr "Gennemgå specifikation"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__timesheet_rounding
+msgid "Round up"
+msgstr "Rund op"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid "Rounding applied when tracking your time using the timer"
+msgstr "Ved tidsregistrering med timeren afrundes tallet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Save"
+msgstr "Gem"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Search suggestions..."
+msgstr "Søg i forslag ..."
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+msgid "Select a department"
+msgstr "Vælg en afdeling"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_hr_employee__timesheet_manager_id
+msgid ""
+"Select the user responsible for approving \"Timesheet\" of this employee.\n"
+"If empty, the approval is done by a Timesheets > Administrator or a "
+"Timesheets > User: all timesheets (as determined in the users settings)."
+msgstr ""
+"Vælg den bruger, der er ansvarlig for at godkende denne medarbejders "
+"\"tidsregistreringer\".\n"
+"Hvis der ikke vælges nogen, udføres godkendelsen via Tidsregistrering > "
+"Administrator eller Tidsregistrering > Bruger: Alle tidsregistreringer (som "
+"angivet i brugerindstillingerne)."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__sequence
+msgid "Sequence"
+msgstr "Sekvens"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Server"
+msgstr "Server"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Set Up Coding Activity Tracking"
+msgstr "Opsæt registrering af kodeaktivitet"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__project_id
+msgid ""
+"Set a default project for activities matched by this rule. If you leave it "
+"blank, the system will suggest a project based on your previous choices for "
+"similar activities.\n"
+"\n"
+"Example: For recurring customer meetings, leave blank if each meeting could "
+"relate to a different project."
+msgstr ""
+"Angiv et standardprojekt for aktiviteter, der matcher denne regel. Lader du "
+"feltet stå tomt, foreslår systemet et projekt ud fra dine tidligere valg for "
+"lignende aktiviteter. Eksempel: Ved tilbagevendende kundemøder skal du lade "
+"feltet stå tomt, hvis hvert møde kan høre til et andet projekt."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__task_id
+msgid ""
+"Set a default task for activities matched by this rule. If you leave it "
+"blank, the system will suggest a task based on your previous choices for "
+"similar activities.\n"
+"\n"
+"Example: For recurring customer meetings, leave blank if each meeting could "
+"relate to a different task."
+msgstr ""
+"Angiv en standardopgave for aktiviteter, der matcher denne regel. Lader du "
+"feltet stå tomt, foreslår systemet en opgave ud fra dine tidligere valg for "
+"lignende aktiviteter. Eksempel: Ved tilbagevendende kundemøder skal du lade "
+"feltet stå tomt, hvis hvert møde kan høre til en anden opgave."
+
+#. module: timesheet_grid
+#: model:mail.template,description:timesheet_grid.mail_template_timesheet_reminder_user
+msgid ""
+"Set reminders in settings to notify employees who didn't record their "
+"timesheet"
+msgstr ""
+"Opsæt påmindelser i indstillinger for at underrette medarbejdere, der ikke "
+"har registreret deres timer"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__template
+msgid ""
+"Set the name that Odoo will use to recognize similar activities for "
+"automatic suggestions.\n"
+"\n"
+"You can include dynamic parts from your regex using ($1), ($2), etc. These "
+"come from the parentheses in your regex.\n"
+"\n"
+"Example: Template Customer Meeting ($1) → if the meeting ID is abc-123, the "
+"event will be named Customer Meeting (abc-123) and used to identify similar "
+"meetings for suggestions."
+msgstr ""
+"Angiv det navn, Odoo skal bruge til at genkende lignende aktiviteter til "
+"automatiske forslag. Du kan medtage dynamiske dele fra dit regex med ($1), "
+"($2) osv. De kommer fra parenteserne i dit regex. Eksempel: Skabelon "
+"Kundemøde ($1) → hvis mødets ID er abc-123, får hændelsen navnet Kundemøde "
+"(abc-123) og bruges til at genkende lignende møder til forslag."
+
+#. module: timesheet_grid
+#: model_terms:ir.actions.act_window,help:timesheet_grid.action_aw_rule
+msgid ""
+"Set up matching rules to label your work activities and automatically link "
+"them to projects and tasks."
+msgstr ""
+"Opsæt regler, der navngiver dine arbejdsaktiviteter og automatisk knytter "
+"dem til projekter og opgaver."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: model:ir.ui.menu,name:timesheet_grid.hr_timesheet_menu_configuration_settings
+msgid "Settings"
+msgstr "Indstillinger"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Show Away Time"
+msgstr "Vis tid væk"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__side_activity
+msgid "Side Activity"
+msgstr "Sideaktivitet"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__aw_rule__type__spreadsheet
+msgid "Spreadsheet"
+msgstr "Regneark"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Start Now"
+msgstr "Start nu"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Start Session"
+msgstr "Start session"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Start new timer"
+msgstr "Start ny timer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Suggestions"
+msgstr "Forslag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/by_project/by_project.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "Take this suggestion"
+msgstr "Brug dette forslag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/frequency_viewer/frequency_viewer.js:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.xml:0
+#: model:ir.model,name:timesheet_grid.model_project_task
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__task_id
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_timesheet_merge_wizard__task_id
+msgid "Task"
+msgstr "Opgave"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__template
+msgid "Template"
+msgstr "Skabelon"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Test Connection"
+msgstr "Test forbindelse"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "The Assistant is ready to track your activity. 🎉"
+msgstr "Assistenten er klar til at registrere din aktivitet. 🎉"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "The Timesheets Assistant isn't available on mobile yet"
+msgstr "Tidsregistreringsassistenten er endnu ikke tilgængelig på mobil"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid ""
+"The duration of timesheets encoded through the timer will automatically be "
+"rounded up to this number. For instance, if you stop your timer at 00:16:56, "
+"the duration of the timesheet entry will automatically be rounded up to "
+"00:30 (assuming you have a round up of 15 min). We recommend having the same "
+"value for the minimal duration and for the round up."
+msgstr ""
+"Varigheden af tidsregistreringer, der er indtastet via timeren, afrundes "
+"automatisk op til dette tal. Hvis du f.eks. stopper timeren efter 00:16:56, "
+"afrundes varigheden automatisk til 00:30 (forudsat at du har angivet en "
+"afrundingsgrænse på 15 minutter). Vi anbefaler, at du bruger samme værdi for "
+"minimumsvarighed og afrunding."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_grid/timesheet_grid_controller.js:0
+msgid "The timesheet entry has successfully been created."
+msgstr "Tidsregistreringen er oprettet."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/wizard/hr_timesheet_merge_wizard.py:0
+msgid "The timesheets have successfully been merged."
+msgstr "Tidsregistreringerne er blevet flettet uden problemer."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "The timesheets have successfully been reset to draft."
+msgstr "Tidsregistreringerne er nu nulstillet til kladde."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "The timesheets have successfully been validated."
+msgstr "Tidsregistreringerne er blevet godkendt."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/wizard/hr_timesheet_merge_wizard.py:0
+msgid "The timesheets must have the same encoding unit"
+msgstr "Tidsregistreringerne skal have samme kodningsenhed"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "There are no timesheets to merge."
+msgstr "Der er ingen tidsregistreringer, der skal flettes."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"There are no timesheets to reset to draft or they have already been invoiced."
+msgstr ""
+"Der er ingen tidsregistreringer, der skal nulstilles til kladde, eller også "
+"er de allerede blevet faktureret."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/project_project.py:0
+msgid "This Progress Bar is not implemented."
+msgstr "Denne statuslinje er ikke implementeret."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/project_task.py:0
+msgid "This project isn't expected to have task during this period."
+msgstr "Dette projekt forventes ikke at have opgaver i denne periode."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__regex
+msgid ""
+"This tells Odoo which activity to track from ActivityWatch. Each activity "
+"that matches this pattern will create a new event, and all following related "
+"actions are counted as part of it until a different activity starts. Only "
+"activities longer than 1 minute are tracked.\n"
+"\n"
+"Example pattern: Meet - (.*)\\|https://meet.google.com captures each Google "
+"Meet meeting.\n"
+"\n"
+"For code editors, the pattern is matched against \"<repository>|<branch>\", "
+"e.g. odoo-dev/enterprise|master-1234-dev.\n"
+"\n"
+"Tip: The parts in parentheses (…) are captured automatically and can be used "
+"in the Template or in the Description.\n"
+"\n"
+"Example of a new event:\n"
+"Open Customer A Meeting → a new event is created\n"
+"Search for info about Customer A → counted as part of the same event\n"
+"Open Customer B Meeting → a new event starts."
+msgstr ""
+"Dette fortæller Odoo, hvilken aktivitet fra ActivityWatch der skal "
+"registreres. Hver aktivitet, der matcher mønsteret, opretter en ny hændelse, "
+"og alle efterfølgende relaterede handlinger tælles med i den, indtil en "
+"anden aktivitet starter. Kun aktiviteter på mere end 1 minut registreres. "
+"Eksempel på mønster: Meet - (.*)\\|https://meet.google.com fanger hvert "
+"Google Meet-møde. For kodeeditorer matches mønsteret mod \"<repository>|"
+"<branch>\", f.eks. odoo-dev/enterprise|master-1234-dev. Tip: Delene i "
+"parentes (…) fanges automatisk og kan bruges i skabelonen eller i "
+"beskrivelsen. Eksempel på en ny hændelse: Åbn møde med kunde A → en ny "
+"hændelse oprettes Søg efter oplysninger om kunde A → tælles med i samme "
+"hændelse Åbn møde med kunde B → en ny hændelse starter."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/project_project.py:0
+msgid ""
+"This user isn't expected to have any projects assigned during this period "
+"because they don't have any running contract."
+msgstr ""
+"Denne bruger vil sandsynligvis ikke blive tildelt projekter i denne periode, "
+"da vedkommende ikke har en løbende kontrakt."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__threshold
+msgid "Threshold"
+msgstr "Grænse"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_inline_form/timesheet_inline_form.xml:0
+msgid "Time"
+msgstr "Tid"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid "Time Rounding"
+msgstr "Tidsafrunding"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_merge_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_employee
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_project
+msgid "Time Spent"
+msgstr "Tidsforbrug"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+msgid "Time added"
+msgstr "Tid tilføjet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+msgid "Time removed"
+msgstr "Tid fjernet"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee_public__timesheet_manager_id
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.hr_employee_view_form_inherit_timesheet_validation
+msgid "Timesheet"
+msgstr "Tidsregistrering"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_hr_employee__timesheet_manager_id
+msgid "Timesheet Approver"
+msgstr "Ansvarlig for godkendelse af tidsregistrering"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_timesheet_grid_mixin
+msgid "Timesheet Grid mixin"
+msgstr "Mixin til tidsregistreringsgitter"
+
+#. module: timesheet_grid
+#: model:ir.actions.server,name:timesheet_grid.timesheet_reminder_ir_actions_server
+msgid "Timesheet: Approvers Email Reminder"
+msgstr "Tidsregistrering: E-mailpåmindelse til godkendere"
+
+#. module: timesheet_grid
+#: model:ir.actions.server,name:timesheet_grid.timesheet_reminder_user_ir_actions_server
+msgid "Timesheet: Employees Email Reminder"
+msgstr "Tidsregistrering: E-mailpåmindelse til medarbejdere"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+#: model:ir.module.module,shortdesc:base.module_timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_employee
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_project
+msgid "Timesheets"
+msgstr "Tidsregistreringer"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_timesheets_analysis_report
+msgid "Timesheets Analysis Report"
+msgstr "Tidsregistreringsanalyserapport"
+
+#. module: timesheet_grid
+#: model:ir.actions.client,name:timesheet_grid.action_activitywatch_sync
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__group_timesheet_assistant
+#: model:ir.ui.menu,name:timesheet_grid.hr_timesheet_menu_configuration_assistant
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid "Timesheets Assistant"
+msgstr "Tidsregistreringsassistent"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"Timesheets before the %(date)s (included) have been validated, and can no "
+"longer be deleted."
+msgstr ""
+"Tidsregistreringer før %(date)s (inklusive) er blevet valideret og kan ikke "
+"længere slettes."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"Timesheets before the %(date)s (included) have been validated, and can no "
+"longer be modified."
+msgstr ""
+"Tidsregistreringer før %(date)s (inklusive) er blevet valideret og kan ikke "
+"længere redigeres."
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid ""
+"Timesheets encoded via the timer that do not meet the minimal duration will "
+"automatically be rounded up to the defined value. For instance, if you stop "
+"your timer at 00:04:36, the duration of the timesheet entry will "
+"automatically be rounded up to 00:15 (assuming you have a minimal duration "
+"of 15 min). We recommend having the same value for the minimal duration and "
+"for the round up."
+msgstr ""
+"Tidsregistreringer, der er indtastet via timeren og ikke opfylder "
+"minimumstiden, afrundes automatisk op til den fastsatte værdi. Hvis du "
+"f.eks. stopper timeren ved 00:04:36, afrundes varigheden til 00:15 (forudsat "
+"at minimumstiden er sat til 15 minutter). Vi anbefaler, at minimumsvarighed "
+"og afrunding har samme værdi."
+
+#. module: timesheet_grid
+#: model:ir.actions.act_window,name:timesheet_grid.timesheet_grid_to_validate_action
+#: model:ir.actions.act_window,name:timesheet_grid.timesheet_grid_to_validate_all_timesheets_action
+msgid "Timesheets to Validate"
+msgstr "Tidsregistreringer, der skal valideres"
+
+#. module: timesheet_grid
+#: model:mail.template,name:timesheet_grid.mail_template_timesheet_reminder
+msgid "Timesheets: Approver Reminder"
+msgstr "Tidsregistreringer: Påmindelse om godkendelse"
+
+#. module: timesheet_grid
+#: model:mail.template,name:timesheet_grid.mail_template_timesheet_reminder_user
+msgid "Timesheets: Employee Reminder"
+msgstr "Tidsregistreringer: Påmindelse til medarbejdere"
+
+#. module: timesheet_grid
+#: model:digest.tip,name:timesheet_grid.digest_tip_timesheet_grid_0
+msgid "Tip: Let the Timesheets Assistant do the hard work"
+msgstr "Tip: Lad tidsregistreringsassistenten gøre det hårde arbejde"
+
+#. module: timesheet_grid
+#: model:ir.ui.menu,name:timesheet_grid.menu_timesheet_grid_validate
+msgid "To Validate"
+msgstr "Til validering"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"To complete the installation, you need to restart your computer or log out. "
+"Either option will close all running applications."
+msgstr ""
+"For at fuldføre installationen skal du genstarte computeren eller logge ud. "
+"Begge dele lukker alle åbne programmer."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"To help the Assistant automatically suggest your timesheet entries, your "
+"browser needs to be able to communicate with your local"
+msgstr ""
+"For at assistenten automatisk kan foreslå dine tidsregistreringer, skal din "
+"browser kunne kommunikere med din lokale"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"To help the Assistant automatically suggest your timesheet entries, your "
+"browser needs to be able to communicate with your local ActivityWatch server."
+msgstr ""
+"For at assistenten automatisk kan foreslå dine tidsregistreringer, skal din "
+"browser kunne kommunikere med din lokale ActivityWatch-server."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "To test, open your browser and go to:"
+msgstr "For at teste skal du åbne din browser og gå til:"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Today"
+msgstr "I dag"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Total"
+msgstr "I alt"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_grid_my_timesheets/timesheet_grid_my_timesheets_renderer.xml:0
+msgid "Total overtime"
+msgstr "Samlet antal overarbejdstimer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Track activities on your device to get timesheet suggestions. Your data "
+"stays private locally — only you have access to activities."
+msgstr ""
+"Registrér aktiviteter på din enhed for at få forslag til tidsregistreringer. "
+"Dine data forbliver lokalt – kun du har adgang til aktiviteterne."
+
+#. module: timesheet_grid
+#: model:ir.module.module,summary:base.module_timesheet_grid
+msgid "Track employee time on tasks"
+msgstr "Registrér medarbejdernes tid på opgaver"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+msgid "Tracking Behavior"
+msgstr "Registreringsadfærd"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Tracks the app or window you’re using."
+msgstr "Registrerer det program eller vindue, du bruger."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Tracks the websites and tabs you have open."
+msgstr "Registrerer de websteder og faner, du har åbne."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Turn on the 'Apps on Device' permission"
+msgstr "Slå tilladelsen \"Apps på enheden\" til"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_aw_rule__type
+msgid "Type"
+msgstr "Type"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Ubuntu 22.04 (Jammy)"
+msgstr "Ubuntu 22.04 (Jammy)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Ubuntu 24.04 (Noble)"
+msgstr "Ubuntu 24.04 (Noble)"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Unable to Connect to ActivityWatch"
+msgstr "Kan ikke oprette forbindelse til ActivityWatch"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Under"
+msgstr "Under"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.js:0
+msgid "Undo"
+msgstr "Fortryd"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Unknown Activity"
+msgstr "Ukendt aktivitet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Unmatched"
+msgstr "Ikke matchet"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Unselect All"
+msgstr "Fravælg alle"
+
+#. module: timesheet_grid
+#: model:res.groups,name:timesheet_grid.group_timesheet_assistant
+msgid "Use Timesheets Assistant"
+msgstr "Brug tidsregistreringsassistenten"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_project_task__display_name
+msgid ""
+"Use these keywords in the title to set new tasks:\n"
+"\n"
+"        30h Allocate 30 hours to the task\n"
+"        #tags Set tags on the task\n"
+"        @user Assign the task to a user\n"
+"        ! Set the task a medium priority\n"
+"        !! Set the task a high priority\n"
+"        !!! Set the task a urgent priority\n"
+"\n"
+"        Make sure to use the right format and order e.g. Improve the "
+"configuration screen 5h #feature #v16 @Mitchell !"
+msgstr ""
+"Brug disse nøgleord i titlen til at angive nye opgaver:\n"
+"\n"
+"        30h Tildel 30 timer til opgaven\n"
+"        #tags Angiv tags på opgaven\n"
+"        @user Tildel opgaven til en bruger\n"
+"        ! Giv opgaven mellem prioritet\n"
+"        !! Giv opgaven høj prioritet\n"
+"        !!! Giv opgaven akut prioritet\n"
+"\n"
+"        Sørg for at bruge det rigtige format og den rigtige rækkefølge, "
+"f.eks. Forbedr konfigurationsskærmen 5h #feature #v16 @Mitchell !"
+
+#. module: timesheet_grid
+#: model:ir.model,name:timesheet_grid.model_res_users
+msgid "User"
+msgstr "Bruger"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_account_analytic_line__user_can_validate
+msgid "User Can Validate"
+msgstr "Bruger kan validere"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_res_config_settings__reminder_user_interval
+msgid "User Reminder Frequency"
+msgstr "Påmindelsesinterval for bruger"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_hr_employee_public__timesheet_manager_id
+msgid "User responsible of timesheet validation. Should be Timesheet Manager."
+msgstr ""
+"Bruger, der er ansvarlig for validering af tidsregistreringer. Bør være "
+"ansvarlig for tidsregistreringer."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/js/views/timesheet_pivot/timesheet_validation_pivot_controller.xml:0
+#: code:addons/timesheet_grid/static/src/views/timesheet_kanban/timesheet_validation_kanban_controller.xml:0
+#: model:ir.actions.server,name:timesheet_grid.timesheet_validate_action
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_form_view
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_employee_validation
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_tree_user_inherited
+msgid "Validate"
+msgstr "Validér"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/views/timesheet_calendar_my_timesheets/timesheet_calendar_my_timesheets_side_panel.xml:0
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__account_analytic_line__validated_status__validated
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__timesheets_analysis_report__validated_status__validated
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_search
+msgid "Validated"
+msgstr "Valideret"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_account_analytic_line__validated_status
+#: model:ir.model.fields,field_description:timesheet_grid.field_timesheets_analysis_report__validated_status
+msgid "Validated Status"
+msgstr "Valideret status"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,field_description:timesheet_grid.field_account_analytic_line__validated
+#: model:ir.model.fields,field_description:timesheet_grid.field_timesheets_analysis_report__validated
+msgid "Validated line"
+msgstr "Valideret linje"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "View ActivityWatch Data"
+msgstr "Se ActivityWatch-data"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+msgid "Visible to all"
+msgstr "Synlig for alle"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/project_task.py:0
+msgid "Warning"
+msgstr "Advarsel"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"We couldn’t connect to ActivityWatch to retrieve your activities. Don’t "
+"worry — here’s how to fix it."
+msgstr ""
+"Vi kunne ikke oprette forbindelse til ActivityWatch for at hente dine "
+"aktiviteter. Bare rolig – sådan løser du det."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"We recommend installing our browser extension for more accurate suggestions. "
+"If you've already installed it, please make sure it is enabled."
+msgstr ""
+"Vi anbefaler, at du installerer vores browserudvidelse for at få mere "
+"præcise forslag. Har du allerede installeret den, skal du sikre dig, at den "
+"er slået til."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"We track the files you’re working on and the project folder to help log your "
+"coding time accurately."
+msgstr ""
+"Vi registrerer de filer, du arbejder på, og projektmappen, så din tid på "
+"kodning registreres præcist."
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_employee
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.timesheet_view_grid_by_project
+msgid "Week"
+msgstr "Uge"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Welcome back"
+msgstr "Velkommen tilbage"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "Welcome,"
+msgstr "Velkommen,"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/services/static_timesheet_timer_service.js:0
+msgid "What did you work on?"
+msgstr "Hvad har du arbejdet på?"
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_aw_rule__side_activity
+msgid ""
+"When enabled, suggestions generated by this rule will not change the active "
+"project or task for your subsequent activities, allowing you to handle quick "
+"interruptions (like checking messages or notifications) without affecting "
+"your ongoing timeline tracking."
+msgstr ""
+"Når dette er slået til, ændrer forslag fra denne regel ikke det aktive "
+"projekt eller den aktive opgave for dine efterfølgende aktiviteter. Så kan "
+"du håndtere korte afbrydelser (som at tjekke beskeder eller notifikationer) "
+"uden at påvirke registreringen af din igangværende tidslinje."
+
+#. module: timesheet_grid
+#: model:ir.model.fields,help:timesheet_grid.field_account_analytic_line__user_can_validate
+msgid "Whether or not the current user can validate/reset to draft the record."
+msgstr "Om den aktuelle bruger kan validere/nulstille dataposten eller ej."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/frequency_viewer/frequency_viewer.js:0
+msgid "Window"
+msgstr "Vindue"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "Working on $1"
+msgstr "Arbejder på $1"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "Working on %s"
+msgstr "Arbejder på %s"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/hr_employee.py:0
+#: code:addons/timesheet_grid/models/res_users.py:0
+msgid "You are not allowed to see timesheets."
+msgstr "Du har ikke tilladelse til at se tidsregistreringer."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "You can check ActivityWatch in action from"
+msgstr "Du kan se ActivityWatch i aktion fra"
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"You can only reset to draft the timesheets of employees of whom you are the "
+"manager or the timesheet approver."
+msgstr ""
+"Du kan kun nulstille tidsregistreringer for medarbejdere, som du er leder "
+"for, eller hvis tidsregistreringer du godkender."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"You can only validate the timesheets of employees of whom you are the "
+"manager or the timesheet approver."
+msgstr ""
+"Du kan kun godkende tidsregistreringer for medarbejdere, som du er leder "
+"for, eller hvis tidsregistreringer du godkender."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "You can't encode numbers with more than six digits."
+msgstr "Du kan ikke indtaste tal med mere end seks cifre."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid "You cannot access timesheets that are not yours."
+msgstr "Du kan ikke tilgå tidsregistreringer, der ikke er dine egne."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"You cannot adjust the time of the timesheet for a project with timesheets "
+"disabled."
+msgstr ""
+"Du kan ikke ændre tiden på en tidsregistrering i et projekt, hvor "
+"tidsregistrering er deaktiveret."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"You cannot delete a validated entry. Please contact your manager or your "
+"timesheet approver."
+msgstr ""
+"Du kan ikke slette en valideret indtastning. Kontakt venligst din leder "
+"eller den medarbejder, der godkender tidsregistreringerne."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"You cannot validate the selected timesheets as they either belong to "
+"employees who are not part of your team or are not in a state that can be "
+"validated. This may be due to the fact that they are dated in the future."
+msgstr ""
+"Du kan ikke godkende de valgte tidsregistreringer, da de enten tilhører "
+"medarbejdere, der ikke er en del af dit team, eller har en status, der ikke "
+"tillader godkendelse. Dette kan skyldes, at de er dateret i fremtiden."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/aw_rule.py:0
+msgid "You can’t make a rule created by another user private."
+msgstr "Du kan ikke gøre en regel, som en anden bruger har oprettet, privat."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "You should see a summary page of your activities."
+msgstr "Du bør se en oversigtsside over dine aktiviteter."
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/res_company.py:0
+msgid "Your Timesheets"
+msgstr "Dine tidsregistreringer"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Your activity, tracked locally"
+msgstr "Din aktivitet, registreret lokalt"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Your browser can't connect to the tracker. Please follow these steps to "
+"configure the CORS settings."
+msgstr ""
+"Din browser kan ikke oprette forbindelse til aktivitetsregistreringen. Følg "
+"disse trin for at konfigurere CORS-indstillingerne."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid ""
+"Your browser can’t connect to the tracker. Please configure the CORS "
+"settings."
+msgstr ""
+"Din browser kan ikke oprette forbindelse til aktivitetsregistreringen. "
+"Konfigurér CORS-indstillingerne."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Your browser is blocked from connecting to the tracker. Don’t worry — here’s "
+"how to fix it."
+msgstr ""
+"Din browser er blokeret fra at oprette forbindelse til "
+"aktivitetsregistreringen. Bare rolig – sådan løser du det."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Your browser may block connections to apps or services running on your "
+"computer."
+msgstr ""
+"Din browser blokerer muligvis forbindelser til programmer eller tjenester, "
+"der kører på din computer."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid ""
+"Your browser may block connections to apps or services running on your "
+"computer. Open your browser settings and allow access to local apps or "
+"services so the Assistant can detect and connect to ActivityWatch."
+msgstr ""
+"Din browser blokerer muligvis forbindelser til programmer eller tjenester, "
+"der kører på din computer. Åbn browserens indstillinger, og tillad adgang "
+"til lokale programmer eller tjenester, så assistenten kan finde og oprette "
+"forbindelse til ActivityWatch."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "Your current project is \""
+msgstr "Dit nuværende projekt er \""
+
+#. module: timesheet_grid
+#. odoo-python
+#: code:addons/timesheet_grid/models/account_analytic_line.py:0
+msgid ""
+"Your timesheet entry is missing a project. Please either group the Grid view "
+"by project or enter your timesheets by adding a line via the Form view."
+msgstr ""
+"Du kan ikke godkende de valgte tidsregistreringer, da de enten tilhører "
+"medarbejdere, der ikke er en del af dit team, eller har en status, der ikke "
+"tillader godkendelse. Dette kan skyldes, at de er dateret i fremtiden."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/no_content_animation/no_content_animation.xml:0
+msgid "Zero effort"
+msgstr "Ingen indsats"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "about:debugging#/runtime/this-firefox"
+msgstr "about:debugging#/runtime/this-firefox"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__res_company__timesheet_mail_employee_interval__months
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__res_company__timesheet_mail_interval__months
+msgid "after the end of the month"
+msgstr "efter udgangen af måneden"
+
+#. module: timesheet_grid
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__res_company__timesheet_mail_employee_interval__weeks
+#: model:ir.model.fields.selection,name:timesheet_grid.selection__res_company__timesheet_mail_interval__weeks
+msgid "after the end of the week"
+msgstr "efter udgangen af ugen"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "below to open the"
+msgstr "nedenfor for at åbne"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "below to open the ActivityWatch website."
+msgstr "nedenfor for at åbne ActivityWatch’ websted."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "border border-info py-3"
+msgstr "border border-info py-3"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "border border-info rounded py-3"
+msgstr "border border-info rounded py-3"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.res_config_settings_view_form
+msgid "days"
+msgstr "dage"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+msgid "e.g. Email"
+msgstr "f.eks. E-mail"
+
+#. module: timesheet_grid
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_form
+#: model_terms:ir.ui.view,arch_db:timesheet_grid.aw_rule_list
+msgid "e.g. Working on $1"
+msgstr "f.eks. Arbejder på $1"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "field."
+msgstr "feltet."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "from %(person)s: \"%(subject)s\""
+msgstr "fra %(person)s: \"%(subject)s\""
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "h"
+msgstr "h"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "http://localhost:5600"
+msgstr "http://localhost:5600"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "http://localhost:5600/#/timeline"
+msgstr "http://localhost:5600/#/timeline"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "in the"
+msgstr "i"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "moz-extension://abcd1234"
+msgstr "moz-extension://abcd1234"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "moz-extension://abcd1234/manifest.json"
+msgstr "moz-extension://abcd1234/manifest.json"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "of"
+msgstr "af"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+#: code:addons/timesheet_grid/static/src/components/timesheet_systray_menu/timesheet_systray.xml:0
+msgid "over"
+msgstr "over"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "page info icon in your browser's address bar"
+msgstr "ikonet for sideoplysninger i browserens adresselinje"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/by_project/by_project.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "px-0 w-auto align-items-stretch"
+msgstr "px-0 w-auto align-items-stretch"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/by_project/by_project.xml:0
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/timeline/timeline.xml:0
+msgid "px-3 py-2 w-100 justify-content-end gap-2"
+msgstr "px-3 py-2 w-100 justify-content-end gap-2"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "selected"
+msgstr "valgt"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "server."
+msgstr "server."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "settings, enter your"
+msgstr "indstillinger, indtast din"
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet_model.js:0
+msgid "to %(person)s: \"%(subject)s\""
+msgstr "til %(person)s: \"%(subject)s\""
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "to verify that everything is working."
+msgstr "for at kontrollere, at alt fungerer."
+
+#. module: timesheet_grid
+#. odoo-javascript
+#: code:addons/timesheet_grid/static/src/components/aw_timesheet/aw_timesheet.xml:0
+msgid "website."
+msgstr "websted."
+
+#~ msgid "Working on %(target)s"
+#~ msgstr "Arbejder på %(target)s"
+
+#~ msgid "My Department"
+#~ msgstr "Min afdeling"
+
+#~ msgid "My Projects"
+#~ msgstr "Mine projekter"
+
+#~ msgid "My Tasks"
+#~ msgstr "Mine opgaver"

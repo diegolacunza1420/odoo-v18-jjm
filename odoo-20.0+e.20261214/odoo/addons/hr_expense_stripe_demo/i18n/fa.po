@@ -1,0 +1,362 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * hr_expense_stripe_demo
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:48+0000\n"
+"PO-Revision-Date: 2026-12-12 17:36+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"hr_expense_stripe_demo/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__amount_currency
+msgid "Amount in currency"
+msgstr "مبلغ به ارز"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__atm_fee
+msgid "Atm Fee"
+msgstr "کارمزد خودپرداز"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__authorization_method
+msgid "Authorization Method"
+msgstr "روش مجوز تراکنش"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__capture_surcharge
+msgid "Capture Surcharge"
+msgstr "هزینه اضافی دریافت وجه"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__capture
+msgid "Capture if approved"
+msgstr "دریافت وجه در صورت تأیید"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__split_capture
+msgid "Capture in two transactions"
+msgstr "دریافت وجه در دو تراکنش"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__card_id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__card_id
+msgid "Card"
+msgstr "کارت"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__cashback_amount
+msgid "Cashback Amount"
+msgstr "مبلغ بازگشت نقدی"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_purchase_wizard__authorization_method__chip
+msgid "Chip"
+msgstr "تراشه"
+
+#. module: hr_expense_stripe_demo
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.hr_expense_stripe_topup_wizard_inherit_demo
+msgid "Close"
+msgstr "بستن"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_res_company
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__company_id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/models/res_company.py:0
+msgid "Configure Company"
+msgstr "پیکربندی شرکت"
+
+#. module: hr_expense_stripe_demo
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.res_config_settings_view_form
+msgid "Connect (demo)"
+msgstr "اتصال (دمو)"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_purchase_wizard__authorization_method__contactless
+msgid "Contactless"
+msgstr "غیرتماسی"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.module.module,summary:base.module_hr_expense_stripe_demo
+msgid "Create and manage company expense cards via Stripe: Demo"
+msgstr "ایجاد و مدیریت کارت‌های هزینه شرکت از طریق Stripe: دمو"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__create_uid
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__create_date
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__currency_id
+msgid "Currency"
+msgstr "ارز"
+
+#. module: hr_expense_stripe_demo
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.hr_expense_stripe_test_shipping_wizard_form
+msgid "Current Shipping Status"
+msgstr "وضعیت فعلی ارسال"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/models/res_company.py:0
+msgid "Demo Stripe accounts can only be created in test mode."
+msgstr "حساب‌های Stripe دمو فقط در حالت آزمایشی قابل ایجاد هستند."
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_card__display_name
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_dispute__display_name
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__display_name
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__display_name
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_topup_wizard__display_name
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_res_company__display_name
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_hr_expense_stripe_card
+msgid "Employee Expense Card"
+msgstr "کارت هزینه کارمند"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.module.module,shortdesc:base.module_hr_expense_stripe_demo
+msgid "Expense cards: Demo"
+msgstr "کارت‌های هزینه: دمو"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_hr_expense_stripe_dispute
+msgid "HR Expense Stripe Dispute"
+msgstr "اعتراض Stripe هزینه منابع انسانی"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_card__id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_dispute__id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_topup_wizard__id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_res_company__id
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/wizard/hr_expense_stripe_test_shipping_wizard.py:0
+msgid "Invalid shipping status"
+msgstr "وضعیت ارسال نامعتبر است"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_purchase_wizard__authorization_method__keyed_in
+msgid "Keyed in Manually"
+msgstr "ورود دستی"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__write_uid
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__write_date
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/models/hr_expense_stripe_card.py:0
+msgid "Manage Card Shipping"
+msgstr "مدیریت ارسال کارت"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_shipping_wizard__new_shipping_status__deliver
+msgid "Mark as delivered"
+msgstr "علامت‌گذاری به‌عنوان تحویل‌شده"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_shipping_wizard__new_shipping_status__fail
+msgid "Mark as delivery failed"
+msgstr "علامت‌گذاری به‌عنوان تحویل ناموفق"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_shipping_wizard__new_shipping_status__return
+msgid "Mark as returned"
+msgstr "علامت‌گذاری به‌عنوان مرجوع‌شده"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_shipping_wizard__new_shipping_status__ship
+msgid "Mark as shipped"
+msgstr "علامت‌گذاری به‌عنوان ارسال‌شده"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__mcc_id
+msgid "Merchant Category Code"
+msgstr "کد دسته‌بندی پذیرنده"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__merchant_country_id
+msgid "Merchant Country"
+msgstr "کشور پذیرنده"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__merchant_name
+msgid "Merchant Name"
+msgstr "نام پذیرنده"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__new_shipping_status
+msgid "New Shipping Status"
+msgstr "وضعیت جدید ارسال"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_purchase_wizard__authorization_method__online
+msgid "Online"
+msgstr "آنلاین"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_shipping_wizard__card_shipping_status
+msgid "Shipping Status"
+msgstr "وضعیت ارسال"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/models/hr_expense_stripe_card.py:0
+msgid "Simulate Card Purchase"
+msgstr "شبیه‌سازی خرید با کارت"
+
+#. module: hr_expense_stripe_demo
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.hr_expense_stripe_test_purchase_wizard
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.view_hr_expense_stripe_card_form_inherit_demo
+msgid "Simulate Purchase"
+msgstr "شبیه‌سازی خرید"
+
+#. module: hr_expense_stripe_demo
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.hr_expense_stripe_test_shipping_wizard_form
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.view_hr_expense_stripe_card_form_inherit_demo
+msgid "Simulate Shipping"
+msgstr "شبیه‌سازی ارسال"
+
+#. module: hr_expense_stripe_demo
+#: model_terms:ir.ui.view,arch_db:hr_expense_stripe_demo.hr_expense_stripe_topup_wizard_inherit_demo
+msgid "Simulate Top-up"
+msgstr "شبیه‌سازی شارژ"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__force_capture
+msgid "Simulate a Force Capture"
+msgstr "شبیه‌سازی دریافت اجباری وجه"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields,field_description:hr_expense_stripe_demo.field_hr_expense_stripe_test_purchase_wizard__card_currency_id
+msgid "Stripe Currency"
+msgstr "ارز Stripe"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_hr_expense_stripe_topup_wizard
+msgid "Stripe Issuing Top-up Wizard"
+msgstr "ویزارد شارژ Stripe Issuing"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.module.module,description:base.module_hr_expense_stripe_demo
+msgid ""
+"Stripe Issuing integration for expenses: Demo module for testing and "
+"demonstration purposes"
+msgstr ""
+"یکپارچه‌سازی Stripe Issuing برای هزینه‌ها: ماژول دمو برای آزمایش و نمایش"
+
+#. module: hr_expense_stripe_demo
+#. odoo-javascript
+#: code:addons/hr_expense_stripe_demo/static/src/components/dispute_form_view.xml:0
+msgid "Submit and Lose"
+msgstr "ارسال و رد اعتراض"
+
+#. module: hr_expense_stripe_demo
+#. odoo-javascript
+#: code:addons/hr_expense_stripe_demo/static/src/components/dispute_form_view.xml:0
+msgid "Submit and Win"
+msgstr "ارسال و پذیرش اعتراض"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_shipping_wizard__new_shipping_status__submit
+msgid "Submit for shipping"
+msgstr "ثبت برای ارسال"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_hr_expense_stripe_test_purchase_wizard
+msgid "Test Purchase Wizard for Stripe"
+msgstr "ویزارد خرید آزمایشی Stripe"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/wizard/hr_expense_stripe_test_purchase_wizard.py:0
+msgid "Test purchase cannot be used on a live system"
+msgstr "خرید آزمایشی در سیستم عملیاتی قابل استفاده نیست"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/wizard/hr_expense_stripe_test_shipping_wizard.py:0
+msgid "Test shipping cannot be used on a live system"
+msgstr "ارسال آزمایشی در سیستم عملیاتی قابل استفاده نیست"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/wizard/hr_expense_stripe_topup_wizard.py:0
+msgid "The indirect top-up simulation isn't available in your country."
+msgstr "شبیه‌سازی شارژ غیرمستقیم در کشور شما در دسترس نیست."
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/wizard/hr_expense_stripe_test_purchase_wizard.py:0
+msgid ""
+"The test purchase was denied by Stripe with the following message: '%"
+"(reason)s'"
+msgstr "خرید آزمایشی توسط Stripe با پیام زیر رد شد: «%(reason)s»"
+
+#. module: hr_expense_stripe_demo
+#. odoo-python
+#: code:addons/hr_expense_stripe_demo/models/res_company.py:0
+msgid ""
+"To create a Stripe account for your company, please set a postal code on "
+"your company address."
+msgstr ""
+"برای ایجاد حساب Stripe برای شرکت خود، لطفاً کد پستی را در نشانی شرکت وارد "
+"کنید."
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model,name:hr_expense_stripe_demo.model_hr_expense_stripe_test_shipping_wizard
+msgid "Wizard to manage the shipping of a physical card"
+msgstr "ویزارد مدیریت ارسال کارت فیزیکی"
+
+#. module: hr_expense_stripe_demo
+#: model:ir.model.fields.selection,name:hr_expense_stripe_demo.selection__hr_expense_stripe_test_purchase_wizard__authorization_method__swipe
+msgid "swipe"
+msgstr "کشیدن کارت"

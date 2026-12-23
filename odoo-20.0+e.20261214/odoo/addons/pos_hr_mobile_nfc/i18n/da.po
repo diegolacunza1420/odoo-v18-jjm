@@ -1,0 +1,156 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* pos_hr_mobile_nfc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-23 17:55+0000\n"
+"PO-Revision-Date: 2026-12-03 12:34+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"pos_hr_mobile_nfc/da/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: da\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_hr_mobile_nfc
+#. odoo-python
+#: code:addons/pos_hr_mobile_nfc/models/hr_employee.py:0
+msgid "Badge Scanner"
+msgstr "Badgescanner"
+
+#. module: pos_hr_mobile_nfc
+#. odoo-javascript
+#: code:addons/pos_hr_mobile_nfc/static/src/views/badge_scanner/badge_scanner.js:0
+msgid "Badge updated: %s"
+msgstr "Badge opdateret: %s"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,help:pos_hr_mobile_nfc.field_pos_config__nfc_secure_login
+#: model:ir.model.fields,help:pos_hr_mobile_nfc.field_res_config_settings__pos_nfc_secure_login
+msgid "Badges encoded with the key skip the PIN."
+msgstr "Badges kodet med nøglen springer pinkoden over."
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model,name:pos_hr_mobile_nfc.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationsindstillinger"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model,name:pos_hr_mobile_nfc.model_hr_employee
+msgid "Employee"
+msgstr "Medarbejder"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_pos_config__nfc_encoding_key
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_res_config_settings__pos_nfc_encoding_key
+msgid "Encoding Key"
+msgstr "Kodningsnøgle"
+
+#. module: pos_hr_mobile_nfc
+#. odoo-javascript
+#: code:addons/pos_hr_mobile_nfc/static/src/views/badge_scanner/badge_scanner.js:0
+msgid "Failed to update badge: %s"
+msgstr "Badget kunne ikke opdateres: %s"
+
+#. module: pos_hr_mobile_nfc
+#. odoo-javascript
+#: code:addons/pos_hr_mobile_nfc/static/src/views/badge_scanner/badge_scanner.xml:0
+msgid "For"
+msgstr "Til"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_hr_employee__id
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.module.module,summary:base.module_pos_hr_mobile_nfc
+msgid "Identify employees on the POS with their NFC badge"
+msgstr "Identificér medarbejdere i kassesystemet med deres NFC-badge"
+
+#. module: pos_hr_mobile_nfc
+#: model_terms:ir.ui.view,arch_db:pos_hr_mobile_nfc.res_config_settings_view_form
+msgid "Identify employees with their NFC badge on the mobile terminal"
+msgstr "Identificér medarbejdere med deres NFC-badge på den mobile terminal"
+
+#. module: pos_hr_mobile_nfc
+#: model_terms:ir.ui.view,arch_db:pos_hr_mobile_nfc.res_config_settings_view_form
+msgid "NFC Badges"
+msgstr "NFC-badges"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_hr_employee__nfc_badge_counter
+msgid "Nfc Badge Counter"
+msgstr "NFC-badgetæller"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_pos_config__nfc_manager_pin_required
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_res_config_settings__pos_nfc_manager_pin_required
+msgid "PIN Required for Managers"
+msgstr "Pinkode påkrævet for ledere"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.module.module,shortdesc:base.module_pos_hr_mobile_nfc
+msgid "POS NFC Badges in Mobile"
+msgstr "Kassesystem NFC-badges på mobil"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model,name:pos_hr_mobile_nfc.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Kassesystemkonfiguration"
+
+#. module: pos_hr_mobile_nfc
+#: model_terms:ir.ui.view,arch_db:pos_hr_mobile_nfc.view_employee_form
+msgid "Read a badge"
+msgstr "Læs et badge"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,help:pos_hr_mobile_nfc.field_pos_config__nfc_encoding_key
+#: model:ir.model.fields,help:pos_hr_mobile_nfc.field_res_config_settings__pos_nfc_encoding_key
+msgid "SDM MAC key used to encode the badges, 32 hex digits."
+msgstr "SDM MAC-nøgle, der bruges til at kode badges, 32 hexadecimale cifre."
+
+#. module: pos_hr_mobile_nfc
+#. odoo-javascript
+#: code:addons/pos_hr_mobile_nfc/static/src/views/badge_scanner/badge_scanner.xml:0
+msgid "Scan Badge"
+msgstr "Scan badge"
+
+#. module: pos_hr_mobile_nfc
+#. odoo-javascript
+#: code:addons/pos_hr_mobile_nfc/static/src/views/badge_scanner/badge_scanner.xml:0
+msgid "Scan or tap your badge"
+msgstr "Scan eller tryk med dit badge"
+
+#. module: pos_hr_mobile_nfc
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_pos_config__nfc_secure_login
+#: model:ir.model.fields,field_description:pos_hr_mobile_nfc.field_res_config_settings__pos_nfc_secure_login
+msgid "Secure NFC Badges"
+msgstr "Sikre NFC-badges"
+
+#. module: pos_hr_mobile_nfc
+#. odoo-python
+#: code:addons/pos_hr_mobile_nfc/models/pos_config.py:0
+msgid "Secure NFC badges need the encoding key they were encoded with."
+msgstr "Sikre NFC-badges kræver den kodningsnøgle, de blev kodet med."
+
+#. module: pos_hr_mobile_nfc
+#. odoo-python
+#: code:addons/pos_hr_mobile_nfc/models/pos_config.py:0
+msgid "The NFC encoding key is an AES-128 key of 32 hexadecimal digits."
+msgstr "NFC-kodningsnøglen er en AES-128-nøgle på 32 hexadecimale cifre."

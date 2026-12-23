@@ -1,0 +1,62 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ai_mass_mailing
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.2+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:52+0000\n"
+"PO-Revision-Date: 2026-12-12 17:33+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"ai_mass_mailing/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_mass_mailing
+#: model:ir.module.module,shortdesc:base.module_ai_mass_mailing
+msgid "AI Mass Mailing"
+msgstr "ایمیل دسته‌جمعی هوشواره"
+
+#. module: ai_mass_mailing
+#: model:ir.module.module,summary:base.module_ai_mass_mailing
+msgid "Augment Mass Mailing with AI Agents."
+msgstr "تقویت ایمیل دسته‌جمعی با عامل‌های هوشمند."
+
+#. module: ai_mass_mailing
+#: model_terms:ai.prompt.button,prompt:ai_mass_mailing.ai_prompt_optout_reason
+msgid ""
+"Look at the records of the mailing subscription (model_name:  "
+"mailing.subscription). Group them by the opt out reason (field_name: "
+"opt_out_reason_id).\n"
+"Ignore the \"Not specified\" or False values, those people did not provide "
+"feedback.\n"
+"Answer with the top 3 reasons for which people unsubscribe. The answer "
+"should be a numbered list with the total for each reason between "
+"parenthesis.\n"
+"Example:\n"
+"1. I'm not interested (64)\n"
+"2. I receive too many emails (52)\n"
+"3. I changed my mind (17)\n"
+"After this list, offer to help me reduce it by giving me marketing "
+"techniques.\n"
+"Don't mention the model_name or field_name or any record ids in the response."
+msgstr ""
+"رکوردهای اشتراک ایمیل (model_name:  mailing.subscription) را بررسی کن. آن‌ها "
+"را بر اساس دلیل لغو اشتراک (field_name: opt_out_reason_id) گروه‌بندی کن.\n"
+"مقادیر \"Not specified\" (مشخص نشده) یا False را نادیده بگیر؛ این افراد "
+"بازخوردی ارائه نکرده‌اند.\n"
+"با 3 دلیل اصلی لغو اشتراک افراد پاسخ بده. پاسخ باید یک فهرست شماره‌دار باشد و "
+"تعداد کل هر دلیل داخل پرانتز بیاید.\n"
+"مثال:\n"
+"1. علاقه‌ای ندارم (64)\n"
+"2. ایمیل‌های زیادی دریافت می‌کنم (52)\n"
+"3. نظرم عوض شد (17)\n"
+"پس از این فهرست، پیشنهاد بده با ارائه تکنیک‌های بازاریابی به من کمک کنی این "
+"تعداد را کاهش دهم.\n"
+"در پاسخ به model_name یا field_name یا شناسه هیچ رکوردی اشاره نکن."

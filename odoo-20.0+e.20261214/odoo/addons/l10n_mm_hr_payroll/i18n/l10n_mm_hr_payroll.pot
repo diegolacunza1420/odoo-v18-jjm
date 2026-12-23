@@ -1,0 +1,677 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_mm_hr_payroll
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 18:25+0000\n"
+"PO-Revision-Date: 2026-12-11 18:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.module.module,description:base.module_l10n_mm_hr_payroll
+msgid ""
+"\n"
+"Myanmar Payroll Rules\n"
+"=====================\n"
+"- Social Security Board contributions: employee contribution (Health and Social Care insurance) and employer\n"
+"  contribution (Health and Social Care and Employment Injury insurance), higher rates for the insured persons\n"
+"  first registered after 60, minimum wage floor and monthly wage ceiling\n"
+"- Personal income tax on salary (PAYE): annual estimate over the income year (1 April - 31 March),\n"
+"  MMK 4.8 million exemption threshold, basic, spouse, children and parents reliefs, progressive\n"
+"  schedule of the Union Taxation Law, non-resident foreigners and non-resident citizens\n"
+"- Minimum wage top-up and additional daily allowance (National Committee Notification 1/2025), archived by default\n"
+"- Skills Development Fund (employer, optional)\n"
+"- Working schedules of 40 and 48 hours a week\n"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_annual_bonus
+msgid "Annual Bonus"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:hr.salary.rule,note:l10n_mm_hr_payroll.l10n_mm_rule_skills_development_fund
+msgid ""
+"At least 0.5% of the payroll of the workers up to the supervisor level, "
+"borne by the employer (Employment and Skill Development Law, s.30)."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_attachment_of_salary
+msgid "Attachment of Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_basic
+msgid "Basic Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:hr.salary.rule,note:l10n_mm_hr_payroll.l10n_mm_rule_pit_reliefs
+msgid ""
+"Basic relief (20%, capped), spouse, children and parents reliefs, life "
+"insurance premium and employee social security contributions."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.section,name:l10n_mm_hr_payroll.l10n_mm_salary_rule_section_payments
+msgid "Bonuses and Other Payments"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_children
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_children
+msgid "Children Reliefs"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.section,name:l10n_mm_hr_payroll.l10n_mm_salary_rule_section_contractual
+msgid "Contractual Allowances (Social Security Base)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_skills_development_fund
+msgid ""
+"Contribute to the Skills Development Fund (Employment and Skill Development "
+"Law, s.30). The contribution is borne by the employer only; it is not "
+"collected until the Agency activates it."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.section,name:l10n_mm_hr_payroll.l10n_mm_salary_rule_section_deductions
+msgid "Deductions and Tax Reliefs"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_payroll_structure_type__display_name
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__display_name
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_work_entry_type__display_name
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_payroll_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model,name:l10n_mm_hr_payroll.model_hr_employee
+msgid "Employee"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model,name:l10n_mm_hr_payroll.model_hr_version
+msgid "Employee Contract"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_pit_annual_income
+msgid "Estimated Yearly Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_reimbursement
+msgid "Expense Reimbursement"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_festival_bonus
+msgid "Festival (Thingyan) Bonus"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_fewer_than_10_workers
+msgid "Fewer than 10 Workers"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_fine
+msgid "Fine Deduction"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_gross
+msgid "Gross Income"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_housing_allowance
+msgid "Housing Allowance"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__id
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_payroll_structure_type__id
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__id
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_work_entry_type__id
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_payroll_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_paye
+msgid "Income Tax (PAYE)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_increased_employment_injury_rate
+msgid "Increased Employment Injury Rate"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_ssb_over_60
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_ssb_over_60
+msgid ""
+"Insured persons first registered after the age of 60 contribute 2.5% to the "
+"Health and Social Care insurance, as does their employer (Social Security "
+"Rules, r.55(a)(ii)). Set from the birthday when the employee is older than "
+"60 at the start of the first contract: uncheck it if the employee was "
+"already registered with the Social Security Board before 60."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_hired_over_60
+msgid "L10N Mm Hired Over 60"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_life_insurance
+msgid "Life Insurance Premium (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:hr.salary.rule,note:l10n_mm_hr_payroll.l10n_mm_rule_life_insurance
+msgid ""
+"Life insurance premium paid in the income year for the employee and the "
+"spouse, entered once on the payslip of the month of the payment and deducted"
+" from the total income for the rest of the income year (Income Tax Law, "
+"s.6(c)(ii)(cc)). Health insurance does not qualify."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_ssb_number
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_ssb_number
+msgid ""
+"Lifelong number of the Social Security card, kept when the employee changes "
+"employer."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_ssb_ei_increased_rate
+msgid "MM: Employment Injury Insurance Increased Rate (Employer)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_fine_cap_rate
+msgid "MM: Fines Cap (% of the Monthly Wages)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_minimum_wage_daily
+msgid "MM: Minimum Wage (Daily)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_minimum_wage_allowance_daily
+msgid "MM: Minimum Wage Additional Allowance (Daily)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_basic_relief_cap
+msgid "MM: PIT Basic Relief Cap (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_basic_relief_rate
+msgid "MM: PIT Basic Relief Rate (%)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_child_relief
+msgid "MM: PIT Child Relief (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_non_resident_citizen_rate
+msgid "MM: PIT Non-resident Citizen Rate (%)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_parent_relief
+msgid "MM: PIT Parent Relief (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_progressive_schedule
+msgid "MM: PIT Progressive Schedule (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_exemption_threshold
+msgid "MM: PIT Salary Exemption Threshold (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_pit_spouse_relief
+msgid "MM: PIT Spouse Relief (Yearly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_ssb_rates_employee
+msgid "MM: SSB Contribution Rate (Employee)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_ssb_rates_employer
+msgid "MM: SSB Contribution Rates (Employer)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_severance_scale
+msgid "MM: Severance Scale"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_skills_development_fund_rate
+msgid "MM: Skills Development Fund Rate (Employer)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_ssb_number
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_ssb_number
+msgid "MM: Social Security Number"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.rule.parameter,name:l10n_mm_hr_payroll.rule_parameter_mm_ssb_wage_ceiling
+msgid "MM: Social Security Wage Ceiling (Monthly)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_meal_allowance
+msgid "Meal Allowance"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_minimum_wage_allowance
+msgid "Minimum Wage Additional Allowance"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_minimum_wage_top_up
+msgid "Minimum Wage Top-up"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_mm_hr_payroll.payroll_config_settings_view_form
+msgid "Myanmar"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.module.module,shortdesc:base.module_l10n_mm_hr_payroll
+msgid "Myanmar - Payroll"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_mm_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_mm_hr_payroll.hr_employee_view_form
+msgid "Myanmar Payroll"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.payroll.structure.type,name:l10n_mm_hr_payroll.structure_type_employee_mm
+msgid "Myanmar: Employee"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.payroll.structure,name:l10n_mm_hr_payroll.hr_payroll_structure_mm_employee_salary
+msgid "Myanmar: Regular Pay"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_net
+msgid "Net Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_mm_hr_payroll.selection__hr_version__l10n_mm_tax_residency__non_resident_citizen
+msgid "Non-resident Citizen"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_mm_hr_payroll.selection__hr_version__l10n_mm_tax_residency__non_resident_foreigner
+msgid "Non-resident Foreigner"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_ssb_exempt
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_ssb_exempt
+msgid "Not Covered by Social Security"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.section,name:l10n_mm_hr_payroll.l10n_mm_salary_rule_section_allowances
+msgid "Other Allowances and Benefits"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_other_bonus
+msgid "Other Bonus"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_deduction
+msgid "Other Deduction"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_other_monthly_allowance
+msgid "Other Monthly Allowance"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_other_exempt_allowance
+msgid "Other Non-taxable Payment"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_other_taxable_allowance
+msgid "Other Taxable Allowance"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_other_termination_payment
+msgid "Other Termination Payment"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_ssb_not_covered
+msgid "Outside the Social Security Coverage"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_ssb_over_60
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_ssb_over_60
+msgid "Over 60 at First SSB Registration"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_mm_hr_payroll.MM_PIT_EXEMPT
+msgid "PIT Non-taxable Payment"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_mm_hr_payroll.MM_PIT_RECURRING
+msgid "PIT Recurring Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_mm_hr_payroll.MM_PIT_TAXABLE
+msgid "PIT Taxable Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_parents
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_parents
+msgid "Parents Reliefs"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_parents
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_parents
+msgid ""
+"Parents or parents-in-law without assessable income, living with or "
+"supported by the employee (Union Taxation Law, s.21(a))."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model,name:l10n_mm_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_notice_pay
+msgid "Payment in Lieu of Notice"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_unused_leave_payout
+msgid "Payment of the Untaken Earned Leave"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model,name:l10n_mm_hr_payroll.model_payroll_config_settings
+msgid "Payroll Configuration"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_performance_bonus
+msgid "Performance Bonus"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.department,name:l10n_mm_hr_payroll.hr_department_rdmm
+msgid "RD MM"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_mm_hr_payroll.MM_REMUNERATION_BASE
+msgid "Remuneration Base"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_mm_hr_payroll.selection__hr_version__l10n_mm_tax_residency__resident
+msgid "Resident"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_tax_residency
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_tax_residency
+msgid ""
+"Resident: citizens, and foreigners present in Myanmar for at least 183 days in the income year: the reliefs are deducted before the progressive schedule.\n"
+"Non-resident Foreigner: taxed with the progressive schedule on the total salary, without any relief (Union Taxation Law, s.24(b)).\n"
+"Non-resident Citizen: citizens residing and working abroad pay the lesser of the progressive tax after reliefs and 2% of their total salary (Union Taxation Law, s.22(b))."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_ssb_employee
+msgid "SSB Contribution (Employee)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_ssb_employer
+msgid "SSB Contribution (Employer)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_advance_recovery
+msgid "Salary Advance Recovery"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_previous_employer_salary
+msgid "Salary Paid by the Previous Employer"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model,name:l10n_mm_hr_payroll.model_hr_payroll_structure_type
+msgid "Salary Structure Type"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:hr.salary.rule,note:l10n_mm_hr_payroll.l10n_mm_rule_pit_annual_income
+msgid ""
+"Salary already paid in the income year (1 April - 31 March), salary of the "
+"month and monthly salary of the remaining months (Income Tax Law, s.16(a))."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:hr.salary.rule,note:l10n_mm_hr_payroll.l10n_mm_rule_previous_employer_salary
+msgid ""
+"Salary of the income year paid by the previous employer, from the PAYE "
+"certificate (Form IRD(IT)-15(a)) handed over by the employee: it joins the "
+"yearly estimate of the salary."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_severance
+msgid "Severance Pay"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_skills_development_fund
+msgid "Skills Development Fund"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_skills_development_fund
+msgid "Skills Development Fund (Employer)"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_fewer_than_10_workers
+msgid ""
+"Small and family-owned businesses with fewer than 10 workers do not pay the "
+"minimum wage additional daily allowance (National Committee Notification "
+"1/2025). Only used by the minimum wage rules, archived by default."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_mm_hr_payroll.MM_SSB_BASE
+msgid "Social Security Base"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_mm_hr_payroll.hr_employee_view_form
+msgid "Social Security Number"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_spouse_relief
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_spouse_relief
+msgid "Spouse Relief"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_tin
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_tin
+msgid ""
+"TIN of the employee, if any: employees with salary income only do not need "
+"to register."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_tax_residency
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_tax_residency
+msgid "Tax Residency"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_previous_employer_paye
+msgid "Tax Withheld by the Previous Employer"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model_terms:hr.salary.rule,note:l10n_mm_hr_payroll.l10n_mm_rule_previous_employer_paye
+msgid ""
+"Tax of the income year withheld by the previous employer, from the PAYE "
+"certificate (Form IRD(IT)-15(a))."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_taxable_salary
+msgid "Taxable Salary"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_tin
+#: model:ir.model.fields,field_description:l10n_mm_hr_payroll.field_hr_version__l10n_mm_tin
+msgid "Taxpayer Identification Number"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_increased_employment_injury_rate
+msgid ""
+"The Social Security Board raised the employment injury contribution of the "
+"establishment to 1.5% because of its injury record (Social Security Rules, "
+"r.58)."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_spouse_relief
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_spouse_relief
+msgid ""
+"The employee lives with or maintains one spouse without assessable income "
+"(Union Taxation Law, s.21(b); Income Tax Rules, r.3(a))."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_payroll_config_settings__l10n_mm_ssb_not_covered
+msgid ""
+"The establishment is not registered with the Social Security Board: fewer "
+"than 5 workers, a sector outside the Social Security Law or a township where"
+" the law does not apply yet. Once registered, an establishment stays covered"
+" even if its headcount decreases."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#. odoo-python
+#: code:addons/l10n_mm_hr_payroll/models/hr_version.py:0
+msgid "The number of children and parents reliefs cannot be negative."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model,name:l10n_mm_hr_payroll.model_hr_work_entry_type
+msgid "Time Type"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_transport_allowance
+msgid "Transport Allowance"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_children
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_children
+msgid ""
+"Unmarried children without assessable income, under 18 or in full-time "
+"education. When both spouses have assessable income, only one of them claims"
+" the children (Income Tax Rules, r.3)."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_employee__l10n_mm_ssb_exempt
+#: model:ir.model.fields,help:l10n_mm_hr_payroll.field_hr_version__l10n_mm_ssb_exempt
+msgid ""
+"Workers outside the Social Security Law: occasional daily, part-time or "
+"piece-rate workers, dependent family members of the employer, workers who "
+"completed the superannuation age (Social Security Law, s.12(b))."
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_pit_annual_tax
+msgid "Yearly Income Tax"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_pit_reliefs
+msgid "Yearly Reliefs"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#: model:hr.salary.rule,name:l10n_mm_hr_payroll.l10n_mm_rule_pit_annual_taxable
+msgid "Yearly Taxable Income"
+msgstr ""
+
+#. module: l10n_mm_hr_payroll
+#. odoo-python
+#: code:addons/l10n_mm_hr_payroll/models/hr_payroll_structure_type.py:0
+msgid "month"
+msgstr ""

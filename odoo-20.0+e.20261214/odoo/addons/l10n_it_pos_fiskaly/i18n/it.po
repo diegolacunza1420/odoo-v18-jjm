@@ -1,0 +1,910 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_it_pos_fiskaly
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 18:26+0000\n"
+"PO-Revision-Date: 2026-12-02 13:33+0000\n"
+"Last-Translator: \"Marianna Ciofani (cima)\" <cima@odoo.com>\n"
+"Language-Team: Italian <https://translate.odoo.com/projects/odoo-20/"
+"l10n_it_pos_fiskaly/it/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: it\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.module.module,description:base.module_l10n_it_pos_fiskaly
+msgid ""
+"\n"
+"Software fiscalization for the Italian Point of Sale (fiskaly SIGN IT).\n"
+"Records every commercial document with fiskaly, which transmits it to the Agenzia delle Entrate.\n"
+msgstr ""
+"\n"
+"Infrastruttura software da integrare con il Punto vendita italiano per la "
+"fiscalizzazione (fiskaly SIGN IT).\n"
+"Registra ogni documento commerciale con fiskaly che lo trasmette all'Agenzia "
+"delle Entrate.\n"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "%(code)s is not a fiskaly VAT exemption of %(register)s."
+msgstr "%(code)s non è un'esenzione IVA fiskaly di %(register)s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_config.py:0
+msgid ""
+"%(company)s is not registered with fiskaly yet: open the company form and "
+"complete the fiskaly registration before registering %(register)s."
+msgstr ""
+"%(company)s non è ancora registrata su fiskaly: apri il modulo dell'azienda "
+"e completa la registrazione a fiskaly prima di registrare %(register)s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid ""
+"%(orders)s: the original receipt has no fiskaly record, this transaction was not transmitted to the Agenzia delle Entrate.\n"
+"\n"
+"The return or the cancellation is to be done manually from the \"Fatture e Corrispettivi\" portal with Fisconline credentials: section \"Corrispettivi\" → \"Documento Commerciale Online\" → \"Genera il tuo documento\" → \"Tipo operazione\" (\"Reso\" or \"Annullo\") → \"Prosegui\" under \"Documento commerciale non recuperabile\"."
+msgstr ""
+"%(orders)s: la ricevuta originale non ha nessun record fiskaly. La "
+"transazione non è stata trasmessa all'Agenzia delle Entrate.\n"
+"\n"
+"Il reso o l'annullo deve essere effettuato manualmente dal portale \"Fatture "
+"e Corrispettivi\" utilizzando le credenziali Fisconline: sezione "
+"\"Corrispettivi\" → \"Documento Commerciale Online\" → \"Genera il tuo "
+"documento\" → \"Tipo operazione\" (\"Reso\" oppure \"Annullo\") → "
+"\"Prosegui\" sotto \"Documento commerciale non recuperabile\"."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid ""
+"%(orders)s: there has been an issue with SIGN IT, this transaction could not be transmitted to the Agenzia delle Entrate.\n"
+"\n"
+"Please ensure compliance by issuing an electronic invoice through the SdI within 12 days of the transaction.\n"
+"\n"
+"%(url)s"
+msgstr ""
+"%(orders)s: si è verificato un problema con SIGN IT e non è stato possibile "
+"trasmettere questa transazione all'Agenzia delle Entrate.\n"
+"\n"
+"Per garantire la conformità, emetti una fattura elettronica tramite SDI "
+"entro 12 giorni dalla transazione.\n"
+"\n"
+"%(url)s"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid ""
+"%(original)s has no fiskaly record: the return %(order)s cannot be recorded."
+msgstr ""
+"%(original)s non ha nessun record fiskaly: non è possibile registrare il "
+"reso %(order)s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid ""
+"%(product)s cannot be added: %(tax)s does not match any VAT rate accepted by"
+" the Agenzia delle Entrate."
+msgstr ""
+"Impossibile aggiungere %(product)s: %(tax)s non corrisponde a nessuna "
+"aliquota IVA accettata dall'Agenzia delle Entrate."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid ""
+"%(tax)s is not mapped to a fiskaly VAT rate, %(order)s cannot be fiscalized."
+msgstr ""
+"%(tax)s non è associata a un'aliquota IVA fiskaly, impossibile fiscalizzare %"
+"(order)s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "%s has no fiskaly record."
+msgstr "%s non ha nessun record fiskaly."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_config_settings.py:0
+msgid "%s is registered as a fiscal device with fiskaly."
+msgstr "%s è registrato come dispositivo fiscale con fiskaly."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_config.py:0
+msgid ""
+"A rounding method set to 0.05 and \"Nearest\" must be enabled to accept cash"
+" payments."
+msgstr ""
+"Per accettare pagamenti in contanti, è necessario abilitare un metodo di "
+"arrotondamento impostato su 0,05 e \"Più vicino\"."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "API Credentials"
+msgstr "Credenziali API"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "API Key"
+msgstr "Chiave API"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "API Secret"
+msgstr "Segreto API"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_config__l10n_it_fiskaly_system_state__acquired
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__res_company__l10n_it_fiskaly_location_state__acquired
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__res_company__l10n_it_fiskaly_taxpayer_state__acquired
+msgid "Acquired"
+msgstr "Acquisito"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Authenticate Keys"
+msgstr "Autentica chiavi"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_config.py:0
+msgid "Cash Rounding 0.05"
+msgstr "Arrotondamento contanti 0,05"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "City"
+msgstr "Città"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,help:l10n_it_pos_fiskaly.field_res_company__l10n_it_fisconline_tax_id
+msgid ""
+"Codice fiscale of the Fisconline user allowed to access the services of the "
+"Agenzia delle Entrate"
+msgstr ""
+"Codice fiscale dell'utente Fisconline autorizzato ad accedere ai servizi "
+"dell'Agenzia delle Entrate"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Commission"
+msgstr "Commissione"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_config__l10n_it_fiskaly_system_state__commissioned
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__res_company__l10n_it_fiskaly_location_state__commissioned
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__res_company__l10n_it_fiskaly_taxpayer_state__commissioned
+msgid "Commissioned"
+msgstr "Commissionato"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model,name:l10n_it_pos_fiskaly.model_res_company
+msgid "Company"
+msgstr "Azienda"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Company Name"
+msgstr "Nome azienda"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model,name:l10n_it_pos_fiskaly.model_res_config_settings
+msgid "Config Settings"
+msgstr "Impostazioni di configurazione"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Could not read a street number from the address of %s."
+msgstr "Impossibile leggere un numero civico dall'indirizzo di %s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Country"
+msgstr "Paese"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Create Location"
+msgstr "Crea ubicazione"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Create Organization"
+msgstr "Crea organizzazione"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Create Subject"
+msgstr "Crea utenza"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Create Taxpayer"
+msgstr "Crea contribuente"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_config__l10n_it_fiskaly_system_state__decommissioned
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__res_company__l10n_it_fiskaly_location_state__decommissioned
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__res_company__l10n_it_fiskaly_taxpayer_state__decommissioned
+msgid "Decommissioned"
+msgstr "Dismesso"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_account_tax__display_name
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_config__display_name
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order__display_name
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order_line__display_name
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model,name:l10n_it_pos_fiskaly.model_account_tax
+msgid "ETA tax codes mixin"
+msgstr "Mixin codici fiscali ETA"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__account_tax__l10n_it_fiskaly_vat_exemption__cause_2
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_order_line__l10n_it_fiskaly_vat_exemption__cause_2
+msgid "Exclusive Art. 15"
+msgstr "Escluso art. 15"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__account_tax__l10n_it_fiskaly_vat_exemption__cause_1
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_order_line__l10n_it_fiskaly_vat_exemption__cause_1
+msgid "Exempt (Esenti)"
+msgstr "Esente"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/utils/debug/debug_widget.xml:0
+msgid "Fetch the fiskaly record of a paid order"
+msgstr "Recupera il record fiskaly di un ordine pagato"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.res_config_settings_view_form_inherit_l10n_it_pos_fiskaly
+msgid "Fiscalization"
+msgstr "Fiscalizzazione"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Fisconline Credentials"
+msgstr "Credenziali Fiscoline"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fisconline_pin
+msgid "Fisconline PIN"
+msgstr "PIN Fisconline"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fisconline_password
+msgid "Fisconline Password"
+msgstr "Password Fiscoline"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fisconline_tax_id
+msgid "Fisconline Tax ID Number"
+msgstr "Codice fiscale Fiscoline"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Fiskaly"
+msgstr "Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_api_key
+msgid "Fiskaly API Key (ITA)"
+msgstr "Chiave API Fiskaly (ITA)"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_api_secret
+msgid "Fiskaly API Secret (ITA)"
+msgstr "Segreto API Fiskaly (ITA)"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order__l10n_it_fiskaly_intention_id
+msgid "Fiskaly Intention"
+msgstr "Intenzione Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_location_id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__l10n_it_fiskaly_location_id
+msgid "Fiskaly Location"
+msgstr "Ubicazione Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_location_state
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__l10n_it_fiskaly_location_state
+msgid "Fiskaly Location State"
+msgstr "Stato ubicazione Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_organization_id
+msgid "Fiskaly Organization"
+msgstr "Organizzazione Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/utils/debug/debug_widget.xml:0
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order__l10n_it_fiskaly_record_id
+msgid "Fiskaly Record"
+msgstr "Record Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/utils/order_payment_validation.js:0
+msgid "Fiskaly SIGN IT"
+msgstr "Fiskaly SIGN IT"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_subject_id
+msgid "Fiskaly Subject"
+msgstr "Utenza Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_subject_api_key
+msgid "Fiskaly Subject API Key"
+msgstr "Chiave API utenza Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_subject_api_secret
+msgid "Fiskaly Subject API Secret"
+msgstr "Segreto API utenza Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_config__l10n_it_fiskaly_system_id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__pos_l10n_it_fiskaly_system_id
+msgid "Fiskaly System"
+msgstr "Sistema Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_config__l10n_it_fiskaly_system_state
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__pos_l10n_it_fiskaly_system_state
+msgid "Fiskaly System State"
+msgstr "Stato sistema Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_taxpayer_id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__l10n_it_fiskaly_taxpayer_id
+msgid "Fiskaly Taxpayer"
+msgstr "Contribuente Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_taxpayer_state
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__l10n_it_fiskaly_taxpayer_state
+msgid "Fiskaly Taxpayer State"
+msgstr "Stato contribuente Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_account_tax__l10n_it_fiskaly_vat_exemption
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order_line__l10n_it_fiskaly_vat_exemption
+msgid "Fiskaly VAT Exemption"
+msgstr "Esenzione IVA Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order__l10n_it_fiskaly_compliance_number
+msgid "Fiskaly compliance number"
+msgstr "Numero di conformità Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Fiskaly did not return a location identifier."
+msgstr "Fiskaly non ha restituito un identificativo della sede."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "Fiskaly did not return a record compliance number"
+msgstr "Fiskaly non ha restituito un numero di conformità del record"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "Fiskaly did not return a record identifier."
+msgstr "Fiskaly non ha restituito un identificativo del record."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Fiskaly did not return a subject identifier."
+msgstr "Fiskaly non ha restituito un identificativo utenza."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_config.py:0
+msgid "Fiskaly did not return a system identifier."
+msgstr "Fiskaly non ha restituito un identificativo di sistema."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Fiskaly did not return a taxpayer identifier."
+msgstr "Fiskaly non ha restituito un identificativo del contribuente."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Fiskaly did not return an organization identifier."
+msgstr "Fiskaly non ha restituito un identificativo dell'organizzazione."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_pos_pos_form
+msgid "Fiskaly information"
+msgstr "Informazioni Fiskaly"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid ""
+"Fiskaly refused the API key and secret of %s. Check them in the Fiskaly tab "
+"of the company, then click \"Authenticate Keys\"."
+msgstr ""
+"Fiskaly ha rifiutato la chiave API e il segreto di %s. Controllali nella "
+"scheda Fiskaly dell'azienda e poi fai clic su \"Autentica chiavi\"."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid ""
+"Fiskaly refused the subject credentials of %s. Make sure the subject still "
+"exists in the fiskaly dashboard, then try again. If it was deleted, contact "
+"the fiskaly support."
+msgstr ""
+"Fiskaly ha rifiutato le credenziali dell'utenza di %s. Assicurati che "
+"l'utenza esista ancora nella dashboard di fiskaly, quindi riprova. Se è "
+"stata eliminata, contatta l'assistenza di fiskaly."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid "Fiskaly returned an error: %s"
+msgstr "Fiskaly ha restituito un errore: %s"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid "Fiskaly returned an invalid response, please try again later."
+msgstr "Fiskaly ha restituito una risposta non valida, riprova più tardi."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "Fiskaly returned the state %(state)s: %(logs)s"
+msgstr "Fiskaly ha restituito lo stato %(state)s: %(logs)s"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid "Fiskaly schema validation error, %s"
+msgstr "Errore di convalida dello schema Fiskaly, %s"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_account_tax__id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_config__id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order__id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_pos_order_line__id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.module.module,shortdesc:base.module_l10n_it_pos_fiskaly
+msgid "Italy - Point of Sale Sign IT"
+msgstr "Italia - Firma Punto vendita IT"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.res_config_settings_view_form_inherit_l10n_it_pos_fiskaly
+msgid "Italy Fiskaly"
+msgstr "Fiskaly Italia"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__account_tax__l10n_it_fiskaly_vat_exemption__cause_3
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_order_line__l10n_it_fiskaly_vat_exemption__cause_3
+msgid "Marginal scheme (Regime del margine)"
+msgstr "Regime del margine"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "No tax"
+msgstr "Nessuna imposta"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__account_tax__l10n_it_fiskaly_vat_exemption__not_subject
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_order_line__l10n_it_fiskaly_vat_exemption__not_subject
+msgid "Not subject (Non soggette)"
+msgstr "Non soggette"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__account_tax__l10n_it_fiskaly_vat_exemption__not_taxable
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_order_line__l10n_it_fiskaly_vat_exemption__not_taxable
+msgid "Not taxable (Non imponibili)"
+msgstr "Non imponibili"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_access_token
+msgid "Organization Access Token"
+msgstr "Token di accesso organizzazione"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__account_tax__l10n_it_fiskaly_vat_exemption__cause_4
+#: model:ir.model.fields.selection,name:l10n_it_pos_fiskaly.selection__pos_order_line__l10n_it_fiskaly_vat_exemption__cause_4
+msgid "Other (Altre non IVA)"
+msgstr "Altre non IVA"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Please create the fiskaly location of %s first."
+msgstr "Crea prima la sede fiskaly di %s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Please create the fiskaly organization of %s first."
+msgstr "Crea prima l'organizzazione fiskaly di %s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid "Please create the fiskaly subject of %s first."
+msgstr "Crea prima l'utenza fiskaly di %s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Please create the fiskaly taxpayer of %s first."
+msgstr "Crea prima il contribuente fiskaly di %s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_config.py:0
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "Please register %s with fiskaly first."
+msgstr "Registra prima %s su fiskaly."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid "Please set the fiskaly API key and secret of %s first."
+msgstr "Configura prima la chiave API e il segreto fiskaly di %s."
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model,name:l10n_it_pos_fiskaly.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configurazione punto vendita"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model,name:l10n_it_pos_fiskaly.model_pos_order
+msgid "Point of Sale Order"
+msgstr "Ordine punto vendita"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model,name:l10n_it_pos_fiskaly.model_pos_order_line
+msgid "Point of Sale Order Line"
+msgstr "Riga ordine punto vendita"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "RSSMRA85M01H501Z"
+msgstr "RSSMRA85M01H501Z"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.pos_order_receipt_footer
+msgid "Refund of"
+msgstr "Rimborso di"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.res_config_settings_view_form_inherit_l10n_it_pos_fiskaly
+msgid "Register this Register"
+msgstr "Registra questo registratore"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.res_config_settings_view_form_inherit_l10n_it_pos_fiskaly
+msgid ""
+"Register this point of sale with fiskaly SIGN IT to transmit its receipts to"
+" the Agenzia delle Entrate"
+msgstr ""
+"Registra questo punto vendita con fiskaly SIGN IT per trasmettere i relativi "
+"scontrini all'Agenzia delle Entrate"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_pos_config_kanban
+msgid "Registered POS"
+msgstr "Punto vendita registrato"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Registration"
+msgstr "Registrazione"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_config.py:0
+msgid ""
+"Return presets cannot be used with fiskaly SIGN IT: a return must be made "
+"from the original order. Remove %(presets)s from the presets of "
+"%(register)s."
+msgstr ""
+"Non è possibile utilizzare le preimpostazioni di reso con fiskaly SIGN IT: "
+"un reso deve essere effettuato dall'ordine originale. Rimuovi %(presets)s "
+"dalle preimpostazioni di %(register)s."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid "Select a VAT exemption"
+msgstr "Seleziona un'esenzione IVA"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.module.module,summary:base.module_l10n_it_pos_fiskaly
+msgid "Software fiscalization for the Italian Point of Sale"
+msgstr "Software di fiscalizzazione per il punto vendita in Italia"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Street"
+msgstr "Via"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Street Number"
+msgstr "Numero civico"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_subject_access_token
+msgid "Subject Access Token"
+msgstr "Token accesso utenza"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Tax ID"
+msgstr "ID imposta"
+
+#. module: l10n_it_pos_fiskaly
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly.field_res_company__l10n_it_fiskaly_test_mode
+msgid "Test Sign IT"
+msgstr "Test Sign IT"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "The Fisconline Tax ID Number of %s must be exactly 16 characters long."
+msgstr ""
+"Il codice fiscale Fisconline di %s deve essere lungo esattamente 16 "
+"caratteri."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/utils/order_payment_validation.js:0
+msgid ""
+"The Point of Sale is offline: this transaction will be transmitted to the "
+"Agenzia delle Entrate once the order is synchronized with the server."
+msgstr ""
+"Il Punto vendita è offline: questa transazione verrà trasmessa all'Agenzia "
+"delle Entrate una volta sincronizzato l'ordine con il server."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid ""
+"The amount of the order must be positive for a sale and negative for a "
+"refund. Negative quantities and prices are only allowed on refunds."
+msgstr ""
+"L'importo dell'ordine deve essere positivo per una vendita e negativo per un "
+"rimborso. Quantità e prezzi negativi sono consentiti solo per i rimborsi."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/fiskaly_client.py:0
+msgid "The fiskaly server is not available, please try again later."
+msgstr "Il server fiskaly non è disponibile, riprova più tardi."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid ""
+"The fiskaly system of %(register)s is %(state)s: it must be commissioned "
+"before it can record transactions."
+msgstr ""
+"Il sistema fiskaly di %(register)s è %(state)s: deve essere messo in "
+"servizio prima di poter registrare transazioni."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid ""
+"The fiskaly taxpayer of this company is %s: receipts cannot be transmitted "
+"to the Agenzia delle Entrate. Please check the fiskaly hub for more "
+"information."
+msgstr ""
+"Il contribuente fiskaly di questa azienda è %s: le ricevute non possono "
+"essere trasmesse all'Agenzia delle Entrate. Controlla il fiskaly hub per "
+"ulteriori informazioni."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid ""
+"The following information is required to register %(company)s with fiskaly: "
+"%(fields)s"
+msgstr ""
+"Per registrare %(company)s su fiskaly sono necessarie le seguenti "
+"informazioni: %(fields)s"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-javascript
+#: code:addons/l10n_it_pos_fiskaly/static/src/app/services/pos_store.js:0
+msgid ""
+"The following products have no VAT rate and no VAT exemption: %s. Remove "
+"them and add them again to select a VAT exemption."
+msgstr ""
+"I seguenti prodotti non hanno un'aliquota IVA né un'esenzione IVA: %s. "
+"Rimuovili e aggiungili di nuovo per selezionare un'esenzione IVA."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid ""
+"The name and address of this company will be sent to the Agenzia delle "
+"Entrate through fiskaly. The location is suspended while the update is "
+"applied."
+msgstr ""
+"Il nome e l'indirizzo di questa azienda verranno inviati all'Agenzia delle "
+"Entrate tramite fiskaly. La sede è sospesa durante l'applicazione "
+"dell'aggiornamento."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid ""
+"The name, address, VAT and tax number of this company will be sent to the "
+"Agenzia delle Entrate through fiskaly. Make sure they are correct."
+msgstr ""
+"Il nome, l'indirizzo, la partita IVA e il codice fiscale di questa azienda "
+"verranno inviati all'Agenzia delle Entrate tramite fiskaly. Assicurati che "
+"siano corretti."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid ""
+"The name, address, VAT and tax number of this company will be sent to the "
+"Agenzia delle Entrate through fiskaly. The taxpayer is suspended while the "
+"update is applied."
+msgstr ""
+"Il nome, l'indirizzo, la partita IVA e il codice fiscale di questa azienda "
+"verranno inviati all'Agenzia delle Entrate tramite fiskaly. Il contribuente "
+"è sospeso durante l'applicazione dell'aggiornamento."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid ""
+"The taxpayer will be suspended while the Fisconline password is sent to "
+"fiskaly. Make sure the password has already been changed on the Agenzia "
+"delle Entrate portal."
+msgstr ""
+"Il contribuente sarà sospeso durante l'invio della password di Fisconline a "
+"fiskaly. Assicurati che la password sia già stata modificata sul portale "
+"dell'Agenzia delle Entrate."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid ""
+"The zip of %(company)s must be a 5-digit Italian postal code, %(zip)s is "
+"not."
+msgstr ""
+"Il CAP di %(company)s deve essere un codice postale italiano a 5 cifre, %"
+"(zip)s non lo è."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.res_config_settings_view_form_inherit_l10n_it_pos_fiskaly
+msgid ""
+"Those settings are used to comply with legal requirements in specific "
+"countries."
+msgstr ""
+"Queste impostazioni vengono utilizzate per conformarsi ai requisiti legali "
+"in paesi specifici."
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Update AdE Password"
+msgstr "Aggiorna password AdE"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Update Location"
+msgstr "Aggiorna posizione"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid "Update Taxpayer"
+msgstr "Aggiorna contribuente"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "VAT"
+msgstr "IVA"
+
+#. module: l10n_it_pos_fiskaly
+#: model_terms:ir.ui.view,arch_db:l10n_it_pos_fiskaly.view_company_form
+msgid ""
+"Your fiskaly credentials are configured, but you are not authenticated. Save"
+" the company first, then click \"Authenticate Keys\" to start the "
+"registration."
+msgstr ""
+"Le tue credenziali fiskaly sono state configurate ma non sei autenticato. "
+"Salva prima l'azienda e poi fai clic su \"Autentica chiavi\" per avviare la "
+"registrazione."
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/res_company.py:0
+msgid "Zip"
+msgstr "Codice postale"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "no retry"
+msgstr "nessun nuovo tentativo"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "not available"
+msgstr "non disponibile"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "not registered"
+msgstr "non registrato"
+
+#. module: l10n_it_pos_fiskaly
+#. odoo-python
+#: code:addons/l10n_it_pos_fiskaly/models/pos_order.py:0
+msgid "retried, still failing"
+msgstr "nuovo tentativo, ancora in errore"

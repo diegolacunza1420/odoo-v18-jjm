@@ -1,0 +1,57 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_it_pos_fiskaly_self_order
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-06 18:26+0000\n"
+"PO-Revision-Date: 2026-12-02 13:33+0000\n"
+"Last-Translator: \"Marianna Ciofani (cima)\" <cima@odoo.com>\n"
+"Language-Team: Italian <https://translate.odoo.com/projects/odoo-20/"
+"l10n_it_pos_fiskaly_self_order/it/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: it\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_it_pos_fiskaly_self_order
+#: model:ir.module.module,description:base.module_l10n_it_pos_fiskaly_self_order
+msgid ""
+"\n"
+"Bridge between the Italian Point of Sale fiscalization (fiskaly SIGN IT) and the Point of Sale self ordering.\n"
+"The fiskaly compliance number is available on the self order receipts.\n"
+msgstr ""
+"\n"
+"Collegamento tra la fiscalizzazione italiana del punto vendita (fiskaly SIGN "
+"IT) e gli ordini self-service del punto vendita.\n"
+"Il numero di conformità fiskaly è disponibile sulle ricevute degli ordini "
+"self-service.\n"
+
+#. module: l10n_it_pos_fiskaly_self_order
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly_self_order.field_pos_order__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: l10n_it_pos_fiskaly_self_order
+#: model:ir.model.fields,field_description:l10n_it_pos_fiskaly_self_order.field_pos_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_it_pos_fiskaly_self_order
+#: model:ir.module.module,shortdesc:base.module_l10n_it_pos_fiskaly_self_order
+msgid "Italy - Point of Sale Sign IT - Self Order"
+msgstr "Italia - Punto vendita Sign IT - Ordini autonomi"
+
+#. module: l10n_it_pos_fiskaly_self_order
+#: model:ir.model,name:l10n_it_pos_fiskaly_self_order.model_pos_order
+msgid "Point of Sale Order"
+msgstr "Ordine punto vendita"
+
+#. module: l10n_it_pos_fiskaly_self_order
+#: model:ir.module.module,summary:base.module_l10n_it_pos_fiskaly_self_order
+msgid "Self orders and kiosks with fiskaly SIGN IT"
+msgstr "Ordini in autonomia e chiosci con fiskaly SIGN IT"

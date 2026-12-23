@@ -1,0 +1,723 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* web_enterprise
+#
+# Translators:
+# Mohsen Mohammadi <iammohsen.123@gmail.com>, 2023
+# Hamid Darabi, 2023
+# Hanna Kheradroosta, 2023
+# Mohammad Tahmasebi <hit.tah75@gmail.com>, 2023
+# Hamed Mohammadi <hamed@dehongi.com>, 2023
+# Martin Trigaux, 2023
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-09 17:54+0000\n"
+"PO-Revision-Date: 2026-12-12 18:42+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"web_enterprise/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: web_enterprise
+#: model:ir.module.module,description:base.module_web_enterprise
+msgid ""
+"\n"
+"Odoo Enterprise Web Client.\n"
+"===========================\n"
+"\n"
+"This module modifies the web addon to provide Enterprise design and "
+"responsiveness.\n"
+msgstr ""
+"\n"
+"کلاینت وب اودو نسخه سازمانی.\n"
+"==============================\n"
+"\n"
+"این ماژول افزونه وب را برای ارائه طراحی و واکنش‌گرایی نسخه سازمانی تغییر "
+"می‌دهد.\n"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "%s days"
+msgstr "%s روز"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/settings_form_view/res_config_edition.xml:0
+msgid "(Enterprise Edition)"
+msgstr "(نسخه سازمانی)"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "1 month"
+msgstr "1 ماه"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.res_config_settings_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/> Sign up to MapBox to get a free token"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/> برای دریافت توکن رایگان در MapBox "
+"ثبت‌نام کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/list/list_renderer_desktop.xml:0
+msgid "Add Custom Field"
+msgstr "اضافه کردن فیلد"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Auto-fill fields with AI"
+msgstr "پر کردن خودکار فیلدها با هوشواره"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Automate jobs"
+msgstr "خودکارسازی کارها"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/view_components/group_config_menu_patch.js:0
+msgid "Automations"
+msgstr "اتوماسیون‌ها"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Build new apps from scratch"
+msgstr "ساخت برنامه‌های جدید از صفر"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Buy phone numbers in a few clicks"
+msgstr "خرید شماره تلفن تنها با چند کلیک"
+
+#. module: web_enterprise
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users__color_scheme
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users_settings__color_scheme
+msgid "Color Scheme"
+msgstr "طرح رنگ"
+
+#. module: web_enterprise
+#: model:ir.model,name:web_enterprise.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: web_enterprise
+#: model:ir.model,name:web_enterprise.model_res_partner
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: web_enterprise
+#: model:ir.model.fields,field_description:web_enterprise.field_res_partner__contact_address_complete
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users__contact_address_complete
+msgid "Contact Address Complete"
+msgstr "آدرس کامل مخاطب"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid ""
+"Contact your sales representative to help you to unlink your previous "
+"database"
+msgstr "برای جدا کردن پایگاه داده قبلی‌تان، با نماینده فروش خود تماس بگیرید"
+
+#. module: web_enterprise
+#: model:ir.model,website_form_label:web_enterprise.model_res_partner
+msgid "Create a Customer"
+msgstr "ایجاد مشتری"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Customize any screen"
+msgstr "سفارشی‌سازی هر صفحه"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Customize or build new reports"
+msgstr "سفارشی‌سازی یا ساخت گزارش‌های جدید"
+
+#. module: web_enterprise
+#: model:ir.model.fields.selection,name:web_enterprise.selection__res_users_settings__color_scheme__dark
+msgid "Dark"
+msgstr "تاریک"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/settings_form_view/res_config_edition.xml:0
+msgid "Database expiration:"
+msgstr "انقضای پایگاه داده:"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Define webhooks"
+msgstr "تعریف وب‌هوک"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Design call flows with menus and queues"
+msgstr "طراحی جریان تماس با منوها و صف‌ها"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Discard"
+msgstr "صرف‌نظر"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Dismiss"
+msgstr "رد کردن"
+
+#. module: web_enterprise
+#: model:ir.model.fields,field_description:web_enterprise.field_ir_http__display_name
+#: model:ir.model.fields,field_description:web_enterprise.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:web_enterprise.field_res_partner__display_name
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users__display_name
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.res_config_settings_view_form
+msgid ""
+"Enable the optimal routing features and the map style provided by Mapbox on "
+"the map view"
+msgstr ""
+"فعال‌سازی قابلیت‌های مسیریابی بهینه و سبک نقشه ارائه‌شده توسط Mapbox در نمای "
+"نقشه"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Error reason:"
+msgstr "علت خطا:"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Give your team phone numbers and manage business calls in one place."
+msgstr "به تیم خود شماره تلفن بدهید و تماس‌های کاری را در یک جا مدیریت کنید."
+
+#. module: web_enterprise
+#: model:ir.model,name:web_enterprise.model_ir_http
+msgid "HTTP Routing"
+msgstr "مسیریابی HTTP"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/home_menu_service.js:0
+msgid "Home"
+msgstr "صفحه اصلی"
+
+#. module: web_enterprise
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users_settings__homemenu_config
+msgid "Home Menu Configuration"
+msgstr "پیکربندی منوی صفحه اصلی"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/navbar/navbar.js:0
+msgid "Home menu"
+msgstr "منوی صفحه اصلی"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "I paid, please recheck!"
+msgstr "پرداخت را انجام داده‌ام، لطفاً دوباره بررسی کنید!"
+
+#. module: web_enterprise
+#: model:ir.model.fields,field_description:web_enterprise.field_ir_http__id
+#: model:ir.model.fields,field_description:web_enterprise.field_res_config_settings__id
+#: model:ir.model.fields,field_description:web_enterprise.field_res_partner__id
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users__id
+#: model:ir.model.fields,field_description:web_enterprise.field_res_users_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Install App"
+msgstr "نصب برنامه"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Install Odoo Studio and its dependencies"
+msgstr "استودیو اودو و وابستگی‌های آن را نصب کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "International calls at low prices"
+msgstr "تماس‌های بین‌المللی با قیمت پایین"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/home_menu.xml:0
+msgid "K"
+msgstr "K"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Learn More"
+msgstr "اطلاعات بیشتر"
+
+#. module: web_enterprise
+#: model:ir.model.fields.selection,name:web_enterprise.selection__res_users_settings__color_scheme__light
+msgid "Light"
+msgstr "روشن"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Log calls on any record"
+msgstr "ثبت تماس‌ها روی هر رکورد"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Log in as an administrator to correct the issue."
+msgstr "برای رفع مشکل، به‌عنوان مدیر سیستم وارد شوید."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Make and receive calls right from Odoo"
+msgstr "برقراری و دریافت تماس مستقیماً از اودو"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "MapBox servers unreachable"
+msgstr "سرورهای MapBox در دسترس نیستند"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.res_config_settings_view_form
+msgid "Mapbox"
+msgstr "Mapbox"
+
+#. module: web_enterprise
+#: model:ir.model.fields,help:web_enterprise.field_res_config_settings__map_box_token
+msgid "Necessary for some geolocation functionalities"
+msgstr "برای برخی از قابلیت‌های موقعیت‌یابی جغرافیایی لازم است"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/settings_form_view/res_config_edition.xml:0
+msgid "Odoo"
+msgstr "اودو"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/settings_form_view/res_config_edition.xml:0
+msgid "Odoo Enterprise Edition License V1.0"
+msgstr "گواهی نسخه سازمانی اودو نسخه v1.0"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Odoo Phone keypad showing Willie Burke"
+msgstr "صفحه‌کلید تلفن اودو در حال نمایش Willie Burke"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Odoo Phone production call"
+msgstr "تماس واقعی در تلفن اودو"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_systray_item.xml:0
+msgid "Odoo Studio"
+msgstr "استودیو اودو"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/list/list_renderer_desktop.js:0
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_systray_item.js:0
+msgid "Odoo Studio - Add new fields to any view"
+msgstr "استودیو اودو - افزودن فیلد جدید به هر نما"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/view_components/group_config_menu_patch.js:0
+msgid "Odoo Studio - Customize workflows in minutes"
+msgstr "استودیو اودو - سفارشی‌سازی گردش‌کارها در چند دقیقه"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Odoo Support"
+msgstr "با پشتیبانی اودو تماس بگیرید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "OpenStreetMap's request limit exceeded, try again later."
+msgstr ""
+"محدودیت تعداد درخواست OpenStreetMap به پایان رسیده است؛ بعداً دوباره تلاش کنید."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Paste code here"
+msgstr "کد را اینجا پیست کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/navbar/navbar.js:0
+msgid "Previous view"
+msgstr "نمای قبلی"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Record and transcribe calls"
+msgstr "ضبط تماس‌ها و تبدیل آن‌ها به متن"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "Register"
+msgstr "ثبت"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Register your subscription"
+msgstr "اشتراک خود را ثبت کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Renew now"
+msgstr "همین حالا تمدید کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "Retry"
+msgstr "تلاش دوباره"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "Routing is limited to %s addresses"
+msgstr "مسیریابی به %s آدرس محدود است"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/home_menu.js:0
+msgid "Search for a menu..."
+msgstr "جست‌وجوی منو..."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Send an email"
+msgstr "ارسال ایمیل"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Sending the instructions by email ..."
+msgstr "در حال ارسال دستورالعمل از طریق ایمیل..."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "Some routing points are too far apart"
+msgstr "برخی از نقاط مسیر بیش از حد از یکدیگر فاصله دارند"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid ""
+"Something went wrong while registering your database. You can try again or "
+"contact"
+msgstr "هنگام ثبت پایگاه داده شما خطایی رخ داد. می‌توانید دوباره تلاش کنید یا"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Start using Odoo Studio"
+msgstr "شروع کار با استودیو اودو"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Subscription Code:"
+msgstr "کد اشتراک:"
+
+#. module: web_enterprise
+#: model:ir.model.fields.selection,name:web_enterprise.selection__res_users_settings__color_scheme__system
+msgid "System"
+msgstr "سیستم"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/home_menu.xml:0
+msgid "TIP"
+msgstr "نکته"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid ""
+"Thank you, your registration was successful! Your database is valid until"
+msgstr ""
+"سپاسگزاریم، ثبت‌نام شما با موفقیت انجام شد! پایگاه داده شما تا این تاریخ "
+"معتبر است:"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/enterprise_subscription_service.js:0
+msgid ""
+"Thank you, your registration was successful! Your database is valid until %s."
+msgstr ""
+"سپاسگزاریم، ثبت‌نام شما با موفقیت انجام شد! پایگاه داده شما تا %s معتبر است."
+
+#. module: web_enterprise
+#. odoo-python
+#: code:addons/web_enterprise/models/res_config_settings.py:0
+msgid "The MapBox server is unreachable"
+msgstr "سرور MapBox در دسترس نیست"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid ""
+"The instructions to unlink your subscription from the previous database(s) "
+"have been sent"
+msgstr "دستورالعمل جدا کردن اشتراک از پایگاه داده(های) قبلی ارسال شد"
+
+#. module: web_enterprise
+#. odoo-python
+#: code:addons/web_enterprise/models/res_config_settings.py:0
+msgid "The token input is not valid"
+msgstr "توکن واردشده معتبر نیست"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid ""
+"The view has switched to another provider but functionalities will be limited"
+msgstr "نما به ارائه‌دهنده دیگری تغییر کرد، اما قابلیت‌ها محدود خواهند بود"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.view_users_form_color_scheme
+#: model_terms:ir.ui.view,arch_db:web_enterprise.view_users_form_simple_modif_color_scheme
+msgid "Theme"
+msgstr "تم"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "This database has expired. "
+msgstr "این پایگاه داده منقضی شده است. "
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "This database will expire in %s. "
+msgstr "این پایگاه داده %s دیگر منقضی می‌شود. "
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "This demo database will expire in %s. "
+msgstr "این پایگاه داده دمو %s دیگر منقضی می‌شود. "
+
+#. module: web_enterprise
+#. odoo-python
+#: code:addons/web_enterprise/models/res_config_settings.py:0
+msgid "This referer is not authorized"
+msgstr "این ارجاع‌دهنده (referer) مجاز نیست"
+
+#. module: web_enterprise
+#: model_terms:ir.ui.view,arch_db:web_enterprise.res_config_settings_view_form
+msgid "Token"
+msgstr "توکن"
+
+#. module: web_enterprise
+#: model:ir.model.fields,field_description:web_enterprise.field_res_config_settings__map_box_token
+msgid "Token Map Box"
+msgstr "توکن MapBox"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "Token invalid"
+msgstr "توکن نامعتبر است"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "Too many requests, try again in a few minutes"
+msgstr "تعداد درخواست‌ها بیش از حد است؛ چند دقیقه دیگر دوباره تلاش کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Unable to send the instructions by email, please contact the"
+msgstr "ارسال دستورالعمل از طریق ایمیل امکان‌پذیر نبود. لطفاً"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/core/utils/geolocation.js:0
+msgid "Unauthorized connection"
+msgstr "اتصال غیرمجاز"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Unleash the power of Odoo Studio:"
+msgstr "از تمام توان استودیو اودو بهره ببرید:"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Upgrade your subscription"
+msgstr "اشتراک خود را ارتقا دهید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Use multiple devices"
+msgstr "استفاده در چند دستگاه"
+
+#. module: web_enterprise
+#: model:ir.model,name:web_enterprise.model_res_users
+msgid "User"
+msgstr "کاربر"
+
+#. module: web_enterprise
+#: model:ir.model,name:web_enterprise.model_res_users_settings
+msgid "User Settings"
+msgstr "تنظیمات کاربر"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "Want to tailor-make your Odoo?"
+msgstr "می‌خواهید اودو را مطابق میل خود سفارشی کنید؟"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/views/fields/phone/phone_install_dialog.xml:0
+msgid "Watch Video"
+msgstr "تماشای ویدیو"
+
+#. module: web_enterprise
+#: model:ir.module.module,shortdesc:base.module_web_enterprise
+msgid "Web Enterprise"
+msgstr "وب نسخه سازمانی"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid ""
+"You have more users or more apps installed than your subscription allows."
+msgstr ""
+"تعداد کاربران یا برنامه‌های نصب‌شده شما از سقف مجاز اشتراک‌تان بیشتر است."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid ""
+"You will be able to register your database once you have installed your "
+"first app."
+msgstr "پس از نصب اولین برنامه می‌توانید پایگاه داده خود را ثبت کنید."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Your subscription code"
+msgstr "کد اشتراک شما"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid ""
+"Your subscription expired %s days ago. This database will be blocked soon. "
+msgstr "اشتراک شما %s روز پیش منقضی شد. این پایگاه داده به‌زودی مسدود می‌شود. "
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.js:0
+msgid "Your subscription expires in %s days. "
+msgstr "اشتراک شما %s روز دیگر منقضی می‌شود. "
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Your subscription is already linked to a database."
+msgstr "این اشتراک قبلاً به یک پایگاه داده متصل شده است."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "Your subscription was updated and is valid until"
+msgstr "اشتراک شما به‌روزرسانی شد و تا این تاریخ معتبر است:"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/promote_studio/promote_studio_dialog.xml:0
+msgid "and more!"
+msgstr "و بسیاری موارد دیگر!"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "buy a subscription"
+msgstr "یک اشتراک خریداری کنید"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "buy a subscription."
+msgstr "یک اشتراک خریداری کنید."
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "or"
+msgstr "یا"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/expiration_panel.xml:0
+msgid "to the subscription owner to confirm the change, enter a new code or"
+msgstr ""
+"به مالک اشتراک ارسال کنید تا این تغییر تأیید شود. همچنین می‌توانید کد جدیدی "
+"وارد کرده یا"
+
+#. module: web_enterprise
+#. odoo-javascript
+#: code:addons/web_enterprise/static/src/webclient/home_menu/home_menu.xml:0
+msgid "— open me anywhere with"
+msgstr ""
+"— می‌توانید با استفاده از این ترکیب دکمه‌ها هرجایی به این منو دسترسی داشته "
+"باشید:"

@@ -1,0 +1,153 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * website_event_track_social
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~18.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 18:00+0000\n"
+"PO-Revision-Date: 2026-12-12 18:45+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"website_event_track_social/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: website_event_track_social
+#: model_terms:ir.ui.view,arch_db:website_event_track_social.event_track_view_form
+msgid "<span invisible=\"not push_reminder\">minutes before start</span>"
+msgstr "<span invisible=\"not push_reminder\">دقیقه پیش از شروع</span>"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,help:website_event_track_social.field_event_track__push_reminder
+msgid ""
+"Check this if you want to send a push notification reminder to everyone that "
+"has favorited this track."
+msgstr ""
+"اگر می‌خواهید برای همه کسانی که این ارائه را به علاقه‌مندی‌های خود افزوده‌اند "
+"یادآور اعلان فوری ارسال شود، این گزینه را علامت بزنید."
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_event_track__display_name
+#: model:ir.model.fields,field_description:website_event_track_social.field_social_post__display_name
+#: model:ir.model.fields,field_description:website_event_track_social.field_website_visitor__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: website_event_track_social
+#: model_terms:ir.ui.view,arch_db:website_event_track_social.event_track_view_form
+msgid "Edit Push Reminder"
+msgstr "ویرایش یادآور فوری"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_event_track__enable_push_notifications
+msgid "Enable Web Push Notifications"
+msgstr "فعال‌سازی اعلان‌های فوری"
+
+#. module: website_event_track_social
+#: model:ir.model,name:website_event_track_social.model_event_track
+msgid "Event Track"
+msgstr "ارائه رویداد"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,help:website_event_track_social.field_event_track__push_reminder_delay
+msgid ""
+"How many minutes before the start of the talk do you want to send the "
+"reminder?"
+msgstr "یادآور چند دقیقه پیش از شروع سخنرانی ارسال شود؟"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_event_track__id
+#: model:ir.model.fields,field_description:website_event_track_social.field_social_post__id
+#: model:ir.model.fields,field_description:website_event_track_social.field_website_visitor__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_social_post__event_track_id
+msgid "Linked Event Track"
+msgstr "ارائه رویداد مرتبط"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_website_visitor__event_track_push_enabled_ids
+msgid "Push Enabled Tracks"
+msgstr "ارائه‌های دارای اعلان فوری"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_event_track__push_reminder
+#: model_terms:ir.ui.view,arch_db:website_event_track_social.event_track_view_form
+msgid "Push Reminder"
+msgstr "یادآور فوری"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_event_track__push_reminder_delay
+msgid "Push Reminder Delay"
+msgstr "فاصله زمانی یادآور فوری"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,field_description:website_event_track_social.field_event_track__push_reminder_posts
+msgid "Push Reminders"
+msgstr "یادآورهای فوری"
+
+#. module: website_event_track_social
+#: model:ir.module.module,shortdesc:base.module_website_event_track_social
+msgid "Push notification to track listeners"
+msgstr "اعلان فوری برای شنوندگان ارائه"
+
+#. module: website_event_track_social
+#: model:ir.module.module,summary:base.module_website_event_track_social
+msgid ""
+"Send reminder push notifications to event attendees based on favorites "
+"tracks."
+msgstr ""
+"ارسال یادآور به‌صورت اعلان فوری برای شرکت‌کنندگان رویداد بر اساس ارائه‌های مورد "
+"علاقه آن‌ها."
+
+#. module: website_event_track_social
+#: model:ir.model,name:website_event_track_social.model_social_post
+msgid "Social Post"
+msgstr "پست شبکه اجتماعی"
+
+#. module: website_event_track_social
+#. odoo-python
+#: code:addons/website_event_track_social/models/event_track.py:0
+msgid "There are no push reminders associated with this track"
+msgstr "هیچ یادآور فوری‌ای به این ارائه مرتبط نیست"
+
+#. module: website_event_track_social
+#: model:ir.model.fields,help:website_event_track_social.field_website_visitor__event_track_push_enabled_ids
+msgid ""
+"Tracks that are 'default favorited' can be blacklisted and the visitor is "
+"removed from push reminders."
+msgstr ""
+"ارائه‌هایی که «به‌طور پیش‌فرض مورد علاقه» هستند می‌توانند در فهرست سیاه قرار "
+"گیرند و در این صورت بازدیدکننده از یادآورهای فوری حذف می‌شود."
+
+#. module: website_event_track_social
+#. odoo-python
+#: code:addons/website_event_track_social/models/website_visitor.py:0
+msgid "Unsupported 'Not In' operation on track push enabled tracks"
+msgstr "عملگر 'Not In' روی ارائه‌های دارای اعلان فوری پشتیبانی نمی‌شود"
+
+#. module: website_event_track_social
+#: model:ir.model,name:website_event_track_social.model_website_visitor
+msgid "Website Visitor"
+msgstr "بازدید کننده وبسایت"
+
+#. module: website_event_track_social
+#. odoo-python
+#: code:addons/website_event_track_social/models/event_track.py:0
+msgid "Your favorite track '%(track)s' will start in %(delay)s minutes!"
+msgstr "ارائه مورد علاقه شما «%(track)s» تا %(delay)s دقیقه دیگر شروع می‌شود!"
+
+#. module: website_event_track_social
+#. odoo-python
+#: code:addons/website_event_track_social/models/event_track.py:0
+msgid "Your track is about to start!"
+msgstr "ارائه شما به‌زودی شروع می‌شود!"

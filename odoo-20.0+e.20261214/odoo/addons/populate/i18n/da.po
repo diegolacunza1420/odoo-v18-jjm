@@ -1,0 +1,939 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* populate
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:42+0000\n"
+"PO-Revision-Date: 2026-12-07 13:44+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/populate/"
+"da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "%(count)s parallel job(s) failed"
+msgstr "%(count)s parallelle job mislykkedes"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "%(operation)s blocks cannot define 'arg'."
+msgstr "%(operation)s-blokke kan ikke definere 'arg'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/relation.py:0
+msgid "'%(comodel_name)s' isn't a valid model name."
+msgstr "'%(comodel_name)s' er ikke et gyldigt modelnavn."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/relation.py:0
+msgid "'%(groupby)s' isn't a valid field for model '%(comodel_name)s'."
+msgstr "'%(groupby)s' er ikke et gyldigt felt for modellen '%(comodel_name)s'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "'%(import_ref)s' refers to '%(model)s', not a populate blueprint."
+msgstr ""
+"'%(import_ref)s' henviser til '%(model)s', ikke til en populate-blueprint."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/relation.py:0
+msgid "'comodel_name' needs to be provided for generated values."
+msgstr "'comodel_name' skal angives for genererede værdier."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "<import> may only contain inheritance specifications."
+msgstr "<import> må kun indeholde nedarvningsspecifikationer."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "<import> requires a fully qualified XML ID in 'ref'."
+msgstr "<import> kræver et fuldt kvalificeret XML-id i 'ref'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "A created session should have jobs associated from a blueprint."
+msgstr "En oprettet session skal have job tilknyttet fra en blueprint."
+
+#. module: populate
+#: model:ir.model.constraint,message:populate.constraint_populate_job_unique_ref_per_session
+msgid ""
+"A job with this reference already exists in this session. References must be "
+"unique for create operations within a session."
+msgstr ""
+"Der findes allerede et job med denne reference i denne session. Referencer "
+"skal være unikke for oprettelseshandlinger i en session."
+
+#. module: populate
+#: model:ir.model.constraint,message:populate.constraint_populate_job_record_count_invariant
+msgid ""
+"A job's record_count needs to be a non-zero positive integer. Only write and "
+"function jobs are allowed to have no record_count, whose cardinality is "
+"unknown at creation time."
+msgstr ""
+"Et jobs record_count skal være et positivt heltal større end nul. Kun "
+"skrive- og funktionsjob må være uden record_count, da deres kardinalitet er "
+"ukendt på oprettelsestidspunktet."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "Adapt the generator parameter to generate values within the constraint"
+msgstr ""
+"Tilpas generatorparameteren, så der genereres værdier inden for begrænsningen"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "An import namespace cannot be empty."
+msgstr "Et importnavnerum kan ikke være tomt."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__batched
+msgid "Batched"
+msgstr "Opdelt i batches"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__blueprint_id
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__blueprint_id
+#: model:ir.model.fields,field_description:populate.field_populate_session__blueprint_id
+msgid "Blueprint"
+msgstr "Blueprint"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid ""
+"Blueprint '%(blueprint)s': %(reason)s\n"
+"Definition that failed:\n"
+"%(definition)s"
+msgstr ""
+"Blueprint '%(blueprint)s': %(reason)s\n"
+"Definition, der mislykkedes:\n"
+"%(definition)s"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__name
+msgid "Blueprint Name"
+msgstr "Navn på blueprint"
+
+#. module: populate
+#: model:ir.model.fields,help:populate.field_populate_blueprint__inherit_id
+msgid ""
+"Blueprint to inherit from. Use XPath expressions in definition_xml to modify "
+"the parent."
+msgstr ""
+"Blueprint, der skal nedarves fra. Brug XPath-udtryk i definition_xml til at "
+"ændre overordnet blueprint."
+
+#. module: populate
+#: model:ir.model.fields,help:populate.field_populate_job__parallel
+msgid "Can the job be executed in parallel?"
+msgstr "Kan jobbet køres parallelt?"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "Cannot grab the advisory lock on the session %s."
+msgstr "Kan ikke få advisory lock på sessionen %s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Cannot have both a distribution and weighted values. Please provide either "
+"'distribution' or 'values' with weights, but not both."
+msgstr ""
+"Kan ikke have både en fordeling og vægtede værdier. Angiv enten "
+"'distribution' eller 'values' med vægte, men ikke begge."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid "Cannot have repeated entries in `values`."
+msgstr "Der må ikke være gentagne poster i `values`."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Cannot infer valid targets for a generated value. The 'valid_targets' "
+"parameter must be explicitly provided."
+msgstr ""
+"Kan ikke udlede gyldige mål for en genereret værdi. Parameteren "
+"'valid_targets' skal angives eksplicit."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "Cannot run a parallel session during tests."
+msgstr "Kan ikke køre en parallel session under test."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Cannot specify a null fraction for a required field. Field '%(field_name)s' "
+"is required and cannot have null values."
+msgstr ""
+"Kan ikke angive en null-andel for et obligatorisk felt. Feltet '%(field_name)"
+"s' er obligatorisk og kan ikke have null-værdier."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Cannot specify a null fraction when using weighted values. The 'null_ratio' "
+"parameter is incompatible with custom weights."
+msgstr ""
+"Kan ikke angive en null-andel ved brug af vægtede værdier. Parameteren "
+"'null_ratio' er ikke kompatibel med brugerdefinerede vægte."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__child_ids
+msgid "Child"
+msgstr "Underordnet"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid ""
+"Consider using a generator (or combination of) that produces more varied "
+"values"
+msgstr ""
+"Overvej at bruge en generator (eller en kombination), der giver mere "
+"varierede værdier"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__context
+msgid "Context"
+msgstr "Kontekst"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Could not generate a value because required dependencies are missing: %"
+"(missing_deps)s. Expected dependencies: %(expected_deps)s."
+msgstr ""
+"Kunne ikke generere en værdi, fordi påkrævede afhængigheder mangler: %"
+"(missing_deps)s. Forventede afhængigheder: %(expected_deps)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid "Couldn't find a unique value for target %(target)s."
+msgstr "Kunne ikke finde en unik værdi for målet %(target)s."
+
+#. module: populate
+#: model:ir.model.fields.selection,name:populate.selection__populate_job__operation__create
+msgid "Create"
+msgstr "Opret"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Create blocks cannot define 'batched'."
+msgstr "Create-blokke kan ikke definere 'batched'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Create blocks use 'id', not 'ref'."
+msgstr "Create-blokke bruger 'id', ikke 'ref'."
+
+#. module: populate
+#: model:ir.model.constraint,message:populate.constraint_populate_job_create_job_without_domain
+msgid "Create jobs cannot define a domain."
+msgstr "Oprettelsesjob kan ikke definere et domæne."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Create reference '%(ref)s' is declared more than once."
+msgstr "Oprettelsesreferencen '%(ref)s' er erklæret mere end én gang."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__create_uid
+#: model:ir.model.fields,field_description:populate.field_populate_job__create_uid
+#: model:ir.model.fields,field_description:populate.field_populate_session__create_uid
+msgid "Created by"
+msgstr "Oprettet af"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__create_date
+#: model:ir.model.fields,field_description:populate.field_populate_job__create_date
+#: model:ir.model.fields,field_description:populate.field_populate_session__create_date
+msgid "Created on"
+msgstr "Oprettet den"
+
+#. module: populate
+#: model:ir.model,name:populate.model_populate_blueprint
+msgid "Data Population Blueprint"
+msgstr "Blueprint til datapopulering"
+
+#. module: populate
+#: model:ir.model,name:populate.model_populate_job
+msgid "Data Population Job"
+msgstr "Job til datapopulering"
+
+#. module: populate
+#: model:ir.model,name:populate.model_populate_session
+msgid "Data Population Session"
+msgstr "Session til datapopulering"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__display_name
+#: model:ir.model.fields,field_description:populate.field_populate_job__display_name
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__display_name
+#: model:ir.model.fields,field_description:populate.field_populate_session__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__domain
+msgid "Domain"
+msgstr "Domæne"
+
+#. module: populate
+#: model:ir.model.fields,help:populate.field_populate_job__domain
+msgid "Domain selecting target records for jobs that update existing records."
+msgstr ""
+"Domæne, der vælger målposter for job, som opdaterer eksisterende poster."
+
+#. module: populate
+#: model:ir.model.constraint,message:populate.constraint_populate_blueprint_has_definition
+msgid "Either XML or JSON definition must be provided"
+msgstr "Der skal angives enten en XML- eller en JSON-definition"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid ""
+"Error applying blueprint inheritance from '%(parent)s' to '%(child)s': %"
+"(error)s"
+msgstr ""
+"Fejl ved anvendelse af blueprint-nedarvning fra '%(parent)s' til '%(child)"
+"s': %(error)s"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/utils/orm.py:0
+msgid ""
+"Field path '%(path)s' from '%(ref)s' resulted in model '%(got)s', but "
+"expected '%(expected)s'"
+msgstr ""
+"Feltstien '%(path)s' fra '%(ref)s' resulterede i modellen '%(got)s', men '%"
+"(expected)s' var forventet"
+
+#. module: populate
+#: model:ir.model.fields,help:populate.field_populate_job__batched
+msgid ""
+"For write/function jobs: generate one value set and perform one call per "
+"executable job."
+msgstr ""
+"For skrive-/funktionsjob: generér ét værdisæt, og udfør ét kald pr. "
+"eksekverbart job."
+
+#. module: populate
+#: model:ir.model.fields.selection,name:populate.selection__populate_job__operation__function
+msgid "Function"
+msgstr "Funktion"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Function blocks require 'name'."
+msgstr "Function-blokke kræver 'name'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Function blocks use 'arg', not 'field'."
+msgstr "Function-blokke bruger 'arg', ikke 'field'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Function blocks use 'ref', not 'id'."
+msgstr "Function-blokke bruger 'ref', ikke 'id'."
+
+#. module: populate
+#: model:ir.module.module,summary:base.module_populate
+msgid "Generate synthetic data for an Odoo database"
+msgstr "Generér syntetiske data til en Odoo-database"
+
+#. module: populate
+#: model:ir.module.module,description:base.module_populate
+msgid ""
+"Generate synthetic data for an Odoo database, following a predefined "
+"blueprint. Used for performance testing."
+msgstr ""
+"Generér syntetiske data til en Odoo-database ud fra en foruddefineret "
+"blueprint. Bruges til ydelsestest."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid "Generator: '%s'"
+msgstr "Generator: '%s'"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__id
+#: model:ir.model.fields,field_description:populate.field_populate_job__id
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__id
+#: model:ir.model.fields,field_description:populate.field_populate_session__id
+msgid "ID"
+msgstr "ID"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/properties.py:0
+msgid ""
+"If `props` are provided, neither `count` or `allowed_types` or "
+"`possible_values` can be set."
+msgstr ""
+"Hvis `props` er angivet, kan hverken `count`, `allowed_types` eller "
+"`possible_values` angives."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/binary.py:0
+msgid "Image dimensions must be positive integers, got %(width)sx%(height)s."
+msgstr "Billeddimensioner skal være positive heltal, fik %(width)sx%(height)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Imported blueprint '%(import_ref)s' must use XML."
+msgstr "Den importerede blueprint '%(import_ref)s' skal bruge XML."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Imported blueprint '%(import_ref)s' was not found."
+msgstr "Den importerede blueprint '%(import_ref)s' blev ikke fundet."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__inherit_id
+msgid "Inherited Blueprint"
+msgstr "Nedarvet blueprint"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__instructions
+msgid "Instructions"
+msgstr "Instruktioner"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Invalid import namespace '%(namespace)s'."
+msgstr "Ugyldigt importnavnerum '%(namespace)s'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/fake.py:0
+msgid ""
+"Invalid parameters: %(invalid_params)s. Only these parameters are allowed "
+"(besides method's arguments): %(allowed_params)s"
+msgstr ""
+"Ugyldige parametre: %(invalid_params)s. Kun disse parametre er tilladt (ud "
+"over metodens argumenter): %(allowed_params)s"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Invalid target dependencies: %(invalid_targets)s. These targets do not exist "
+"in the operation block."
+msgstr ""
+"Ugyldige målafhængigheder: %(invalid_targets)s. Disse mål findes ikke i "
+"handlingsblokken."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/choice.py:0
+msgid ""
+"Invalid values %(invalid)s for selection field. Allowed values are: %"
+"(possible)s."
+msgstr ""
+"Ugyldige værdier %(invalid)s for valgfelt. Tilladte værdier er: %(possible)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/scalar.py:0
+msgid ""
+"Invalid values %(invalid_values)s for %(target_type)s target. Allowed values "
+"are: %(possible_values)s."
+msgstr ""
+"Ugyldige værdier %(invalid_values)s for %(target_type)s-mål. Tilladte "
+"værdier er: %(possible_values)s."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__is_done
+msgid "Is Done"
+msgstr "Er afsluttet"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__definition
+msgid "JSON Definition"
+msgstr "JSON-definition"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__job_id
+#: model:ir.model.fields,field_description:populate.field_populate_session__job_ids
+msgid "Job"
+msgstr "Job"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid "Job hierarchy cannot be recursive."
+msgstr "Jobhierarkiet kan ikke være rekursivt."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid "Jobs in the same hierarchy should share the same session."
+msgstr "Job i samme hierarki skal dele samme session."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__write_uid
+#: model:ir.model.fields,field_description:populate.field_populate_job__write_uid
+#: model:ir.model.fields,field_description:populate.field_populate_session__write_uid
+msgid "Last Updated by"
+msgstr "Sidst opdateret af"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__write_date
+#: model:ir.model.fields,field_description:populate.field_populate_job__write_date
+#: model:ir.model.fields,field_description:populate.field_populate_session__write_date
+msgid "Last Updated on"
+msgstr "Sidst opdateret den"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__method_name
+msgid "Method Name"
+msgstr "Metodenavn"
+
+#. module: populate
+#: model:ir.model.fields,help:populate.field_populate_job__method_name
+msgid "Method called by function jobs."
+msgstr "Metode, der kaldes af funktionsjob."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Missing 'model'."
+msgstr "'model' mangler."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Missing 'operation'."
+msgstr "'operation' mangler."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__res_model
+msgid "Model"
+msgstr "Model"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/reference.py:0
+msgid ""
+"Model '%(model_name)s' is not in the allowed models for reference field '%"
+"(field_name)s': %(model_names)s."
+msgstr ""
+"Modellen '%(model_name)s' er ikke blandt de tilladte modeller for "
+"referencefeltet '%(field_name)s': %(model_names)s."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__model_name
+msgid "Model Name"
+msgstr "Modelnavn"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Names used for multiple generated targets: %(names)s."
+msgstr "Navne brugt til flere genererede mål: %(names)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid ""
+"No generator specified for target '%(target)s' of type '%(type)s', and no "
+"default generator is registered for that target type."
+msgstr ""
+"Der er ikke angivet nogen generator for målet '%(target)s' af typen '%(type)"
+"s', og der er ikke registreret nogen standardgenerator for denne måltype."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/generator.py:0
+msgid ""
+"Null fraction must be strictly between 0 and 1, got %(null_ratio)s instead."
+msgstr ""
+"Null-andelen skal være strengt mellem 0 og 1, fik %(null_ratio)s i stedet."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_session__worker_count
+msgid "Number of parallel workers that will run jobs at the same time"
+msgstr "Antal parallelle workers, der kører job samtidig"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__operation
+msgid "Operation"
+msgstr "Handling"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__parallel
+msgid "Parallel"
+msgstr "Parallel"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__parent_id
+msgid "Parent"
+msgstr "Overordnet"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__parent_path
+msgid "Parent Path"
+msgstr "Overordnet sti"
+
+#. module: populate
+#: model:ir.module.module,shortdesc:base.module_populate
+msgid "Populate"
+msgstr "Populér"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Positional arg names must be contiguous indexes from '0'."
+msgstr ""
+"Navne på positionelle argumenter skal være sammenhængende indekser fra '0'."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__definition_json
+msgid "Raw JSON Definition"
+msgstr "Rå JSON-definition"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_blueprint__definition_xml
+msgid "Raw XML Definition"
+msgstr "Rå XML-definition"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__res_id
+msgid "Record"
+msgstr "Post"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__record_count
+msgid "Record Count"
+msgstr "Antal poster"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Recursive blueprint composition detected for '%(blueprint)s'."
+msgstr "Rekursiv blueprint-sammensætning registreret for '%(blueprint)s'."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__ref
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__ref
+msgid "Ref"
+msgstr "Ref"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid "Ref: '%s'"
+msgstr "Ref: '%s'"
+
+#. module: populate
+#: model:ir.model.fields,help:populate.field_populate_job__ref
+#: model:ir.model.fields,help:populate.field_populate_model_data__ref
+msgid ""
+"Reference the batch of records used by the job.\n"
+"    If the job operation is 'create' -> Annotates the records for "
+"referencing.\n"
+"    If the job operation is 'write' or 'function' -> Refers to records with "
+"said reference.\n"
+"    "
+msgstr ""
+"Henviser til den batch af poster, som jobbet bruger.\n"
+"    Hvis jobbets handling er 'create' -> Markerer posterne, så der kan "
+"henvises til dem.\n"
+"    Hvis jobbets handling er 'write' eller 'function' -> Henviser til poster "
+"med den pågældende reference.\n"
+"    "
+
+#. module: populate
+#: model:ir.model,name:populate.model_populate_model_data
+msgid "Reference to Populated Records."
+msgstr "Reference til populerede poster."
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_session__scaling_factor
+msgid "Scaling Factor"
+msgstr "Skaleringsfaktor"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__seed
+#: model:ir.model.fields,field_description:populate.field_populate_session__seed
+msgid "Seed"
+msgstr "Seed"
+
+#. module: populate
+#: model:ir.model.fields,field_description:populate.field_populate_job__session_id
+#: model:ir.model.fields,field_description:populate.field_populate_model_data__session_id
+msgid "Session"
+msgstr "Session"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "Session %(session_id)s is already running."
+msgstr "Sessionen %(session_id)s kører allerede."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/binary.py:0
+msgid "Size must be a positive integer, got %(size)s."
+msgstr "Størrelsen skal være et positivt heltal, fik %(size)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Some blueprint definition(s) are invalid."
+msgstr "En eller flere blueprint-definitioner er ugyldige."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid ""
+"Step cannot be zero for the counter generator. Use `eval` with a static "
+"value instead."
+msgstr ""
+"Trinnet kan ikke være nul for tællergeneratoren. Brug `eval` med en statisk "
+"værdi i stedet."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid ""
+"Subjobs cannot have subjobs themselves. Only one level of hierarchy is "
+"allowed."
+msgstr ""
+"Underjob kan ikke selv have underjob. Der er kun tilladt ét hierarkiniveau."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/job.py:0
+msgid "Target: '%s'"
+msgstr "Mål: '%s'"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid ""
+"The blueprint '%(parent)s' does not have an XML definition, but '%(child)s' "
+"inherits from it."
+msgstr ""
+"Blueprinten '%(parent)s' har ingen XML-definition, men '%(child)s' nedarver "
+"fra den."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid ""
+"The eval generator takes an expression directly instead of a lambda. Use 'x "
+"+ y' instead of 'lambda x, y: x + y'."
+msgstr ""
+"Eval-generatoren tager et udtryk direkte i stedet for en lambda. Brug 'x + "
+"y' i stedet for 'lambda x, y: x + y'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "The field is implicitly required, consider adding `null_ratio=0`"
+msgstr "Feltet er implicit obligatorisk, overvej at tilføje `null_ratio=0`"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid ""
+"The multiprocessing feature of the populate module has been disabled at the "
+"platform level."
+msgstr ""
+"Populate-modulets multiprocessing-funktion er deaktiveret på platformsniveau."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "The session %(session_id)s is already done. Create a new session."
+msgstr "Sessionen %(session_id)s er allerede udført. Opret en ny session."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid "This Eval returns the same value, so it cannot be unique."
+msgstr "Denne eval returnerer den samme værdi, så den kan ikke være unik."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/relation.py:0
+msgid "Unique cannot be used with the '%s' generator."
+msgstr "Unique kan ikke bruges med generatoren '%s'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/scalar.py:0
+msgid "Unique cannot be used with the boolean generator."
+msgstr "Unique kan ikke bruges med boolean-generatoren."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/choice.py:0
+msgid "Unique cannot be used with the selection generator."
+msgstr "Unique kan ikke bruges med selection-generatoren."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Unknown <import> attribute(s): %(attributes)s."
+msgstr "Ukendt <import> -attribut(ter): %(attributes)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Unknown field(s) on '%(model)s': %(fields)s."
+msgstr "Ukendte felter på '%(model)s': %(fields)s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Unknown model '%(model)s'."
+msgstr "Ukendt model '%(model)s'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Unknown operation '%(operation)s'."
+msgstr "Ukendt handling '%(operation)s'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+#: code:addons/populate/models/job.py:0
+msgid "Unknown or non-callable method '%(method)s' on '%(model)s'."
+msgstr "Ukendt eller ikke-kaldbar metode '%(method)s' på '%(model)s'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/choice.py:0
+msgid "Values cannot be empty for the %s generator."
+msgstr "Værdier kan ikke være tomme for generatoren %s."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid "Values cannot be empty for the cycle generator."
+msgstr "Værdier kan ikke være tomme for cycle-generatoren."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid "Weights cannot be provided for the cycle generator."
+msgstr "Der kan ikke angives vægte for cycle-generatoren."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid ""
+"When step is negative, end (%(end)s) must be less than start (%(start)s)."
+msgstr ""
+"Når trinnet er negativt, skal slut (%(end)s) være mindre end start (%(start)"
+"s)."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/misc.py:0
+msgid ""
+"When step is positive, end (%(end)s) must be greater than start (%(start)s)."
+msgstr ""
+"Når trinnet er positivt, skal slut (%(end)s) være større end start (%(start)"
+"s)."
+
+#. module: populate
+#: model:ir.model.fields.selection,name:populate.selection__populate_job__operation__write
+msgid "Write"
+msgstr "Skriv"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "Write blocks use 'ref', not 'id'."
+msgstr "Write-blokke bruger 'ref', ikke 'id'."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/blueprint.py:0
+msgid "You cannot create recursive inherited blueprints."
+msgstr "Du kan ikke oprette rekursivt nedarvede blueprints."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/properties.py:0
+msgid ""
+"`possible_values` must be provided for prop_type '%(prop_type)s' in "
+"generator %(generator_name)s of field %(field_name)s"
+msgstr ""
+"`possible_values` skal angives for prop_type '%(prop_type)s' i generatoren %"
+"(generator_name)s for feltet %(field_name)s"
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/properties.py:0
+msgid ""
+"`possible_values` must be provided when `allowed_types` includes 'selection' "
+"or 'tags'. "
+msgstr ""
+"`possible_values` skal angives, når `allowed_types` indeholder 'selection' "
+"eller 'tags'. "
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/generators/properties.py:0
+msgid ""
+"`prop_type` expected to be in fields.Properties.ALLOWED_TYPES '%(allowed)s'. "
+"Got %(actual)s instead."
+msgstr ""
+"`prop_type` forventes at være i fields.Properties.ALLOWED_TYPES '%(allowed)"
+"s'. Fik %(actual)s i stedet."
+
+#. module: populate
+#. odoo-python
+#: code:addons/populate/models/session.py:0
+msgid "in Job %s"
+msgstr "i job %s"

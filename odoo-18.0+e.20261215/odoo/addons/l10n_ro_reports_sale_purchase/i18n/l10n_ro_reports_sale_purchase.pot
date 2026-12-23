@@ -1,0 +1,122 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ro_reports_sale_purchase
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 19:04+0000\n"
+"PO-Revision-Date: 2026-11-27 19:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.sale_tax_report_partner
+msgid "Customer"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.sale_tax_report_partner_vat
+msgid "Customer Vat"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.purchase_tax_report_invoice_date
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.sale_tax_report_invoice_date
+msgid "Invoice Date"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.purchase_tax_report_invoice_total
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.sale_tax_report_invoice_total
+msgid "Invoice total"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.purchase_tax_report_journal_name
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.sale_tax_report_journal_name
+msgid "Journal"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#. odoo-python
+#: code:addons/l10n_ro_reports_sale_purchase/models/l10n_ro_tax_report.py:0
+msgid "Journal XLSX"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.line,name:l10n_ro_reports_sale_purchase.purchase_tax_report_line
+msgid "Purchase Tax Journal"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:ir.ui.menu,name:l10n_ro_reports_sale_purchase.menu_action_account_report_l10n_ro_tax_purchase
+msgid "Purchases Journal"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:ir.actions.client,name:l10n_ro_reports_sale_purchase.action_account_report_l10n_ro_tax_purchase
+msgid "Purchases Journal Report"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:ir.ui.menu,name:l10n_ro_reports_sale_purchase.account_reports_ro_tax_menu
+msgid "Romania"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:ir.model,name:l10n_ro_reports_sale_purchase.model_l10n_ro_tax_report_handler
+msgid "Romanian Tax Report Handler"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.line,name:l10n_ro_reports_sale_purchase.sale_tax_report_line
+msgid "Sale Tax Journal"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:ir.ui.menu,name:l10n_ro_reports_sale_purchase.menu_action_account_report_l10n_ro_tax_sale
+msgid "Sales Journal"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:ir.actions.client,name:l10n_ro_reports_sale_purchase.action_account_report_l10n_ro_tax_sale
+msgid "Sales Journal Report"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report,name:l10n_ro_reports_sale_purchase.l10n_ro_purchase_tax_report
+msgid "Tax Purchase Report"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report,name:l10n_ro_reports_sale_purchase.l10n_ro_sale_tax_report
+msgid "Tax Sale Report"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.purchase_tax_report_vat_total
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.sale_tax_report_vat_total
+msgid "Vat Total"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.purchase_tax_report_partner
+msgid "Vendor"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#: model:account.report.column,name:l10n_ro_reports_sale_purchase.purchase_tax_report_partner_vat
+msgid "Vendor Vat"
+msgstr ""
+
+#. module: l10n_ro_reports_sale_purchase
+#. odoo-python
+#: code:addons/l10n_ro_reports_sale_purchase/models/l10n_ro_tax_report.py:0
+msgid "XLSX"
+msgstr ""

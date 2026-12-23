@@ -1,0 +1,97 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* obox_pos_mobile
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:31+0000\n"
+"PO-Revision-Date: 2026-12-03 20:24+0000\n"
+"Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
+"Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
+"odoo-20/obox_pos_mobile/es_419/>\n"
+"Language: es_419\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/app/components/burger_menu/burger_menu_dialog.xml:0
+msgid "Admin menu"
+msgstr "Menú de administración"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/backend/device_manager_user_menu.js:0
+#: code:addons/obox_pos_mobile/static/src/backend/obox_add_local_printer.js:0
+msgid "Could not open the device manager"
+msgstr "No se pudo abrir el administrador de dispositivos"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/backend/device_manager_user_menu.js:0
+msgid "Device Manager"
+msgstr "Administrador de dispositivos"
+
+#. module: obox_pos_mobile
+#: model:ir.model.fields,field_description:obox_pos_mobile.field_pos_config__display_name
+msgid "Display Name"
+msgstr "Nombre a mostrar"
+
+#. module: obox_pos_mobile
+#: model:ir.model.fields,field_description:obox_pos_mobile.field_pos_config__id
+msgid "ID"
+msgstr "ID"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/app/components/burger_menu/burger_menu_dialog.xml:0
+msgid "New version"
+msgstr "Nueva versión"
+
+#. module: obox_pos_mobile
+#: model:ir.module.module,description:base.module_obox_pos_mobile
+msgid "Obox support of the Point of Sale in the Odoo Mobile App"
+msgstr ""
+"Compatibilidad con Obox y Punto de venta en la aplicación para celulares de "
+"Odoo"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/backend/obox_add_local_printer.js:0
+msgid "Odoo does not know this printer yet. Try again in a moment."
+msgstr "Odoo aún no reconoce esta impresora. Vuelve a intentarlo en un momento."
+
+#. module: obox_pos_mobile
+#: model:ir.module.module,shortdesc:base.module_obox_pos_mobile
+msgid "PoS & Obox Mobile"
+msgstr "PdV y Obox móvil"
+
+#. module: obox_pos_mobile
+#: model:ir.model,name:obox_pos_mobile.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configuración del punto de venta"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/app/services/pos_store.js:0
+msgid "Reload"
+msgstr "Recargar"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/app/services/pos_store.js:0
+msgid "Reload this Point of Sale to use the added device?"
+msgstr ""
+"¿Quieres volver a cargar este punto de venta para usar el dispositivo que "
+"agregaste?"
+
+#. module: obox_pos_mobile
+#. odoo-javascript
+#: code:addons/obox_pos_mobile/static/src/backend/obox_add_local_printer.xml:0
+msgid "Select a printer connected to this device"
+msgstr "Selecciona una impresora conectada a este dispositivo"

@@ -1,0 +1,368 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_attendance_biometric_integration
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-04 18:06+0000\n"
+"PO-Revision-Date: 2026-12-12 17:38+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"hr_attendance_biometric_integration/fa/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Language: fa\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_needaction
+msgid "Action Needed"
+msgstr "نیازمند اقدام"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_attachment_count
+msgid "Attachment Count"
+msgstr "تعداد پیوست‌ها"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model,name:hr_attendance_biometric_integration.model_hr_attendance
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__attendance_id
+msgid "Attendance"
+msgstr "حضور و غیاب"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_form
+msgid "Attendance Details"
+msgstr "جزئیات حضور و غیاب"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields.selection,name:hr_attendance_biometric_integration.selection__hr_attendance__in_mode__biometric
+#: model:ir.model.fields.selection,name:hr_attendance_biometric_integration.selection__hr_attendance__out_mode__biometric
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.hr_attendance_view_form_inherit_biometric
+msgid "Biometric"
+msgstr "بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model,name:hr_attendance_biometric_integration.model_hr_attendance_biometric_event
+msgid "Biometric Attendance Event"
+msgstr "رویداد حضور و غیاب بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.module.module,shortdesc:base.module_hr_attendance_biometric_integration
+msgid "Biometric Attendances"
+msgstr "حضور و غیاب بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance__biometric_check_in_event_id
+msgid "Biometric Check-In Event"
+msgstr "رویداد ورود بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance__biometric_check_out_event_id
+msgid "Biometric Check-Out Event"
+msgstr "رویداد خروج بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_form
+msgid "Biometric Details"
+msgstr "جزئیات بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_form
+msgid "Biometric Event"
+msgstr "رویداد بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.actions.act_window,name:hr_attendance_biometric_integration.action_hr_attendance_biometric_event
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_employee__biometric_event_ids
+#: model:ir.ui.menu,name:hr_attendance_biometric_integration.menu_hr_attendance_biometric_event
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_tree
+msgid "Biometric Events"
+msgstr "رویدادهای بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.actions.act_window,help:hr_attendance_biometric_integration.action_hr_attendance_biometric_event
+msgid ""
+"Biometric punches are stored here before they are processed into "
+"attendances."
+msgstr ""
+"ثبت‌های بیومتریک پیش از تبدیل به رکوردهای حضور و غیاب در اینجا ذخیره می‌شوند."
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__company_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Company"
+msgstr "شرکت"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__create_uid
+msgid "Created by"
+msgstr "ایجادشده توسط"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__device_id
+msgid "Device"
+msgstr "دستگاه"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance__display_name
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__display_name
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_employee__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model,name:hr_attendance_biometric_integration.model_hr_employee
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__employee_id
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__employee_code
+msgid "Employee Code"
+msgstr "کد کارمند"
+
+#. module: hr_attendance_biometric_integration
+#. odoo-python
+#: code:addons/hr_attendance_biometric_integration/models/biometric_event.py:0
+msgid "Employee not found"
+msgstr "کارمند یافت نشد"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields.selection,name:hr_attendance_biometric_integration.selection__hr_attendance_biometric_event__state__error
+msgid "Error"
+msgstr "خطا"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Errors"
+msgstr "خطاها"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_follower_ids
+msgid "Followers"
+msgstr "دنبال‌کنندگان"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "دنبال‌کنندگان (همکاران)"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__has_message
+msgid "Has Message"
+msgstr "دارای پیام است"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance__id
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__id
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_employee__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,help:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "در صورت فعال بودن، پیام‌های جدید نیازمند توجه شما هستند."
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,help:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_error
+#: model:ir.model.fields,help:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "در صورت فعال بودن، برخی پیام‌ها خطای تحویل دارند."
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_is_follower
+msgid "Is Follower"
+msgstr "دنبال‌کننده است"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_employee__biometric_last_punch_datetime
+msgid "Last Biometric Punch"
+msgstr "آخرین ثبت بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__write_uid
+msgid "Last Updated by"
+msgstr "آخرین به‌روزرسانی توسط"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__write_date
+msgid "Last Updated on"
+msgstr "آخرین به‌روزرسانی در"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_error
+msgid "Message Delivery error"
+msgstr "خطای تحویل پیام"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_ids
+msgid "Messages"
+msgstr "پیام‌ها"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance__in_mode
+msgid "Mode"
+msgstr "حالت"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.actions.act_window,help:hr_attendance_biometric_integration.action_hr_attendance_biometric_event
+msgid "No biometric events found"
+msgstr "هیچ رویداد بیومتریکی یافت نشد"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_needaction_counter
+msgid "Number of Actions"
+msgstr "تعداد اقدامات"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_error_counter
+msgid "Number of errors"
+msgstr "تعداد خطاها"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,help:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "تعداد پیام‌های نیازمند اقدام"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,help:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "تعداد پیام‌های دارای خطای تحویل"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance__out_mode
+msgid "Out Mode"
+msgstr "حالت خروج"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_tree
+msgid "Process"
+msgstr "پردازش"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields.selection,name:hr_attendance_biometric_integration.selection__hr_attendance_biometric_event__state__processed
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_form
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Processed"
+msgstr "پردازش‌شده"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__provider
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Provider"
+msgstr "ارائه‌دهنده"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Punch Date"
+msgstr "تاریخ ثبت"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__punch_datetime
+msgid "Punch Datetime"
+msgstr "تاریخ و زمان ثبت"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__punch_reference
+msgid "Punch Reference"
+msgstr "مرجع ثبت"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_form
+msgid "Punch Time"
+msgstr "زمان ثبت"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__rating_ids
+msgid "Ratings"
+msgstr "رتبه‌ها"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Received"
+msgstr "دریافت‌شده"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطای تحویل پیامک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.module.module,summary:base.module_hr_attendance_biometric_integration
+msgid "Shared biometric attendance inbox and processor"
+msgstr "صندوق ورودی و پردازشگر مشترک حضور و غیاب بیومتریک"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__state
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "State"
+msgstr "وضعیت"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.constraint,message:hr_attendance_biometric_integration.constraint_hr_attendance_biometric_event_unique_punch_reference
+msgid "The biometric event already exists for this company and provider."
+msgstr "این رویداد بیومتریک قبلاً برای این شرکت و ارائه‌دهنده ثبت شده است."
+
+#. module: hr_attendance_biometric_integration
+#. odoo-python
+#: code:addons/hr_attendance_biometric_integration/models/biometric_event.py:0
+msgid "There is no transaction found to processed."
+msgstr "هیچ تراکنشی برای پردازش یافت نشد."
+
+#. module: hr_attendance_biometric_integration
+#. odoo-python
+#: code:addons/hr_attendance_biometric_integration/models/biometric_event.py:0
+msgid ""
+"This event was received with a datetime earlier than the last processed biometric punch.\n"
+"\n"
+"Last processed punch: %(punch)s\n"
+"Current Datetime: %(datetime)s"
+msgstr ""
+"زمان دریافت این رویداد زودتر از آخرین ثبت بیومتریک پردازش‌شده است.\n"
+"\n"
+"آخرین ثبت پردازش‌شده: %(punch)s\n"
+"تاریخ و زمان فعلی: %(datetime)s"
+
+#. module: hr_attendance_biometric_integration
+#. odoo-python
+#: code:addons/hr_attendance_biometric_integration/models/biometric_event.py:0
+msgid ""
+"This event was received with a datetime earlier than the open attendance check-in.\n"
+"\n"
+"Last processed punch: %(punch)s\n"
+"Current Datetime: %(datetime)s"
+msgstr ""
+"زمان دریافت این رویداد زودتر از زمان ورودِ حضور و غیاب باز است.\n"
+"\n"
+"آخرین ثبت پردازش‌شده: %(punch)s\n"
+"تاریخ و زمان فعلی: %(datetime)s"
+
+#. module: hr_attendance_biometric_integration
+#: model_terms:ir.ui.view,arch_db:hr_attendance_biometric_integration.view_hr_attendance_biometric_event_search
+msgid "Today"
+msgstr "امروز"
+
+#. module: hr_attendance_biometric_integration
+#: model:ir.model.fields,field_description:hr_attendance_biometric_integration.field_hr_attendance_biometric_event__warning_note
+msgid "Warning Note"
+msgstr "یادداشت هشدار"
+
+#. module: hr_attendance_biometric_integration
+#. odoo-python
+#: code:addons/hr_attendance_biometric_integration/models/biometric_event.py:0
+msgid "You cannot delete biometric events that have already been processed"
+msgstr "نمی‌توانید رویدادهای بیومتریکی را که قبلاً پردازش شده‌اند حذف کنید"

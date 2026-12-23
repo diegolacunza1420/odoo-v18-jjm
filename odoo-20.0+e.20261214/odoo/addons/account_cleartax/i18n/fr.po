@@ -1,0 +1,760 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_cleartax
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:52+0000\n"
+"PO-Revision-Date: 2026-12-08 07:33+0000\n"
+"Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
+"account_cleartax/fr/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Language: fr\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<i title=\"Get ClearTax Credentials\" role=\"img\" aria-label=\"Get ClearTax Credentials\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    Get ClearTax Credentials"
+msgstr ""
+"<i title=\"Get ClearTax Credentials\" role=\"img\" aria-label=\"Get ClearTax "
+"Credentials\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    Obtenir les identifiants ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<i title=\"Login ClearTax Account\" role=\"img\" aria-label=\"Login ClearTax Account\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    Login ClearTax Account"
+msgstr ""
+"<i title=\"Login ClearTax Account\" role=\"img\" aria-label=\"Login ClearTax "
+"Account\" class=\"oi oi-fw\" data-icon=\"open_in_new\"/>\n"
+"                                    Se connecter au compte ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<i title=\"Test connection\" role=\"img\" aria-label=\"Test connection\" class=\"oi oi-fw\" data-icon=\"power\"/>\n"
+"                                    Test connection"
+msgstr ""
+"<i title=\"Test connection\" role=\"img\" aria-label=\"Test connection\" "
+"class=\"oi oi-fw\" data-icon=\"power\"/>\n"
+"                                    Tester la connexion"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid ""
+"<span invisible=\"account_cleartax_edi_mode != 'test'\">Connected to ClearTax's sandbox.</span>\n"
+"                            <span invisible=\"account_cleartax_edi_mode != 'demo'\">Nothing is sent to ClearTax.</span>"
+msgstr ""
+"<span invisible=\"account_cleartax_edi_mode != 'test'\">Connecté à "
+"l’environnement de test de ClearTax.</span>\n"
+"                            <span invisible=\"account_cleartax_edi_mode != "
+"'demo'\">Aucune donnée n’est envoyée à ClearTax.</span>"
+
+#. module: account_cleartax
+#: model:ir.model.constraint,message:account_cleartax.constraint_account_move_uniq_cleartax_document_id
+msgid "A ClearTax document can only be imported once per company."
+msgstr ""
+"Un document ClearTax ne peut être importé qu’une seule fois par société."
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Activate to generate and receive e-invoices through ClearTax"
+msgstr ""
+"Activez cette option pour générer et recevoir des factures électroniques via "
+"ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "An error has occurred when trying to verify your subscription."
+msgstr "Une erreur s’est produite lors de la vérification de votre abonnement."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__accepted
+msgid "Authority Accepted"
+msgstr "Accepté par l’administration fiscale"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__failed
+msgid "Authority Failed"
+msgstr "Échec de la transmission à l’administration fiscale"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__not_submitted
+msgid "Authority Not Submitted"
+msgstr "Non transmis à l’administration fiscale"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__processing
+msgid "Authority Processing"
+msgstr "En cours de traitement par l’administration fiscale"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__rejected
+msgid "Authority Rejected"
+msgstr "Rejeté par l’administration fiscale"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Authority Reporting Error: Invoice reporting failed"
+msgstr ""
+"Erreur de transmission à l’administration fiscale : échec de la transmission "
+"de la facture"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Authority Reporting Error: Test Invoice reporting failed"
+msgstr ""
+"Erreur de transmission à l’administration fiscale : échec de la transmission "
+"de la facture de test"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_authority_state
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_authority_state
+msgid "Authority Reporting Status"
+msgstr "Statut de la transmission à l’administration fiscale"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.view_invoice_tree
+msgid "Authority Status"
+msgstr "Statut auprès de l’administration fiscale"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_authority_state__withdrawn
+msgid "Authority Withdrawn"
+msgstr "Retiré auprès de l’administration fiscale"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "Check Companies"
+msgstr "Vérifier les sociétés"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_partner.py:0
+msgid "Check VAT on Partner(s)"
+msgstr "Vérifier le numéro de TVA du ou des partenaires"
+
+#. module: account_cleartax
+#: model:ir.module.module,shortdesc:base.module_account_cleartax
+msgid "ClearTax"
+msgstr "ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_access_token
+msgid "ClearTax Access Token"
+msgstr "Jeton d’accès ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_client_secret
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__cleartax_client_secret
+msgid "ClearTax Client Secret"
+msgstr "Secret client ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "ClearTax Electronic Invoicing"
+msgstr "Facturation électronique ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Error: %(document)s failed to be sent"
+msgstr "Erreur ClearTax : échec de l’envoi de %(document)s"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Error: Unable to Retrieve Status from ClearTax\n"
+msgstr ""
+"Erreur ClearTax : impossible de récupérer le statut auprès de ClearTax\n"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_json_file
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_json_file
+msgid "ClearTax JSON"
+msgstr "JSON ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_last_fetched_date
+msgid "ClearTax Last Fetched Date"
+msgstr "Date de dernière récupération ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__account_cleartax_edi_mode
+msgid "ClearTax Mode"
+msgstr "Mode ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_purchase_journal_id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__cleartax_purchase_journal_id
+msgid "ClearTax Purchase Journal"
+msgstr "Journal des achats ClearTax"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.view_invoice_tree
+msgid "ClearTax Status"
+msgstr "Statut ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Success: %(document)s received by the buyer successfully."
+msgstr "Succès ClearTax : l’acheteur a bien reçu %(document)s."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax Success: %(document)s received by the seller successfully."
+msgstr "Succès ClearTax : le vendeur a bien reçu %(document)s."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax Success: Invoice delivered to the pre-defined endpoint, "
+"%(endpoint)s successfully."
+msgstr ""
+"Succès ClearTax : la facture a bien été transmise au point de terminaison "
+"prédéfini %(endpoint)s."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax Success: Test Invoice delivered to the pre-defined endpoint, "
+"%(endpoint)s successfully. This is not a legal document."
+msgstr ""
+"Succès ClearTax : la facture de test a bien été transmise au point de "
+"terminaison prédéfini %(endpoint)s. Ce document n’a aucune valeur juridique."
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_is_test_invoice
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_is_test_invoice
+msgid "ClearTax Test Invoice"
+msgstr "Facture de test ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_token_valid_till
+msgid "ClearTax Token Valid Till"
+msgstr "Date d’expiration du jeton ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__cleartax_uuid
+msgid "ClearTax UUID"
+msgstr "UUID ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax already had this invoice: it returned the earlier submission."
+msgstr ""
+"Cette facture était déjà présente dans ClearTax : la transmission précédente "
+"a été renvoyée."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax already has an invoice numbered %(number)s: this one was not sent. "
+"Please send this invoice under another sequence number."
+msgstr ""
+"ClearTax contient déjà une facture portant le numéro %(number)s : celle-ci "
+"n’a pas été envoyée. Veuillez envoyer cette facture avec un autre numéro de "
+"séquence."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "ClearTax could not be reached. Please try again later."
+msgstr "Impossible de contacter ClearTax. Veuillez réessayer ultérieurement."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax could not return a status for this document."
+msgstr "ClearTax n’a pas pu renvoyer de statut pour ce document."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"ClearTax did not answer, the document may not have been received. Please try"
+" again later."
+msgstr ""
+"ClearTax n’a pas répondu. Il se peut que le document n’ait pas été reçu. "
+"Veuillez réessayer ultérieurement."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "ClearTax did not return an access token (HTTP status %s)."
+msgstr "ClearTax n’a pas renvoyé de jeton d’accès (statut HTTP %s)."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax document has been received successfully"
+msgstr "Le document ClearTax a bien été reçu"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "ClearTax refused the sign-up. Please contact the Odoo support."
+msgstr "ClearTax a refusé l’inscription. Veuillez contacter l’assistance Odoo."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "ClearTax rejected the document without a specific error message."
+msgstr "ClearTax a rejeté le document sans fournir de message d’erreur précis."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_document_id
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_document_id
+msgid ""
+"ClearTax's document ID: of a sent document, to fetch its status, or of a "
+"received one."
+msgstr ""
+"ID du document ClearTax : celui d’un document envoyé, pour récupérer son "
+"statut, ou celui d’un document reçu."
+
+#. module: account_cleartax
+#: model:ir.actions.server,name:account_cleartax.ir_cron_cleartax_get_document_status_ir_actions_server
+msgid "ClearTax: retrieve document status"
+msgstr "ClearTax : récupérer le statut des documents"
+
+#. module: account_cleartax
+#: model:ir.actions.server,name:account_cleartax.ir_cron_cleartax_get_new_purchase_documents_ir_actions_server
+msgid "ClearTax: retrieve new purchase documents"
+msgstr "ClearTax : récupérer les nouveaux documents d’achat"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_document_id
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_document_id
+msgid "Cleartax Document"
+msgstr "Document ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_is_settled
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_is_settled
+msgid "Cleartax Is Settled"
+msgstr "Document ClearTax réglé"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_predefined_endpoint
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_predefined_endpoint
+msgid "Cleartax Predefined Endpoint"
+msgstr "Point de terminaison prédéfini ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_send_state
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_send_state
+msgid "Cleartax Send State"
+msgstr "Statut d’envoi ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_res_company
+msgid "Company"
+msgstr "Société"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Connected to ClearTax's production successfully."
+msgstr "Connexion à l’environnement de production de ClearTax réussie."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Connected to ClearTax's sandbox successfully."
+msgstr "Connexion à l’environnement de test de ClearTax réussie."
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid ""
+"Could not authenticate with ClearTax:\n"
+"%s"
+msgstr ""
+"Impossible de s’authentifier auprès de ClearTax :\n"
+"%s"
+
+#. module: account_cleartax
+#: model:ir.model,website_form_label:account_cleartax.model_res_partner
+msgid "Create a Customer"
+msgstr "Créer un client"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__delivered
+msgid "Delivered to Buyer"
+msgstr "Transmis à l’acheteur"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__sent
+msgid "Delivered to Buyer Network"
+msgstr "Transmis au réseau de l’acheteur"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__res_config_settings__account_cleartax_edi_mode__demo
+msgid "Demo"
+msgstr "Démo"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_journal__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:account_cleartax.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Download JSON"
+msgstr "Télécharger le JSON"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__failed
+msgid "Failed"
+msgstr "Échec"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_journal.py:0
+msgid "Go to the Accounting Settings"
+msgstr "Accéder aux paramètres de comptabilité"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_journal__id
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__id
+#: model:ir.model.fields,field_description:account_cleartax.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Incoming Accounting Journal"
+msgstr "Journal comptable des documents entrants"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Invoice"
+msgstr "Facture"
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__is_cleartax_eligible
+msgid "Is Cleartax Eligible"
+msgstr "Éligible à ClearTax"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_account_journal
+msgid "Journal"
+msgstr "Journal"
+
+#. module: account_cleartax
+#: model:ir.model,name:account_cleartax.model_account_move
+msgid "Journal Entry"
+msgstr "Pièce comptable"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_journal.py:0
+msgid "Nothing is received from ClearTax in demo mode."
+msgstr "Aucune donnée n’est reçue de ClearTax en mode démo."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"Odoo could not fetch %(document)s's status from ClearTax:\n"
+"%(message)s"
+msgstr ""
+"Odoo n’a pas pu récupérer le statut de %(document)s auprès de ClearTax :\n"
+"%(message)s"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid ""
+"Odoo could not start the ClearTax sign-up:\n"
+"%(message)s"
+msgstr ""
+"Odoo n’a pas pu lancer l’inscription à ClearTax :\n"
+"%(message)s"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__pending
+msgid "Pending"
+msgstr "En attente"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"Please check that the company's VAT (TRN) and the ClearTax Client Secret "
+"belong to the same ClearTax account."
+msgstr ""
+"Veuillez vérifier que le numéro de TVA (TRN) de la société et le secret "
+"client ClearTax sont associés au même compte ClearTax."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_journal.py:0
+msgid "Please configure your ClearTax client secret"
+msgstr "Veuillez configurer votre secret client ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "Please configure your ClearTax client secret."
+msgstr "Veuillez configurer votre secret client ClearTax."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Please contact the Odoo support, with this error: %(code)s"
+msgstr ""
+"Veuillez contacter l’assistance Odoo en indiquant cette erreur : %(code)s"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_partner.py:0
+msgid "Please set the VAT number on the partner(s)."
+msgstr "Veuillez renseigner le numéro de TVA du ou des partenaires."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Please set the tax ID of %(company)s before sending to ClearTax."
+msgstr ""
+"Veuillez renseigner le numéro d’identification fiscale de %(company)s avant "
+"l’envoi à ClearTax."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__res_config_settings__account_cleartax_edi_mode__prod
+msgid "Production"
+msgstr "Production"
+
+#. module: account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Secret"
+msgstr "Secret"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Self-billed invoice"
+msgstr "Facture émise en autofacturation"
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_is_test_invoice
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_is_test_invoice
+msgid ""
+"Sent while the company's ClearTax mode was Test or Demo: not a real "
+"e-invoice."
+msgstr ""
+"Envoyé alors que le mode ClearTax de la société était Test ou Démo : il ne "
+"s’agit pas d’une véritable facture électronique."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__submitted
+msgid "Submitted to Exchange Network"
+msgstr "Transmis au réseau d’échange"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Success"
+msgstr "Succès"
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__res_config_settings__account_cleartax_edi_mode__test
+msgid "Test"
+msgstr "Test"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Test Invoice"
+msgstr "Facture de test"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "Test self-billed invoice"
+msgstr "Facture de test émise en autofacturation"
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_res_config_settings__cleartax_client_secret
+msgid "The API client secret generated in the ClearTax portal."
+msgstr "Le secret client de l’API généré sur le portail ClearTax."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_json_file
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_json_file
+msgid "The JSON last sent to ClearTax, without its PDF."
+msgstr "Le dernier JSON envoyé à ClearTax, sans son PDF."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_res_company__cleartax_purchase_journal_id
+#: model:ir.model.fields,help:account_cleartax.field_res_config_settings__cleartax_purchase_journal_id
+msgid "The journal the documents received through ClearTax are imported in."
+msgstr "Le journal dans lequel les documents reçus via ClearTax sont importés."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_predefined_endpoint
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_predefined_endpoint
+msgid ""
+"The predefined endpoint the document was sent to instead of the buyer's, as "
+"it was when sending."
+msgstr ""
+"Le point de terminaison prédéfini auquel le document a été envoyé à la place "
+"de celui de l’acheteur, tel qu’il était défini lors de l’envoi."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_res_company__cleartax_last_fetched_date
+msgid "The received documents are imported from this date on."
+msgstr "Les documents reçus sont importés à partir de cette date."
+
+#. module: account_cleartax
+#: model:ir.model.fields,help:account_cleartax.field_account_bank_statement_line__cleartax_authority_state
+#: model:ir.model.fields,help:account_cleartax.field_account_move__cleartax_authority_state
+msgid ""
+"The reporting of the document to the tax authority (5C model), as ClearTax "
+"reports it."
+msgstr ""
+"La transmission du document à l’administration fiscale (modèle à cinq coins)"
+", telle qu’indiquée par ClearTax."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "This document has not been sent to ClearTax yet."
+msgstr "Ce document n’a pas encore été envoyé à ClearTax."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"This document was sent in production: switch ClearTax back to production to "
+"fetch its status."
+msgstr ""
+"Ce document a été envoyé en mode production : repassez ClearTax en mode "
+"production pour récupérer son statut."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"This document was sent in test mode: switch ClearTax back to test mode to "
+"fetch its status."
+msgstr ""
+"Ce document a été envoyé en mode test : repassez ClearTax en mode test pour "
+"récupérer son statut."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid "This is not a legal document."
+msgstr "Ce document n’a aucune valeur juridique."
+
+#. module: account_cleartax
+#: model:ir.model.fields.selection,name:account_cleartax.selection__account_move__cleartax_send_state__not_sent
+msgid "To Send"
+msgstr "À envoyer"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/account_move.py:0
+msgid ""
+"To preserve accounting integrity, invoices sent to ClearTax cannot be reset "
+"to draft: %(moves)s. Please create new invoices instead."
+msgstr ""
+"Pour préserver l’intégrité comptable, les factures envoyées à ClearTax ne "
+"peuvent pas être remises en brouillon : %(moves)s. Veuillez plutôt créer de "
+"nouvelles factures."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Too many attempts. Please try again in a moment."
+msgstr "Trop de tentatives. Veuillez réessayer dans un instant."
+
+#. module: account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_bank_statement_line__cleartax_setting_account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_account_move__cleartax_setting_account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_company__setting_account_cleartax
+#: model:ir.model.fields,field_description:account_cleartax.field_res_config_settings__setting_account_cleartax
+#: model_terms:ir.ui.view,arch_db:account_cleartax.res_config_settings_view_form
+msgid "Use ClearTax"
+msgstr "Utiliser ClearTax"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_company.py:0
+msgid "View Companies"
+msgstr "Voir les sociétés"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_partner.py:0
+msgid "View Partner(s)"
+msgstr "Voir le(s) partenaire(s)"
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "You do not have an Odoo Enterprise subscription."
+msgstr "Vous ne disposez pas d’un abonnement Odoo Enterprise."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Your database UUID does not exist."
+msgstr "L’UUID de votre base de données n’existe pas."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Your database is not used for a production environment."
+msgstr ""
+"Votre base de données n’est pas utilisée dans un environnement de production."
+
+#. module: account_cleartax
+#. odoo-python
+#: code:addons/account_cleartax/models/res_config_settings.py:0
+msgid "Your database is not yet activated."
+msgstr "Votre base de données n’est pas encore activée."
+
+#. module: account_cleartax
+#: model:ir.module.module,summary:base.module_account_cleartax
+msgid "e-Invoicing integration with ClearTax"
+msgstr "Intégration de la facturation électronique avec ClearTax"

@@ -1,0 +1,617 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ai_account_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:28+0000\n"
+"PO-Revision-Date: 2026-12-12 17:38+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"ai_account_reports/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_describe
+msgid ""
+"\n"
+"Builds reusable configuration from action_report_id returned by\n"
+"accounting_report_list, using the companies currently selected in Odoo.\n"
+"A matching current browser report supplies its native options and source\n"
+"action; otherwise native defaults apply.\n"
+"\n"
+"Returns report_config, currencies, available_option_overrides, a paginated\n"
+"line_catalog and report_config_ref. report_config contains action_report_id\n"
+"and options. options.companies lists the companies included by native "
+"reporting,\n"
+"which may be fewer than the current selection.\n"
+"Its options retain native settings and choices, including report_id and\n"
+"columns. report_config.options.columns contains all native column "
+"definitions\n"
+"in order; expression_label can repeat across groups. Match report_id to\n"
+"available_variants or sections for the selected report name. Currency "
+"details\n"
+"are listed separately by ID.\n"
+"Returned options are a subset of the saved settings. aging_based_on is\n"
+"base_on_invoice_date for invoice dates or base_on_maturity_date for due "
+"dates.\n"
+"\n"
+"Use native names in option_overrides. journals and account_type accept\n"
+"{id, selected} objects. In resolved native options, no selected entries "
+"means\n"
+"all listed entries apply. Use accounting_report_select to change identity "
+"or\n"
+"options. If the user changes the company selection, describe the report "
+"again\n"
+"to obtain a new reference.\n"
+"        "
+msgstr ""
+"\n"
+"با استفاده از action_report_id که accounting_report_list برگردانده و "
+"شرکت‌هایی که در حال حاضر در Odoo انتخاب شده‌اند، یک پیکربندی قابل استفاده مجدد "
+"می‌سازد.\n"
+"اگر گزارشی منطبق در مرورگر باز باشد، گزینه‌های بومی و اکشن مبدأ آن استفاده "
+"می‌شود؛\n"
+"در غیر این صورت پیش‌فرض‌های بومی اعمال می‌شوند.\n"
+"\n"
+"report_config، currencies، available_option_overrides، یک line_catalog "
+"صفحه‌بندی‌شده\n"
+"و report_config_ref را برمی‌گرداند. report_config شامل action_report_id و "
+"options است.\n"
+"options.companies شرکت‌هایی را فهرست می‌کند که گزارش‌گیری بومی در نظر گرفته "
+"است\n"
+"و ممکن است کمتر از شرکت‌های انتخاب‌شده باشد.\n"
+"options آن تنظیمات و انتخاب‌های بومی، از جمله report_id و columns، را حفظ "
+"می‌کند.\n"
+"report_config.options.columns همه تعریف‌های بومی ستون‌ها را به ترتیب دارد؛\n"
+"expression_label ممکن است در گروه‌های مختلف تکرار شود. report_id را برای نام "
+"گزارش انتخاب‌شده\n"
+"با available_variants یا sections تطبیق دهید. جزئیات ارزها جداگانه و بر اساس "
+"شناسه فهرست می‌شوند.\n"
+"options برگشتی زیرمجموعه‌ای از تنظیمات ذخیره‌شده است. aging_based_on برای "
+"تاریخ فاکتور\n"
+"base_on_invoice_date و برای تاریخ سررسید base_on_maturity_date است.\n"
+"\n"
+"در option_overrides از نام‌های بومی استفاده کنید. journals و account_type "
+"اشیای\n"
+"{id, selected} را می‌پذیرند. در گزینه‌های بومی تفکیک‌شده، نبود هیچ ورودی "
+"انتخاب‌شده یعنی\n"
+"همه ورودی‌های فهرست‌شده اعمال می‌شوند. برای تغییر هویت گزارش یا گزینه‌ها از "
+"accounting_report_select استفاده کنید.\n"
+"اگر کاربر انتخاب شرکت را تغییر داد، گزارش را دوباره توصیف کنید\n"
+"تا مرجع جدیدی دریافت شود.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_get_values
+msgid ""
+"\n"
+"Computes native report values from report_config_ref returned by describe "
+"or\n"
+"select. Returns report_config, currencies, column_groups, paginated lines,\n"
+"native warnings and the same report_config_ref.\n"
+"An empty warnings object means the report returned no warnings. It does not\n"
+"establish that the accounts are correct, reconciled or compliant. Consider "
+"any\n"
+"line-level warning_text as well.\n"
+"report_config.options.columns keeps all native column definitions. Provide "
+"at\n"
+"least one expression_label in columns. These labels select row cells across "
+"all\n"
+"periods and groups without changing the config. Pagination limits rows,\n"
+"regardless of the number of columns.\n"
+"Each line contains native columns: expression_label, column_group_index,\n"
+"no_format (raw value) and name (formatted value). column_group_index "
+"indexes\n"
+"column_groups; forced_options.date identifies that group's period when "
+"present,\n"
+"otherwise use report_config.options.date. A configured date range does not "
+"mean\n"
+"every value is activity within that range: General Ledger account debit and\n"
+"credit totals include opening amounts. line_ref permits expansion.\n"
+"row_type distinguishes data, totals and load_more summaries. Lines retain\n"
+"native warning_text when present.\n"
+"        "
+msgstr ""
+"\n"
+"مقادیر بومی گزارش را از report_config_ref برگشتی از describe یا select "
+"محاسبه می‌کند.\n"
+"report_config، currencies، column_groups، سطرهای صفحه‌بندی‌شده، هشدارهای بومی\n"
+"و همان report_config_ref را برمی‌گرداند.\n"
+"شیء warnings خالی یعنی گزارش هیچ هشداری برنگردانده است. این به معنای\n"
+"درست، تطبیق‌شده یا منطبق با الزامات بودن حساب‌ها نیست. warning_text هر سطر را "
+"نیز\n"
+"در نظر بگیرید.\n"
+"report_config.options.columns همه تعریف‌های بومی ستون‌ها را حفظ می‌کند. دست‌کم "
+"یک\n"
+"expression_label در columns مشخص کنید. این برچسب‌ها سلول‌های سطر را در همه\n"
+"دوره‌ها و گروه‌ها انتخاب می‌کنند، بدون این‌که پیکربندی را تغییر دهند. صفحه‌بندی، "
+"صرف‌نظر از\n"
+"تعداد ستون‌ها، تعداد سطرها را محدود می‌کند.\n"
+"هر سطر شامل ستون‌های بومی است: expression_label، column_group_index،\n"
+"no_format (مقدار خام) و name (مقدار قالب‌بندی‌شده). column_group_index اندیس\n"
+"column_groups است؛ در صورت وجود، forced_options.date دوره آن گروه را مشخص "
+"می‌کند،\n"
+"در غیر این صورت از report_config.options.date استفاده کنید. بازه تاریخ "
+"پیکربندی‌شده به این معنا نیست\n"
+"که همه مقادیر مربوط به فعالیت‌های همان بازه هستند: جمع بدهکار و بستانکار "
+"حساب‌ها در دفتر کل\n"
+"مبالغ افتتاحیه را نیز شامل می‌شود. line_ref امکان باز کردن جزئیات را فراهم "
+"می‌کند.\n"
+"row_type سطرهای داده، جمع‌ها و خلاصه‌های load_more را از هم متمایز می‌کند. سطرها "
+"در صورت وجود،\n"
+"warning_text بومی را حفظ می‌کنند.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_create
+msgid ""
+"\n"
+"Create a native audit working file for the currently selected company and\n"
+"exact dates, using the native local audit type and configured cycles. "
+"Select\n"
+"one company in Odoo before calling this tool. Requires confirmation. For "
+"branch\n"
+"structures, ask the user to create the file manually in the Accounting\n"
+"application and provide its ID. Returns the file scope, URL and native "
+"check\n"
+"progress.\n"
+"        "
+msgstr ""
+"\n"
+"یک پرونده کاری حسابرسی بومی برای شرکت انتخاب‌شده فعلی و\n"
+"تاریخ‌های دقیق، با استفاده از نوع حسابرسی محلی بومی و چرخه‌های پیکربندی‌شده "
+"ایجاد می‌کند.\n"
+"پیش از فراخوانی این ابزار، یک شرکت را در Odoo انتخاب کنید. نیاز به تأیید "
+"دارد. برای ساختارهای\n"
+"دارای شعبه، از کاربر بخواهید پرونده را به‌صورت دستی در برنامه حسابداری ایجاد "
+"کند\n"
+"و شناسه آن را ارائه دهد. محدوده پرونده، URL و پیشرفت بومی کنترل‌ها را\n"
+"برمی‌گرداند.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_expand_line
+msgid ""
+"\n"
+"Expands a line_ref issued by get_values or expand_line using its exact "
+"saved\n"
+"configuration and column selection. Returns the same report_config, "
+"currencies,\n"
+"lines, column_groups and pagination as get_values. Follow returned line_ref\n"
+"values for deeper detail. A load_more reference reloads its parent branch "
+"and\n"
+"may repeat earlier lines; do not double-count them.\n"
+"Rows represent report lines, not necessarily accounting records. Initial "
+"Balance\n"
+"is an opening summary. Row names are display descriptions; do not infer\n"
+"dimensions absent from the returned data. Lines retain native warning_text\n"
+"when present.\n"
+"        "
+msgstr ""
+"\n"
+"یک line_ref صادرشده توسط get_values یا expand_line را با همان پیکربندی دقیق "
+"ذخیره‌شده\n"
+"و انتخاب ستون‌ها باز می‌کند. همان report_config، currencies،\n"
+"lines، column_groups و صفحه‌بندی get_values را برمی‌گرداند. برای جزئیات بیشتر"
+"،\n"
+"مقادیر line_ref برگشتی را دنبال کنید. مرجع load_more شاخه والد خود را دوباره "
+"بارگذاری می‌کند و\n"
+"ممکن است سطرهای قبلی را تکرار کند؛ آن‌ها را دوبار حساب نکنید.\n"
+"سطرها نمایانگر سطرهای گزارش هستند، نه لزوماً رکوردهای حسابداری. مانده اول "
+"دوره\n"
+"یک خلاصه افتتاحیه است. نام سطرها توضیحات نمایشی هستند؛ ابعادی را که\n"
+"در داده‌های برگشتی نیست استنباط نکنید. سطرها در صورت وجود، warning_text بومی "
+"را\n"
+"حفظ می‌کنند.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_list
+msgid ""
+"\n"
+"Lists accessible report entry points from account_report client actions.\n"
+"Use action_report_id to describe an entry; report.report_id identifies its\n"
+"native default selection. Returns report names, default variant/section "
+"IDs,\n"
+"filter_date_range and pagination. An empty list means no matching entries.\n"
+"        "
+msgstr ""
+"\n"
+"نقاط ورود گزارش قابل دسترس را از اکشن‌های کلاینت account_report فهرست می‌کند.\n"
+"برای توصیف یک ورودی از action_report_id استفاده کنید؛ report.report_id "
+"انتخاب پیش‌فرض\n"
+"بومی آن را مشخص می‌کند. نام گزارش‌ها، شناسه‌های پیش‌فرض نسخه/بخش،\n"
+"filter_date_range و صفحه‌بندی را برمی‌گرداند. فهرست خالی یعنی هیچ ورودی منطبقی "
+"وجود ندارد.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_open
+msgid ""
+"\n"
+"Opens the exact saved report_config_ref using its source action and full\n"
+"native options. Returns opened, report_config, currencies and the "
+"reference.\n"
+"If that exact configuration is already displayed, opened is false and "
+"reason\n"
+"explains why. Otherwise a client action opens it. Call this tool alone and "
+"wait\n"
+"for its result before answering.\n"
+"        "
+msgstr ""
+"\n"
+"report_config_ref ذخیره‌شده را دقیقاً با اکشن مبدأ و گزینه‌های بومی کامل آن\n"
+"باز می‌کند. opened، report_config، currencies و مرجع را برمی‌گرداند.\n"
+"اگر همین پیکربندی دقیق از قبل نمایش داده شده باشد، opened برابر false است و "
+"reason\n"
+"علت آن را توضیح می‌دهد. در غیر این صورت یک اکشن کلاینت آن را باز می‌کند. این "
+"ابزار را به‌تنهایی فراخوانی کنید و\n"
+"پیش از پاسخ دادن منتظر نتیجه آن بمانید.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_update_checks
+msgid ""
+"\n"
+"Preview and save a validated batch of findings for one assigned cycle, "
+"under\n"
+"native access and review rules. Only non-file checks may be updated. Use\n"
+"reviewed for supported clearance, anomaly for evidenced exceptions, and todo "
+"for\n"
+"incomplete or blocked checks. Never formally completes or supervises the\n"
+"working file. Requires confirmation. After saving, returns the updated "
+"check\n"
+"codes, native check progress and working-file URL.\n"
+"\n"
+"For each saved audit note, write a short, plain-language conclusion, "
+"normally\n"
+"two or three sentences. State what is established, what is wrong, or what\n"
+"remains unresolved. Include only the decisive facts or amounts and any\n"
+"necessary next action.\n"
+"\n"
+"Do not repeat the check description, company, period or procedures unless\n"
+"needed to understand the conclusion. Avoid headings such as Scope, "
+"Procedures\n"
+"and Evidence. Preserve limitations that change what can be concluded. Use\n"
+"neutral language without mentioning agents.\n"
+"        "
+msgstr ""
+"\n"
+"پیش‌نمایش و ذخیره دسته‌ای اعتبارسنجی‌شده از یافته‌ها برای یک چرخه واگذارشده، "
+"تحت\n"
+"قواعد دسترسی و بازبینی بومی. فقط کنترل‌های غیرپرونده‌ای قابل به‌روزرسانی هستند. "
+"برای\n"
+"تأیید پشتیبانی‌شده از reviewed، برای استثناهای مستند از anomaly و برای\n"
+"کنترل‌های ناقص یا مسدود از todo استفاده کنید. هرگز پرونده کاری را به‌طور رسمی "
+"تکمیل یا\n"
+"نظارت نمی‌کند. نیاز به تأیید دارد. پس از ذخیره، کدهای کنترل به‌روزشده،\n"
+"پیشرفت بومی کنترل‌ها و URL پرونده کاری را برمی‌گرداند.\n"
+"\n"
+"برای هر یادداشت حسابرسی ذخیره‌شده، یک نتیجه‌گیری کوتاه و ساده بنویسید، معمولاً\n"
+"دو یا سه جمله. بیان کنید چه چیزی ثابت شده، چه چیزی نادرست است یا چه چیزی\n"
+"حل‌نشده باقی مانده است. فقط واقعیت‌ها یا مبالغ تعیین‌کننده و هر اقدام بعدی\n"
+"ضروری را بیاورید.\n"
+"\n"
+"شرح کنترل، شرکت، دوره یا رویه‌ها را تکرار نکنید، مگر آن‌که\n"
+"برای درک نتیجه‌گیری لازم باشد. از عنوان‌هایی مانند دامنه، رویه‌ها\n"
+"و شواهد پرهیز کنید. محدودیت‌هایی را که بر نتیجه‌گیری اثر می‌گذارند حفظ کنید. "
+"از\n"
+"زبانی بی‌طرف و بدون اشاره به عامل‌ها استفاده کنید.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_get_checks
+msgid ""
+"\n"
+"Read the native working file, complete check instructions and notes, company "
+"and\n"
+"dates, live cycle progress, and paginated checks. Pass cycle to read the\n"
+"assigned cycle, or omit it to discover all cycles. File checks require "
+"manual\n"
+"evidence. Native record count is only a capped hint; it is not a complete\n"
+"evidence count. Progress summarizes native statuses and refresh flags, not "
+"a\n"
+"record of agent investigations.\n"
+"        "
+msgstr ""
+"\n"
+"پرونده کاری بومی، دستورالعمل‌ها و یادداشت‌های کامل کنترل‌ها، شرکت و\n"
+"تاریخ‌ها، پیشرفت زنده چرخه‌ها و کنترل‌های صفحه‌بندی‌شده را می‌خواند. برای خواندن\n"
+"چرخه واگذارشده، cycle را ارسال کنید یا برای یافتن همه چرخه‌ها آن را حذف کنید. "
+"کنترل‌های پرونده‌ای به\n"
+"شواهد دستی نیاز دارند. تعداد رکوردهای بومی فقط یک نشانه سقف‌دار است و شمار "
+"کامل\n"
+"شواهد نیست. پیشرفت، وضعیت‌های بومی و پرچم‌های تازه‌سازی را خلاصه می‌کند، نه\n"
+"سابقه بررسی‌های عامل‌ها را.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_get_check_action_detail
+msgid ""
+"\n"
+"Return a check's native action in action_detail as an investigation hint, "
+"with\n"
+"search and main view XML for record actions. Interpret its domain, active "
+"search\n"
+"defaults and search-panel selections using the XML, including filter "
+"grouping.\n"
+"Group-by defaults suggest grouping rather than record restrictions. Choose\n"
+"fields and explicit domains for search/read-group, or use accounting-report\n"
+"tools for report actions. Native report IDs and options remain in the "
+"action.\n"
+"\n"
+"No records or report_config_ref are returned. Action context is metadata "
+"for\n"
+"interpreting the action; it does not configure subsequent tools.\n"
+"If no action is available, investigate from the check instructions and "
+"attached\n"
+"documents. Other executable actions are returned without being run.\n"
+"        "
+msgstr ""
+"\n"
+"اکشن بومی یک کنترل را در action_detail به‌عنوان راهنمای بررسی برمی‌گرداند، "
+"همراه با\n"
+"XML نمای جستجو و نمای اصلی برای اکشن‌های رکورد. دامنه، پیش‌فرض‌های جستجوی فعال\n"
+"و انتخاب‌های پنل جستجو را با کمک XML، از جمله گروه‌بندی فیلترها، تفسیر کنید.\n"
+"پیش‌فرض‌های گروه‌بندی، گروه‌بندی را پیشنهاد می‌کنند و محدودیتی بر رکوردها نیستند. "
+"برای search/read-group\n"
+"فیلدها و دامنه‌های صریح را انتخاب کنید، یا برای اکشن‌های گزارش از ابزارهای "
+"گزارش حسابداری\n"
+"استفاده کنید. شناسه‌ها و گزینه‌های بومی گزارش در اکشن باقی می‌مانند.\n"
+"\n"
+"هیچ رکورد یا report_config_ref برگردانده نمی‌شود. context اکشن، فراداده‌ای "
+"برای\n"
+"تفسیر اکشن است و ابزارهای بعدی را پیکربندی نمی‌کند.\n"
+"اگر اکشنی در دسترس نباشد، بر اساس دستورالعمل‌های کنترل و اسناد پیوست‌شده\n"
+"بررسی کنید. سایر اکشن‌های قابل اجرا بدون اجرا شدن برگردانده می‌شوند.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_select
+msgid ""
+"\n"
+"Selects a variant or section from an exact report_config_ref.\n"
+"Use choice={kind: \"variant\", id: ...} with an ID from\n"
+"report_config.options.available_variants, or kind: \"section\" with an ID "
+"from\n"
+"report_config.options.sections. These lists belong to the supplied\n"
+"configuration. A report can serve different roles in different lists; use "
+"the\n"
+"matching kind. Returns the same description as describe.\n"
+"Optional option_overrides uses native option names and selection objects.\n"
+"Checks reference ownership, selected companies and report access.\n"
+"        "
+msgstr ""
+"\n"
+"یک نسخه یا بخش را از یک report_config_ref دقیق انتخاب می‌کند.\n"
+"از choice={kind: \"variant\", id: ...} با شناسه‌ای از\n"
+"report_config.options.available_variants، یا از kind: \"section\" با شناسه‌ای "
+"از\n"
+"report_config.options.sections استفاده کنید. این فهرست‌ها به پیکربندی "
+"ارائه‌شده\n"
+"تعلق دارند. یک گزارش ممکن است در فهرست‌های مختلف نقش‌های متفاوتی داشته باشد؛ "
+"از\n"
+"kind منطبق استفاده کنید. همان توصیفی را برمی‌گرداند که describe برمی‌گرداند.\n"
+"option_overrides اختیاری از نام‌های بومی گزینه‌ها و اشیای انتخاب استفاده "
+"می‌کند.\n"
+"مالکیت مرجع، شرکت‌های انتخاب‌شده و دسترسی به گزارش را بررسی می‌کند.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_set_working_file
+msgid ""
+"\n"
+"Set the working audit file for this session's context-dependent accounting\n"
+"fields, or pass null to clear it. Select the assigned file before querying "
+"audit\n"
+"fields with search/read-group. Wait for the setter result before issuing "
+"those\n"
+"queries. Clear it before unrelated work or select the new file when the\n"
+"assignment changes. Parent and child sessions keep separate working-file\n"
+"selections. The file's companies and main company must match Odoo's company\n"
+"selector.\n"
+"\n"
+"Returns the active file, company and period, or audit_context=null when "
+"cleared.\n"
+"This does not add company/date domains to ordinary searches, select report\n"
+"options or modify the working file's findings.\n"
+"        "
+msgstr ""
+"\n"
+"پرونده کاری حسابرسی را برای فیلدهای حسابداری وابسته به context این نشست "
+"تعیین می‌کند،\n"
+"یا برای پاک کردن آن null ارسال کنید. پیش از پرس‌وجوی فیلدهای حسابرسی با "
+"search/read-group،\n"
+"پرونده واگذارشده را انتخاب کنید. پیش از اجرای آن پرس‌وجوها منتظر نتیجه تعیین "
+"بمانید.\n"
+"پیش از کارهای نامرتبط آن را پاک کنید، یا هنگام تغییر واگذاری پرونده جدید را "
+"انتخاب کنید.\n"
+"نشست‌های والد و فرزند انتخاب‌های جداگانه‌ای برای پرونده کاری دارند.\n"
+"شرکت‌ها و شرکت اصلی پرونده باید با انتخابگر شرکت در Odoo مطابقت داشته باشند.\n"
+"\n"
+"پرونده، شرکت و دوره فعال را برمی‌گرداند، یا در صورت پاک شدن، "
+"audit_context=null.\n"
+"این کار دامنه شرکت/تاریخ را به جستجوهای عادی اضافه نمی‌کند، گزینه‌های گزارش را "
+"انتخاب نمی‌کند\n"
+"و یافته‌های پرونده کاری را تغییر نمی‌دهد.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.module.module,shortdesc:base.module_ai_account_reports
+msgid "AI Accounting Reports"
+msgstr "گزارش‌های حسابداری هوشواره"
+
+#. module: ai_account_reports
+#: model:ir.model,name:ai_account_reports.model_ai_session
+msgid "AI Session"
+msgstr "نشست هوشواره"
+
+#. module: ai_account_reports
+#: model:ir.model,name:ai_account_reports.model_ai_tool
+msgid "AI Tool"
+msgstr "ابزار هوشواره"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_create
+msgid "AI Tool: Create Audit Working File"
+msgstr "ابزار هوشواره: ایجاد پرونده کاری حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_describe
+msgid "AI Tool: Describe Accounting Report"
+msgstr "ابزار هوشواره: توصیف گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_expand_line
+msgid "AI Tool: Expand Accounting Report Line"
+msgstr "ابزار هوشواره: باز کردن جزئیات سطر گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_get_values
+msgid "AI Tool: Get Accounting Report Values"
+msgstr "ابزار هوشواره: دریافت مقادیر گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_get_check_action_detail
+msgid "AI Tool: Get Audit Check Action Detail"
+msgstr "ابزار هوشواره: دریافت جزئیات اکشن کنترل حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_list
+msgid "AI Tool: List Accounting Reports"
+msgstr "ابزار هوشواره: فهرست گزارش‌های حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_open
+msgid "AI Tool: Open Accounting Report"
+msgstr "ابزار هوشواره: باز کردن گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_get_checks
+msgid "AI Tool: Read Audit Checks"
+msgstr "ابزار هوشواره: خواندن کنترل‌های حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_update_checks
+msgid "AI Tool: Save Audit Cycle Findings"
+msgstr "ابزار هوشواره: ذخیره یافته‌های چرخه حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_select
+msgid "AI Tool: Select Accounting Report Identity"
+msgstr "ابزار هوشواره: انتخاب هویت گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_set_working_file
+msgid "AI Tool: Set Working Audit File"
+msgstr "ابزار هوشواره: تعیین پرونده کاری حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.module.module,summary:base.module_ai_account_reports
+msgid "AI-assisted accounting report analysis and audit review"
+msgstr "تحلیل گزارش‌های حسابداری و بازبینی حسابرسی با کمک هوشواره"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_get_values
+msgid "Computing selected accounting figures"
+msgstr "در حال محاسبه ارقام حسابداری انتخاب‌شده"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_create
+msgid "Create Audit Working File"
+msgstr "ایجاد پرونده کاری حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_tool__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_expand_line
+msgid "Drilling into the accounting report"
+msgstr "در حال بررسی جزئیات گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_list
+msgid "Finding accessible accounting reports"
+msgstr "در حال یافتن گزارش‌های حسابداری قابل دسترس"
+
+#. module: ai_account_reports
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_tool__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_describe
+msgid "Inspecting the accounting report"
+msgstr "در حال بررسی گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_get_check_action_detail
+msgid "Inspecting the audit check action"
+msgstr "در حال بررسی اکشن کنترل حسابرسی"
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "Invalid or inaccessible partner_categories."
+msgstr "partner_categories نامعتبر است یا به آن دسترسی ندارید."
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_open
+msgid "Opening the supporting accounting report"
+msgstr "در حال باز کردن گزارش حسابداری پشتیبان"
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool_audit.py:0
+msgid "Other"
+msgstr "سایر"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_get_checks
+msgid "Read Audit Checks"
+msgstr "خواندن کنترل‌های حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_update_checks
+msgid "Save Audit Cycle Findings"
+msgstr "ذخیره یافته‌های چرخه حسابرسی"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_select
+msgid "Selecting the accounting report"
+msgstr "در حال انتخاب گزارش حسابداری"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_set_working_file
+msgid "Setting Working Audit File"
+msgstr "در حال تعیین پرونده کاری حسابرسی"
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "The report engine returned an invalid company scope."
+msgstr "موتور گزارش‌گیری محدوده شرکت نامعتبری برگرداند."
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "Unavailable report."
+msgstr "گزارش در دسترس نیست."
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "You must be an accountant to access accounting reports."
+msgstr "برای دسترسی به گزارش‌های حسابداری باید حسابدار باشید."

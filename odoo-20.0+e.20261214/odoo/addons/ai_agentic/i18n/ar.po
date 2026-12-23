@@ -1,0 +1,1194 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_agentic
+#
+# "Malaz Siddig Elsayed Abuidris (msea)" <msea@odoo.com>, 2025, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-02 17:46+0000\n"
+"PO-Revision-Date: 2026-12-01 07:39+0000\n"
+"Last-Translator: \"Malaz Siddig Elsayed Abuidris (msea)\" <msea@odoo.com>\n"
+"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-20/"
+"ai_agentic/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid ""
+"\n"
+"            Create and update persistent automations for actions you should "
+"perform later, repeatedly or in response to record event. Use this tool when "
+"the user asks you to perform an action or send a reminder at a future time, "
+"on a recurring schedule, or when records are created, changed, deleted, "
+"messaged, or meet specified conditions.\n"
+"            When creating a new automation, `name`, `description`, "
+"`trigger`, `ai_action_prompt` and `explanation` are required.\n"
+"            When editing an existing automation, `automation_id` and "
+"`explanation` are required. For the other parameters, only provide the ones "
+"that need to be updated.\n"
+"            ## Trigger type\n"
+"            Prefer the time-based triggers (`on_time_created`, "
+"`on_time_updated`, `on_time`) over the synchronous ones (`on_create`, "
+"`on_create_or_write`): they run shortly after the event instead of during "
+"the user's save. \"When a ticket is created, …\" is `on_time_created` with a "
+"1 minute delay; \"whenever a lead is updated, …\" is `on_time_updated`. Use "
+"`on_create` / `on_create_or_write` only when the user explicitly asks for an "
+"immediate, synchronous action, or for a transition on specific fields that "
+"needs `filter_pre_domain`.\n"
+"            ## Trigger examples\n"
+"            - Tag every new ticket (preferred creation trigger): "
+"`{\"trigger\": {\"type\": \"on_time_created\", \"target_model\": "
+"\"helpdesk.ticket\", \"date_offset_or_interval\": {\"amount\": 1, \"unit\": "
+"\"minutes\"}}}`\n"
+"            - Trigger when the tag \"Bug\" is added on my tasks (a field "
+"transition, hence `on_create_or_write`): `{\"trigger\": {\"type\": "
+"\"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], "
+"\"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", "
+"\"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` "
+"(if the ID of the user is 3).\n"
+"            - Trigger the day before the expected closing date: "
+"`{\"trigger\": {\"type\": \"on_time\", \"observed_fields\": "
+"\"date_deadline\", \"date_offset_or_interval\": {\"direction\": \"before\", "
+"\"amount\": 1, \"unit\": \"day\"}}}`\n"
+"            - Trigger on creation if the record is unassigned: "
+"`{\"trigger\": {\"type\": \"on_time_created\", \"filter_domain\": "
+"\"[('user_id', '=', False)]\", \"date_offset_or_interval\": {\"amount\": 5, "
+"\"unit\": \"minutes\"}}}`\n"
+"            - Trigger on each Monday: `{\"trigger\": {\"type\": "
+"\"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": "
+"\"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (if next Monday "
+"is 2026-08-24)\n"
+"        "
+msgstr ""
+"\n"
+"            أنشئ وحدّث إجراءات أتمتة دائمة للمهام التي ينبغي تنفيذها لاحقًا أو "
+"بشكل متكرر أو استجابةً لأحداث السجلات. استخدم هذه الأداة عندما يطلب منك المستخدم "
+"تنفيذ إجراء أو إرسال تذكير في وقت مستقبلي، أو وفق جدول زمني متكرر، أو عند "
+"إنشاء السجلات أو تعديلها أو حذفها أو مراسلتها أو استيفائها لشروط محددة.\n"
+"            عند إنشاء أتمتة جديدة، تكون المعلمات `name` و`description` "
+"و`trigger` و`ai_action_prompt` و`explanation` مطلوبة.\n"
+"            عند تعديل عمليات مؤتمتة موجودة بالفعل، تكون المعلمتان "
+"`automation_id` و`explanation` مطلوبتين. أما بالنسبة للمعلمات الأخرى، فقدّم "
+"فقط تلك التي تحتاج إلى تحديث.\n"
+"            ## نوع المشغّل\n"
+"            فضّل المشغّلات المستندة إلى الوقت (`on_time_created`، "
+"`on_time_updated`، `on_time`) على المشغّلات المتزامنة (`on_create`، "
+"`on_create_or_write`): فهي تعمل بعد الحدث بوقت قصير بدلاً من العمل أثناء حفظ "
+"المستخدم. عبارة \"عند إنشاء تذكرة، …\" هي `on_time_created` بتأخير دقيقة "
+"واحدة؛ وعبارة \"كلما تم تحديث عميل محتمل، …\" هي `on_time_updated`. استخدم "
+"`on_create` / `on_create_or_write` فقط عندما يطلب المستخدم صراحةً إجراءً فوريًا "
+"ومتزامنًا، أو لانتقال في حقول محددة يتطلب `filter_pre_domain`.\n"
+"            ## أمثلة على المشغّلات\n"
+"            - وضع وسم على كل تذكرة جديدة (مشغّل الإنشاء المفضّل): `"
+"{\"trigger\": {\"type\": \"on_time_created\", \"target_model\": "
+"\"helpdesk.ticket\", \"date_offset_or_interval\": {\"amount\": 1, \"unit\": "
+"\"minutes\"}}}`\n"
+"            - التشغيل عند إضافة الوسم \"Bug\" إلى مهامي (انتقال حقل، "
+"وبالتالي `on_create_or_write`): `{\"trigger\": {\"type\": "
+"\"on_create_or_write\", \"observed_fields\": [\"tag_ids\"], "
+"\"filter_pre_domain\": \"[('tag_ids', 'not in', ['Bug'])]\", "
+"\"filter_domain\": \"[('tag_ids', 'in', ['Bug']), ('user_id', '=', 3)]\"}}` "
+"(إذا كان معرّف المستخدم هو 3).\n"
+"            - التشغيل قبل يوم واحد من تاريخ الإغلاق المتوقع: `{\"trigger\": "
+"{\"type\": \"on_time\", \"observed_fields\": \"date_deadline\", "
+"\"date_offset_or_interval\": {\"direction\": \"before\", \"amount\": 1, "
+"\"unit\": \"day\"}}}`\n"
+"            - التشغيل عند الإنشاء إذا كان السجل غير مُسند: `{\"trigger\": "
+"{\"type\": \"on_time_created\", \"filter_domain\": \"[('user_id', '=', False)"
+"]\", \"date_offset_or_interval\": {\"amount\": 5, \"unit\": \"minutes\"}}}`\n"
+"            - التشغيل كل يوم اثنين: `{\"trigger\": {\"type\": "
+"\"on_schedule\", \"date_offset_or_interval\": {\"amount\": 7, \"unit\": "
+"\"day\", \"next_trigger_date\": \"2026-08-24 09:00:00\"}}}` (إذا كان يوم "
+"الاثنين القادم هو 2026-08-24)\n"
+"        "
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_description:ai_agentic.ir_actions_server_ai_run_automation
+msgid ""
+"\n"
+"            Runs a time-based automation right now, exactly as its schedule "
+"would: spawns an duplicate of the agent that executes the actions "
+"instructions in a headless run, and shows the result of it in the chat.\n"
+"            Use it when the user asks to run, test or try an automation now, "
+"instead of ever executing the automation's steps yourself in the "
+"conversation. Only time-based automations (scheduled actions and time rules) "
+"can run on demand; an event-based rule is tested by creating or updating a "
+"record that matches its trigger.\n"
+"            After creating a time-based automation, offer the user to run it "
+"once by CALLING this tool right away: its confirmation card (\"Run\" / \"Not "
+"now\") is the offer. Never ask \"should I run it?\" in your message text "
+"instead, that leaves the user without the Run button.\n"
+"        "
+msgstr ""
+"\n"
+"            يشغّل أتمتة مستندة إلى الوقت الآن، تمامًا كما يفعل جدولها الزمني: "
+"ينشئ نسخة مطابقة من الوكيل تنفّذ تعليمات الإجراءات في تشغيل تلقائي بالخلفية، "
+"ويعرض نتيجتها في المحادثة.\n"
+"            استخدم هذه الأداة عندما يطلب المستخدم تشغيل أتمتة أو اختبارها أو "
+"تجربتها الآن، بدلاً من تنفيذ خطوات الأتمتة بنفسك في المحادثة. يمكن تشغيل الأتمتة "
+"المستندة إلى الوقت فقط (الإجراءات المجدولة والقواعد الزمنية) عند الطلب؛ أما "
+"القاعدة المستندة إلى الأحداث فيتم اختبارها عن طريق إنشاء سجل أو تحديثه بما "
+"يطابق مشغّلها.\n"
+"            بعد إنشاء أتمتة مستندة إلى الوقت، اعرض على المستخدم تشغيلها مرة "
+"واحدة عبر استدعاء هذه الأداة فورًا: بطاقة التأكيد الخاصة بها (\"تشغيل\" / "
+"\"ليس الآن\") هي العرض. لا تسأل أبدًا \"هل أقوم بتشغيلها؟\" في نص رسالتك بدلاً من "
+"ذلك، لأن ذلك يحرم المستخدم من زر التشغيل.\n"
+"        "
+
+#. module: ai_agentic
+#: model:ir.module.module,description:base.module_ai_agentic
+msgid ""
+"\n"
+"* Create and manage AI agents for various business tasks\n"
+"* Integrate with popular AI models and services\n"
+"* Process documents and extract information automatically\n"
+"* Enhance customer service with AI-powered responses\n"
+"* Automate routine tasks with intelligent workflows\n"
+msgstr ""
+"\n"
+"* إنشاء وكلاء الذكاء الاصطناعي وإدارتهم لمختلف مهام الأعمال\n"
+"* التكامل مع نماذج وخدمات الذكاء الاصطناعي الشائعة\n"
+"* معالجة المستندات واستخراج المعلومات تلقائيًا\n"
+"* تحسين خدمة العملاء بردود مدعومة بالذكاء الاصطناعي\n"
+"* أتمتة المهام الروتينية عبر سير عمل ذكي\n"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid ""
+"\"%s\" ran. The full transcript is in its own chat, under the Automation tab."
+msgstr ""
+"تم تشغيل \"%s\". يتوفر النص الكامل في محادثته الخاصة، ضمن علامة تبويب الأتمتة."
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/base_automation.py:0
+msgid "%(agent)s: %(automation)s"
+msgstr "%(agent)s: %(automation)s"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"archive\"/>Archive"
+msgstr "<i class=\"oi me-1\" role=\"img\" data-icon=\"archive\"/>أرشفة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"delete\"/>Delete"
+msgstr "<i class=\"oi me-1\" role=\"img\" data-icon=\"delete\"/>حذف"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+msgid "<i class=\"oi me-1\" role=\"img\" data-icon=\"unarchive\"/>Unarchive"
+msgstr ""
+"<i class=\"oi me-1\" role=\"img\" data-icon=\"unarchive\"/>إلغاء الأرشفة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid ""
+"<span class=\"text-muted\" invisible=\"(not is_system_default or "
+"focused_model_id) and interface_key != 'systray_ai_button'\">All Models</"
+"span>"
+msgstr ""
+"<span class=\"text-muted\" invisible=\"(not is_system_default or "
+"focused_model_id) and interface_key != 'systray_ai_button'\">جميع النماذج</"
+"span>"
+
+#. module: ai_agentic
+#: model:ir.module.module,summary:base.module_ai_agentic
+msgid ""
+"A powerful suite of AI tools and agents integrated directly into your Odoo "
+"environment"
+msgstr ""
+"مجموعة متكاملة من أدوات ووكلاء الذكاء الاصطناعي المدمجة مباشرةً في بيئة أودو "
+"الخاصة بك"
+
+#. module: ai_agentic
+#: model:ir.module.module,shortdesc:base.module_ai_agentic
+#: model:ir.ui.menu,name:ai_agentic.ai_menu_root
+msgid "AI"
+msgstr "الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_agent
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_agent_id
+msgid "AI Agent"
+msgstr "وكيل الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_agent_source
+msgid "AI Agent Source"
+msgstr "مصدر وكيل الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_automation_trigger
+msgid "AI Automation Trigger"
+msgstr "مشغّل أتمتة الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_automation_trigger_ids
+msgid "AI Automation Triggers"
+msgstr "مشغّلات أتمتة الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_session
+msgid "AI Session"
+msgstr "جلسة الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_tool
+msgid "AI Tool"
+msgstr "أداة الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid "AI Tool: Create or Update Automation"
+msgstr "أداة الذكاء الاصطناعي: إنشاء أو تحديث الأتمتة"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ir_actions_server_ai_run_automation
+msgid "AI Tool: Run Automation"
+msgstr "أداة الذكاء الاصطناعي: تشغيل الأتمتة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_list
+msgid "AI Tools"
+msgstr "أدوات الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ir_actions_server_view_form
+msgid "Actions"
+msgstr "الإجراءات"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_list.xml:0
+msgid "Add"
+msgstr "إضافة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add Links"
+msgstr "إضافة روابط"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add Sources"
+msgstr "إضافة مصادر"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Add a Link"
+msgstr "إضافة رابط"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.js:0
+msgid "Add skills to expand what your agent can do."
+msgstr "أضف مهارات لتوسيع قدرات وكيلك."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_panel_sources.js:0
+msgid ""
+"Add sources to give your agent the information it needs to answer accurately."
+msgstr "أضف مصادر لتزويد وكيلك بالمعلومات التي يحتاجها للإجابة بدقة."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Add sources to your AI Agent to get answers based on specific content."
+msgstr ""
+"أضف مصادر إلى وكيل الذكاء الاصطناعي الخاص بك للحصول على إجابات تستند إلى "
+"محتوى محدد."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid ""
+"Add triggers to let your agent run automatically on a schedule or when key "
+"events happen."
+msgstr ""
+"أضف مشغّلات للسماح لوكيلك بالعمل تلقائيًا وفق جدول زمني أو عند وقوع أحداث "
+"رئيسية."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Adding sources..."
+msgstr "جاري إضافة المصادر..."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "After Creation"
+msgstr "بعد الإنشاء"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "After Update"
+msgstr "بعد التحديث"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Agent"
+msgstr "الوكيل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Agent Name"
+msgstr "اسم الوكيل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Agent Subtitle"
+msgstr "العنوان الفرعي للوكيل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/thread_actions_patch.js:0
+msgid "Agent configuration"
+msgstr "إعداد الوكيل"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_base_automation__ai_agent_id
+msgid ""
+"Agent that runs the AI actions of this automation rule. Its tool calls are "
+"auto-confirmed and each run is kept in a chat for inspection."
+msgstr ""
+"الوكيل الذي يشغّل إجراءات الذكاء الاصطناعي لقاعدة الأتمتة هذه. يتم تأكيد "
+"استدعاءات الأدوات الخاصة به تلقائيًا، ويُحفظ كل تشغيل في محادثة للمراجعة."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/command_palette.js:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_agent_action
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__agent_ids
+#: model:ir.ui.menu,name:ai_agentic.ai_agent_menu_action
+msgid "Agents"
+msgstr "الوكلاء"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_agent_action
+msgid "Agents help you manage and organize your AI operations."
+msgstr "يساعدك موظفو الدعم على إدارة وتنظيم عمليات الذكاء الاصطناعي الخاصة بك."
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_action_prompt
+msgid "Ai Action Prompt"
+msgstr "مطالبة إجراء الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__ai_next_trigger_date
+msgid "Ai Next Trigger Date"
+msgstr "تاريخ التشغيل التالي للذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "All Models"
+msgstr "كافة النماذج"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_allowed_agents.js:0
+msgid "Allow this Agent to ask for help to other Agents"
+msgstr "السماح لهذا الوكيل بطلب المساعدة من وكلاء آخرين"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__architect
+msgid "Architect"
+msgstr "مهندس معماري"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Archive"
+msgstr "أرشفة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Are you sure that you want to archive this agent?"
+msgstr "هل أنت متأكد من أنك تريد أرشفة هذا الوكيل؟"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Are you sure that you want to delete this agent?"
+msgstr "هل أنت متأكد من أنك تريد حذف هذا الوكيل؟"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__artist
+msgid "Artist"
+msgstr "فنان"
+
+#. module: ai_agentic
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__automation_id
+msgid "Automation"
+msgstr "الأتمتة"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_base_automation
+msgid "Automation Rule"
+msgstr "قاعدة الأتمتة"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Automation Rule %(name)s"
+msgstr "قاعدة الأتمتة %(name)s"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__automation_ids
+msgid "Automation rules that run this agent by themselves."
+msgstr "قواعد الأتمتة التي تشغّل هذا الوكيل تلقائيًا."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.js:0
+msgid "Automation triggered!"
+msgstr "تم تشغيل الأتمتة!"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__avatar_role
+msgid "Avatar Role"
+msgstr "دور الصورة الرمزية"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Based on a Date Field"
+msgstr "بناءً على حقل تاريخ"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Buttons"
+msgstr "الأزرار"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Call the Agent"
+msgstr "اتصل بالوكيل"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_discuss_channel__from_ai_automation
+msgid "Channel opened by an automation rule or scheduled action."
+msgstr "قناة تم فتحها بواسطة قاعدة أتمتة أو إجراء مجدول."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: ai_agentic
+#: model:ir.ui.menu,name:ai_agentic.ai_config_menu
+msgid "Configuration"
+msgstr "التهيئة"
+
+#. module: ai_agentic
+#: model:ir.actions.server,name:ai_agentic.ai_agent_action_create
+msgid "Create Agent"
+msgstr "إنشاء وكيل"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ai_skill
+msgid ""
+"Create a skill that leverages instructions and tools to direct Odoo AI in "
+"assisting the user with their tasks."
+msgstr ""
+"أنشئ مهارة تستفيد من التعليمات والأدوات لتوجيه الذكاء الاصطناعي في أودو "
+"لمساعدة المستخدم في إنجاز مهامه."
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_agent_action
+msgid "Create your first Agent!"
+msgstr "أنشئ موظف الدعم الأول لديك!"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_skill_action
+msgid "Create your first skill!"
+msgstr "أنشئ مهارتك الأولى!"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Created a Trigger"
+msgstr "تم إنشاء مشغّل"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "Custom Rules"
+msgstr "القواعد المخصصة"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__custom_skill_ids
+msgid "Custom Skills"
+msgstr "مهارات مخصصة"
+
+#. module: ai_agentic
+#: model:ir.actions.act_window,name:ai_agentic.ai_composer_action
+#: model:ir.ui.menu,name:ai_agentic.menu_ai_composer
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_tree
+msgid "Default Prompts"
+msgstr "التوجيهات الافتراضية"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid ""
+"Define your agent's operating framework:\n"
+"- Which role should it take?\n"
+"- What can it do?\n"
+"- How should it work?"
+msgstr ""
+"حدّد إطار عمل وكيلك:\n"
+"- ما الدور الذي ينبغي أن يؤديه؟\n"
+"- ما الذي يمكنه فعله؟\n"
+"- كيف ينبغي أن يعمل؟"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Delete"
+msgstr "حذف"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__detective
+msgid "Detective"
+msgstr "محقق"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Disable"
+msgstr "تعطيل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Discard"
+msgstr "تجاهل"
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "قناة المناقشة"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_tool__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai_agentic.field_ir_actions_server__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.xml:0
+msgid "Dropdown menu"
+msgstr "قائمة منسدلة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+msgid "Edit"
+msgstr "تعديل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Enable"
+msgstr "تفعيل"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "Explain to the Agent what they need to do..."
+msgstr "اشرح لموظف الدعم ما عليه القيام به..."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_icons.js:0
+msgid "File"
+msgstr "ملف"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__from_ai_automation
+msgid "From AI Automation"
+msgstr "من أتمتة الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__headset
+msgid "Headset"
+msgstr "سماعة رأس"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__hoodie
+msgid "Hoodie"
+msgstr "سترة بقلنسوة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "I need help to choose"
+msgstr "أحتاج إلى مساعدة في الاختيار"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_skill__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_tool__id
+#: model:ir.model.fields,field_description:ai_agentic.field_base_automation__id
+#: model:ir.model.fields,field_description:ai_agentic.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai_agentic.field_ir_actions_server__id
+msgid "ID"
+msgstr "المُعرّف"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Instructions"
+msgstr "التعليمات"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Interval"
+msgstr "الفاصل الزمني"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__avatar_role
+msgid ""
+"Job role the agent depicts. Setting it redraws the avatar in the agent's own "
+"color."
+msgstr ""
+"الدور الوظيفي الذي يمثله الوكيل. يؤدي تعيينه إلى إعادة رسم الصورة الرمزية "
+"بلون الوكيل الخاص."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "Key"
+msgstr "المفتاح"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+msgid "Knowledge"
+msgstr "المعرفة"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__prev_trigger_date
+msgid "Last Trigger Date"
+msgstr "تاريخ آخر تشغيل"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid ""
+"Let's create a new Trigger together, I'm not sure what setup is best for my "
+"use case."
+msgstr ""
+"لننشئ مشغّلاً جديدًا معًا، لست متأكدًا من الإعداد الأنسب لحالة الاستخدام الخاصة بي."
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__librarian
+msgid "Librarian"
+msgstr "أمين مكتبة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_icons.js:0
+msgid "Link"
+msgstr "رابط"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Mail Template extra prompt"
+msgstr "التوجيه الإضافي لقالب البريد الإلكتروني"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_agent.py:0
+msgid "My agent"
+msgstr "وكيلي"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_kanban
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_tree
+msgid "Name"
+msgstr "الاسم"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_automation_trigger__next_trigger_date
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Next Trigger Date"
+msgstr "تاريخ التشغيل التالي"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_composer_action
+msgid "No Default Prompts found!"
+msgstr "لم يتم العثور على أي توجيهات افتراضية!"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_tool_action
+msgid "No Tools found!"
+msgstr "لم يتم العثور على أدوات!"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "No automation runs yet."
+msgstr "لا توجد عمليات تشغيل أتمتة حتى الآن."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "No valid URLs found to process."
+msgstr "لم يتم العثور على عناوين URL صالحة لمعالجتها."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"No valid files to upload. Only PDF, Word, PowerPoint, Excel, Text, CSV, "
+"OpenDocument, and Markdown files are allowed."
+msgstr ""
+"لا توجد ملفات صالحة للتحميل. يُسمح فقط بملفات PDF وWord وPowerPoint وExcel "
+"والنصوص وCSV وOpenDocument وMarkdown."
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Not now"
+msgstr "ليس الآن"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent_source__file_sources_count
+msgid "Number of file sources"
+msgstr "عدد مصادر الملفات"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "On a Schedule"
+msgstr "وفق جدول زمني"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "On the Model"
+msgstr "في النموذج"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Paste your links, one per line"
+msgstr "ألصق روابطك، رابط واحد في كل سطر"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.base_automation_view_form_inherit_ai
+msgid "Prompt"
+msgstr "المطالبة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+msgid "Properties"
+msgstr "الخصائص"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Ran the trigger %(name)s"
+msgstr "تم تشغيل المشغّل %(name)s"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__system_prompt_rendered
+msgid ""
+"Read-only rendering of the Markdown instructions, shown in the agent panel."
+msgstr "عرض للقراءة فقط لتعليمات Markdown، ويظهر في لوحة الوكيل."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.xml:0
+msgid "Remove"
+msgstr "إزالة"
+
+#. module: ai_agentic
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__system_prompt_rendered
+msgid "Rendered Instructions"
+msgstr "التعليمات المعروضة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Reprocess"
+msgstr "إعادة المعالجة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_panel_sources.xml:0
+msgid "Restrict answers to Sources"
+msgstr "حصر الإجابات في المصادر"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_sources/ai_agent_source_row.js:0
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Rule Name"
+msgstr "اسم القاعدة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_triggers/ai_agent_panel_triggers.xml:0
+msgid "Run"
+msgstr "تشغيل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run automatically at a set frequency, e.g. on Mondays 8AM"
+msgstr "التشغيل تلقائيًا بوتيرة محددة، مثل أيام الاثنين الساعة 8 صباحًا"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run once per record, when a specific date is reached"
+msgstr "التشغيل مرة واحدة لكل سجل، عند الوصول إلى تاريخ محدد"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Run this automation now?"
+msgstr "هل تريد تشغيل هذه الأتمتة الآن؟"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run whenever a new record is added"
+msgstr "التشغيل كلما تمت إضافة سجل جديد"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.js:0
+msgid "Run whenever a specific field gets updated"
+msgstr "التشغيل كلما تم تحديث حقل محدد"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_thinking_text:ai_agentic.ir_actions_server_ai_run_automation
+msgid "Running the automation"
+msgstr "جاري تشغيل الأتمتة"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__sales
+msgid "Sales"
+msgstr "المبيعات"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.xml:0
+msgid "Save"
+msgstr "حفظ"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Select an action..."
+msgstr "قم بتحديد إجراء..."
+
+#. module: ai_agentic
+#: model:ir.model,name:ai_agentic.model_ir_actions_server
+msgid "Server Action"
+msgstr "إجراء الخادم"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_search
+msgid "Skill"
+msgstr "المهارة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_skills.xml:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_skill_action
+#: model:ir.ui.menu,name:ai_agentic.ai_skill_menu_action
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_tree
+msgid "Skills"
+msgstr "المهارات"
+
+#. module: ai_agentic
+#: model:ir.model.fields,help:ai_agentic.field_ai_agent__custom_skill_ids
+msgid "Skills configured by the user, excluding built-in native skills."
+msgstr ""
+"المهارات التي قام المستخدم بتكوينها، باستثناء المهارات الأساسية المدمجة."
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_skill_action
+msgid "Skills help you manage and organize your AI operations."
+msgstr "تساعدك المهارات في إدارة عمليات الذكاء الاصطناعي وتنظيمها."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"Some URLs are invalid and were skipped. URLs must start with http://, "
+"https://, or ftp://"
+msgstr ""
+"بعض عناوين URL غير صالحة وتم تخطيها. يجب أن تبدأ عناوين URL بـ http:// أو "
+"https:// أو ftp://"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid ""
+"Some files have invalid formats and were skipped: %s. Only PDF, Word, "
+"PowerPoint, Excel, Text, CSV, and OpenDocument files are allowed."
+msgstr ""
+"بعض الملفات ذات تنسيقات غير صالحة وتم تخطيها: %s. يُسمح فقط بملفات PDF وWord "
+"وPowerPoint وExcel والنصوص وCSV وOpenDocument."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_search
+msgid "Sources"
+msgstr "المصادر"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_allowed_agents.xml:0
+msgid "Subagents"
+msgstr "الوكلاء الفرعيون"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+msgid "Summarize the chatter"
+msgstr "تلخيص سجل المحادثات"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "Summarize what this skill does"
+msgstr "لخّص ما تفعله هذه المهارة"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_view_search
+msgid "System Rules"
+msgstr "قواعد النظام"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_composer_action
+msgid ""
+"Those are used to configure when to call a specific agent, or to add an "
+"extra prompt to your request."
+msgstr ""
+"تُستخدم هذه الإعدادات لتكوين وقت استدعاء وكيل محدد، أو لإضافة مطالبة إضافية إلى "
+"طلبك."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_list
+msgid "Title"
+msgstr "العنوان"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel_skills/ai_agent_panel_native_skills.xml:0
+#: model:ir.actions.act_window,name:ai_agentic.ai_tool_action
+#: model:ir.ui.menu,name:ai_agentic.ai_tool_menu_action
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "Tools"
+msgstr "الأدوات"
+
+#. module: ai_agentic
+#: model_terms:ir.actions.act_window,help:ai_agentic.ai_tool_action
+msgid ""
+"Tools are the specific actions an AI agent can take in your database (like \n"
+"                generating an image or updating a record) when called by an "
+"Agent."
+msgstr ""
+"الأدوات هي الإجراءات المحددة التي يمكن لوكيل الذكاء الاصطناعي تنفيذها في قاعدة "
+"بياناتك (مثل \n"
+"                إنشاء صورة أو تحديث سجل) عند استدعائها بواسطة وكيل."
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.js:0
+#: model:ir.model.fields,field_description:ai_agentic.field_ai_agent__automation_ids
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "Triggers"
+msgstr "المشغّلات"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/core/web/ai_agent_panel/ai_agent_panel.xml:0
+msgid "Unarchive"
+msgstr "إلغاء الأرشفة"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Unread"
+msgstr "غير مقروء"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "Updated a Trigger"
+msgstr "تم تحديث مشغّل"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Upload a File"
+msgstr "تحميل ملف"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_tool_view_search
+msgid "Use in AI is set"
+msgstr "تم تعيين الاستخدام في الذكاء الاصطناعي"
+
+#. module: ai_agentic
+#. odoo-javascript
+#: code:addons/ai_agentic/static/src/components/agent_add_trigger_dialog/agent_add_trigger_dialog.xml:0
+msgid "When should your agent be triggered?"
+msgstr "متى ينبغي تشغيل وكيلك؟"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "When users need to"
+msgstr "عندما يحتاج المستخدمون إلى"
+
+#. module: ai_agentic
+#: model:ir.model.fields.selection,name:ai_agentic.selection__ai_agent__avatar_role__worker
+msgid "Worker"
+msgstr "عامل"
+
+#. module: ai_agentic
+#: model:ir.actions.server,ai_tool_thinking_text:ai_agentic.ir_actions_server_ai_create_update_automation
+msgid "Working on your automation"
+msgstr "جاري العمل على الأتمتة الخاصة بك"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_composer_form
+msgid "Write your prompt..."
+msgstr "اكتب مطالبتك..."
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_skill_view_form
+msgid "e.g. Chat with customers"
+msgstr "مثال: تحدث مع العملاء"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "e.g. Get tips to close more sales"
+msgstr "مثال: احصل على النصائح التي ستساعدك على إتمام المزيد من الصفقات"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_agent_view_form
+msgid "e.g. SDR Advisor"
+msgstr "مثال: مرشد SDR"
+
+#. module: ai_agentic
+#: model_terms:ir.ui.view,arch_db:ai_agentic.ai_prompt_button_view_form
+msgid "e.g. write a one paragraph summary of the chatter conversation"
+msgstr "على سبيل المثال: اكتب ملخصًا من فقرة واحدة لمحادثة سجل المتابعة"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "has run %s"
+msgstr "قام بتشغيل %s"
+
+#. module: ai_agentic
+#. odoo-python
+#: code:addons/ai_agentic/models/ai_tool.py:0
+msgid "self-updated its configuration"
+msgstr "قام بتحديث تكوينه ذاتيًا"
+
+#~ msgid "Model"
+#~ msgstr "الكائن"
+
+#~ msgid "Providers"
+#~ msgstr "المزودون"
+
+#~ msgid "Settings"
+#~ msgstr "الإعدادات"
+
+#~ msgid ""
+#~ "<i class=\"oi me-2\" data-icon=\"schedule\"/>\n"
+#~ "                            <span>Processing your sources, it might take "
+#~ "a few minutes...</span>"
+#~ msgstr ""
+#~ "<i class=\"oi me-2\" data-icon=\"schedule\"/>\n"
+#~ "                            <span>جاري معالجة المصادر الخاصة بك، قد "
+#~ "يستغرق الأمر بضع دقائق...</span>"
+
+#~ msgid ""
+#~ "<span class=\"me-1\">Refresh</span>\n"
+#~ "                            <i class=\"oi me-1\" data-icon=\"refresh\"/>"
+#~ msgstr ""
+#~ "<span class=\"me-1\">تحديث</span>\n"
+#~ "                            <i class=\"oi me-1\" data-icon=\"refresh\"/>"

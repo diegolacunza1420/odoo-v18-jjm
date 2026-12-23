@@ -1,0 +1,28 @@
+{
+    "over_60": {
+        "BASIC": 1500000.0,
+        "GROSS": 1500000.0,
+        "SSB_EMP": -7500.0,
+        "SSB_EMPLR": 10500.0,
+        "TAXABLE_SALARY": 1500000.0,
+        "PIT_ANNUAL_INCOME": 18000000.0,
+        "PIT_RELIEFS": 3690000.0,
+        "PIT_ANNUAL_TAXABLE": 14310000.0,
+        "PIT_ANNUAL_TAX": 831000.0,
+        "PAYE": -69250.0,
+        "NET": 1423250.0
+    },
+    "increased_injury_rate": {
+        "BASIC": 1500000.0,
+        "GROSS": 1500000.0,
+        "SSB_EMP": -7500.0,
+        "SSB_EMPLR": 12000.0,
+        "TAXABLE_SALARY": 1500000.0,
+        "PIT_ANNUAL_INCOME": 18000000.0,
+        "PIT_RELIEFS": 3690000.0,
+        "PIT_ANNUAL_TAXABLE": 14310000.0,
+        "PIT_ANNUAL_TAX": 831000.0,
+        "PAYE": -69250.0,
+        "NET": 1423250.0
+    }
+}

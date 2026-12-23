@@ -1,0 +1,55 @@
+/*
+ * Field Service "Sign Report" dialog: go fullscreen on mobile phones held in
+ * landscape, where modal-fullscreen-sm-down (width-based) does not apply but
+ * the viewport is too short for a comfortable signature area.
+ */
+
+/*
+ * Close button relocated next to the Full Name field: hidden by default,
+ * since portrait keeps the normal header with its own close button.
+ */
+.o_fsm_portal_sign_close_landscape {
+    display: none;
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+    .o_fsm_portal_sign_dialog {
+        width: 100vw;
+        max-width: none;
+        height: 100%;
+        margin: 0;
+    }
+
+    .o_fsm_portal_sign_dialog .modal-content {
+        height: 100%;
+        border: 0;
+        border-radius: 0;
+    }
+
+    .o_fsm_portal_sign_dialog .modal-header {
+        display: none;
+    }
+
+    .o_fsm_portal_sign_dialog .modal-body {
+        overflow-y: auto;
+        position: relative;
+        padding: 0.5rem 1rem;
+    }
+
+    .o_fsm_portal_sign_dialog .modal-body .o_fsm_portal_sign_close_landscape {
+        display: block;
+        position: absolute;
+        top: 0.5rem;
+        right: 1rem;
+        z-index: 1;
+    }
+
+    /* Trim the shared components' own spacing utilities to reclaim height. */
+    .o_fsm_portal_sign_dialog .modal-body .o_web_sign_signature_group.mt-3 {
+        margin-top: 0.5rem;
+    }
+
+    .o_fsm_portal_sign_dialog .modal-body .o_portal_sign_controls.my-3 {
+        margin: 0.5rem 0;
+    }
+}

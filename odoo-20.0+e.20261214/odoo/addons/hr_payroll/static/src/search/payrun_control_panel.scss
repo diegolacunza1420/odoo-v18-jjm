@@ -1,0 +1,24 @@
+// the input replaces the breadcrumb title while renaming
+.o_payrun_renaming .o_last_breadcrumb_item {
+    // important is needed to override bootstrap's d-flex
+    display: none !important;
+}
+
+.o_payrun_name_input {
+    min-width: 12rem;
+    font-size: $font-size-base;
+}
+
+.o_payrun_rename {
+    // covers the gap after the pay run name, so the pencil stays shown while
+    // the pointer moves from the name to the pencil
+    margin-left: map-get($spacers, 1) * -1;
+    padding-left: map-get($spacers, 1);
+}
+
+// shown on hover of the pay run name on devices that can hover
+@media (hover: hover) {
+    .o_breadcrumb:not(:has(.o_last_breadcrumb_item:hover, .o_payrun_rename:hover)) .o_payrun_rename {
+        display: none;
+    }
+}

@@ -1,0 +1,649 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai_account_reports
+#
+# "Anastasiia Koroleva (koan)" <koan@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:28+0000\n"
+"PO-Revision-Date: 2026-12-11 05:43+0000\n"
+"Last-Translator: \"Anastasiia Koroleva (koan)\" <koan@odoo.com>\n"
+"Language-Team: Russian <https://translate.odoo.com/projects/odoo-20/"
+"ai_account_reports/ru/>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_describe
+msgid ""
+"\n"
+"Builds reusable configuration from action_report_id returned by\n"
+"accounting_report_list, using the companies currently selected in Odoo.\n"
+"A matching current browser report supplies its native options and source\n"
+"action; otherwise native defaults apply.\n"
+"\n"
+"Returns report_config, currencies, available_option_overrides, a paginated\n"
+"line_catalog and report_config_ref. report_config contains action_report_id\n"
+"and options. options.companies lists the companies included by native "
+"reporting,\n"
+"which may be fewer than the current selection.\n"
+"Its options retain native settings and choices, including report_id and\n"
+"columns. report_config.options.columns contains all native column "
+"definitions\n"
+"in order; expression_label can repeat across groups. Match report_id to\n"
+"available_variants or sections for the selected report name. Currency "
+"details\n"
+"are listed separately by ID.\n"
+"Returned options are a subset of the saved settings. aging_based_on is\n"
+"base_on_invoice_date for invoice dates or base_on_maturity_date for due "
+"dates.\n"
+"\n"
+"Use native names in option_overrides. journals and account_type accept\n"
+"{id, selected} objects. In resolved native options, no selected entries "
+"means\n"
+"all listed entries apply. Use accounting_report_select to change identity "
+"or\n"
+"options. If the user changes the company selection, describe the report "
+"again\n"
+"to obtain a new reference.\n"
+"        "
+msgstr ""
+"\n"
+"Формирует готовую для повторного использования конфигурацию на основе "
+"action_report_id, возвращенного\n"
+"accounting_report_list, используя компании, выбранные в данный момент в "
+"Odoo.\n"
+"Соответствующий текущий отчет в браузере предоставляет свои стандартные "
+"параметры и исходное\n"
+"действие; в противном случае применяются стандартные настройки по "
+"умолчанию.\n"
+"\n"
+"Возвращает report_config, currencies, available_option_overrides, "
+"постраничный\n"
+"line_catalog и report_config_ref. report_config содержит action_report_id\n"
+"и options. В options.companies перечислены компании, включенные в "
+"стандартную отчетность,\n"
+"которых может быть меньше, чем в текущем выборе.\n"
+"В options сохраняются стандартные настройки и выбранные значения, включая "
+"report_id и\n"
+"columns. report_config.options.columns содержит все стандартные определения "
+"столбцов\n"
+"по порядку; expression_label может повторяться в разных группах. Сопоставь "
+"report_id с\n"
+"available_variants или sections для выбранного названия отчета. Данные о "
+"валютах\n"
+"выводятся отдельно по ID.\n"
+"Возвращаемые параметры являются подмножеством сохраненных настроек. "
+"aging_based_on принимает значение\n"
+"base_on_invoice_date для дат счетов или base_on_maturity_date для сроков "
+"оплаты.\n"
+"\n"
+"Используй оригинальные системные имена в option_overrides. journals и "
+"account_type принимают\n"
+"объекты {id, selected}. В итоговых стандартных параметрах отсутствие "
+"выбранных записей означает,\n"
+"что применяются все перечисленные записи. Используй accounting_report_select "
+"для изменения идентификатора или\n"
+"параметров. Если пользователь изменит выбор компаний, повторно опиши отчет,\n"
+"чтобы получить новую ссылку.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_get_values
+msgid ""
+"\n"
+"Computes native report values from report_config_ref returned by describe "
+"or\n"
+"select. Returns report_config, currencies, column_groups, paginated lines,\n"
+"native warnings and the same report_config_ref.\n"
+"An empty warnings object means the report returned no warnings. It does not\n"
+"establish that the accounts are correct, reconciled or compliant. Consider "
+"any\n"
+"line-level warning_text as well.\n"
+"report_config.options.columns keeps all native column definitions. Provide "
+"at\n"
+"least one expression_label in columns. These labels select row cells across "
+"all\n"
+"periods and groups without changing the config. Pagination limits rows,\n"
+"regardless of the number of columns.\n"
+"Each line contains native columns: expression_label, column_group_index,\n"
+"no_format (raw value) and name (formatted value). column_group_index "
+"indexes\n"
+"column_groups; forced_options.date identifies that group's period when "
+"present,\n"
+"otherwise use report_config.options.date. A configured date range does not "
+"mean\n"
+"every value is activity within that range: General Ledger account debit and\n"
+"credit totals include opening amounts. line_ref permits expansion.\n"
+"row_type distinguishes data, totals and load_more summaries. Lines retain\n"
+"native warning_text when present.\n"
+"        "
+msgstr ""
+"\n"
+"Вычисляет стандартные значения отчета по ссылке report_config_ref, "
+"возвращенной\n"
+"методами describe или select. Возвращает report_config, currencies, "
+"column_groups,\n"
+"постраничные строки, стандартные предупреждения и ту же ссылку "
+"report_config_ref.\n"
+"Пустой объект warnings означает, что отчет не вернул предупреждений, но это "
+"не\n"
+"подтверждает корректность счетов, завершенность сверки или соблюдение "
+"требований.\n"
+"Учитывай также предупреждения уровня строк в поле warning_text.\n"
+"Параметр report_config.options.columns содержит все стандартные определения "
+"столбцов.\n"
+"Укажи хотя бы одно значение expression_label в columns – эти метки выбирают "
+"ячейки\n"
+"строк по всем периодам и группам без изменения конфигурации. Пагинация "
+"ограничивает\n"
+"количество строк независимо от числа столбцов.\n"
+"Каждая строка содержит стандартные столбцы: expression_label, "
+"column_group_index,\n"
+"no_format (неформатированное значение) и name (отформатированное значение).\n"
+"Поле column_group_index индексирует column_groups; forced_options.date "
+"определяет\n"
+"период этой группы (при наличии), иначе используй "
+"report_config.options.date.\n"
+"Заданный диапазон дат не означает, что каждое значение отражает обороты "
+"только за этот\n"
+"период: итоги по дебету и кредиту счетов Главной книги включают начальные "
+"сальдо.\n"
+"Поле line_ref позволяет разворачивать строки. Поле row_type различает "
+"данные, итоги\n"
+"и сводки load_more. При наличии сохраняется стандартное поле warning_text.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_create
+msgid ""
+"\n"
+"Create a native audit working file for the currently selected company and\n"
+"exact dates, using the native local audit type and configured cycles. "
+"Select\n"
+"one company in Odoo before calling this tool. Requires confirmation. For "
+"branch\n"
+"structures, ask the user to create the file manually in the Accounting\n"
+"application and provide its ID. Returns the file scope, URL and native "
+"check\n"
+"progress.\n"
+"        "
+msgstr ""
+"\n"
+"Создает стандартный рабочий файл аудита для текущей выбранной компании и\n"
+"указанных дат с использованием стандартного локального типа аудита и "
+"настроенных\n"
+"циклов. Перед вызовом этого инструмента выбери одну компанию в Odoo.\n"
+"Требуется подтверждение. Для филиальных структур попроси пользователя "
+"создать\n"
+"файл вручную в модуле Бухгалтерия и указать его ID. Возвращает область "
+"охвата\n"
+"файла, URL-адрес и стандартный прогресс проверок.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_expand_line
+msgid ""
+"\n"
+"Expands a line_ref issued by get_values or expand_line using its exact "
+"saved\n"
+"configuration and column selection. Returns the same report_config, "
+"currencies,\n"
+"lines, column_groups and pagination as get_values. Follow returned line_ref\n"
+"values for deeper detail. A load_more reference reloads its parent branch "
+"and\n"
+"may repeat earlier lines; do not double-count them.\n"
+"Rows represent report lines, not necessarily accounting records. Initial "
+"Balance\n"
+"is an opening summary. Row names are display descriptions; do not infer\n"
+"dimensions absent from the returned data. Lines retain native warning_text\n"
+"when present.\n"
+"        "
+msgstr ""
+"\n"
+"Разворачивает ссылку line_ref, полученную из get_values или expand_line, с "
+"ее\n"
+"точной сохраненной конфигурацией и выбором столбцов. Возвращает те же\n"
+"report_config, currencies, lines, column_groups и пагинацию, что и "
+"get_values.\n"
+"Переходи по возвращенным значениям line_ref для более детального анализа.\n"
+"Ссылка load_more перезагружает родительскую ветку и может повторять ранее\n"
+"выведенные строки – не учитывай их повторно.\n"
+"Строки представляют собой позиции отчета, а не обязательно бухгалтерские "
+"записи.\n"
+"Начальное сальдо – это сводка на начало периода. Названия строк являются\n"
+"описаниями для отображения; не делай выводов об аналитиках, отсутствующих в\n"
+"возвращенных данных. При наличии в строках сохраняется стандартное поле "
+"warning_text.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_list
+msgid ""
+"\n"
+"Lists accessible report entry points from account_report client actions.\n"
+"Use action_report_id to describe an entry; report.report_id identifies its\n"
+"native default selection. Returns report names, default variant/section "
+"IDs,\n"
+"filter_date_range and pagination. An empty list means no matching entries.\n"
+"        "
+msgstr ""
+"\n"
+"Выводит список доступных точек входа в отчеты из клиентских действий "
+"account_report.\n"
+"Используй action_report_id для описания элемента; report.report_id "
+"определяет его\n"
+"стандартный выбор по умолчанию. Возвращает названия отчетов, ID вариантов и "
+"разделов\n"
+"по умолчанию, filter_date_range и пагинацию. Пустой список означает "
+"отсутствие\n"
+"подходящих записей.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_open
+msgid ""
+"\n"
+"Opens the exact saved report_config_ref using its source action and full\n"
+"native options. Returns opened, report_config, currencies and the "
+"reference.\n"
+"If that exact configuration is already displayed, opened is false and "
+"reason\n"
+"explains why. Otherwise a client action opens it. Call this tool alone and "
+"wait\n"
+"for its result before answering.\n"
+"        "
+msgstr ""
+"\n"
+"Открывает точную сохраненную конфигурацию report_config_ref с использованием "
+"ее\n"
+"исходного действия и всех стандартных параметров. Возвращает opened, "
+"report_config,\n"
+"currencies и ссылку. Если эта конфигурация уже отображается на экране, "
+"opened\n"
+"имеет значение false, а в reason указана причина. В противном случае ее "
+"открывает\n"
+"клиентское действие. Вызывай этот инструмент отдельно и дождись результата\n"
+"перед формированием ответа.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_update_checks
+msgid ""
+"\n"
+"Preview and save a validated batch of findings for one assigned cycle, "
+"under\n"
+"native access and review rules. Only non-file checks may be updated. Use\n"
+"reviewed for supported clearance, anomaly for evidenced exceptions, and todo "
+"for\n"
+"incomplete or blocked checks. Never formally completes or supervises the\n"
+"working file. Requires confirmation. After saving, returns the updated "
+"check\n"
+"codes, native check progress and working-file URL.\n"
+"\n"
+"For each saved audit note, write a short, plain-language conclusion, "
+"normally\n"
+"two or three sentences. State what is established, what is wrong, or what\n"
+"remains unresolved. Include only the decisive facts or amounts and any\n"
+"necessary next action.\n"
+"\n"
+"Do not repeat the check description, company, period or procedures unless\n"
+"needed to understand the conclusion. Avoid headings such as Scope, "
+"Procedures\n"
+"and Evidence. Preserve limitations that change what can be concluded. Use\n"
+"neutral language without mentioning agents.\n"
+"        "
+msgstr ""
+"\n"
+"Предварительный просмотр и сохранение проверенного пакета выводов по одному\n"
+"назначенному циклу в соответствии со стандартными правилами доступа и "
+"проверки.\n"
+"Обновлять можно только нефайловые проверки. Используй статус reviewed для\n"
+"подтвержденного закрытия, anomaly – для документально подтвержденных "
+"отклонений\n"
+"и todo – для незавершенных или заблокированных проверок. Инструмент никогда "
+"не\n"
+"завершает и не визирует рабочий файл формально. Требуется подтверждение. "
+"После\n"
+"сохранения возвращает коды обновленных проверок, стандартный прогресс "
+"проверок\n"
+"и URL-адрес рабочего файла.\n"
+"\n"
+"Для каждого сохраняемого примечания аудита напиши краткий вывод простым "
+"языком,\n"
+"обычно в два-три предложения. Укажи, что установлено, что выявлено с "
+"нарушениями\n"
+"или что остается нерешенным. Включай только ключевые факты или суммы и\n"
+"необходимые дальнейшие действия.\n"
+"\n"
+"Не повторяй описание проверки, компанию, период или процедуры, если это не\n"
+"требуется для понимания вывода. Избегай заголовков вроде «Объем», «Процедуры"
+"»\n"
+"и «Доказательства». Сохраняй ограничения, влияющие на суть вывода. "
+"Используй\n"
+"нейтральный стиль без упоминания ИИ-агентов.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_get_checks
+msgid ""
+"\n"
+"Read the native working file, complete check instructions and notes, company "
+"and\n"
+"dates, live cycle progress, and paginated checks. Pass cycle to read the\n"
+"assigned cycle, or omit it to discover all cycles. File checks require "
+"manual\n"
+"evidence. Native record count is only a capped hint; it is not a complete\n"
+"evidence count. Progress summarizes native statuses and refresh flags, not "
+"a\n"
+"record of agent investigations.\n"
+"        "
+msgstr ""
+"\n"
+"Считывает стандартный рабочий файл, полные инструкции и примечания к "
+"проверкам,\n"
+"компанию и даты, текущий прогресс по циклу и постраничный список проверок.\n"
+"Передай параметр cycle для чтения назначенного цикла или опусти его, чтобы\n"
+"получить все циклы. Файловые проверки требуют подтверждения вручную. "
+"Стандартное\n"
+"количество записей – лишь ориентировочная подсказка с ограничением выборки,\n"
+"а не полный подсчет доказательств. Прогресс обобщает стандартные статусы и "
+"флаги\n"
+"обновления, а не журнал действий агента.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_get_check_action_detail
+msgid ""
+"\n"
+"Return a check's native action in action_detail as an investigation hint, "
+"with\n"
+"search and main view XML for record actions. Interpret its domain, active "
+"search\n"
+"defaults and search-panel selections using the XML, including filter "
+"grouping.\n"
+"Group-by defaults suggest grouping rather than record restrictions. Choose\n"
+"fields and explicit domains for search/read-group, or use accounting-report\n"
+"tools for report actions. Native report IDs and options remain in the "
+"action.\n"
+"\n"
+"No records or report_config_ref are returned. Action context is metadata "
+"for\n"
+"interpreting the action; it does not configure subsequent tools.\n"
+"If no action is available, investigate from the check instructions and "
+"attached\n"
+"documents. Other executable actions are returned without being run.\n"
+"        "
+msgstr ""
+"\n"
+"Возвращает стандартное действие проверки в action_detail в качестве "
+"подсказки\n"
+"для анализа вместе с XML-разметкой поиска и основного представления для "
+"действий\n"
+"с записями. Интерпретируй его домен, активные фильтры поиска по умолчанию и\n"
+"выбор на панели поиска с помощью XML, включая группировку фильтров. "
+"Параметры\n"
+"группировки по умолчанию задают группировку, а не ограничение записей. "
+"Выбирай\n"
+"поля и явные домены для search/read-group или используй инструменты "
+"бухгалтерских\n"
+"отчетов для действий с отчетами. Стандартные ID отчетов и параметры "
+"сохраняются\n"
+"в действии.\n"
+"\n"
+"Записи и report_config_ref не возвращаются. Контекст действия – это "
+"метаданные\n"
+"для интерпретации действия; он не настраивает последующие инструменты.\n"
+"Если действие недоступно, проводи проверку на основе инструкций и "
+"прикрепленных\n"
+"документов. Другие исполняемые действия возвращаются без запуска.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_report_select
+msgid ""
+"\n"
+"Selects a variant or section from an exact report_config_ref.\n"
+"Use choice={kind: \"variant\", id: ...} with an ID from\n"
+"report_config.options.available_variants, or kind: \"section\" with an ID "
+"from\n"
+"report_config.options.sections. These lists belong to the supplied\n"
+"configuration. A report can serve different roles in different lists; use "
+"the\n"
+"matching kind. Returns the same description as describe.\n"
+"Optional option_overrides uses native option names and selection objects.\n"
+"Checks reference ownership, selected companies and report access.\n"
+"        "
+msgstr ""
+"\n"
+"Выбирает вариант или раздел из точной ссылки report_config_ref.\n"
+"Используй choice={kind: \"variant\", id: ...} с ID из\n"
+"report_config.options.available_variants или kind: \"section\" с ID из\n"
+"report_config.options.sections. Эти списки относятся к переданной "
+"конфигурации.\n"
+"Один отчет может выполнять разные роли в разных списках – используй\n"
+"соответствующий тип kind. Возвращает то же описание, что и describe.\n"
+"Необязательный параметр option_overrides использует стандартные имена "
+"параметров\n"
+"и объекты выбора. Проверяет принадлежность ссылки, выбранные компании и "
+"доступ к отчету.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_description:ai_account_reports.ir_actions_server_accounting_audit_set_working_file
+msgid ""
+"\n"
+"Set the working audit file for this session's context-dependent accounting\n"
+"fields, or pass null to clear it. Select the assigned file before querying "
+"audit\n"
+"fields with search/read-group. Wait for the setter result before issuing "
+"those\n"
+"queries. Clear it before unrelated work or select the new file when the\n"
+"assignment changes. Parent and child sessions keep separate working-file\n"
+"selections. The file's companies and main company must match Odoo's company\n"
+"selector.\n"
+"\n"
+"Returns the active file, company and period, or audit_context=null when "
+"cleared.\n"
+"This does not add company/date domains to ordinary searches, select report\n"
+"options or modify the working file's findings.\n"
+"        "
+msgstr ""
+"\n"
+"Устанавливает рабочий файл аудита для контекстно-зависимых бухгалтерских "
+"полей\n"
+"этой сессии или передает null для его сброса. Выбери назначенный файл перед\n"
+"запросом полей аудита через search/read-group. Дождись результата установки "
+"перед\n"
+"выполнением этих запросов. Сбрось выбор перед переходом к несвязанным "
+"задачам\n"
+"или выбери новый файл при смене назначения. Родительская и дочерняя сессии\n"
+"хранят выбор рабочего файла отдельно. Компании файла и основная компания "
+"должны\n"
+"совпадать с переключателем компаний в Odoo.\n"
+"\n"
+"Возвращает активный файл, компанию и период или audit_context=null после "
+"сброса.\n"
+"Этот вызов не добавляет домены компаний и дат в обычные поиски, не выбирает\n"
+"параметры отчетов и не изменяет выводы в рабочем файле.\n"
+"        "
+
+#. module: ai_account_reports
+#: model:ir.module.module,shortdesc:base.module_ai_account_reports
+msgid "AI Accounting Reports"
+msgstr "ИИ-отчетность бухгалтерии"
+
+#. module: ai_account_reports
+#: model:ir.model,name:ai_account_reports.model_ai_session
+msgid "AI Session"
+msgstr "ИИ-сессия"
+
+#. module: ai_account_reports
+#: model:ir.model,name:ai_account_reports.model_ai_tool
+msgid "AI Tool"
+msgstr "ИИ-инструмент"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_create
+msgid "AI Tool: Create Audit Working File"
+msgstr "ИИ-инструмент: создать рабочий файл аудита"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_describe
+msgid "AI Tool: Describe Accounting Report"
+msgstr "ИИ-инструмент: описать бухгалтерский отчет"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_expand_line
+msgid "AI Tool: Expand Accounting Report Line"
+msgstr "ИИ-инструмент: развернуть строку бухгалтерского отчета"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_get_values
+msgid "AI Tool: Get Accounting Report Values"
+msgstr "ИИ-инструмент: получить значения бухгалтерского отчета"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_get_check_action_detail
+msgid "AI Tool: Get Audit Check Action Detail"
+msgstr "ИИ-инструмент: получить сведения о действии проверки аудита"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_list
+msgid "AI Tool: List Accounting Reports"
+msgstr "ИИ-инструмент: список бухгалтерских отчетов"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_open
+msgid "AI Tool: Open Accounting Report"
+msgstr "ИИ-инструмент: открыть бухгалтерский отчет"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_get_checks
+msgid "AI Tool: Read Audit Checks"
+msgstr "ИИ-инструмент: прочитать проверки аудита"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_update_checks
+msgid "AI Tool: Save Audit Cycle Findings"
+msgstr "ИИ-инструмент: сохранить выводы цикла аудита"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_report_select
+msgid "AI Tool: Select Accounting Report Identity"
+msgstr "ИИ-инструмент: выбрать конфигурацию бухгалтерского отчета"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,name:ai_account_reports.ir_actions_server_accounting_audit_set_working_file
+msgid "AI Tool: Set Working Audit File"
+msgstr "ИИ-инструмент: задать рабочий файл аудита"
+
+#. module: ai_account_reports
+#: model:ir.module.module,summary:base.module_ai_account_reports
+msgid "AI-assisted accounting report analysis and audit review"
+msgstr "Анализ бухгалтерских отчетов и аудиторская проверка с помощью ИИ"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_get_values
+msgid "Computing selected accounting figures"
+msgstr "Вычисление выбранных бухгалтерских показателей"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_create
+msgid "Create Audit Working File"
+msgstr "Создать рабочий файл аудита"
+
+#. module: ai_account_reports
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_tool__display_name
+msgid "Display Name"
+msgstr "Отображаемое название"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_expand_line
+msgid "Drilling into the accounting report"
+msgstr "Детализация бухгалтерского отчета"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_list
+msgid "Finding accessible accounting reports"
+msgstr "Поиск доступных бухгалтерских отчетов"
+
+#. module: ai_account_reports
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_session__id
+#: model:ir.model.fields,field_description:ai_account_reports.field_ai_tool__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_describe
+msgid "Inspecting the accounting report"
+msgstr "Анализ структуры бухгалтерского отчета"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_get_check_action_detail
+msgid "Inspecting the audit check action"
+msgstr "Анализ действия аудиторской проверки"
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "Invalid or inaccessible partner_categories."
+msgstr ""
+"Недействительные или недоступные категории партнеров (partner_categories)."
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_open
+msgid "Opening the supporting accounting report"
+msgstr "Открытие подтверждающего бухгалтерского отчета"
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool_audit.py:0
+msgid "Other"
+msgstr "Прочее"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_get_checks
+msgid "Read Audit Checks"
+msgstr "Чтение проверок аудита"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_update_checks
+msgid "Save Audit Cycle Findings"
+msgstr "Сохранить выводы цикла аудита"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_report_select
+msgid "Selecting the accounting report"
+msgstr "Выбор бухгалтерского отчета"
+
+#. module: ai_account_reports
+#: model:ir.actions.server,ai_tool_thinking_text:ai_account_reports.ir_actions_server_accounting_audit_set_working_file
+msgid "Setting Working Audit File"
+msgstr "Выбор рабочего файла аудита"
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "The report engine returned an invalid company scope."
+msgstr "Модуль отчетов вернул недопустимую область компаний."
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "Unavailable report."
+msgstr "Отчет недоступен."
+
+#. module: ai_account_reports
+#. odoo-python
+#: code:addons/ai_account_reports/models/ai_tool.py:0
+msgid "You must be an accountant to access accounting reports."
+msgstr "Для доступа к бухгалтерским отчетам необходимы права бухгалтера."

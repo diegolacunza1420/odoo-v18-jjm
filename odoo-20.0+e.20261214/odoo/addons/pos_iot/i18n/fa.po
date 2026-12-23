@@ -1,0 +1,553 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_iot
+#
+# Translators:
+# Hamed Mohammadi <hamed@dehongi.com>, 2023
+# Hanna Kheradroosta, 2023
+# fardin mardani, 2023
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# Odoo Translation Bot <c3p@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 17:49+0000\n"
+"PO-Revision-Date: 2026-12-12 18:43+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/pos_iot/"
+"fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_iot
+#: model:ir.module.module,description:base.module_pos_iot
+msgid ""
+"\n"
+"Allows to use in the Point of Sale the devices that are connected to an IoT "
+"Box.\n"
+"Supported devices include payment terminals, receipt printers, scales and "
+"customer displays.\n"
+msgstr ""
+"\n"
+"امکان استفاده از دستگاه‌های متصل به باکس IoT را در پایانه فروش فراهم می‌کند.\n"
+"دستگاه‌های پشتیبانی‌شده شامل پایانه‌های پرداخت، چاپگرهای رسید، ترازوها و "
+"نمایشگرهای مشتری هستند.\n"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid ", internet speed is"
+msgstr "، سرعت اینترنت"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Accept payments with a Six payment terminal"
+msgstr "پرداخت ها را با پایانه پرداخت Six بپذیرید"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Accept payments with a Worldline/Ingenico payment terminal"
+msgstr "پرداخت‌ها را با پایانه پرداخت Worldline/Ingenico بپذیرید"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__pos_config_ids
+#: model:ir.model.fields,field_description:pos_iot.field_iot_box__associated_pos_config_ids
+#: model:ir.model.fields,field_description:pos_iot.field_iot_device__associated_pos_config_ids
+msgid "Associated PoS"
+msgstr "پایانه فروش مرتبط"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.view_auto_config_pos_iot
+msgid "Automated Setup"
+msgstr "راه‌اندازی خودکار"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Barcode Scanners/Card Readers"
+msgstr "بارکدخوان‌ها/کارت‌خوان‌ها"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/backend/test_iot_printer.js:0
+msgid "Cannot reach IoT Box."
+msgstr "دسترسی به باکس IoT ممکن نیست."
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/scale/iot_scale.js:0
+msgid "Cannot weigh product - %s"
+msgstr "توزین محصول ممکن نیست - %s"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_printer__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/payment/payment_interface_iot.js:0
+msgid "Configuration of payment terminal failed"
+msgstr "پیکربندی پایانه پرداخت ناموفق بود"
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_auto_config_pos_iot
+msgid "Configure Automatically IoT Box In PoS"
+msgstr "پیکربندی خودکار باکس IoT در پایانه فروش"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Connect devices using an IoT Box"
+msgstr "اتصال دستگاه‌ها با استفاده از باکس IoT"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/backend/add_iot_box_form_controller.js:0
+msgid "Connect to a Point of Sale"
+msgstr "اتصال به یک پایانه فروش"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/printer/iot_printer.js:0
+msgid "Connection to IoT Box failed"
+msgstr "اتصال به جعبه اینترنت اشیا با موفقیت انجام نشد"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/payment/payment_interface_iot.js:0
+msgid "Connection to terminal failed"
+msgstr "اتصال به پایانه ناموفق بود"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.view_auto_config_pos_iot
+msgid "Continue"
+msgstr "ادامه"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Customer Display"
+msgstr "نمایش مشتری"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Devices"
+msgstr "دستگاه‌ها"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_iot_box__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_iot_device__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_pos_payment_method__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_pos_printer__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_pos_session__display_name
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Electronic Scale"
+msgstr "ترازو های الکترونیکی"
+
+#. module: pos_iot
+#: model:ir.model.fields,help:pos_iot.field_pos_config__iot_scanner_ids
+#: model:ir.model.fields,help:pos_iot.field_res_config_settings__pos_iot_scanner_ids
+msgid ""
+"Enable barcode scanning with a remotely connected barcode scanner and card "
+"swiping with a Vantiv card reader."
+msgstr ""
+"اسکن بارکد را با یک اسکنر بارکد متصل از راه دور و کشیدن کارت با کارتخوان "
+"Vantiv را فعال کنید."
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/payment/payment_interface_iot.js:0
+msgid "Ensure a payment terminal is properly linked in the settings."
+msgstr "مطمئن شوید که یک پایانه پرداخت به‌درستی در تنظیمات متصل شده باشد."
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/backend/test_iot_printer.js:0
+msgid "Failed to print the test receipt on the printer %s"
+msgstr "چاپ رسید آزمایشی روی چاپگر %s ناموفق بود"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__id
+#: model:ir.model.fields,field_description:pos_iot.field_iot_box__id
+#: model:ir.model.fields,field_description:pos_iot.field_iot_device__id
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_iot.field_pos_payment_method__id
+#: model:ir.model.fields,field_description:pos_iot.field_pos_printer__id
+#: model:ir.model.fields,field_description:pos_iot.field_pos_session__id
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_iot_device
+msgid "IOT Device"
+msgstr "دستگاه IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields.selection,name:pos_iot.selection__pos_printer__printer_type__iot
+msgid "IoT"
+msgstr "IoT"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/components/navbar/navbar.xml:0
+#: model:ir.model,name:pos_iot.model_iot_box
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__use_iot_box
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__pos_use_iot_box
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "IoT Box"
+msgstr "صندوق IoT"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/overrides/network_utils/iot_http_service.js:0
+msgid "IoT Box Warning"
+msgstr "هشدار باکس IoT"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "IoT Connection Status"
+msgstr "وضعیت اتصال IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_printer__iot_device_id
+msgid "IoT Device"
+msgstr "دستگاه IoT"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "IoT Devices"
+msgstr "دستگاه‌های IoT"
+
+#. module: pos_iot
+#: model:ir.module.module,shortdesc:base.module_pos_iot
+msgid "IoT for PoS"
+msgstr "IoT برای پایانه فروش"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__iot_box_id
+msgid "Iot Box"
+msgstr "باکس IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__iot_box_identifier
+msgid "Iot Box Identifier"
+msgstr "شناسه باکس IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__iot_device_ids
+msgid "Iot Device"
+msgstr "دستگاه IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__iot_display_id
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__pos_iot_display_id
+msgid "Iot Display"
+msgstr "نمایشگر IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__iot_printer_id
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__pos_iot_printer_id
+msgid "Iot Printer"
+msgstr "چاپگر IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__iot_scale_id
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__pos_iot_scale_id
+msgid "Iot Scale"
+msgstr "ترازوی IoT"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_config__iot_scanner_ids
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__pos_iot_scanner_ids
+msgid "Iot Scanner"
+msgstr "اسکنر IoT"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/overrides/network_utils/iot_http_service.js:0
+msgid ""
+"It seems that your POS cannot contact your IOT through the local network. "
+"The POS will fallback with web socket connection.\n"
+"You can check if all your connected devices are connected to the same "
+"network as the IoT Box.\n"
+"If the problem persists, consult the documentation or contact our support."
+msgstr ""
+"به نظر می‌رسد پایانه فروش شما نمی‌تواند از طریق شبکه محلی با دستگاه IoT ارتباط "
+"برقرار کند. پایانه فروش به‌جای آن از اتصال وب‌سوکت استفاده می‌کند.\n"
+"می‌توانید بررسی کنید که همه دستگاه‌های متصل شما با باکس IoT در یک شبکه باشند.\n"
+"اگر مشکل ادامه داشت، به مستندات مراجعه کنید یا با پشتیبانی ما تماس بگیرید."
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_auto_config_pos_iot__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Local network speed is"
+msgstr "سرعت شبکه محلی"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Longpolling status:"
+msgstr "وضعیت Longpolling:"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Network"
+msgstr "شبکه"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Network speed:"
+msgstr "سرعت شبکه:"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/debug_widget/debug_widget.js:0
+msgid "No IoT devices are configured in this POS."
+msgstr "هیچ دستگاه IoT در این پایانه فروش پیکربندی نشده است."
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.view_auto_config_pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.view_pos_printer_iot_form
+msgid "None"
+msgstr "هیچکدام"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_payment_method__iot_device_id
+msgid "Payment Terminal Device"
+msgstr "دستگاه پایانه پرداخت"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Payment method"
+msgstr "روش پرداخت"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/services/pos_store.js:0
+msgid "Please process or cancel the current transaction."
+msgstr "لطفاً تراکنش فعلی را پردازش یا لغو کنید."
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "پیکربندی پایانه فروش"
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_pos_payment_method
+msgid "Point of Sale Payment Method"
+msgstr "روش پرداخت پایانه فروش"
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_pos_printer
+msgid "Point of Sale Printer"
+msgstr "پرینتر نقطه فروش"
+
+#. module: pos_iot
+#: model:ir.model,name:pos_iot.model_pos_session
+msgid "Point of Sale Session"
+msgstr "نشست پایانه فروش"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_pos_printer__printer_type
+msgid "Printer Type"
+msgstr "نوع چاپگر"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/printer/iot_printer.js:0
+msgid "Printing failed"
+msgstr "چاپ شکست خورد"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+msgid "Scanner"
+msgstr "اسکنر"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Six"
+msgstr "شش"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__module_pos_iot_six
+msgid "Six Payment Terminal"
+msgstr "ترمینال پرداخت Six"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/debug_widget/debug_widget.xml:0
+msgid "Test IoT Box"
+msgstr "آزمایش باکس IoT"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/backend/test_iot_printer.js:0
+msgid "Test receipt printed"
+msgstr "رسید آزمایشی چاپ شد"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Tested at"
+msgstr "آزمایش‌شده در"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/payment/payment_interface_iot.js:0
+msgid ""
+"The IoT Box cannot detect the payment terminal. Please check if the terminal "
+"is still connected."
+msgstr ""
+"باکس IoT نمی‌تواند پایانه پرداخت را شناسایی کند. لطفاً بررسی کنید که پایانه "
+"همچنان متصل باشد."
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/printer/iot_printer.js:0
+msgid ""
+"The IoT Box is connected, but the receipt printer isn't. In order to "
+"continue, ensure your printer is connected:\n"
+"\n"
+"1/ for USB printers, check the cable between the IoT Box and the receipt "
+"printer\n"
+"2/ for network printers, ensure the printer is connected to the internet."
+msgstr ""
+"باکس IoT متصل است، اما چاپگر رسید متصل نیست. برای ادامه، مطمئن شوید چاپگر "
+"شما متصل است:\n"
+"\n"
+"۱/ برای چاپگرهای USB، کابل بین باکس IoT و چاپگر رسید را بررسی کنید\n"
+"۲/ برای چاپگرهای شبکه، مطمئن شوید چاپگر به اینترنت متصل است."
+
+#. module: pos_iot
+#: model:ir.model.fields,help:pos_iot.field_res_config_settings__module_pos_iot_six
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid ""
+"The transactions are processed by Six via an IoT box. Setup your terminal on "
+"the related payment method."
+msgstr ""
+"تراکنش‌ها توسط Six از طریق باکس IoT پردازش می‌شوند. پایانه خود را در روش "
+"پرداخت مربوطه تنظیم کنید."
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid ""
+"The transactions are processed by Worldline or Ingenico via an IoT box. "
+"Setup your terminal on the related payment method."
+msgstr ""
+"تراکنش‌ها توسط Worldline یا Ingenico از طریق باکس IoT پردازش می‌شوند. پایانه "
+"خود را در روش پرداخت مربوطه تنظیم کنید."
+
+#. module: pos_iot
+#: model:ir.model.fields,help:pos_iot.field_res_config_settings__module_pos_iot_worldline
+msgid ""
+"The transactions are processed by Worldline via an IoT box. Setup your "
+"terminal on the related payment method."
+msgstr ""
+"تراکنش‌ها توسط Worldline از طریق باکس IoT پردازش می‌شوند. پایانه خود را در روش "
+"پرداخت مربوطه تنظیم کنید."
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/services/pos_store.js:0
+msgid "Transaction in progress"
+msgstr "تراکنش در حال انجام است"
+
+#. module: pos_iot
+#: model:ir.module.module,summary:base.module_pos_iot
+msgid "Use IoT Devices in the PoS"
+msgstr "استفاده از دستگاه‌های IoT در پایانه فروش"
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/debug/iot_test_dialog/iot_test_dialog.xml:0
+msgid "Websocket status:"
+msgstr "وضعیت Websocket:"
+
+#. module: pos_iot
+#: model:ir.model.fields,field_description:pos_iot.field_res_config_settings__module_pos_iot_worldline
+msgid "Worldline Payment Terminal"
+msgstr "پایانه پرداخت Worldline"
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "Worldline/Ingenico (BENELUX)"
+msgstr "Worldline/Ingenico (بنلوکس)"
+
+#. module: pos_iot
+#. odoo-python
+#: code:addons/pos_iot/models/pos_config.py:0
+msgid "You don't have the access rights to close the customer display."
+msgstr "شما دسترسی لازم برای بستن نمایشگر مشتری را ندارید."
+
+#. module: pos_iot
+#. odoo-python
+#: code:addons/pos_iot/models/pos_config.py:0
+msgid "You don't have the access rights to open the customer display."
+msgstr "شما دسترسی لازم برای باز کردن نمایشگر مشتری را ندارید."
+
+#. module: pos_iot
+#. odoo-javascript
+#: code:addons/pos_iot/static/src/app/utils/printer/iot_printer.js:0
+msgid ""
+"Your IoT box is registered, but your browser could not reach it.\n"
+"Ensure it is powered on and connected to the network.\n"
+"\n"
+"If you have just paired the IoT box, you may be experiencing a DNS issue.\n"
+"If you wait for some time the problem may resolve itself."
+msgstr ""
+"باکس IoT شما ثبت شده است، اما مرورگر نتوانست به آن دسترسی پیدا کند.\n"
+"مطمئن شوید که دستگاه روشن و به شبکه متصل است.\n"
+"\n"
+"اگر به‌تازگی باکس IoT را جفت کرده‌اید، ممکن است با مشکل DNS مواجه باشید.\n"
+"با کمی صبر، ممکن است مشکل خودبه‌خود برطرف شود."
+
+#. module: pos_iot
+#: model_terms:ir.ui.view,arch_db:pos_iot.pos_iot_config_view_form
+#: model_terms:ir.ui.view,arch_db:pos_iot.res_config_view_form_inherit_pos_iot
+msgid "none"
+msgstr "هیچ"

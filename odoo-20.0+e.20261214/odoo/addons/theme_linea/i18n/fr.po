@@ -1,0 +1,77 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * theme_linea
+#
+# "Cécile Collart (cco)" <cco@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:43+0000\n"
+"PO-Revision-Date: 2026-11-25 09:33+0000\n"
+"Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
+"theme_linea/fr/>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: theme_linea
+#: model:ir.module.module,description:base.module_theme_linea
+msgid ""
+"A hamburger nav with centered logo and sign-in link opens onto a full-bleed "
+"splash hero with overlaid headline and a bottom-anchored CTA, leading into a "
+"labeled four-column category grid, flowing into an asymmetric two-panel "
+"editorial showcase with full-bleed imagery and inset headlines, then a "
+"reviews wall, building toward a dark full-bleed banner CTA with centered "
+"copy, followed by a references/logos grid, before closing on a split contact "
+"block pairing a full-bleed editorial photo with an inline contact details "
+"and opening-hours panel, with clean photo-driven full-bleed imagery "
+"throughout and no recurring background shape decoration. Image-forward and "
+"fashion-editorial-driven / suited for streetwear brands, independent "
+"clothing boutiques, urban lifestyle retailers, footwear labels, and "
+"accessories e-commerce stores."
+msgstr ""
+"Une navigation par menu hamburger avec logo centré et lien de connexion "
+"ouvre sur un grand visuel d'accueil occupant toute la largeur, avec un titre "
+"en superposition et un appel à l'action en bas de page, suivi d'une grille "
+"de catégories légendées sur quatre colonnes. Vient ensuite une présentation "
+"éditoriale asymétrique en deux panneaux, avec des images pleine largeur et "
+"des titres intégrés, puis un mur d'avis et une grande bannière sombre "
+"comportant un appel à l'action centré, suivie d'une grille de références et "
+"de logos. La page se termine par un bloc de contact divisé, associant une "
+"photo éditoriale pleine largeur à un panneau présentant les coordonnées et "
+"horaires d'ouverture, le tout avec des images épurées occupant toute la "
+"largeur, sans motifs décoratifs récurrents en arrière-plan. Axé sur l'image "
+"et l'éditorial de mode / adapté aux marques de streetwear, boutiques de "
+"vêtements indépendantes, enseignes de mode urbaine, marques de chaussures et "
+"boutiques d'accessoires en ligne."
+
+#. module: theme_linea
+#: model:ir.model.fields,field_description:theme_linea.field_theme_utils__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: theme_linea
+#: model:ir.module.module,summary:base.module_theme_linea
+msgid "Diversity, Fashions, Trends, Clothes, Shoes, Sports, Fitness, Stores"
+msgstr ""
+"Diversité, Mode, Tendances, Vêtements, Chaussures, Sport, Fitness, Boutiques"
+
+#. module: theme_linea
+#: model:ir.model.fields,field_description:theme_linea.field_theme_utils__id
+msgid "ID"
+msgstr "ID"
+
+#. module: theme_linea
+#: model:ir.module.module,shortdesc:base.module_theme_linea
+msgid "Linea Theme"
+msgstr "Thème Linea"
+
+#. module: theme_linea
+#: model:ir.model,name:theme_linea.model_theme_utils
+msgid "Theme Utils"
+msgstr "Thèmes utiles"

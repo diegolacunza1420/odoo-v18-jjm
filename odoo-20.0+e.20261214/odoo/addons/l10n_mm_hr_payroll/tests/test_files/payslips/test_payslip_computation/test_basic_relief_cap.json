@@ -1,0 +1,15 @@
+{
+    "payslip_1": {
+        "BASIC": 5000000.0,
+        "GROSS": 5000000.0,
+        "SSB_EMP": -6000.0,
+        "SSB_EMPLR": 9000.0,
+        "TAXABLE_SALARY": 5000000.0,
+        "PIT_ANNUAL_INCOME": 60000000.0,
+        "PIT_RELIEFS": 10072000.0,
+        "PIT_ANNUAL_TAXABLE": 49928000.0,
+        "PIT_ANNUAL_TAX": 5389200.0,
+        "PAYE": -449100.0,
+        "NET": 4544900.0
+    }
+}

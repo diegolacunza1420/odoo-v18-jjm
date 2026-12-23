@@ -1,0 +1,98 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* databases_auth
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:53+0000\n"
+"PO-Revision-Date: 2026-12-12 17:37+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"databases_auth/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: databases_auth
+#: model:ir.module.module,description:base.module_databases_auth
+msgid ""
+"\n"
+"Autoconnect to your SaaS client databases\n"
+"============================================\n"
+"\n"
+"The Databases SaaS autoconnect module will help you to save time by allowing "
+"you\n"
+"to be directly authenticated into your SaaS client databases\n"
+msgstr ""
+"\n"
+"اتصال خودکار به پایگاه‌های داده SaaS مشتریان\n"
+"============================================\n"
+"\n"
+"ماژول اتصال خودکار SaaS پایگاه‌های داده با امکان احراز هویت مستقیم شما\n"
+"در پایگاه‌های داده SaaS مشتریانتان، در زمان شما صرفه‌جویی می‌کند\n"
+
+#. module: databases_auth
+#: model:ir.module.module,summary:base.module_databases_auth
+msgid "Allow your user to be automatically connected to a SaaS database"
+msgstr "به کاربر خود اجازه دهید به‌طور خودکار به یک پایگاه داده SaaS متصل شود"
+
+#. module: databases_auth
+#. odoo-python
+#: code:addons/databases_auth/controllers/databases.py:0
+msgid "An error occured during the validation request to the OAuth provider."
+msgstr "هنگام درخواست اعتبارسنجی از ارائه‌دهنده OAuth خطایی رخ داد."
+
+#. module: databases_auth
+#: model:ir.model,name:databases_auth.model_databases_manage_users_wizard
+msgid "Database Users Invitation Wizard"
+msgstr "ویزارد دعوت کاربران پایگاه داده"
+
+#. module: databases_auth
+#: model:ir.model.fields,field_description:databases_auth.field_res_users__databases_sso_uid
+msgid "Databases OAuth User ID"
+msgstr "شناسه کاربر OAuth پایگاه‌های داده"
+
+#. module: databases_auth
+#: model:ir.module.module,shortdesc:base.module_databases_auth
+msgid "Databases SaaS autoconnect"
+msgstr "اتصال خودکار SaaS پایگاه‌های داده"
+
+#. module: databases_auth
+#: model:ir.model.fields,field_description:databases_auth.field_databases_manage_users_wizard__display_name
+#: model:ir.model.fields,field_description:databases_auth.field_project_project__display_name
+#: model:ir.model.fields,field_description:databases_auth.field_res_users__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: databases_auth
+#: model:ir.model.fields,field_description:databases_auth.field_databases_manage_users_wizard__id
+#: model:ir.model.fields,field_description:databases_auth.field_project_project__id
+#: model:ir.model.fields,field_description:databases_auth.field_res_users__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: databases_auth
+#: model:ir.model.fields,help:databases_auth.field_res_users__databases_sso_uid
+msgid "OAuth user_id"
+msgstr "user_id در OAuth"
+
+#. module: databases_auth
+#: model:ir.model,name:databases_auth.model_project_project
+msgid "Project"
+msgstr "پروژه"
+
+#. module: databases_auth
+#. odoo-python
+#: code:addons/databases_auth/controllers/databases.py:0
+msgid "The OAuth provider couldn't verify your identity."
+msgstr "ارائه‌دهنده OAuth نتوانست هویت شما را تأیید کند."
+
+#. module: databases_auth
+#: model:ir.model,name:databases_auth.model_res_users
+msgid "User"
+msgstr "کاربر"

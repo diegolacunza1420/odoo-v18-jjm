@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="ai_usage_view_search" model="ir.ui.view">
+        <field name="name">ai.usage.search</field>
+        <field name="model">ai.usage</field>
+        <field name="arch" type="xml">
+            <search string="AI Usage">
+                <field name="name"/>
+                <field name="agent_id"/>
+                <field name="user_id"/>
+                <filter name="my_usage" string="My Usage" domain="[('user_id', '=', uid)]"/>
+                <separator/>
+                <filter name="last_30_days" string="Last 30 Days" domain="[('write_date', '&gt;=', 'today -30d')]"/>
+                <filter name="filter_write_date" string="Last Updated" date="write_date"/>
+                <separator/>
+                <filter name="chat_available" string="Chat Available" domain="[('session_id.channel_id', '!=', False)]"/>
+                <filter name="record_available" string="Record Available" domain="[('res_id', '!=', False)]"/>
+                <separator/>
+                <filter name="significant_cost" string="Cost ≥ €0.01" domain="[('cost', '&gt;=', 0.01)]"/>
+                <group>
+                    <filter name="groupby_agent" string="Agent" context="{'group_by': 'agent_id'}"/>
+                    <filter name="groupby_user" string="User" context="{'group_by': 'user_id'}"/>
+                    <filter name="groupby_write_date" string="Last Updated" context="{'group_by': 'write_date:day'}"/>
+                    <filter name="groupby_name" string="Description" context="{'group_by': 'name'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="ai_usage_view_graph" model="ir.ui.view">
+        <field name="name">ai.usage.graph</field>
+        <field name="model">ai.usage</field>
+        <field name="arch" type="xml">
+            <graph string="AI Costs" type="bar" sample="1">
+                <field name="write_date" interval="day" string="Last Updated"/>
+                <field name="cost" type="measure" widget="ai_cost"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="ai_usage_view_pivot" model="ir.ui.view">
+        <field name="name">ai.usage.pivot</field>
+        <field name="model">ai.usage</field>
+        <field name="arch" type="xml">
+            <pivot string="AI Costs" sample="1">
+                <field name="agent_id" type="row"/>
+                <field name="write_date" interval="month" type="col" string="Last Updated"/>
+                <field name="cost" type="measure" widget="ai_cost"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="ai_usage_view_list" model="ir.ui.view">
+        <field name="name">ai.usage.list</field>
+        <field name="model">ai.usage</field>
+        <field name="arch" type="xml">
+            <list string="AI Usage" create="1" edit="0" sample="1">
+                <field name="name"/>
+                <field name="agent_id" widget="many2one_avatar"/>
+                <field name="user_id" widget="many2one_avatar_user"/>
+                <field name="cost" sum="Total" widget="ai_cost"/>
+                <field name="write_date" string="Last Updated"/>
+                <button name="action_open_chat" type="object" string="Open Chat" class="btn-link ms-auto" invisible="not has_session"/>
+                <button name="action_open_record" type="object" string="Open Record" class="btn-link ms-auto" invisible="not res_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="ai_usage_view_kanban" model="ir.ui.view">
+        <field name="name">ai.usage.kanban</field>
+        <field name="model">ai.usage</field>
+        <field name="arch" type="xml">
+            <kanban action="action_open" type="object" create="0" sample="1">
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start gap-2">
+                                <field name="name" class="fw-bold text-truncate"/>
+                            </div>
+                            <field name="agent_id" class="text-muted"/>
+                            <footer class="align-items-center">
+                                <div class="d-flex align-items-center gap-1">
+                                    <field name="user_id" widget="many2one_avatar_user"/>
+                                    <field name="write_date" class="text-muted small"/>
+                                </div>
+                                <div class="ms-auto">
+                                    <field name="cost" widget="ai_cost"/>
+                                </div>
+                            </footer>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="ai_usage_action" model="ir.actions.act_window">
+        <field name="name">AI Usage</field>
+        <field name="res_model">ai.usage</field>
+        <field name="view_mode">graph,list,kanban,pivot</field>
+        <field name="mobile_view_mode">kanban</field>
+        <field name="search_view_id" ref="ai_usage_view_search"/>
+        <field name="context">{'search_default_last_30_days': 1, 'search_default_significant_cost': 1, 'search_default_groupby_write_date': 1, 'search_default_groupby_agent': 2}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No AI feature has incurred costs yet</p>
+            <p>The costs of the AI features are listed here.</p>
+        </field>
+    </record>
+
+</odoo>

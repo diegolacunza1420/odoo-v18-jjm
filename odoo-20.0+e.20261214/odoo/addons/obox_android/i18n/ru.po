@@ -1,0 +1,651 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* obox_android
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:31+0000\n"
+"PO-Revision-Date: 2026-12-08 12:34+0000\n"
+"Last-Translator: \"Anastasiia Koroleva (koan)\" <koan@odoo.com>\n"
+"Language-Team: Russian <https://translate.odoo.com/projects/odoo-20/"
+"obox_android/ru/>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: obox_android
+#: model:ir.model,name:obox_android.model_obox_queue
+msgid ""
+"\n"
+"        Queue is just a model to store actions to be performed by the Obox\n"
+"        devices. The devices will fetch the next action to perform using\n"
+"        the get_next_action method, which will return the action and mark\n"
+"        it as processed in an atomic way to avoid conflicts.\n"
+"    "
+msgstr ""
+"\n"
+"        Очередь – это модель для хранения действий, которые должны выполнять "
+"устройства Obox.\n"
+"        Устройства получают следующее действие для выполнения с помощью "
+"метода\n"
+"        get_next_action, который возвращает действие и помечает его\n"
+"        как обработанное во избежание конфликтов.\n"
+"    "
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_obox.py:0
+msgid "A serial number is required to pair a device."
+msgstr "Для сопряжения устройства требуется серийный номер."
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_obox__platform__android
+msgid "Android"
+msgstr "Android"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_id
+msgid "Android ID"
+msgstr "ID Android"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_is_wifi
+msgid "Android Is Wifi"
+msgstr "Android подключен к Wi-Fi"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_version
+msgid "Android Version"
+msgstr "Версия Android"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_app_version
+msgid "App Version"
+msgstr "Версия модуля"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Battery"
+msgstr "Батарея"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_battery_level
+msgid "Battery (%)"
+msgstr "Заряд батареи (%)"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_brightness
+msgid "Brightness"
+msgstr "Яркость"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_kiosk_pin_wizard_form
+msgid "Cancel"
+msgstr "Отмена"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Change Kiosk PIN"
+msgstr "Изменить PIN-код киоска"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_battery_charging
+msgid "Charging"
+msgstr "Заряжается"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_obox.py:0
+msgid "Command sent to the device"
+msgstr "Команда отправлена на устройство"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__config
+msgid "Configuration"
+msgstr "Настройка"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__config_synced
+msgid "Configuration Applied"
+msgstr "Настройка применена"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__config_version
+msgid "Configuration Version"
+msgstr "Версия конфигурации"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__kiosk_pin_confirm
+msgid "Confirm PIN"
+msgstr "Подтвердите PIN-код"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__create_uid
+msgid "Created by"
+msgstr "Создал"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__create_date
+msgid "Created on"
+msgstr "Дата создания"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Device"
+msgstr "Устройство"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Device Info"
+msgstr "Сведения об устройстве"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_is_device_owner
+msgid "Device Owner"
+msgstr "Владелец устройства"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__device_state
+msgid "Device State"
+msgstr "Состояние устройства"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_device__display_name
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__display_name
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__display_name
+#: model:ir.model.fields,field_description:obox_android.field_obox_queue__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_obox.py:0
+msgid "Ethernet"
+msgstr "Ethernet"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Failed to perform the action on Obox"
+msgstr "Не удалось выполнить действие на Obox"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__logs
+msgid "Fetch Logs"
+msgstr "Получить журналы"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__has_kiosk_pin
+msgid "Has Kiosk Pin"
+msgstr "Установлен PIN-код киоска"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_device__id
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__id
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__id
+#: model:ir.model.fields,field_description:obox_android.field_obox_queue__id
+msgid "ID"
+msgstr "ID"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__is_android
+msgid "Is Android"
+msgstr "Устройство Android"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__is_station_app
+msgid "Is Station App"
+msgstr "Режим терминала"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_kiosk_enabled
+msgid "Kiosk Mode"
+msgstr "Режим киоска"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_obox.py:0
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__kiosk_pin
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__kiosk_pin
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_kiosk_pin_wizard_form
+msgid "Kiosk PIN"
+msgstr "PIN-код киоска"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__device_state_date
+msgid "Last State Update"
+msgstr "Последнее обновление состояния"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Последний раз обновил"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__write_date
+msgid "Last Updated on"
+msgstr "Дата последнего обновления"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_device__local_ip
+msgid "Local IP"
+msgstr "Локальный IP"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_device__local_address
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__local_address
+msgid "Local address"
+msgstr "Локальный адрес"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_locale
+msgid "Locale"
+msgstr "Локаль"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__kiosk_screen_lock
+msgid "Lock / Unlock Screen"
+msgstr "Заблокировать / разблокировать экран"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Lock Screen"
+msgstr "Заблокировать экран"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Lock the screen on this device?"
+msgstr "Заблокировать экран на этом устройстве?"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__log_file
+msgid "Log File"
+msgstr "Файл журнала"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__log_file_date
+msgid "Log File Date"
+msgstr "Дата файла журнала"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__log_file_name
+msgid "Log File Name"
+msgstr "Имя файла журнала"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Logs"
+msgstr "Журналы"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_manufacturer
+msgid "Manufacturer"
+msgstr "Производитель"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Memory & Storage"
+msgstr "Память и хранилище"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_memory_total
+msgid "Memory Total"
+msgstr "Всего памяти"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_memory_used
+msgid "Memory Used"
+msgstr "Использовано памяти"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_model
+msgid "Model"
+msgstr "Модель"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_network_type
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Network"
+msgstr "Сеть"
+
+#. module: obox_android
+#: model:ir.model,name:obox_android.model_obox_obox
+#: model:ir.model.fields,field_description:obox_android.field_obox_kiosk_pin_wizard__obox_id
+msgid "Obox"
+msgstr "Obox"
+
+#. module: obox_android
+#: model:ir.module.module,shortdesc:base.module_obox_android
+msgid "Obox - Android"
+msgstr "Obox – Android"
+
+#. module: obox_android
+#: model:ir.model,name:obox_android.model_obox_device
+msgid "Obox Device"
+msgstr "Устройство Obox"
+
+#. module: obox_android
+#: model:ir.model,name:obox_android.model_obox_kiosk_pin_wizard
+msgid "Obox Kiosk PIN"
+msgstr "PIN-код киоска Obox"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__open_kiosk
+msgid "Open Kiosk"
+msgstr "Открыть киоск"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__platform
+msgid "Platform"
+msgstr "Платформа"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_battery_plugged
+msgid "Plugged In"
+msgstr "Подключено к сети"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__printer_status
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_device_view_form
+msgid "Printer Status"
+msgstr "Статус принтера"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_processor
+msgid "Processor"
+msgstr "Процессор"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_obox__platform__rpi
+msgid "Raspberry Pi"
+msgstr "Raspberry Pi"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__kiosk_reload
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Reload Kiosk"
+msgstr "Перезагрузить киоск"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Reload Page"
+msgstr "Перезагрузить страницу"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Reload the page on this device?"
+msgstr "Перезагрузить страницу на этом устройстве?"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__request_sync
+msgid "Request Sync"
+msgstr "Запросить синхронизацию"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Request logs"
+msgstr "Запросить журналы"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Request screenshot"
+msgstr "Запросить снимок экрана"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_queue__action_type
+msgid "Request type"
+msgstr "Тип запроса"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_resolution
+msgid "Resolution"
+msgstr "Разрешение"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Screen & Audio"
+msgstr "Экран и звук"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_locked_by_admin
+msgid "Screen Locked"
+msgstr "Экран заблокирован"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_screen_on
+msgid "Screen On"
+msgstr "Экран включен"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__screenshot
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__screenshot
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Screenshot"
+msgstr "Снимок экрана"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__screenshot_date
+msgid "Screenshot Date"
+msgstr "Дата снимка экрана"
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_kiosk_pin_wizard_form
+msgid "Set PIN"
+msgstr "Установить PIN-код"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_signal_level
+msgid "Signal (0-4)"
+msgstr "Сигнал (0-4)"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_storage_total
+msgid "Storage Total"
+msgstr "Всего памяти"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_storage_used
+msgid "Storage Used"
+msgstr "Занято памяти"
+
+#. module: obox_android
+#: model:ir.module.module,description:base.module_obox_android
+msgid "Support of the Obox running in the Odoo Android app."
+msgstr "Поддержка Obox, запущенного в мобильном приложении Odoo для Android."
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__supports_kiosk
+msgid "Supports Kiosk"
+msgstr "Поддерживает киоск"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_device__supports_printer_status
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__supports_printer_status
+msgid "Supports Printer Status"
+msgstr "Поддерживает статус принтера"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__supports_sync
+msgid "Supports Sync"
+msgstr "Поддерживает синхронизацию"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Synchronize"
+msgstr "Синхронизировать"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/wizards/kiosk_pin_wizard.py:0
+msgid "The PIN must be at least %(min)s digits long."
+msgstr "PIN-код должен состоять не менее чем из %(min)s цифр."
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/wizards/kiosk_pin_wizard.py:0
+msgid "The PIN must contain digits only."
+msgstr "PIN-код должен содержать только цифры."
+
+#. module: obox_android
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_kiosk_pin_wizard_form
+msgid "The PIN unlocks the admin screen on the device."
+msgstr "PIN-код разблокирует экран администратора на устройстве."
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid ""
+"The device downloads the latest app release and installs it silently, then "
+"restarts the app. It only proceeds when the screen has been idle for 5 "
+"minutes."
+msgstr ""
+"Устройство загружает последнюю версию приложения, устанавливает ее в фоновом "
+"режиме и перезапускает приложение. Действие выполняется только в том случае, "
+"если экран неактивен в течение 5 минут."
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer cover is open"
+msgstr "Крышка принтера открыта"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer does not answer"
+msgstr "Принтер не отвечает"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer is almost out of paper"
+msgstr "В принтере заканчивается бумага"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer is offline"
+msgstr "Принтер не в сети"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer is out of paper"
+msgstr "В принтере закончилась бумага"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer is ready"
+msgstr "Принтер готов"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer reports an error"
+msgstr "Принтер сообщает об ошибке"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "The printer status could not be read"
+msgstr "Не удалось прочитать статус принтера"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/wizards/kiosk_pin_wizard.py:0
+msgid "The two PIN codes do not match."
+msgstr "Введенные PIN-коды не совпадают."
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_queue.py:0
+msgid "This printer does not report its status"
+msgstr "Этот принтер не передает свой статус"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_timezone
+msgid "Timezone"
+msgstr "Часовой пояс"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "Unlock Screen"
+msgstr "Разблокировать экран"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+msgid "Unlock the screen on this device?"
+msgstr "Разблокировать экран на этом устройстве?"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_uptime
+msgid "Up Since"
+msgstr "Время работы с"
+
+#. module: obox_android
+#. odoo-javascript
+#: code:addons/obox_android/static/src/widgets/obox_action_button.js:0
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_queue__action_type__kiosk_update
+msgid "Update App"
+msgstr "Обновить приложение"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_webview_ua
+msgid "User Agent"
+msgstr "помечает"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_audio_volume
+msgid "Volume"
+msgstr "Громкость"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_device__local_port
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__local_port
+msgid "Web Server Port"
+msgstr "Порт веб-сервера"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_webview_provider
+#: model_terms:ir.ui.view,arch_db:obox_android.obox_form
+msgid "WebView"
+msgstr "WebView"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_webview_version
+msgid "WebView Version"
+msgstr "Версия WebView"
+
+#. module: obox_android
+#. odoo-python
+#: code:addons/obox_android/models/obox_obox.py:0
+msgid "WiFi"
+msgstr "Wi-Fi"
+
+#. module: obox_android
+#: model:ir.model.fields,field_description:obox_android.field_obox_obox__android_wifi_ssid
+msgid "WiFi SSID"
+msgstr "SSID Wi-Fi"
+
+#. module: obox_android
+#: model:ir.model.fields.selection,name:obox_android.selection__obox_obox__platform__windows
+msgid "windows"
+msgstr "windows"

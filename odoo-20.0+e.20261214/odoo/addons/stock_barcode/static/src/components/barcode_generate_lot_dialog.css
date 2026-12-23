@@ -1,0 +1,7 @@
+.o_stock_barcode_input_label{
+    width: min(150px, 35%);
+}
+
+.o_stock_barcode_input_field{
+    width: 100px;
+}

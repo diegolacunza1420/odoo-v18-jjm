@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Minimum wage -->
+        <record id="rule_parameter_mm_minimum_wage_daily" model="hr.rule.parameter">
+            <field name="name">MM: Minimum Wage (Daily)</field>
+            <field name="code">l10n_mm_minimum_wage_daily</field>
+            <field name="description">Minimum wage for an 8-hour working day, nationwide (National Committee for Determining the Minimum Wage, Notification 2/2018: MMK 4,800 per day, MMK 600 per hour). Floor of the social security contribution wage (Social Security Rules, r.60(a)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_minimum_wage_daily_2018" model="hr.rule.parameter.value">
+            <field name="parameter_value">4800</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_minimum_wage_daily"/>
+            <field name="date_from" eval="datetime(2018, 5, 14).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_minimum_wage_allowance_daily" model="hr.rule.parameter">
+            <field name="name">MM: Minimum Wage Additional Allowance (Daily)</field>
+            <field name="code">l10n_mm_minimum_wage_allowance_daily</field>
+            <field name="description">Additional allowance due on top of the minimum wage for each working day, paid leave and public holiday, except in small and family-owned businesses with fewer than 10 workers (Notifications 2/2023, 1/2024 and 1/2025 of the National Committee, each one repealing the previous one).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_minimum_wage_allowance_daily_2018" model="hr.rule.parameter.value">
+            <field name="parameter_value">0</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_minimum_wage_allowance_daily"/>
+            <field name="date_from" eval="datetime(2018, 5, 14).date()"/>
+        </record>
+        <record id="rule_parameter_mm_minimum_wage_allowance_daily_2023" model="hr.rule.parameter.value">
+            <field name="parameter_value">1000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_minimum_wage_allowance_daily"/>
+            <field name="date_from" eval="datetime(2023, 10, 1).date()"/>
+        </record>
+        <record id="rule_parameter_mm_minimum_wage_allowance_daily_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">2000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_minimum_wage_allowance_daily"/>
+            <field name="date_from" eval="datetime(2024, 8, 1).date()"/>
+        </record>
+        <record id="rule_parameter_mm_minimum_wage_allowance_daily_2025" model="hr.rule.parameter.value">
+            <field name="parameter_value">3000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_minimum_wage_allowance_daily"/>
+            <field name="date_from" eval="datetime(2025, 10, 1).date()"/>
+        </record>
+
+        <!-- Social security -->
+        <record id="rule_parameter_mm_ssb_wage_ceiling" model="hr.rule.parameter">
+            <field name="name">MM: Social Security Wage Ceiling (Monthly)</field>
+            <field name="code">l10n_mm_ssb_wage_ceiling</field>
+            <field name="description">Monthly wages above this amount do not bear social security contributions. Applied by the Social Security Board since 1 April 2014 but not found in a published instrument: confirm with the township office. Set to 0 to disable the ceiling.</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_ssb_wage_ceiling_2014" model="hr.rule.parameter.value">
+            <field name="parameter_value">300000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_ssb_wage_ceiling"/>
+            <field name="date_from" eval="datetime(2014, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_ssb_rates_employee" model="hr.rule.parameter">
+            <field name="name">MM: SSB Contribution Rate (Employee)</field>
+            <field name="code">l10n_mm_ssb_rates_employee</field>
+            <field name="description">Health and Social Care insurance, percentage of the monthly wages withheld from the employee: insured persons first registered at 60 or under (standard) or after 60 (over_60) (Social Security Rules, r.55(a)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_ssb_rates_employee_2014" model="hr.rule.parameter.value">
+            <field name="parameter_value">{'standard': 2, 'over_60': 2.5}</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_ssb_rates_employee"/>
+            <field name="date_from" eval="datetime(2014, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_ssb_rates_employer" model="hr.rule.parameter">
+            <field name="name">MM: SSB Contribution Rates (Employer)</field>
+            <field name="code">l10n_mm_ssb_rates_employer</field>
+            <field name="description">Percentages of the monthly wages borne by the employer, as (Health and Social Care insurance, Employment Injury insurance): insured persons first registered at 60 or under (standard) or after 60 (over_60) (Social Security Rules, r.55(a) and r.58(a)). Both are declared and paid together as the employer contribution.</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_ssb_rates_employer_2014" model="hr.rule.parameter.value">
+            <field name="parameter_value">{'standard': (2, 1), 'over_60': (2.5, 1)}</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_ssb_rates_employer"/>
+            <field name="date_from" eval="datetime(2014, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_ssb_ei_increased_rate" model="hr.rule.parameter">
+            <field name="name">MM: Employment Injury Insurance Increased Rate (Employer)</field>
+            <field name="code">l10n_mm_ssb_ei_increased_rate</field>
+            <field name="description">Employment Injury insurance rate replacing the standard one for the establishments whose permanent disability and survivors' beneficiaries exceed the threshold (Social Security Rules, r.58(b)-(e)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_ssb_ei_increased_rate_2014" model="hr.rule.parameter.value">
+            <field name="parameter_value">1.5</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_ssb_ei_increased_rate"/>
+            <field name="date_from" eval="datetime(2014, 4, 1).date()"/>
+        </record>
+
+        <!-- Skills Development Fund -->
+        <record id="rule_parameter_mm_skills_development_fund_rate" model="hr.rule.parameter">
+            <field name="name">MM: Skills Development Fund Rate (Employer)</field>
+            <field name="code">l10n_mm_skills_development_fund_rate</field>
+            <field name="description">Minimum monthly contribution of the employer, in percentage of the payroll of the workers up to the supervisor level, not deductible from the workers (Employment and Skill Development Law, s.30).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_skills_development_fund_rate_2013" model="hr.rule.parameter.value">
+            <field name="parameter_value">0.5</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_skills_development_fund_rate"/>
+            <field name="date_from" eval="datetime(2013, 11, 30).date()"/>
+        </record>
+
+        <!-- Payment of wages -->
+        <record id="rule_parameter_mm_fine_cap_rate" model="hr.rule.parameter">
+            <field name="name">MM: Fines Cap (% of the Monthly Wages)</field>
+            <field name="code">l10n_mm_fine_cap_rate</field>
+            <field name="description">Fines approved by the Factories and General Labour Laws Inspection Department cannot exceed this percentage of the monthly wages (Payment of Wages Law, s.10(c)(ii)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_fine_cap_rate_2016" model="hr.rule.parameter.value">
+            <field name="parameter_value">5</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_fine_cap_rate"/>
+            <field name="date_from" eval="datetime(2016, 1, 25).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_severance_scale" model="hr.rule.parameter">
+            <field name="name">MM: Severance Scale</field>
+            <field name="code">l10n_mm_severance_scale</field>
+            <field name="description">List of (minimum months of continuous service, months of salary) of the severance due on a termination by the employer (Ministry Notification 84/2015, taken from the ILO and law firm publications: confirm against the official text).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_severance_scale_2015" model="hr.rule.parameter.value">
+            <field name="parameter_value">[(6, 0.5), (12, 1), (24, 1.5), (36, 3), (48, 4), (72, 5), (96, 6), (120, 8), (240, 10), (300, 13)]</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_severance_scale"/>
+            <field name="date_from" eval="datetime(2015, 7, 3).date()"/>
+        </record>
+
+        <!-- Personal income tax: the amounts of the annual Union Taxation Law apply from 1 April -->
+        <record id="rule_parameter_mm_pit_exemption_threshold" model="hr.rule.parameter">
+            <field name="name">MM: PIT Salary Exemption Threshold (Yearly)</field>
+            <field name="code">l10n_mm_pit_exemption_threshold</field>
+            <field name="description">No tax is levied on a salary income up to this amount per income year; above it, the whole salary income is taxable (Union Taxation Law 2024, 2025 and 2026, s.19(a) and (b)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_exemption_threshold_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">4800000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_exemption_threshold"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_basic_relief_rate" model="hr.rule.parameter">
+            <field name="name">MM: PIT Basic Relief Rate (%)</field>
+            <field name="code">l10n_mm_pit_basic_relief_rate</field>
+            <field name="description">Basic relief in percentage of the salary income (Union Taxation Law, s.20).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_basic_relief_rate_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">20</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_basic_relief_rate"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_basic_relief_cap" model="hr.rule.parameter">
+            <field name="name">MM: PIT Basic Relief Cap (Yearly)</field>
+            <field name="code">l10n_mm_pit_basic_relief_cap</field>
+            <field name="description">Maximum basic relief per income year (Union Taxation Law, s.20).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_basic_relief_cap_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">10000000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_basic_relief_cap"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_spouse_relief" model="hr.rule.parameter">
+            <field name="name">MM: PIT Spouse Relief (Yearly)</field>
+            <field name="code">l10n_mm_pit_spouse_relief</field>
+            <field name="description">Relief for one spouse without assessable income (Union Taxation Law, s.21(b)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_spouse_relief_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">1000000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_spouse_relief"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_child_relief" model="hr.rule.parameter">
+            <field name="name">MM: PIT Child Relief (Yearly)</field>
+            <field name="code">l10n_mm_pit_child_relief</field>
+            <field name="description">Relief per eligible child (Union Taxation Law, s.21(c)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_child_relief_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">500000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_child_relief"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_parent_relief" model="hr.rule.parameter">
+            <field name="name">MM: PIT Parent Relief (Yearly)</field>
+            <field name="code">l10n_mm_pit_parent_relief</field>
+            <field name="description">Relief per parent living with or supported by the employee (Union Taxation Law, s.21(a)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_parent_relief_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">1000000</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_parent_relief"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_progressive_schedule" model="hr.rule.parameter">
+            <field name="name">MM: PIT Progressive Schedule (Yearly)</field>
+            <field name="code">l10n_mm_pit_progressive_schedule</field>
+            <field name="description">List of (upper bound of the yearly taxable income, rate in %) of the salary schedule, the upper bound of the last band is None (Union Taxation Law 2024, 2025 and 2026, s.19(c)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_progressive_schedule_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">[(2000000, 0), (10000000, 5), (30000000, 10), (50000000, 15), (70000000, 20), (None, 25)]</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_progressive_schedule"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+
+        <record id="rule_parameter_mm_pit_non_resident_citizen_rate" model="hr.rule.parameter">
+            <field name="name">MM: PIT Non-resident Citizen Rate (%)</field>
+            <field name="code">l10n_mm_pit_non_resident_citizen_rate</field>
+            <field name="description">Flat rate on the total salary earned abroad by a citizen residing overseas, applied when lower than the progressive tax after reliefs (Union Taxation Law, s.22(b)).</field>
+            <field name="country_id" ref="base.mm"/>
+        </record>
+        <record id="rule_parameter_mm_pit_non_resident_citizen_rate_2024" model="hr.rule.parameter.value">
+            <field name="parameter_value">2</field>
+            <field name="rule_parameter_id" ref="rule_parameter_mm_pit_non_resident_citizen_rate"/>
+            <field name="date_from" eval="datetime(2024, 4, 1).date()"/>
+        </record>
+    </data>
+</odoo>

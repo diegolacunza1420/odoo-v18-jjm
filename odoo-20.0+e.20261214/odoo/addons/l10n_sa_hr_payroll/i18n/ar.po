@@ -1,0 +1,2586 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * l10n_sa_hr_payroll
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# "Malaz Siddig Elsayed Abuidris (msea)" <msea@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 18:19+0000\n"
+"PO-Revision-Date: 2026-12-10 07:39+0000\n"
+"Last-Translator: \"Malaz Siddig Elsayed Abuidris (msea)\" <msea@odoo.com>\n"
+"Language-Team: Arabic <https://translate.odoo.com/projects/odoo-20/"
+"l10n_sa_hr_payroll/ar/>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.module.module,description:base.module_l10n_sa_hr_payroll
+msgid ""
+"\n"
+"Saudi Arabia Payroll and End of Service rules.\n"
+"===========================================================\n"
+"- Basic Calculation\n"
+"- End of Service Calculation\n"
+"- Other Input Rules (Overtime, Salary Attachments, etc.)\n"
+"- Split Structures for EOS and Monthly Salaries\n"
+"- GOSI Employee Deduction and company contributions\n"
+"- Unpaid leaves\n"
+"- WPS\n"
+"- Master Payroll Export\n"
+msgstr ""
+"\n"
+"قواعد الرواتب ومكافأة نهاية الخدمة في المملكة العربية السعودية.\n"
+"===========================================================\n"
+"- احتساب الراتب الأساسي والبدلات\n"
+"- احتساب مكافأة نهاية الخدمة\n"
+"- قواعد المدخلات الأخرى (العمل الإضافي، واستقطاعات الرواتب، وغيرها)\n"
+"- هياكل رواتب منفصلة للرواتب الشهرية ومكافأة نهاية الخدمة\n"
+"- استقطاعات الموظف واشتراكات المنشأة في التأمينات الاجتماعية (GOSI)\n"
+"- الإجازات غير مدفوعة الأجر\n"
+"- نظام حماية الأجور (WPS)\n"
+"- تصدير كشف الرواتب الرئيسي\n"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/l10n_sa_eos_benefit_wizard.py:0
+msgid "\"%(symbol)s\" ###,###,##0.00"
+msgstr "\"%(symbol)s\" ###,###,##0.00"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/l10n_sa_eos_benefit_wizard.py:0
+msgid "###,###,##0.00 \"%(symbol)s\""
+msgstr "###,###,##0.00 \"%(symbol)s\""
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__amount_based_on__daily_wage_percentage
+msgid "% of Daily Wage"
+msgstr "نسبة من الأجر اليومي"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__amount_based_on__monthly_wage_percentage
+msgid "% of Monthly Wage"
+msgstr "نسبة من الأجر الشهري"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_employee.py:0
+msgid ""
+"%(employee)s has completed their probation period. Allocate the annual leave "
+"with the start date being %(start_date)s."
+msgstr ""
+"أتمّ الموظف %(employee)s فترة التجربة بنجاح. يُرجى تخصيص رصيد الإجازة السنوية "
+"اعتبارًا من تاريخ %(start_date)s."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.report,print_report_name:l10n_sa_hr_payroll.action_report_advance_and_loan
+msgid ""
+"'Advance Salary - %s - %s %s' % (object.employee_id.legal_name, "
+"object.date_from.strftime('%B'), object.date_from.strftime('%Y'))"
+msgstr ""
+"'سلفة راتب - %s - %s %s' % (object.employee_id.legal_name, "
+"object.date_from.strftime('%B'), object.date_from.strftime('%Y'))"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.report,print_report_name:l10n_sa_hr_payroll.action_report_payslip_sa
+msgid "'Payslip - %s' % (object.employee_id.name)"
+msgstr "'قسيمة راتب - %s' % (object.employee_id.name)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__payslip_state
+msgid ""
+"* When the payslip is created the status is 'Draft'\n"
+"                \n"
+"* If the payslip is confirmed then status is set to 'Done'.\n"
+"                \n"
+"* When the user cancels a payslip, the status is 'Canceled'."
+msgstr ""
+"* عند إنشاء قسيمة الراتب تكون حالتها \"مسودة\"\n"
+"                \n"
+"* وعند تأكيد قسيمة الراتب تتحول حالتها إلى \"مؤكدة\".\n"
+"                \n"
+"* وعند إلغاء قسيمة الراتب من قِبل المستخدم تصبح حالتها \"ملغاة\"."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "1 Onsite Interview"
+msgstr "مقابلة شخصية واحدة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "1 Phone Call"
+msgstr "مكالمة هاتفية واحدة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "12 days / year, including <br>6 of your choice."
+msgstr "12 يومًا سنويًا، تشمل <br>6 أيام من اختيارك."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "2 open days"
+msgstr "يومان مفتوحان"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payroll_structure_type.py:0
+msgid "30_monthly"
+msgstr "30_monthly"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_version__l10n_sa_eos_number_of_days_in_year__360
+msgid "360 days"
+msgstr "360 يومًا"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_version__l10n_sa_eos_number_of_days_in_year__365
+msgid "365 days"
+msgstr "365 يومًا"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "4 Days after Interview"
+msgstr "4 أيام بعد المقابلة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid ""
+"<a href=\"/\" class=\"btn btn-primary o_translate_inline\" "
+"target=\"_blank\"><small><b>READ</b></small></a>"
+msgstr ""
+"<a href=\"/\" class=\"btn btn-primary o_translate_inline\" target=\"_blank\">"
+"<small><b>اقرأ المزيد</b></small></a>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "<small class=\"text-muted\">Basic</small>"
+msgstr "<small class=\"text-muted\">الراتب الأساسي</small>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "<small class=\"text-muted\">Housing</small>"
+msgstr "<small class=\"text-muted\">بدل السكن</small>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "<small class=\"text-muted\">Other</small>"
+msgstr "<small class=\"text-muted\">البدلات الأخرى</small>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "<small class=\"text-muted\">Transportation</small>"
+msgstr "<small class=\"text-muted\">بدل النقل</small>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_form
+msgid "<span class=\"o_stat_text\">Employees</span>"
+msgstr "<span class=\"o_stat_text\">الموظفون</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<span class=\"text-muted small\">Days to get an Offer</span>"
+msgstr "<span class=\"text-muted small\">المدة لتقديم عرض العمل</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<span class=\"text-muted small\">Process</span>"
+msgstr "<span class=\"text-muted small\">مراحل التوظيف</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,job_details:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<span class=\"text-muted small\">Time to Answer</span>"
+msgstr "<span class=\"text-muted small\">مدة الرد</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid ""
+"<span invisible=\"wage_type != 'monthly'\">/ month</span>\n"
+"                        <span invisible=\"wage_type != 'hourly'\">/ hour</"
+"span>"
+msgstr ""
+"<span invisible=\"wage_type != 'monthly'\">/ شهريًا</span>\n"
+"                        <span invisible=\"wage_type != 'hourly'\">/ في "
+"الساعة</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+msgid "<span>/ month</span>"
+msgstr "<span>/ شهر</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+msgid "<span>/ year</span>"
+msgstr "<span>/ سنة</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "<span>Months</span>"
+msgstr "<span>أشهر</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "<span>Total Cost</span>"
+msgstr "<span>التكلفة الإجمالية</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "<span>Total GOSI Contribution</span>"
+msgstr "<span>إجمالي اشتراكات التأمينات الاجتماعية (GOSI)</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "<span>days / year</span>"
+msgstr "<span>يومًا / سنويًا</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "<span>days</span>"
+msgstr "<span>أيام</span>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.report_payslip_sa
+msgid "<strong class=\"me-2\">SSN:</strong>"
+msgstr "<strong class=\"me-2\">رقم الاشتراك في التأمينات الاجتماعية:</strong>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Administrative Work</strong>"
+msgstr "<strong class=\"s_rating_title\">المهام الإدارية</strong>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Autonomy</strong>"
+msgstr "<strong class=\"s_rating_title\">الاستقلالية في العمل</strong>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Customer Relationship</strong>"
+msgstr "<strong class=\"s_rating_title\">التواصل مع العملاء</strong>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Personal Evolution</strong>"
+msgstr "<strong class=\"s_rating_title\">التطور المهني</strong>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_rating:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "<strong class=\"s_rating_title\">Technical Expertise</strong>"
+msgstr "<strong class=\"s_rating_title\">الخبرة التقنية</strong>"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "<strong>Warning:</strong> One of the following fields are not set:"
+msgstr "<strong>تنبيه:</strong> لم يتم ضبط أحد الحقول التالية:"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "A disciplinary deduction will be applied to the next payslip"
+msgstr "سيتم تطبيق حسم تأديبي في قسيمة الراتب القادمة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "A disciplinary warning should be sent to %s"
+msgstr "يجب إرسال إنذار تأديبي إلى %s"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "A full-time position <br>Attractive salary package."
+msgstr "وظيفة بدوام كامل <br>وحزمة رواتب ومزايا مجزية."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_leave_advance_pay.py:0
+msgid "A validated payslip already exists for the current period: %(payslip)s"
+msgstr "توجد بالفعل قسيمة راتب مؤكدة للفترة الحالية: %(payslip)s"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Achieve monthly sales objectives"
+msgstr "تحقيق مستهدفات المبيعات الشهرية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_list
+msgid "Action"
+msgstr "الإجراء"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__action_type
+msgid "Action Type"
+msgstr "نوع الإجراء"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "تمييز النشاط الاستثنائي"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_plans_ids
+msgid "Activity Plans"
+msgstr "خطط الأنشطة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_version__l10n_sa_eos_number_of_days_in_year__actual
+msgid "Actual number of days in the year"
+msgstr "العدد الفعلي لأيام السنة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Additional languages"
+msgstr "إتقان لغات إضافية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.department,name:l10n_sa_hr_payroll.sa_hr_department_administration
+msgid "Administration SA"
+msgstr "الشؤون الإدارية - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_leave_advance_pay_view_form
+msgid "Advance Leave Pay"
+msgstr "صرف راتب الإجازة مقدمًا"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.structure,payslip_name:l10n_sa_hr_payroll.l10n_sa_salary_advance_and_loan
+msgid "Advance Salary"
+msgstr "سلفة راتب"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_leave.py:0
+msgid "Advance leave pay"
+msgstr "راتب الإجازة المقدم"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_form
+msgid "All"
+msgstr "الكل"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "All Employees"
+msgstr "جميع الموظفين"
+
+#. module: l10n_sa_hr_payroll
+#: model:mail.activity.type,summary:l10n_sa_hr_payroll.mail_activity_data_l10n_sa_probation_action
+msgid "Allocate Employee Annual Leaves"
+msgstr "تخصيص رصيد الإجازات السنوية للموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Allowances"
+msgstr "البدلات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__allowed_work_entry_type_ids
+msgid "Allowed Work Entry Type"
+msgstr "أنواع القيود العمل المسموح بها"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "Amount Base"
+msgstr "وعاء الاحتساب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__amount_based_on
+msgid "Amount Based on"
+msgstr "احتساب المبلغ بناءً على"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_amount_to_defer_salary_rule
+msgid "Amount to defer"
+msgstr "المبلغ المؤجّل"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Annual Leave Balance"
+msgstr "رصيد الإجازات السنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_annual_leave_provision
+msgid "Annual Leave Provision"
+msgstr "مخصّص الإجازة السنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.sa_annual_leave_provision_payout_salary_rule
+msgid "Annual Leave Provision Payout"
+msgstr "صرف مخصّص الإجازة السنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Annual Leave Time Type"
+msgstr "نوع وقت الإجازة السنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Annual Leaves Provisions"
+msgstr "مخصّصات الإجازات السنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "Approve"
+msgstr "اعتماد"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__state__approved
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_search
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid ""
+"As an employee of our company, you will <b>collaborate with each department\n"
+"to create and deploy disruptive products.</b> Come work at a growing "
+"company\n"
+"that offers great benefits with opportunities to moving forward and learn\n"
+"alongside accomplished leaders. We're seeking an experienced and "
+"outstanding\n"
+"member of staff.\n"
+"<br><br>\n"
+"This position is both <b>creative and rigorous</b> by nature you need to "
+"think\n"
+"outside the box. We expect the candidate to be proactive and have a \"get it "
+"done\"\n"
+"spirit. To be successful, you will have solid solving problem skills."
+msgstr ""
+"بصفتك عضوًا في فريقنا، ستعمل <b>بالتعاون مع مختلف الأقسام لتطوير وإطلاق منتجات "
+"مبتكرة تُحدث نقلة نوعية.</b> انضم إلى شركة متنامية\n"
+"توفّر مزايا تنافسية وفرصًا حقيقية للتطور الوظيفي والتعلم إلى جانب نخبة من "
+"القادة المتمرّسين. نبحث عن كفاءة متميزة وذات خبرة للانضمام إلينا.\n"
+"<br><br>\n"
+"تجمع هذه الوظيفة بين <b>الإبداع والدقة في التنفيذ</b>، مما يتطلب تفكيرًا "
+"ابتكاريًا خارج المألوف. نتطلع إلى مرشح مبادر يتحلّى بروح الإنجاز\n"
+"ويمتلك مهارات قوية في تحليل المشكلات وإيجاد الحلول العملية."
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_assignment_of_salary_rule
+msgid "Assignment of Salary"
+msgstr "تعيين الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_attachment_of_salary_rule
+msgid "Attachment of Salary"
+msgstr "مرفق الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Bachelor Degree or Higher"
+msgstr "درجة البكالوريوس أو أعلى"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_res_partner_bank
+msgid "Bank Account"
+msgstr "الحساب البنكي"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Bank Establishment ID"
+msgstr "رقم المنشأة لدى البنك"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Bank SARIE Code"
+msgstr "رمز البنك في نظام سريع (SARIE)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__amount_base_basic
+msgid "Basic"
+msgstr "الراتب الأساسي"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_basic_base
+msgid "Basic Base"
+msgstr "وعاء الراتب الأساسي"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_basic_salary_rule
+msgid "Basic Salary"
+msgstr "الراتب الأساسي"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__daily_wage_based_on__calendar_days
+msgid "Calendar Days"
+msgstr "الأيام التقويمية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_child_support
+msgid "Child Support"
+msgstr "دعم الطفل"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_res_company
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__company_id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Company Bank Account"
+msgstr "الحساب البنكي للشركة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Company Contributions"
+msgstr "اشتراكات المنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave__company_country_code
+msgid "Company Country Code"
+msgstr "رمز دولة الشركة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_company_oh_insurance_percentage
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_company_oh_insurance_percentage
+msgid "Company Occupational Hazard Insurance %"
+msgstr "نسبة اشتراك المنشأة في تأمين الأخطار المهنية %"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_company_social_insurance_percentage
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_company_social_insurance_percentage
+msgid "Company Social Insurance %"
+msgstr "نسبة اشتراك المنشأة في التأمينات الاجتماعية %"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_company_unemployment_insurance_percentage
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_company_unemployment_insurance_percentage
+msgid "Company Unemployment Insurance %"
+msgstr "نسبة اشتراك المنشأة في تأمين التعطّل عن العمل (ساند) %"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Company bank account to be used in the WPS report"
+msgstr "الحساب البنكي للشركة المستخدم في تقرير نظام حماية الأجور (WPS)"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_form
+msgid "Compute"
+msgstr "احتساب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_leave_advance_pay_view_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.job,name:l10n_sa_hr_payroll.sa_hr_job_consultant
+msgid "Consultant"
+msgstr "مستشار"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_leave_view_form
+msgid "Create Leave Advance Pay"
+msgstr "إنشاء صرف راتب الإجازة مقدمًا"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_salary_attachment_view_form
+msgid "Create Loan Payslip"
+msgstr "إنشاء قسيمة سلفة/قرض"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Create content that will help our users on a daily basis"
+msgstr "إعداد محتوى عملي يساعد مستخدمينا في أعمالهم اليومية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__create_uid
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__create_uid
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__create_date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__create_date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Currency Code"
+msgstr "رمز العملة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__amount_based_on__custom_amount
+msgid "Custom Amount"
+msgstr "مبلغ مخصص"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__daily_wage_based_on
+msgid "Daily Wage Based on"
+msgstr "احتساب الأجر اليومي بناءً على"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__date
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_search
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__date_to
+msgid "Date To"
+msgstr "إلى تاريخ"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Debit Date"
+msgstr "تاريخ الخصم"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_deduction_salary_rule
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__action_type__deduction
+msgid "Deduction"
+msgstr "الخصم"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Deductions"
+msgstr "الاستقطاعات"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_deferred_amount_salary_rule
+msgid "Deferred Amount"
+msgstr "المبلغ المؤجّل"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_eos_number_of_days_in_year
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_version__l10n_sa_eos_number_of_days_in_year
+msgid ""
+"Defines the number of days per year used to calculate the employee's length "
+"of service for end-of-service calculations."
+msgstr ""
+"يُحدّد عدد أيام السنة المعتمد لحساب مدة خدمة الموظف عند احتساب مكافأة نهاية "
+"الخدمة."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_department
+msgid "Department"
+msgstr "القسم"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__department_ids
+msgid "Departments"
+msgstr "الأقسام"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_departure_reason
+msgid "Departure Reason"
+msgstr "سبب المغادرة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_l10n_sa_disciplinary_action
+msgid "Disciplinary Action"
+msgstr "إجراء تأديبي"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "Disciplinary Action for %(emp)s - %(date)s"
+msgstr "إجراء تأديبي بحق %(emp)s - %(date)s"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.act_window,name:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_action
+#: model:ir.ui.menu,name:l10n_sa_hr_payroll.menu_l10n_sa_hr_payroll_disciplinary_action
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_search
+msgid "Disciplinary Actions"
+msgstr "الإجراءات التأديبية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_disciplinary_action_rule
+msgid "Disciplinary Deduction"
+msgstr "حسم تأديبي"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "Disciplinary Warning to Send"
+msgstr "إنذار تأديبي بانتظار الإرسال"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Discover our products."
+msgstr "تعرّف على منتجاتنا."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_department__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_departure_reason__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payroll_payment_report_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payroll_structure_type__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip_run__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_salary_attachment__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_work_entry_type__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_partner_bank__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_eos_benefit_wizard__state_xlsx__done
+msgid "Done"
+msgstr "مكتمل"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "Download the EOS Benefit XLSX file:"
+msgstr "تنزيل ملف إكسل (XLSX) لمستحقات نهاية الخدمة:"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__state__draft
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_eos_benefit_wizard__state_xlsx__draft
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/l10n_sa_eos_benefit_wizard.py:0
+#: model:ir.ui.menu,name:l10n_sa_hr_payroll.menu_l10n_sa_eos_benefit_wizard
+msgid "EOS Benefit"
+msgstr "مكافأة نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_l10n_sa_eos_benefit_wizard
+msgid "EOS Benefit Wizard"
+msgstr "معالج احتساب مكافأة نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/l10n_sa_eos_benefit_wizard.py:0
+msgid "EOS Benefits"
+msgstr "مستحقات نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_end_of_service_provision_correction_salary_rule
+msgid "EOS Provision Correction"
+msgstr "تسوية مخصّص نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/l10n_sa_eos_benefit_wizard.py:0
+msgid "EOSB report as per %(date_to)s"
+msgstr "تقرير مستحقات نهاية الخدمة حتى تاريخ %(date_to)s"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid ""
+"Each employee has a chance to see the impact of his work.\n"
+"                    You can make a real contribution to the success of the "
+"company.\n"
+"                    <br>\n"
+"                    Several activities are often organized all over the "
+"year, such as weekly\n"
+"                    sports sessions, team building events, monthly drink, "
+"and much more"
+msgstr ""
+"يحظى كل موظف لدينا بفرصة ملموسة لرؤية أثر عمله،\n"
+"                    والمساهمة الفعلية في نجاح الشركة ونموها.\n"
+"                    <br>\n"
+"                    كما نحرص على تنظيم العديد من الفعاليات على مدار العام، "
+"مثل الأنشطة الرياضية الأسبوعية،\n"
+"                    وفعاليات بناء روح الفريق، واللقاءات الشهرية الودية، "
+"وغيرها الكثير"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Eat &amp; Drink"
+msgstr "الضيافة والمرطبات"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Eligibility"
+msgstr "الأهلية والاستحقاق"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_emergency_leave_salary_rule
+msgid "Emergency Leave"
+msgstr "إجازة اضطرارية"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_employee
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Employee Bank Account"
+msgstr "الحساب البنكي للموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_version
+msgid "Employee Contract"
+msgstr "عقد الموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Employee Contributions"
+msgstr "حصة الموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_employee_oh_insurance_percentage
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_employee_oh_insurance_percentage
+msgid "Employee Occupational Hazard Insurance %"
+msgstr "نسبة اشتراك الموظف في تأمين الأخطار المهنية %"
+
+#. module: l10n_sa_hr_payroll
+#: model:mail.activity.type,name:l10n_sa_hr_payroll.mail_activity_data_l10n_sa_probation_action
+msgid "Employee Probation Ended"
+msgstr "انتهاء فترة تجربة الموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Employee Probation Period"
+msgstr "مدة فترة التجربة للموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_employee_social_insurance_percentage
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_employee_social_insurance_percentage
+msgid "Employee Social Insurance %"
+msgstr "نسبة اشتراك الموظف في التأمينات الاجتماعية %"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_employee_unemployment_insurance_percentage
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_employee_unemployment_insurance_percentage
+msgid "Employee Unemployment Insurance %"
+msgstr "نسبة اشتراك الموظف في تأمين التعطّل عن العمل (ساند) %"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Employee's Bank"
+msgstr "بنك الموظف"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Employee's ID "
+msgstr "رقم هوية/إقامة الموظف "
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Employee's Net Salary"
+msgstr "صافي راتب الموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_iqama_annual_amount
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_version__l10n_sa_iqama_annual_amount
+msgid ""
+"Employee's annual Iqama cost, prorated in each payslip throughout the year"
+msgstr ""
+"التكلفة السنوية لإقامة الموظف، وتُحتسب بالتناسب شهريًا في كل قسيمة راتب على "
+"مدار العام"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_medical_insurance_annual_amount
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_version__l10n_sa_medical_insurance_annual_amount
+msgid ""
+"Employee's annual medical insurance cost, prorated in each payslip "
+"throughout the year"
+msgstr ""
+"التكلفة السنوية للتأمين الطبي للموظف، وتُحتسب بالتناسب شهريًا في كل قسيمة راتب "
+"على مدار العام"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Employee's bank account"
+msgstr "الحساب البنكي للموظف"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Employee's name"
+msgstr "اسم الموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__employee_ids
+msgid "Employees"
+msgstr "الموظفون"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_work_permit_annual_amount
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_version__l10n_sa_work_permit_annual_amount
+msgid ""
+"Employees's annual work permit cost, prorated in each payslip throughout the "
+"year"
+msgstr ""
+"التكلفة السنوية لرخصة عمل الموظف، وتُحتسب بالتناسب شهريًا في كل قسيمة راتب على "
+"مدار العام"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.departure.reason,name:l10n_sa_hr_payroll.saudi_departure_end_of_contract
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_departure_reason__l10n_sa_reason_type__end_of_contract
+msgid "End of Contract"
+msgstr "انتهاء مدة العقد"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.act_window,name:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_action
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "End of Service Benefit Report"
+msgstr "تقرير مكافأة نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__eosb_xlsx
+msgid "End of Service Benefit Spreadsheet"
+msgstr "جدول بيانات مكافأة نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_end_of_service_provision_salary_rule
+msgid "End of Service Provision"
+msgstr "نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.report_payslip_sa
+msgid "Entries"
+msgstr "القيود"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__eosb_filename_xlsx
+msgid "Eosb Filename Xlsx"
+msgstr "اسم ملف إكسل لمكافأة نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Establishment 's bank account"
+msgstr "الحساب البنكي للمنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Establishment Bank"
+msgstr "بنك المنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Establishment Bank Account"
+msgstr "الحساب البنكي للمنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_account_setup_bank_manual_config__l10n_sa_bank_establishment_code
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_bank_establishment_code
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_partner_bank__l10n_sa_bank_establishment_code
+msgid "Establishment Code"
+msgstr "رمز المنشأة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Establishment's Bank"
+msgstr "بنك المنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__l10n_sa_bank_account_id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_bank_account_id
+msgid "Establishment's Bank Account"
+msgstr "الحساب البنكي للمنشأة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Establishment's ID"
+msgstr "رقم المنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__excluded_employee_domain
+msgid "Exclude"
+msgstr "استبعاد"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_exit_re_entry
+msgid "Exit Re-Entry"
+msgstr "تأشيرة خروج وعودة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Expand your knowledge of various business industries"
+msgstr "توسيع معرفتك بمختلف القطاعات والأنشطة التجارية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_expenses_reimbursement
+msgid "Expenses Reimbursement"
+msgstr "رد أموال النفقات"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Experience in writing online content"
+msgstr "خبرة في كتابة المحتوى الرقمي"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.job,name:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Experienced Developer"
+msgstr "مطوّر برمجيات خبير"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "Export to XLSX"
+msgstr "تصدير إلى ملف إكسل (XLSX)"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "File Rejection Code"
+msgstr "رمز رفض الملف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_departure_reason__l10n_sa_reason_type__fired
+msgid "Fired"
+msgstr "مطرود"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (جهات الاتصال)"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Fruit, coffee and <br>snacks provided."
+msgstr "توفّر الفواكه والقهوة <br>والوجبات الخفيفة."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "GOSI"
+msgstr "التأمينات الاجتماعية (GOSI)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_social_insurance_contribution
+msgid "GOSI - Company Contribution"
+msgstr "التأمينات الاجتماعية (GOSI) - حصة المنشأة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_social_insurance_employee_contribution
+msgid "GOSI - Employee Contribution"
+msgstr "التأمينات الاجتماعية (GOSI) - حصة الموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "Generation Complete"
+msgstr "اكتمل إنشاء التقرير"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Google Adwords experience"
+msgstr "خبرة في إعلانات Google (Google Ads)"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Great team of smart people, in a friendly and open culture"
+msgstr "فريق متميز من الكفاءات في بيئة عمل ودودة ومنفتحة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_gross_salary_rule
+msgid "Gross"
+msgstr "الإجمالي"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_payroll_payment_report_wizard
+msgid "HR Payroll Payment Report Wizard"
+msgstr "معالج تقرير دفع المرتبات للموارد البشرية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Highly creative and autonomous"
+msgstr "قدرة عالية على الإبداع والعمل باستقلالية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Housing"
+msgstr "بدل السكن"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_housing_allowance_salary_rule
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__amount_base_housing
+msgid "Housing Allowance"
+msgstr "بدل السكن"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.department,name:l10n_sa_hr_payroll.sa_hr_department_human_resources
+msgid "Human Resources SA"
+msgstr "الموارد البشرية - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_department__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_departure_reason__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payroll_payment_report_wizard__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payroll_structure_type__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip_run__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_salary_attachment__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_work_entry_type__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_partner_bank__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة تشير إلى وجود نشاط استثنائي."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "في حال تفعيله، فهذا يعني أن هناك رسائل جديدة تتطلب انتباهك."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_has_error
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "في حال تفعيله، فهذا يعني وجود خطأ في تسليم بعض الرسائل."
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.departure.reason,name:l10n_sa_hr_payroll.saudi_departure_company_article_77
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_departure_reason__l10n_sa_reason_type__company_article_77
+msgid "Invalid Reason by Company (Article 77)"
+msgstr "إنهاء العقد لسبب غير مشروع من قِبل صاحب العمل (المادة 77)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.departure.reason,name:l10n_sa_hr_payroll.saudi_departure_employee_article_77
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_departure_reason__l10n_sa_reason_type__employee_article_77
+msgid "Invalid Reason by Employee (Article 77)"
+msgstr "إنهاء العقد لسبب غير مشروع من قِبل العامل (المادة 77)"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+msgid "Iqama"
+msgstr "الإقامة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_iqama
+msgid "Iqama (Company Contribution)"
+msgstr "رسوم الإقامة (حصة المنشأة)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_iqama_annual_amount
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_iqama_annual_amount
+msgid "Iqama Annual Amount"
+msgstr "المبلغ السنوي للإقامة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__issues
+msgid "Issues"
+msgstr "ملاحظات وتنبيهات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.ui.menu,name:l10n_sa_hr_payroll.menu_reporting_l10n_sa
+msgid "KSA"
+msgstr "المملكة العربية السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.structure.type,name:l10n_sa_hr_payroll.ksa_employee_payroll_structure_type
+msgid "KSA Employee"
+msgstr "موظف - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid ""
+"Kindly configure the GOSI integration from the payroll settings or manually "
+"set the contribution percentages for the employee under the payroll tab"
+msgstr ""
+"يُرجى تهيئة الربط مع التأمينات الاجتماعية (GOSI) من إعدادات الرواتب، أو تحديد "
+"نسب الاشتراك يدويًا للموظف ضمن علامة تبويب الرواتب"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Kindly configure the company's MoL Establishment ID"
+msgstr "يُرجى إدخال رقم المنشأة في وزارة الموارد البشرية والتنمية الاجتماعية"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid ""
+"Kindly configure the company's MoL Establishment ID by navigating to: "
+"Payroll Configuration → Settings → Saudi Arabia Payroll."
+msgstr ""
+"يُرجى إدخال رقم المنشأة في وزارة الموارد البشرية والتنمية الاجتماعية عبر "
+"الانتقال إلى: الرواتب ← التهيئة ← الإعدادات ← رواتب المملكة العربية السعودية."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Kindly configure the establishment's bank account"
+msgstr "يُرجى تحديد الحساب البنكي للمنشأة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid ""
+"Kindly configure the establishment's bank account by navigating to: Payroll "
+"Configuration → Settings → Saudi Arabia Payroll."
+msgstr ""
+"يُرجى تحديد الحساب البنكي للمنشأة عبر الانتقال إلى: الرواتب ← التهيئة ← "
+"الإعدادات ← رواتب المملكة العربية السعودية."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid ""
+"Kindly set the Saudi National/IQAMA ID for the employees by navigating to: "
+"the Employee Form → Payroll Tab → Saudi Payroll Information section."
+msgstr ""
+"يُرجى إدخال رقم الهوية الوطنية أو الإقامة للموظفين عبر الانتقال إلى: بطاقة "
+"الموظف ← علامة تبويب الرواتب ← قسم بيانات الرواتب السعودية."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid ""
+"Kindly set the Saudi National/IQAMA ID for the employees on the Payroll Tab"
+msgstr ""
+"يُرجى إدخال رقم الهوية الوطنية أو الإقامة للموظفين في علامة تبويب الرواتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip__l10n_sa_disciplinary_action_ids
+msgid "L10N Sa Disciplinary Action"
+msgstr "الإجراء التأديبي (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__l10n_sa_probation_period_duration
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_probation_period_duration
+msgid "L10N Sa Probation Period Duration"
+msgstr "مدة فترة التجربة (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_departure_reason__l10n_sa_reason_type
+msgid "L10N Sa Reason Type"
+msgstr "نوع سبب إنهاء الخدمة (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_remaining_annual_leave_balance
+msgid "L10N Sa Remaining Annual Leave Balance"
+msgstr "رصيد الإجازة السنوية المتبقي (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_sarie_code
+msgid "L10N Sa Sarie Code"
+msgstr "رمز سريع (SARIE)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip_run__l10n_sa_total_gosi_contribution
+msgid "L10N Sa Total Gosi Contribution"
+msgstr "إجمالي اشتراكات التأمينات الاجتماعية (GOSI)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip_run__l10n_sa_total_net_cost
+msgid "L10N Sa Total Net Cost"
+msgstr "إجمالي صافي التكلفة (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave__l10n_sa_work_entry_type_change_warning
+msgid "L10N Sa Work Entry Type Change Warning"
+msgstr "تنبيه تغيير نوع إدخال العمل (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__write_uid
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__write_uid
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__write_date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__write_date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Lead the entire sales cycle"
+msgstr "إدارة دورة المبيعات بالكامل"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_leave_advance_pay_rule
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_leave_advance_pay
+msgid "Leave Advance Pay"
+msgstr "صرف راتب الإجازة مقدمًا"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_leave_recovery_rule
+msgid "Leave Recovery Pay"
+msgstr "استرداد راتب الإجازة المقدم"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_salary_advance_and_loan_loan_amount
+msgid "Loan Amount"
+msgstr "مبلغ القرض"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_loan_deduction
+msgid "Loan Deduction"
+msgstr "استقطاع قسط السلفة/القرض"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_loan_pay
+msgid "Loan Pay"
+msgstr "صرف سلفة/قرض"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_salary_attachment.py:0
+msgid "Loan Payslip"
+msgstr "قسيمة سلفة/قرض"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_salary_attachment.py:0
+msgid "Loan payslip created from this attachment: %s"
+msgstr "تم إنشاء قسيمة السلفة/القرض من هذا المرفق: %s"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Master demos of our software"
+msgstr "إتقان تقديم العروض التوضيحية لبرمجياتنا"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "أيقونة Material Symbols، مثل: checklist"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_maternity_leave_salary_rule
+msgid "Maternity Leave"
+msgstr "إجازة وضع"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+msgid "Medical Insurance"
+msgstr "التأمين الطبي"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_medical_insureance
+msgid "Medical Insurance (Company Contribution)"
+msgstr "التأمين الطبي (حصة المنشأة)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_medical_insurance_annual_amount
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_medical_insurance_annual_amount
+msgid "Medical Insurance Annual Amount"
+msgstr "المبلغ السنوي للتأمين الطبي"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_department__l10n_sa_saudization_minimum_wage
+msgid "Minimum Wage"
+msgstr "الحد الأدنى للأجور"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_department__l10n_sa_saudization_minimum_wage
+msgid ""
+"Minimum wage for Saudi employees to be considered in the Saudization rate "
+"calculation."
+msgstr ""
+"الحد الأدنى لأجر الموظف السعودي ليتم احتسابه ضمن نسبة التوطين (السعودة)."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_form
+msgid "Minimum wages are considered as per department specification"
+msgstr "تُحتسب الحدود الدنيا للأجور وفق ما هو محدّد لكل قسم"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Ministry of Labor Establishment ID"
+msgstr "رقم المنشأة لدى وزارة الموارد البشرية والتنمية الاجتماعية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,name:l10n_sa_hr_payroll.hr_payroll_warning_missing_mandatory_fields
+msgid "Missing Mandatory Fields"
+msgstr "حقول إلزامية مفقودة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Missing SARIE code for the bank account for the following employee: %s"
+msgstr "رمز سريع (SARIE) مفقود للحساب البنكي الخاص بالموظف التالي: %s"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid ""
+"Missing SARIE code for the bank account for the following employees:\n"
+"%s"
+msgstr ""
+"رمز سريع (SARIE) مفقود للحسابات البنكية الخاصة بالموظفين التاليين:\n"
+"%s"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Missing SARIE code on the company bank %s"
+msgstr "رمز سريع (SARIE) مفقود في بيانات بنك الشركة %s"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Missing bank account for employee"
+msgstr "لا يوجد حساب بنكي مسجّل للموظف"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Missing establishment code on the company bank %s"
+msgstr "رمز المنشأة مفقود في بيانات بنك الشركة %s"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,description:l10n_sa_hr_payroll.hr_payroll_warning_missing_mandatory_fields
+msgid "Missing mandatory field SA"
+msgstr "حقل إلزامي مفقود (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__l10n_sa_mol_establishment_code
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_mol_establishment_code
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "MoL Establishment ID"
+msgstr "رقم المنشأة في وزارة الموارد البشرية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Must Have"
+msgstr "المتطلبات الأساسية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_employee_code
+msgid "National/IQAMA ID"
+msgstr "رقم الهوية الوطنية / الإقامة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.act_window,name:l10n_sa_hr_payroll.action_l10n_sa_nationalization_percentage
+#: model:ir.ui.menu,name:l10n_sa_hr_payroll.menu_l10n_sa_nationalization_percentage
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_form
+msgid "Nationalization Percentage"
+msgstr "نسبة التوطين"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_l10n_sa_nationalization_percentage
+msgid "Nationalization Percentage Report"
+msgstr "تقرير نسبة التوطين"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_list
+msgid "Nationalization Percentages"
+msgstr "نسب التوطين"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_nationalization_percentage.py:0
+msgid "Nationalization for %(company)s on %(date)s"
+msgstr "نسبة التوطين لشركة %(company)s بتاريخ %(date)s"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Negotiate and contract"
+msgstr "التفاوض وإبرام العقود"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_salary_advance_and_loan_Net_Salary_advance
+msgid "Net"
+msgstr "صافي"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_net_cost
+msgid "Net Cost"
+msgstr "صافي التكلفة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_net_salary
+msgid "Net Salary"
+msgstr "صافي المرتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث التقويم للنشاط القادم"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط القادم"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط القادم"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط القادم"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Nice to have"
+msgstr "مؤهلات إضافية مفضّلة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "No dumb managers, no stupid tools to use, no rigid working hours"
+msgstr "بعيدًا عن البيروقراطية والأدوات المعقدة وساعات العمل المقيدة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid ""
+"No waste of time in enterprise processes, real responsibilities and autonomy"
+msgstr "بعيدًا عن الإجراءات المعقدة؛ مهام حقيقية وصلاحيات مستقلة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات المطلوبة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_number_of_days
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_number_of_days
+msgid "Number of Annual leave days "
+msgstr "عدد أيام الإجازة السنوية "
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_number_of_days
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_version__l10n_sa_number_of_days
+msgid ""
+"Number of Annual leave days per year that the employee is eligible to, it is "
+"used to compute the monthly provision for the annual leave days"
+msgstr ""
+"عدد أيام الإجازة السنوية التي يستحقها الموظف في السنة، ويُستخدم لحساب المخصّص "
+"الشهري للإجازات السنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_number_of_days_constraint
+msgid "Number of Days must be equal to or greater than 0"
+msgstr "يجب أن يكون عدد الأيام 0 أو أكثر"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid ""
+"Number of Months to the probation date end that will trigger an alert for "
+"the responsible HR Respobsible for the employee."
+msgstr ""
+"عدد الأشهر التي تسبق انتهاء فترة التجربة لإرسال تنبيه إلى مسؤول الموارد "
+"البشرية المختص بمتابعة الموظف."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_eos_number_of_days_in_year
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_eos_number_of_days_in_year
+msgid "Number of days in Year"
+msgstr "عدد أيام السنة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي تعذّر تسليمها"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Number of valid allocated leave days that are annual leave days"
+msgstr "عدد أيام الإجازات السنوية المعتمدة والمتاحة للموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Occupational Hazard Insurance"
+msgstr "تأمين الأخطار المهنية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__action_type__other
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Other"
+msgstr "غير ذلك"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_other_allowances_salary_rule
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__amount_base_other
+msgid "Other Allowances"
+msgstr "البدلات الأخرى"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Other Earnings"
+msgstr "مستحقات أخرى"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_salary_attachment__other_input_type_code
+msgid "Other Input Type Code"
+msgstr "رمز نوع المدخلات الأخرى"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Our Product"
+msgstr "منتجنا"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_overtime
+msgid "Overtime"
+msgstr "الوقت الإضافي"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_paid_leave_salary_rule
+msgid "Paid Leave"
+msgstr "إجازة مدفوعة الأجر"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.report_payslip_sa
+msgid "Paid to"
+msgstr "يُصرف إلى"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__company_partner_id
+msgid "Partner"
+msgstr "الشريك"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Passion for software products"
+msgstr "شغف بتطوير المنتجات البرمجية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_payslip_run
+msgid "Pay Run"
+msgstr "تشغيل الدفع"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr "إيصال الدفع"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_leave_advance_pay__struct_id
+msgid "Pay Structure"
+msgstr "هيكل الرواتب"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Payment Description"
+msgstr "بيان الصرف"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "Payslip"
+msgstr "قسيمة الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_salary_attachment
+msgid "Payslip Adjustment"
+msgstr "تسوية قسيمة الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.report,name:l10n_sa_hr_payroll.action_report_advance_and_loan
+msgid "Payslip Salary Advance and Loan"
+msgstr "قسيمة سلفة راتب وقرض"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__payslip_state
+msgid "Payslip State"
+msgstr "حالة قسيمة الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__percentage
+msgid "Percentage"
+msgstr "النسبة المئوية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_l10n_sa_disciplinary_action_check_percentage
+msgid "Percentage must be between 0% and 100%"
+msgstr "يجب أن تتراوح النسبة المئوية بين 0% و100%"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Perfect written English"
+msgstr "إتقان اللغة الإنجليزية كتابةً"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Perks"
+msgstr "المزايا"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Play any sport with colleagues, <br>the bill is covered."
+msgstr "مارس رياضتك المفضلة مع زملائك، <br>والتكاليف مغطاة بالكامل."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "Please select at least one category the amount should be based on!"
+msgstr "يُرجى تحديد فئة واحدة على الأقل ليتم احتساب المبلغ بناءً عليها!"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_employee.py:0
+msgid "Probation period completed"
+msgstr "اكتملت فترة التجربة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_property_input
+msgid "Property inputs"
+msgstr "مدخلات المستحقات والخصومات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_employee_code
+msgid "Provide the 10 characters long IQAMA number of the employee"
+msgstr "أدخل رقم الإقامة أو الهوية الوطنية للموظف المكوّن من 10 أرقام"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_provision_payout
+msgid "Provision Payout"
+msgstr "صرف المخصّصات"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Qualify the customer needs"
+msgstr "تحليل وتحديد احتياجات العملاء بدقة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Real responsibilities and challenges in a fast evolving company"
+msgstr "مسؤوليات حقيقية وتحديات ملهمة في شركة سريعة النمو"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_payrun_payslip_kanban_card_view
+msgid "Reference"
+msgstr "الرقم المرجعي"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_hr_payroll_ksa_saudi_employee_payroll_structure_reimbursement_salary_rule
+msgid "Reimbursement"
+msgstr "إعادة الأموال"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__payslip_id
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "Related Payslip"
+msgstr "قسيمة الراتب المرتبطة"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_remaining_leave_days_compensation
+msgid "Remaining leave days Compensation"
+msgstr "تعويض أيام الإجازة المتبقية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_departure_reason__l10n_sa_reason_type__resigned
+msgid "Resigned"
+msgstr "استقال"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Responsibilities"
+msgstr "المهام والمسؤوليات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__hr_departure_reason__l10n_sa_reason_type__retired
+msgid "Retired"
+msgstr "تقاعد"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,button_name:l10n_sa_hr_payroll.hr_payroll_warning_missing_mandatory_fields
+#: model:hr.payroll.warning,button_name:l10n_sa_hr_payroll.hr_payroll_warning_sa_bank_warnings
+#: model:hr.payroll.warning,button_name:l10n_sa_hr_payroll.hr_payroll_warning_sa_gosi_warning
+msgid "Review Records"
+msgstr "مراجعة السجلات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__l10n_sa_annual_work_entry_type_id
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_annual_work_entry_type_id
+msgid "SA Annual Leave Time Type"
+msgstr "نوع وقت الإجازة السنوية (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,name:l10n_sa_hr_payroll.hr_payroll_warning_sa_bank_warnings
+msgid "SA Bank Warnings"
+msgstr "تنبيهات البيانات البنكية (السعودية)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,name:l10n_sa_hr_payroll.hr_payroll_warning_sa_gosi_warning
+msgid "SA GOSI Warning"
+msgstr "تنبيه التأمينات الاجتماعية (GOSI)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,description:l10n_sa_hr_payroll.hr_payroll_warning_sa_gosi_warning
+msgid "SA GOSI warnings"
+msgstr "تنبيهات التأمينات الاجتماعية (GOSI)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.structure,name:l10n_sa_hr_payroll.l10n_sa_salary_advance_and_loan
+msgid "SA Salary Advance And Loan Structure"
+msgstr "هيكل السلف والقروض - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.warning,description:l10n_sa_hr_payroll.hr_payroll_warning_sa_bank_warnings
+msgid "SA bank warnings"
+msgstr "تنبيهات البيانات البنكية - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.actions.report,name:l10n_sa_hr_payroll.action_report_payslip_sa
+msgid "SA: Payslip"
+msgstr "السعودية: قسيمة الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_ssn
+msgid "SA: Social Security Number"
+msgstr "السعودية: رقم المشترك في التأمينات الاجتماعية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في إرسال الرسالة النصية (SMS)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.l10n_sa_salary_advance_and_loan_Salary_advance
+msgid "Salary Advance"
+msgstr "سلفة راتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_salary_advance_recovery
+msgid "Salary Advance Recovery"
+msgstr "استرداد سلفة الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_payroll_structure_type
+msgid "Salary Structure Type"
+msgstr "نوع هيكل الراتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.module.module,shortdesc:base.module_l10n_sa_hr_payroll
+msgid "Saudi Arabia - Payroll"
+msgstr "المملكة العربية السعودية - الرواتب"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_allowance
+msgid "Saudi Arabia Allowance"
+msgstr "بدلات المملكة العربية السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_net_cost
+msgid "Saudi Arabia Net Cost"
+msgstr "صافي التكلفة - المملكة العربية السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.rule.parameter,name:l10n_sa_hr_payroll.l10n_sa_rule_paramenter_overtime_rate
+msgid "Saudi Arabia Overtime Rate"
+msgstr "معدل احتساب العمل الإضافي - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Saudi Arabia Payroll"
+msgstr "رواتب المملكة العربية السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule.category,name:l10n_sa_hr_payroll.l10n_sa_category_provision
+msgid "Saudi Arabia Provision"
+msgstr "مخصّصات المملكة العربية السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.payroll.structure,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure
+msgid "Saudi Arabia: Monthly Pay"
+msgstr "المملكة العربية السعودية: الراتب الشهري"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__saudi_employee_ids
+msgid "Saudi Employee"
+msgstr "الموظف السعودي"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_nationalization_percentage.py:0
+msgid "Saudi Employees"
+msgstr "الموظفون السعوديون"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__saudi_employees_count
+msgid "Saudi Employees Count"
+msgstr "عدد الموظفين السعوديين"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_end_of_service_salary_rule
+msgid "Saudi End of Service Benefit"
+msgstr "مكافأة نهاية الخدمة - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_housing_allowance
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_housing_allowance
+msgid "Saudi Housing Allowance"
+msgstr "بدل السكن - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_other_allowances
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_other_allowances
+msgid "Saudi Other Allowances"
+msgstr "البدلات الأخرى - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Saudi Payroll Information"
+msgstr "بيانات الرواتب السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_transportation_allowance
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_transportation_allowance
+msgid "Saudi Transportation Allowance"
+msgstr "بدل النقل - السعودية"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Saudi WPS report can only be printed for KSA companies"
+msgstr ""
+"لا يمكن طباعة تقرير نظام حماية الأجور (WPS) السعودي إلا للشركات المسجلة في "
+"المملكة العربية السعودية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_nationalization_percentage__saudization_rate
+msgid "Saudization Rate"
+msgstr "نسبة التوطين (السعودة)"
+
+#. module: l10n_sa_hr_payroll
+#: model:mail.activity.type,name:l10n_sa_hr_payroll.mail_activity_data_l10n_sa_disciplinary_action_warning_mail
+#: model:mail.activity.type,summary:l10n_sa_hr_payroll.mail_activity_data_l10n_sa_disciplinary_action_warning_mail
+msgid "Send Warning to Employee"
+msgstr "إرسال إنذار للموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_res_company__l10n_sa_probation_period_duration
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_probation_period_duration
+msgid "Set the probation duration of the employee"
+msgstr "تحديد مدة فترة التجربة للموظف"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Set the time type used as Annual Leave"
+msgstr "تحديد نوع الوقت المعتمد كإجازة سنوية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_disciplinary_action_view_form
+msgid "Set to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payslip.py:0
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_deduction_sick_leave
+msgid "Sick Leave (Deduction)"
+msgstr "الإجازة المرضية (حسم)"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Social Insurance"
+msgstr "التأمينات الاجتماعية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Sport Activity"
+msgstr "الأنشطة الرياضية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_eos_benefit_wizard__state_xlsx
+msgid "State Xlsx"
+msgstr "حالة ملف Xlsx"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__state
+msgid "Status"
+msgstr "الحالة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخرة: تجاوزت تاريخ الاستحقاق\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مجدولة: أنشطة مستقبلية."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Strong analytical skills"
+msgstr "مهارات تحليلية عالية"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_leave__company_country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"رمز الدولة المكون من حرفين وفق معيار ISO.\n"
+"يمكنك استخدام هذا الحقل للبحث السريع."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid ""
+"The Payment Date cannot be later than the Value Date, please make sure that "
+"the correct dates are set."
+msgstr ""
+"لا يمكن أن يكون تاريخ الدفع لاحقًا لتاريخ الاستحقاق، يُرجى التأكد من إدخال "
+"التواريخ بشكل صحيح."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/res_company.py:0
+msgid "The Unpaid Leave EOS Threshold cannot be negative."
+msgstr ""
+"لا يمكن أن يكون حد أيام الإجازة غير المدفوعة لمكافأة نهاية الخدمة قيمة سالبة."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_salary_attachment__other_input_type_code
+msgid ""
+"The code of salary rules can be used as reference in computation of other "
+"rules. In that case, it is case sensitive."
+msgstr ""
+"يمكن استخدام رمز قاعدة الراتب كمرجع عند احتساب قواعد أخرى، ويُراعى في هذه "
+"الحالة مطابقة حالة الأحرف (كبيرة/صغيرة)."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_hr_payroll_payment_report_wizard__l10n_sa_wps_value_date
+msgid "The date on which the funds are made available to the beneficiary."
+msgstr "التاريخ الذي تُتاح فيه المبالغ المحوّلة في حساب المستفيد."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "The departure date of some employees is before the selected end date."
+msgstr "تاريخ انتهاء خدمة بعض الموظفين يسبق تاريخ النهاية المحدد."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_leave.py:0
+msgid "The leave must be validated to perform this action."
+msgstr "يجب اعتماد طلب الإجازة أولًا لتنفيذ هذا الإجراء."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_leave.py:0
+msgid ""
+"The leave type in the leave request must match the company's Annual Leave "
+"Time Type."
+msgstr ""
+"يجب أن يتطابق نوع الإجازة في طلب الإجازة مع نوع وقت الإجازة السنوية المعتمد "
+"للشركة."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.report_payslip_sa
+msgid ""
+"The net amount will be recovered from the first positive remuneration "
+"established after this."
+msgstr "سوف تتم استعادة صافي المبلغ من أول أجر موجب يتم إنشاؤه بعد هذا."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_leave_advance_pay.py:0
+msgid ""
+"The selected salary structure does not have a dedicated salary rule for the "
+"leave advance pay. Please create a salary rule using the following code: "
+"LEAVEADVPAY"
+msgstr ""
+"هيكل الرواتب المحدد لا يتضمن قاعدة راتب مخصصة لصرف راتب الإجازة مقدمًا. يُرجى "
+"إنشاء قاعدة راتب باستخدام الرمز التالي: LEAVEADVPAY"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_company_oh_insurance_constraint
+msgid ""
+"The value of Company Occupational Hazard Insurance must be between 0 and 100%"
+msgstr "يجب أن تتراوح نسبة اشتراك المنشأة في تأمين الأخطار المهنية بين 0% و100%"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_company_social_insurance_f5c9467e
+msgid "The value of Company Social Insurance must be between 0 and 100%"
+msgstr "يجب أن تتراوح نسبة اشتراك المنشأة في التأمينات الاجتماعية بين 0% و100%"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_company_unemployment_ins_ca60ac34
+msgid "The value of Company Unemployment Insurance must be between 0 and 100%"
+msgstr ""
+"يجب أن تتراوح نسبة اشتراك المنشأة في تأمين التعطّل عن العمل (ساند) بين 0% "
+"و100%"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_employee_oh_insurance_constraint
+msgid ""
+"The value of Employee Occupational Hazard Insurance must be between 0 and "
+"100%"
+msgstr "يجب أن تتراوح نسبة اشتراك الموظف في تأمين الأخطار المهنية بين 0% و100%"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_employee_social_insuranc_3d1bf30f
+msgid "The value of Employee Social Insurance must be between 0 and 100%"
+msgstr "يجب أن تتراوح نسبة اشتراك الموظف في التأمينات الاجتماعية بين 0% و100%"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_version_l10n_sa_hr_payroll_employee_unemployment_in_c1d843de
+msgid "The value of Employee Unemployment Insurance must be between 0 and 100%"
+msgstr ""
+"يجب أن تتراوح نسبة اشتراك الموظف في تأمين التعطّل عن العمل (ساند) بين 0% و100%"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_leave_advance_pay.py:0
+msgid ""
+"There are duplicated payslips having the same version and salary "
+"structure.                     The action can only be used if there "
+"is                     at most one payslip created for the same period."
+msgstr ""
+"توجد قسائم رواتب مكررة بنفس الإصدار وهيكل الرواتب.                     لا يمكن "
+"تنفيذ هذا الإجراء إلا في حال وجود                     قسيمة راتب واحدة كحد "
+"أقصى لنفس الفترة."
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__daily_wage_based_on__thirty_days
+msgid "Thirty Days"
+msgstr "ثلاثون يومًا"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/l10n_sa_eos_benefit_wizard.py:0
+msgid ""
+"This feature seems to be as exclusive as the Clock Tower. You must be logged "
+"in to a Saudi company to use it."
+msgstr ""
+"هذه الميزة حصرية للشركات المسجلة في المملكة العربية السعودية. يُرجى تسجيل "
+"الدخول إلى شركة سعودية لاستخدامها."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_leave_advance_pay.py:0
+msgid "This payslip was generated from %(leave)s"
+msgstr "تم إنشاء قسيمة الراتب هذه من طلب الإجازة %(leave)s"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_leave
+msgid "Time Off"
+msgstr "الإجازات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model,name:l10n_sa_hr_payroll.model_hr_work_entry_type
+msgid "Time Type"
+msgstr "نوع الوقت"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_eos_benefit_wizard_view_form
+msgid "To Date"
+msgstr "إلى تاريخ"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_leave.py:0
+msgid "To perform this action, you must be at least a Payroll Assistant."
+msgstr ""
+"لتنفيذ هذا الإجراء، يجب أن تمتلك صلاحية \"مساعد إصدار الرواتب\" على الأقل."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.l10n_sa_nationalization_percentage_view_form
+msgid "Today"
+msgstr "اليوم"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Total Amount"
+msgstr "المبلغ الإجمالي"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Trainings"
+msgstr "الدورات التدريبية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Transportation"
+msgstr "وسائل النقل"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_transportation_allowance_salary_rule
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__amount_base_transportation
+msgid "Transportation Allowance"
+msgstr "بدل المواصلات"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,help:l10n_sa_hr_payroll.field_l10n_sa_disciplinary_action__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي المسجّل."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "Unemployment Insurance"
+msgstr "تأمين التعطّل عن العمل (ساند)"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_unpaid_days
+msgid "Unpaid Days"
+msgstr "أيام الغياب/الإجازة غير المدفوعة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_company__l10n_sa_unpaid_leave_eos_threshold
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_res_config_settings__l10n_sa_unpaid_leave_eos_threshold
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid "Unpaid Leave EOS Threshold"
+msgstr "حد الإجازات غير المدفوعة لمكافأة نهاية الخدمة"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.res_config_settings_view_form
+msgid ""
+"Unpaid leave days beyond this limit are excluded from the End of Service "
+"calculation. Set to 0 to exclude all unpaid days. Affects only the End of "
+"Service calculation."
+msgstr ""
+"تُستبعد أيام الإجازات غير مدفوعة الأجر التي تتجاوز هذا الحد من احتساب مكافأة "
+"نهاية الخدمة. اضبط القيمة على 0 لاستبعاد جميع أيام الإجازات غير المدفوعة. يؤثر "
+"هذا الإعداد على احتساب مكافأة نهاية الخدمة فقط."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "Valid work permit for Belgium"
+msgstr "تصريح عمل ساري المفعول"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "Value Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip__l10n_sa_wps_file_reference
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payslip_run__l10n_sa_wps_file_reference
+msgid "WPS File Reference"
+msgstr "مرجع ملف نظام حماية الأجور (WPS)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.constraint,message:l10n_sa_hr_payroll.constraint_hr_payslip_run_l10n_sa_wps_unique_reference
+msgid "WPS File reference must be unique"
+msgstr "يجب أن يكون مرجع ملف نظام حماية الأجور (WPS) فريدًا"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_payroll_payment_report_wizard__l10n_sa_wps_value_date
+msgid "WPS Value Date"
+msgstr "تاريخ الاستحقاق لملف حماية الأجور (WPS)"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/wizard/hr_payroll_payment_report_wizard.py:0
+msgid "WPS report can only be generated for one company at a time"
+msgstr "لا يمكن إنشاء تقرير نظام حماية الأجور (WPS) إلا لشركة واحدة في كل مرة"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__action_type__warning
+msgid "Warning"
+msgstr "إنذار"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "What We Offer"
+msgstr "ما نقدمه لك"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_consultant
+#: model_terms:hr.job,website_description:l10n_sa_hr_payroll.sa_hr_job_developer
+msgid "What's great in the job?"
+msgstr "ما الذي يميّز هذه الوظيفة؟"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_contract_template_view_form
+msgid "Work Permit"
+msgstr "تصريح عمل"
+
+#. module: l10n_sa_hr_payroll
+#: model:hr.salary.rule,name:l10n_sa_hr_payroll.ksa_saudi_employee_payroll_structure_work_permit
+msgid "Work Permit (Company Contribution)"
+msgstr "رسوم رخصة العمل (حصة المنشأة)"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_employee__l10n_sa_work_permit_annual_amount
+#: model:ir.model.fields,field_description:l10n_sa_hr_payroll.field_hr_version__l10n_sa_work_permit_annual_amount
+msgid "Work Permit Annual Amount"
+msgstr "المبلغ السنوي لتصريح العمل"
+
+#. module: l10n_sa_hr_payroll
+#: model:ir.model.fields.selection,name:l10n_sa_hr_payroll.selection__l10n_sa_disciplinary_action__daily_wage_based_on__working_days
+msgid "Working Days"
+msgstr "أيام العمل الفعلية"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_payslip_view_form
+msgid ""
+"Working Schedule is set to Monthly (30); the number of worked days may vary "
+"per month, <br/>\n"
+"                        but the month is strictly treated as 30 days and the "
+"daily wage computed accordingly. <br/>\n"
+"                        Any Overflows are deferred to the next payslips."
+msgstr ""
+"جدول العمل مضبوط على النظام الشهري (30 يومًا)؛ قد يختلف عدد أيام العمل "
+"الفعلية من شهر لآخر، <br/>\n"
+"                        إلا أن الشهر يُحتسب دائمًا على أساس 30 يومًا ويُحسب الأجر "
+"اليومي وفقًا لذلك. <br/>\n"
+"                        وتُرحَّل أي فروقات أو أيام إضافية إلى قسائم الرواتب "
+"القادمة."
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "You cannot add a 0% deduction!"
+msgstr "لا يمكنك إضافة حسم بنسبة 0%!"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "You cannot delete a disciplinary action that has already been approved"
+msgstr "لا يمكنك حذف إجراء تأديبي تم اعتماده بالفعل"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_disciplinary_action.py:0
+msgid "You cannot draft a disciplinary action already linked to a payslip"
+msgstr "لا يمكنك إعادة إجراء تأديبي مرتبط بقسيمة راتب إلى حالة المسودة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_nationalization_percentage.py:0
+msgid "You must be logged in a SA company to use this feature"
+msgstr ""
+"يجب تسجيل الدخول إلى شركة مسجلة في المملكة العربية السعودية لاستخدام هذه "
+"الميزة"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_leave.py:0
+msgid "You must log in to a Saudi Arabian company to use this action."
+msgstr ""
+"يجب تسجيل الدخول إلى شركة مسجلة في المملكة العربية السعودية لتنفيذ هذا "
+"الإجراء."
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.hr_employee_view_form
+msgid "e.g. 3141592653"
+msgstr "مثال: 3141592653"
+
+#. module: l10n_sa_hr_payroll
+#: model_terms:ir.ui.view,arch_db:l10n_sa_hr_payroll.view_partner_bank_form_inherit_hr
+msgid "eg. 0123456789"
+msgstr "مثال: 0123456789"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/l10n_sa_nationalization_percentage.py:0
+msgid "id"
+msgstr "المعرف"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payroll_structure_type.py:0
+msgid "month"
+msgstr "شهر"
+
+#. module: l10n_sa_hr_payroll
+#. odoo-python
+#: code:addons/l10n_sa_hr_payroll/models/hr_payroll_structure_type.py:0
+msgid "month (30 days)"
+msgstr "شهر (30 يومًا)"

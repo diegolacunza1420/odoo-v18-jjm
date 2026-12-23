@@ -1,0 +1,100 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* frontdesk_sms
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.4+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:53+0000\n"
+"PO-Revision-Date: 2026-12-12 17:37+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"frontdesk_sms/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: frontdesk_sms
+#. odoo-python
+#: code:addons/frontdesk_sms/models/frontdesk_frontdesk.py:0
+msgid ""
+"%(host_names)s must have a valid Phone to be informed about visitor arrival."
+msgstr ""
+"برای اطلاع‌رسانی درباره ورود بازدیدکننده، %(host_names)s باید شماره تلفن "
+"معتبری داشته باشد."
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__display_name
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_visitor__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: frontdesk_sms
+#: model:ir.module.module,description:base.module_frontdesk_sms
+msgid ""
+"Enable SMS alerts to hosts when visitors check in, or when hosts are "
+"unavailable. This bridge module extends Frontdesk with SMS delivery options, "
+"using host phone numbers and configurable templates."
+msgstr ""
+"فعال‌سازی هشدارهای پیامکی برای میزبان‌ها هنگام ورود بازدیدکنندگان یا زمانی که "
+"میزبان در دسترس نیست. این ماژول رابط، پنل پیشخوان را با گزینه‌های ارسال پیامک "
+"گسترش می‌دهد و از شماره تلفن میزبان‌ها و قالب‌های قابل پیکربندی استفاده می‌کند."
+
+#. module: frontdesk_sms
+#: model:ir.model,name:frontdesk_sms.model_frontdesk_frontdesk
+msgid "Frontdesk"
+msgstr "پنل پیشخوان"
+
+#. module: frontdesk_sms
+#: model:ir.module.module,shortdesc:base.module_frontdesk_sms
+msgid "Frontdesk - SMS"
+msgstr "پنل پیشخوان - پیامک"
+
+#. module: frontdesk_sms
+#: model:sms.template,name:frontdesk_sms.frontdesk_sms_template
+msgid "Frontdesk SMS Template"
+msgstr "قالب پیامک پنل پیشخوان"
+
+#. module: frontdesk_sms
+#: model:ir.model,name:frontdesk_sms.model_frontdesk_visitor
+msgid "Frontdesk Visitor"
+msgstr "بازدیدکننده پنل پیشخوان"
+
+#. module: frontdesk_sms
+#: model:sms.template,body:frontdesk_sms.frontdesk_sms_template
+msgid ""
+"Hello, Your visitor {{ object.name }} {{ '(%s)' % object.phone if "
+"object.phone else '' }} {{ '(%s)' % object.company if object.company else "
+"'' }} wants to meet you at {{ object.station_id.name }}. Please let them "
+"know you'll be there shortly."
+msgstr ""
+"سلام، بازدیدکننده شما {{ object.name }} {{ '(%s)' % object.phone if "
+"object.phone else '' }} {{ '(%s)' % object.company if object.company else "
+"'' }} می‌خواهد شما را در {{ object.station_id.name }} ملاقات کند. لطفاً به "
+"ایشان اطلاع دهید که تا چند لحظه دیگر می‌رسید."
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__id
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_visitor__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__notify_sms
+#: model_terms:ir.ui.view,arch_db:frontdesk_sms.frontdesk_frontdesk_view_form
+msgid "Notify by SMS"
+msgstr "اطلاع‌رسانی با پیامک"
+
+#. module: frontdesk_sms
+#: model:ir.model.fields,field_description:frontdesk_sms.field_frontdesk_frontdesk__sms_template_id
+msgid "SMS Template"
+msgstr "قالب پیامک"
+
+#. module: frontdesk_sms
+#: model:ir.module.module,summary:base.module_frontdesk_sms
+msgid "Send SMS notifications for visitor check-ins"
+msgstr "ارسال اعلان پیامکی برای ورود بازدیدکنندگان"

@@ -1,0 +1,308 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* obox_point_of_sale
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:31+0000\n"
+"PO-Revision-Date: 2026-12-12 17:37+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"obox_point_of_sale/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,help:obox_point_of_sale.field_pos_printer__proxy_obox_id
+msgid ""
+"\n"
+"        In the Self Ordering context, customer are not on the same\n"
+"        network as the printer, so we need to use an Obox device as a\n"
+"        proxy to send print jobs to the printer."
+msgstr ""
+"\n"
+"        در حالت سفارش‌گیری سلف‌سرویس، مشتریان در همان\n"
+"        شبکه چاپگر نیستند، بنابراین باید از یک دستگاه Obox به عنوان\n"
+"        پراکسی برای ارسال کارهای چاپ به چاپگر استفاده کنیم."
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_obox_queue
+msgid ""
+"\n"
+"        Queue is just a model to store actions to be performed by the Obox\n"
+"        devices. The devices will fetch the next action to perform using\n"
+"        the get_next_action method, which will return the action and mark\n"
+"        it as processed in an atomic way to avoid conflicts.\n"
+"    "
+msgstr ""
+"\n"
+"        صف صرفاً مدلی برای ذخیره اقداماتی است که باید توسط دستگاه‌های Obox\n"
+"        انجام شوند. دستگاه‌ها اقدام بعدی را با استفاده از متد "
+"get_next_action\n"
+"        دریافت می‌کنند؛ این متد اقدام را برمی‌گرداند و آن را به‌صورت اتمیک\n"
+"        به‌عنوان پردازش‌شده علامت می‌زند تا از تداخل جلوگیری شود.\n"
+"    "
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Allow Bluetooth access"
+msgstr "اجازه دسترسی به بلوتوث"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Allow USB access"
+msgstr "اجازه دسترسی به USB"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Another application is using the printer."
+msgstr "برنامه دیگری در حال استفاده از چاپگر است."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Bluetooth access is needed."
+msgstr "دسترسی به بلوتوث لازم است."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Bluetooth is off."
+msgstr "بلوتوث خاموش است."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/scale/obox_scale.js:0
+msgid "Cannot weigh product - %s"
+msgstr "امکان وزن کردن محصول وجود ندارد - %s"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Communication with the printer failed. Turn it off and on again."
+msgstr "ارتباط با چاپگر ناموفق بود. آن را خاموش و دوباره روشن کنید."
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: obox_point_of_sale
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.obox_pos_config_view_form
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.res_config_view_form_inherit_obox_pos
+msgid "Connect devices using an Obox"
+msgstr "اتصال دستگاه‌ها با استفاده از Obox"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_device__display_name
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_obox__display_name
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_queue__display_name
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_config__display_name
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__display_name
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_session__display_name
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: obox_point_of_sale
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.obox_pos_config_view_form
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.res_config_view_form_inherit_obox_pos
+msgid "Electronic Scale"
+msgstr "ترازوی الکترونیکی"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Error code %(code)s."
+msgstr "کد خطا: %(code)s."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.js:0
+msgid "Failed to connect to OBOX, see console for details."
+msgstr "اتصال به OBOX ناموفق بود؛ برای جزئیات کنسول را ببینید."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Fix this on %(device)s."
+msgstr "این مشکل را روی %(device)s برطرف کنید."
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_device__id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_obox__id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_queue__id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_config__id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_session__id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: obox_point_of_sale
+#: model:ir.module.module,description:base.module_obox_point_of_sale
+msgid "Link between Obox and Point of Sale"
+msgstr "پیوند میان Obox و پایانه فروش"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__obox_name
+msgid "Name"
+msgstr "نام"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.js:0
+msgid "No printer found, please set up a printer to test print functionality."
+msgstr "هیچ چاپگری یافت نشد؛ لطفاً برای آزمایش چاپ یک چاپگر تنظیم کنید."
+
+#. module: obox_point_of_sale
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.view_obox_pos_printer_form
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_obox_obox
+#: model:ir.model.fields.selection,name:obox_point_of_sale.selection__pos_printer__printer_type__obox
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.obox_pos_config_view_form
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.res_config_view_form_inherit_obox_pos
+msgid "Obox"
+msgstr "Obox"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/debug/debug_widget.xml:0
+msgid "Obox Debug"
+msgstr "اشکال‌زدایی Obox"
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_obox_device
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__obox_device_id
+msgid "Obox Device"
+msgstr "دستگاه Obox"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_config__obox_scale_id
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_res_config_settings__pos_obox_scale_id
+msgid "Obox Scale"
+msgstr "ترازوی Obox"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.xml:0
+msgid "Obox debugging"
+msgstr "اشکال‌زدایی Obox"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.xml:0
+msgid "Obox not found!"
+msgstr "Obox یافت نشد!"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Open Connected devices settings"
+msgstr "باز کردن تنظیمات دستگاه‌های متصل"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_obox_queue__pos_order_id
+msgid "POS Order"
+msgstr "سفارش پایانه فروش"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.xml:0
+msgid "Please make sure Obox is properly configured and connected."
+msgstr "لطفاً مطمئن شوید که Obox به‌درستی پیکربندی و متصل شده است."
+
+#. module: obox_point_of_sale
+#: model:ir.module.module,shortdesc:base.module_obox_point_of_sale
+msgid "PoS & Obox"
+msgstr "پایانه فروش و Obox"
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "پیکربندی پایانه فروش"
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_pos_printer
+msgid "Point of Sale Printer"
+msgstr "چاپگر پایانه فروش"
+
+#. module: obox_point_of_sale
+#: model:ir.model,name:obox_point_of_sale.model_pos_session
+msgid "Point of Sale Session"
+msgstr "نشست پایانه فروش"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__printer_type
+msgid "Printer Type"
+msgstr "نوع چاپگر"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__proxy_obox_id
+msgid "Proxy device"
+msgstr "دستگاه پراکسی"
+
+#. module: obox_point_of_sale
+#: model:ir.model.fields,field_description:obox_point_of_sale.field_pos_printer__obox_serial
+msgid "Serial Number"
+msgstr "شماره سریال"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.xml:0
+msgid "Test Ping"
+msgstr "آزمایش پینگ"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/components/obox_debug_popup/obox_debug_popup.xml:0
+msgid "Test Print"
+msgstr "آزمایش چاپ"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "The Bluetooth connection with the printer was lost."
+msgstr "اتصال بلوتوث با چاپگر قطع شد."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "The printer could not print."
+msgstr "چاپگر نتوانست چاپ کند."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "The printer is not added in Connected devices."
+msgstr "چاپگر به دستگاه‌های متصل اضافه نشده است."
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "Turn on Bluetooth"
+msgstr "روشن کردن بلوتوث"
+
+#. module: obox_point_of_sale
+#. odoo-javascript
+#: code:addons/obox_point_of_sale/static/src/app/utils/printer/obox_printer.js:0
+msgid "USB access is needed."
+msgstr "دسترسی به USB لازم است."
+
+#. module: obox_point_of_sale
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.obox_pos_config_view_form
+#: model_terms:ir.ui.view,arch_db:obox_point_of_sale.res_config_view_form_inherit_obox_pos
+msgid "none"
+msgstr "هیچ"

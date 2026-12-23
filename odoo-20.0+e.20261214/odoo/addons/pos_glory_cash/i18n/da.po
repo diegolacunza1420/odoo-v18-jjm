@@ -1,0 +1,486 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_glory_cash
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025, 2026.
+# "Kira Petersen François (peti)" <peti@odoo.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-13 17:40+0000\n"
+"PO-Revision-Date: 2026-12-07 15:39+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"pos_glory_cash/da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Calculating change"
+msgstr "Beregner byttepenge"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/cancel_dialog.xml:0
+msgid "Cancel Operation"
+msgstr "Annullér handling"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Cancelling payment"
+msgstr "Annullerer betaling"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "Cash Machine Error"
+msgstr "Fejl i kasseautomat"
+
+#. module: pos_glory_cash
+#: model:ir.model.fields,field_description:pos_glory_cash.field_pos_payment_method__glory_websocket_address
+msgid "Cash Machine IP"
+msgstr "Kasseautomatens IP"
+
+#. module: pos_glory_cash
+#: model:ir.model.fields,field_description:pos_glory_cash.field_pos_payment_method__glory_use_lna
+msgid "Cash Machine Local Network Access"
+msgstr "Kasseautomatens adgang til lokalt netværk"
+
+#. module: pos_glory_cash
+#: model:ir.model.fields,field_description:pos_glory_cash.field_pos_payment_method__glory_password
+msgid "Cash Machine Password"
+msgstr "Kasseautomatens adgangskode"
+
+#. module: pos_glory_cash
+#: model:ir.model.fields,field_description:pos_glory_cash.field_pos_payment_method__glory_username
+msgid "Cash Machine Username"
+msgstr "Kasseautomatens brugernavn"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/cancel_dialog.xml:0
+#: code:addons/pos_glory_cash/static/src/app/components/glory_error_dialog.xml:0
+msgid "Cash machine error"
+msgstr "Fejl i kasseautomat"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.js:0
+msgid "Cash machine is disconnected"
+msgstr "Kasseautomaten er afbrudt"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/screens/payment_screen/payment_lines/payment_lines.xml:0
+msgid "Cash machine status:"
+msgstr "Kasseautomatens status:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/cancel_dialog.xml:0
+#: code:addons/pos_glory_cash/static/src/app/components/glory_error_dialog.xml:0
+msgid "Close"
+msgstr "Luk"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Collection in progress"
+msgstr "Tømning i gang"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/screens/payment_screen/payment_lines/payment_lines.xml:0
+msgid ""
+"Consider emptying the cash machine, the following coins/bills are nearly "
+"full:"
+msgstr ""
+"Overvej at tømme kasseautomaten. Følgende mønter/sedler er næsten fyldt op:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Counting"
+msgstr "Optæller"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Counting replenished cash"
+msgstr "Optæller påfyldte kontanter"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.xml:0
+msgid "Current cash machine status:"
+msgstr "Kasseautomatens aktuelle status:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Disconnected"
+msgstr "Afbrudt"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Dispensing"
+msgstr "Udbetaler"
+
+#. module: pos_glory_cash
+#: model:ir.model.fields,field_description:pos_glory_cash.field_pos_payment_method__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.xml:0
+msgid "Download Logs"
+msgstr "Download logs"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Error"
+msgstr "Fejl"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/glory_error_dialog.xml:0
+msgid "Error code:"
+msgstr "Fejlkode:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Failed to authenticate"
+msgstr "Godkendelse mislykkedes"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "Failed to cancel cash machine transaction: %s."
+msgstr "Kunne ikke annullere transaktionen i kasseautomaten: %s."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"Failed to connect to Glory cash machine, please ensure it is switched on and "
+"connected to the network."
+msgstr ""
+"Kunne ikke oprette forbindelse til Glory-kasseautomaten. Sørg for, at den er "
+"tændt og forbundet til netværket."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"Failed to login to Glory cash machine, please check the configured username "
+"and password."
+msgstr ""
+"Kunne ikke logge ind på Glory-kasseautomaten. Tjek det konfigurerede "
+"brugernavn og den konfigurerede adgangskode."
+
+#. module: pos_glory_cash
+#: model_terms:ir.ui.view,arch_db:pos_glory_cash.pos_payment_method_view_form_inherit_pos_glory_cash
+msgid "Glory Settings"
+msgstr "Glory-indstillinger"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/glory_error_dialog.xml:0
+msgid "Glory error animation."
+msgstr "Glory-fejlanimation."
+
+#. module: pos_glory_cash
+#: model:ir.model.fields,field_description:pos_glory_cash.field_pos_payment_method__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Idle"
+msgstr "Inaktiv"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Initializing"
+msgstr "Initialiserer"
+
+#. module: pos_glory_cash
+#: model:ir.module.module,summary:base.module_pos_glory_cash
+msgid "Integrate your POS with a Glory automatic cash payment device"
+msgstr "Integrer dit kassesystem med en automatisk Glory-kontantbetalingsenhed"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/socket_io.js:0
+msgid ""
+"Local Network Access for the Glory machine is not supported on this browser. "
+"Please update your browser or disable Local Network Access."
+msgstr ""
+"Lokal netværksadgang for Glory-automaten understøttes ikke i denne browser. "
+"Opdater din browser, eller deaktiver Lokal netværksadgang."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "Only managers can withdraw cash from the cash machine."
+msgstr "Kun ledere kan hæve kontanter fra kasseautomaten."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.xml:0
+msgid "Open Admin Page"
+msgstr "Åbn administratorsiden"
+
+#. module: pos_glory_cash
+#: model:ir.module.module,shortdesc:base.module_pos_glory_cash
+msgid "POS Glory Cash Machines"
+msgstr "Glory-kasseautomater til kassesystem"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.js:0
+msgid "Please configure the IP address before opening the admin page"
+msgstr "Konfigurer IP-adressen, før du åbner administratorsiden"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"Please remove the cash from the exit of the cash machine before starting a "
+"transaction."
+msgstr ""
+"Fjern kontanterne fra kasseautomatens udgang, før du starter en transaktion."
+
+#. module: pos_glory_cash
+#: model:ir.model,name:pos_glory_cash.model_pos_payment_method
+msgid "Point of Sale Payment Method"
+msgstr "Betalingsmetode til kassesystem"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/glory_error_dialog.xml:0
+msgid "Reset"
+msgstr "Nulstil"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.xml:0
+msgid "Reset Cash Machine"
+msgstr "Nulstil kasseautomat"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.js:0
+msgid "Reset complete"
+msgstr "Nulstilling fuldført"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Resetting"
+msgstr "Nulstiller"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/backend/glory_admin_buttons/glory_admin_buttons.js:0
+msgid "Resetting cash machine..."
+msgstr "Nulstiller kasseautomat ..."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Starting payment"
+msgstr "Starter betaling"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/components/glory_error_dialog.xml:0
+msgid "The Glory machine is in an unknown error state."
+msgstr "Glory-automaten er i en ukendt fejltilstand."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "The cash machine has an error, please consult its display for details."
+msgstr "Der er fejl i kasseautomaten. Se dens skærm for flere oplysninger."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/screens/payment_screen/payment_lines/payment_lines.xml:0
+msgid "The cash machine has run out of the following coins/bills:"
+msgstr "Kasseautomaten er løbet tør for følgende mønter/sedler:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"The cash machine is busy counting its inventory, please wait a few seconds "
+"and retry."
+msgstr ""
+"Kasseautomaten er i gang med at optælle sin beholdning. Vent et par "
+"sekunder, og prøv igen."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"The cash machine is busy with another operation. Do you want to cancel it?"
+msgstr "Kasseautomaten er optaget af en anden handling. Vil du annullere den?"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"The cash machine is currently in collection/replenishment mode, please "
+"finish this process on the machine before making a payment."
+msgstr ""
+"Kasseautomaten er i øjeblikket i tømnings-/påfyldningstilstand. Afslut "
+"processen på automaten, før du gennemfører en betaling."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "The cash machine is disconnected."
+msgstr "Kasseautomaten er afbrudt."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "The cash machine is in use by another POS."
+msgstr "Kasseautomaten bruges af et andet kassesystem."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"The cash machine is not ready to start a transaction. Check all the covers "
+"are closed and then try again."
+msgstr ""
+"Kasseautomaten er ikke klar til at starte en transaktion. Tjek, at alle "
+"dæksler er lukket, og prøv igen."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/screens/payment_screen/payment_lines/payment_lines.xml:0
+msgid "The cash machine is running low on the following coins/bills:"
+msgstr "Kasseautomaten er ved at løbe tør for følgende mønter/sedler:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"The cash machine is unable to return the inserted cash, please refund the "
+"client %s via another method."
+msgstr ""
+"Kasseautomaten kan ikke returnere de indsatte kontanter. Refunder kunden %s "
+"på en anden måde."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/screens/payment_screen/payment_lines/payment_lines.xml:0
+msgid "The cash machine must be emptied, the following coins/bills are full:"
+msgstr "Kasseautomaten skal tømmes. Følgende mønter/sedler er fyldt op:"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"The payment failed due to an unrecoverable error - see the cash machine "
+"screen for details."
+msgstr ""
+"Betalingen mislykkedes på grund af en uoprettelig fejl – se kasseautomatens "
+"skærm for flere oplysninger."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid "The payment failed for an unknown reason: %s"
+msgstr "Betalingen mislykkedes af en ukendt årsag: %s"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"There is an error with the bill or coin device. The machine will now be "
+"reset and the contents verified. Once this is complete, the amount that must "
+"be returned to the customer will be displayed."
+msgstr ""
+"Der er en fejl i seddel- eller møntenheden. Automaten nulstilles nu, og "
+"indholdet kontrolleres. Når det er gjort, vises det beløb, der skal "
+"returneres til kunden."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"There is insufficient cash in the machine to give change. You will need to "
+"refund %s via another method."
+msgstr ""
+"Der er ikke nok kontanter i automaten til at give byttepenge. Du skal "
+"refundere %s på en anden måde."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/app/payment_glory.js:0
+msgid ""
+"There is insufficient change in the cash machine to handle the payment. It "
+"must be cancelled to continue."
+msgstr ""
+"Der er ikke nok byttepenge i kasseautomaten til at håndtere betalingen. Den "
+"skal annulleres for at fortsætte."
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for cancellation"
+msgstr "Venter på annullering"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for cash to be removed"
+msgstr "Venter på, at kontanterne fjernes"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for cash to be replenished"
+msgstr "Venter på påfyldning af kontanter"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for coin overflow removal"
+msgstr "Venter på fjernelse af overskydende mønter"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for error recovery"
+msgstr "Venter på gendannelse efter fejl"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for insertion of cash"
+msgstr "Venter på indsættelse af kontanter"
+
+#. module: pos_glory_cash
+#. odoo-javascript
+#: code:addons/pos_glory_cash/static/src/utils/constants.js:0
+msgid "Waiting for inventory"
+msgstr "Venter på beholdningen"

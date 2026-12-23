@@ -1,0 +1,614 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * documents_hr_payroll
+#
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 18:29+0000\n"
+"PO-Revision-Date: 2026-12-12 17:35+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"documents_hr_payroll/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: documents_hr_payroll
+#: model:ir.module.module,description:base.module_documents_hr_payroll
+msgid ""
+"\n"
+"Employee payslips will be automatically integrated to the Document app.\n"
+msgstr ""
+"\n"
+"فیش‌های حقوقی کارمندان به‌طور خودکار با برنامه اسناد یکپارچه می‌شوند.\n"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "%(employee)s, your payslips are available"
+msgstr "%(employee)s، فیش‌های حقوقی شما در دسترس است"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "%(payslips)s payslip(s), sent to %(employees)s employee(s)"
+msgstr "%(payslips)s فیش حقوقی برای %(employees)s کارمند ارسال شد"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.documents_hr_payroll_resend_payslip_template
+msgid ", <br/><br/>Please find the following payslip(s):<br/><br/>"
+msgstr "، <br/><br/>فیش(های) حقوقی زیر را ملاحظه بفرمایید:<br/><br/>"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.documents_hr_payroll_resend_payslip_template
+msgid ""
+"<br/>\n"
+"            Have a nice day,<br/>\n"
+"            The HR Team"
+msgstr ""
+"<br/>\n"
+"            روز خوبی داشته باشید،<br/>\n"
+"            تیم منابع انسانی"
+
+#. module: documents_hr_payroll
+#: model:mail.template,body_html:documents_hr_payroll.mail_template_new_declaration
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; "
+"margin:0px auto;\">\n"
+"                <tbody>\n"
+"                        <t t-set=\"document_access_link\" t-"
+"value=\"object.document_id.access_url\"></t>\n"
+"                    <tr>\n"
+"                        <td valign=\"top\" style=\"text-align: left; font-"
+"size: 14px;\">\n"
+"                            Dear <t t-out=\"object.employee_id.name\"></t>, "
+"a new declaration file is available for you.<br><br>\n"
+"                                <t t-"
+"if=\"object.employee_id.user_id\">Please find the PDF in your employee "
+"portal.<br><br></t>\n"
+"                                <div t-if=\"document_access_link\" "
+"style=\"text-align: center; padding: 16px 0px 16px 0px; font-size: 14px;\">\n"
+"                                    <a t-attf-"
+"href=\"{{ document_access_link }}\" target=\"_blank\" style=\"background-"
+"color: #875A7B; padding: 8px 16px 8px 16px; text-decoration: none; color: "
+"#fff; border-radius: 5px; font-size:13px;\">\n"
+"                                    View Declaration\n"
+"                                </a>\n"
+"                            </div>\n"
+"                            Have a nice day,<br>\n"
+"                            The HR Team\n"
+"                        </td>\n"
+"                    </tr>\n"
+"                </tbody>\n"
+"            </table>\n"
+"        "
+msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; "
+"margin:0px auto;\">\n"
+"                <tbody>\n"
+"                        <t t-set=\"document_access_link\" t-"
+"value=\"object.document_id.access_url\"></t>\n"
+"                    <tr>\n"
+"                        <td valign=\"top\" style=\"text-align: left; font-"
+"size: 14px;\">\n"
+"                            <t t-out=\"object.employee_id.name\"></t> گرامی، "
+"فایل اظهارنامه جدیدی برای شما در دسترس است.<br><br>\n"
+"                                <t t-if=\"object.employee_id.user_id\">فایل "
+"PDF آن را می‌توانید در پرتال کارکنان مشاهده کنید.<br><br></t>\n"
+"                                <div t-if=\"document_access_link\" "
+"style=\"text-align: center; padding: 16px 0px 16px 0px; font-size: 14px;\">\n"
+"                                    <a t-attf-href=\"{{ "
+"document_access_link }}\" target=\"_blank\" style=\"background-color: "
+"#875A7B; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; "
+"border-radius: 5px; font-size:13px;\">\n"
+"                                    مشاهده اظهارنامه\n"
+"                                </a>\n"
+"                            </div>\n"
+"                            روز خوبی داشته باشید،<br>\n"
+"                            تیم منابع انسانی\n"
+"                        </td>\n"
+"                    </tr>\n"
+"                </tbody>\n"
+"            </table>\n"
+"        "
+
+#. module: documents_hr_payroll
+#: model:mail.template,body_html:documents_hr_payroll.mail_template_new_payslip
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; "
+"margin:0px auto;\"><tbody>\n"
+"        <t t-set=\"document_access_link\" t-"
+"value=\"object.document_access_url\"></t>\n"
+"        <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;"
+"\">\n"
+"            Dear <t t-out=\"object.employee_id.name\"></t>, a new payslip is "
+"available for you.<br><br>\n"
+"            <t t-if=\"object.employee_id.user_id\">Please find the PDF in "
+"your employee portal.<br><br></t>\n"
+"            <div t-if=\"document_access_link\" style=\"text-align: center; "
+"padding: 16px 0px 16px 0px; font-size: 14px;\">\n"
+"                <a t-attf-href=\"{{ document_access_link }}\" "
+"target=\"_blank\" style=\"background-color: #875A7B; padding: 8px 16px 8px "
+"16px; text-decoration: none; color: #fff; border-radius: 5px; font-size:13px;"
+"\">\n"
+"                    Your Payslip\n"
+"                </a>\n"
+"            </div>\n"
+"            Have a nice day,<br>\n"
+"            The HR Team\n"
+"        </td></tr>\n"
+"    </tbody></table>\n"
+"                "
+msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; "
+"margin:0px auto;\"><tbody>\n"
+"        <t t-set=\"document_access_link\" t-"
+"value=\"object.document_access_url\"></t>\n"
+"        <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;\">"
+"\n"
+"            <t t-out=\"object.employee_id.name\"></t> گرامی، فیش حقوقی جدیدی "
+"برای شما در دسترس است.<br><br>\n"
+"            <t t-if=\"object.employee_id.user_id\">فایل PDF آن را می‌توانید "
+"در پرتال کارکنان مشاهده کنید.<br><br></t>\n"
+"            <div t-if=\"document_access_link\" style=\"text-align: center; "
+"padding: 16px 0px 16px 0px; font-size: 14px;\">\n"
+"                <a t-attf-href=\"{{ document_access_link }}\" "
+"target=\"_blank\" style=\"background-color: #875A7B; padding: 8px 16px 8px "
+"16px; text-decoration: none; color: #fff; border-radius: 5px; font-"
+"size:13px;\">\n"
+"                    فیش حقوقی شما\n"
+"                </a>\n"
+"            </div>\n"
+"            روز خوبی داشته باشید،<br>\n"
+"            تیم منابع انسانی\n"
+"        </td></tr>\n"
+"    </tbody></table>\n"
+"                "
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "A payslip should be validated or paid to be sent to the employee."
+msgstr "برای ارسال فیش حقوقی به کارمند، ابتدا باید تأیید یا پرداخت شود."
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__body_html
+msgid "Body"
+msgstr "متن"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_res_company
+msgid "Company"
+msgstr "شرکت"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.payroll_overwrite_employee_declaration_view_form
+msgid "Confirm"
+msgstr "تأیید"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_payroll_overwrite_employee_declaration
+msgid "Confirm Overwrite Employee Declaration"
+msgstr "تأیید بازنویسی اظهارنامه کارمند"
+
+#. module: documents_hr_payroll
+#: model:hr.payroll.warning,button_name:documents_hr_payroll.hr_payroll_warning_employee_without_contact
+msgid "Create Contacts"
+msgstr "ایجاد مخاطبین"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__create_uid
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__create_date
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__custom_comment
+msgid "Custom Comment"
+msgstr "پیام سفارشی"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.documents_hr_payroll_resend_payslip_template
+msgid "Dear"
+msgstr "سلام"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__declaration_ids
+msgid "Declarations"
+msgstr "اظهارنامه‌ها"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.payroll_overwrite_employee_declaration_view_form
+msgid "Discard"
+msgstr "رها کردن"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_documents_document__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_declaration_mixin__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_run__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_company__display_name
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_documents_document
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__document_id
+msgid "Document"
+msgstr "سند"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip__document_access_url
+msgid "Document Access Url"
+msgstr "URL دسترسی به سند"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payroll_declaration_mixin.py:0
+msgid "Documents"
+msgstr "اسناد"
+
+#. module: documents_hr_payroll
+#: model:ir.module.module,shortdesc:base.module_documents_hr_payroll
+msgid "Documents - Payroll"
+msgstr "اسناد - حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_declaration_mixin__documents_count
+msgid "Documents Count"
+msgstr "تعداد اسناد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_employee
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid ""
+"Employee's private or work email must be set to send them their payslips:\n"
+"%s"
+msgstr ""
+"برای ارسال فیش حقوقی، ایمیل شخصی یا کاری کارمند باید تنظیم شود:\n"
+"%s"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid ""
+"Employee's private or work email must be set to use \"Send By Email\" "
+"function:\n"
+"%s"
+msgstr ""
+"برای استفاده از قابلیت «ارسال با ایمیل»، ایمیل شخصی یا کاری کارمند باید "
+"تنظیم شود:\n"
+"%s"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.payroll_overwrite_employee_declaration_view_form
+msgid "File Name"
+msgstr "نام فایل"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payroll_employee_declaration.py:0
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.payroll_overwrite_employee_declaration_view_form
+msgid "File(s) already exist"
+msgstr "فایل(ها) از قبل وجود دارند"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,help:documents_hr_payroll.field_res_company__documents_hr_payroll_group_id
+#: model:ir.model.fields,help:documents_hr_payroll.field_res_config_settings__documents_hr_payroll_group_id
+msgid ""
+"Group given editor access on the Employees and Payroll folders created from "
+"now on. Changing it does not affect the existing folders."
+msgstr ""
+"گروهی که دسترسی ویرایش پوشه‌های «کارکنان» و «حقوق و دستمزد» ایجادشده از این "
+"پس به آن داده می‌شود. تغییر آن روی پوشه‌های موجود تأثیری ندارد."
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_employee__hr_employee_payroll_folder_id
+msgid "HR Employee Payroll Folder"
+msgstr "پوشه حقوق و دستمزد کارمند"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_documents_document__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_employee__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_declaration_mixin__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_run__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_company__id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/documents_document.py:0
+msgid "Impossible to delete an employee \"Payroll\" folder"
+msgstr "حذف پوشه «حقوق و دستمزد» کارمند امکان‌پذیر نیست"
+
+#. module: documents_hr_payroll
+#: model:hr.payroll.warning,description:documents_hr_payroll.hr_payroll_warning_employee_without_contact
+msgid "It will not be possible to send payslips to the employee"
+msgstr "امکان ارسال فیش حقوقی برای کارمند وجود نخواهد داشت"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__write_uid
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__write_uid
+msgid "Last Updated by"
+msgstr "آخرین تغییر توسط"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__write_date
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_payroll_overwrite_employee_declaration__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: documents_hr_payroll
+#: model:hr.payroll.warning,name:documents_hr_payroll.hr_payroll_warning_employee_without_contact
+msgid "Missing Contact Information"
+msgstr "اطلاعات تماس ناقص است"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payroll_overwrite_employee_declaration.py:0
+msgid "Overwrite confirmed. Files will be posted shortly."
+msgstr "بازنویسی تأیید شد. فایل‌ها به‌زودی ثبت خواهند شد."
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payroll_employee_declaration.py:0
+msgid "PDFs will be posted in Documents shortly"
+msgstr "فایل‌های PDF به‌زودی در اسناد ثبت خواهند شد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payslip_run
+msgid "Pay Run"
+msgstr "دوره پرداخت"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr "فیش پرداخت"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+msgid "Payroll"
+msgstr "حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/res_company.py:0
+msgid "Payroll (%(company_name)s)"
+msgstr "حقوق و دستمزد (%(company_name)s)"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.res_config_settings_view_form
+msgid "Payroll Access Group"
+msgstr "گروه دسترسی حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payroll_declaration_mixin
+msgid "Payroll Declaration Mixin"
+msgstr "Mixin اظهارنامه حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_company__documents_hr_payroll_group_id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_config_settings__documents_hr_payroll_group_id
+msgid "Payroll Documents Default Group"
+msgstr "گروه پیش‌فرض اسناد حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payroll_employee_declaration
+msgid "Payroll Employee Declaration"
+msgstr "اظهارنامه حقوق و دستمزد کارمند"
+
+#. module: documents_hr_payroll
+#: model:mail.template,name:documents_hr_payroll.mail_template_new_declaration
+msgid "Payroll: New Declaration"
+msgstr "حقوق و دستمزد: اظهارنامه جدید"
+
+#. module: documents_hr_payroll
+#: model:mail.template,name:documents_hr_payroll.mail_template_new_payslip
+msgid "Payroll: New Payslip Document"
+msgstr "حقوق و دستمزد: سند فیش حقوقی جدید"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "Payslip"
+msgstr "فیش حقوقی"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "Payslip %(date_from)s - %(date_to)s"
+msgstr "فیش حقوقی %(date_from)s - %(date_to)s"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__payslip_ids
+msgid "Payslips"
+msgstr "فیش‌های حقوقی"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__pdf_to_post
+msgid "Pdf To Post"
+msgstr "PDF برای ثبت"
+
+#. module: documents_hr_payroll
+#. odoo-javascript
+#: code:addons/documents_hr_payroll/static/src/backend_components/cog_menu/hr_payroll_post_pdfs_cog_menu.xml:0
+msgid "Post PDFs"
+msgstr "ثبت PDFها"
+
+#. module: documents_hr_payroll
+#. odoo-javascript
+#: code:addons/documents_hr_payroll/static/src/views/employee_declaration_list/documents_hr_payroll_employee_declaration_list_controller.xml:0
+msgid "Post Reports ("
+msgstr "ثبت گزارش‌ها ("
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields.selection,name:documents_hr_payroll.selection__hr_payroll_employee_declaration__state__pdf_posted
+msgid "Posted PDF"
+msgstr "PDF ثبت‌شده"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.hr_payslip_send_mail_view_form
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields.selection,name:documents_hr_payroll.selection__hr_payroll_employee_declaration__state__pdf_to_post
+msgid "Queued PDF posting"
+msgstr "ثبت PDF در صف قرار گرفت"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip_send_mail__employee_ids
+msgid "Recipients"
+msgstr "گیرندگان"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payslip__document_count
+msgid "Related Document Count"
+msgstr "تعداد اسناد مرتبط"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+msgid "Resend All Employee's Payslips"
+msgstr "ارسال مجدد همه فیش‌های حقوقی کارمند"
+
+#. module: documents_hr_payroll
+#: model:ir.actions.server,name:documents_hr_payroll.ir_actions_server_send_payslip_by_employee_by_email
+msgid "Resend All Payslips"
+msgstr "ارسال مجدد همه فیش‌های حقوقی"
+
+#. module: documents_hr_payroll
+#: model:ir.actions.server,name:documents_hr_payroll.ir_actions_server_send_payslip_by_email
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.view_hr_payslip_form_inherit_documents
+msgid "Send By Email"
+msgstr "ارسال با ایمیل"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "Send Email"
+msgstr "ارسال ایمیل"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "Send Payslip By Email"
+msgstr "ارسال فیش حقوقی با ایمیل"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.hr_payslip_send_mail_view_form
+msgid "Send Payslips"
+msgstr "ارسال فیش‌های حقوقی"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payslip_send_mail
+msgid "Send payslips to Employee by email"
+msgstr "ارسال فیش‌های حقوقی به کارمند از طریق ایمیل"
+
+#. module: documents_hr_payroll
+#: model:mail.template,description:documents_hr_payroll.mail_template_new_declaration
+msgid "Sent to employee to notify them about their new declaration file"
+msgstr "برای اطلاع‌رسانی به کارمند درباره‌ی فایل اظهارنامه جدیدش ارسال می‌شود"
+
+#. module: documents_hr_payroll
+#: model:mail.template,description:documents_hr_payroll.mail_template_new_payslip
+msgid "Sent to employee to notify them about their new payslip"
+msgstr "برای اطلاع‌رسانی درباره فیش حقوقی جدید به کارمند ارسال می‌شود"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "Some payslips could not be resend as they do not have related document"
+msgstr "ارسال مجدد برخی فیش‌های حقوقی ممکن نشد، زیرا سند مرتبطی ندارند"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__state
+msgid "State"
+msgstr "استان"
+
+#. module: documents_hr_payroll
+#: model:ir.module.module,summary:base.module_documents_hr_payroll
+msgid "Store employee payslips in the Document app"
+msgstr "ذخیره‌ی فیش‌های حقوقی کارمندان در برنامه اسناد"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+msgid ""
+"The employee's private or work email must be set to send them their payslips."
+msgstr "برای ارسال فیش حقوقی، ایمیل شخصی یا کاری کارمند باید تنظیم شود."
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.payroll_overwrite_employee_declaration_view_form
+msgid "The following file(s) already exist. Do you want to overwrite them?"
+msgstr "فایل(های) زیر از قبل وجود دارند. آیا می‌خواهید آن‌ها را بازنویسی کنید؟"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/wizard/payslip_send_mail.py:0
+msgid "The payslip has been sent to the employee by email."
+msgstr "فیش حقوقی از طریق ایمیل برای کارمند ارسال شد."
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+msgid "There is no valid payslip to send to the employee."
+msgstr "فیش حقوقی معتبری برای ارسال به کارمند وجود ندارد."
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.hr_payslip_send_mail_view_form
+msgid "Write your custom message here..."
+msgstr "پیام سفارشی خود را اینجا بنویسید..."
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_employee.py:0
+#: code:addons/documents_hr_payroll/models/hr_payslip.py:0
+msgid "You can not send the documents link to the employee."
+msgstr "امکان ارسال لینک اسناد برای کارمند وجود ندارد."
+
+#. module: documents_hr_payroll
+#: model:mail.template,subject:documents_hr_payroll.mail_template_new_declaration
+msgid ""
+"{{ object.employee_id.name }}, a new declaration file is available for you"
+msgstr "{{ object.employee_id.name }}، فایل اظهارنامه جدیدی دارید"
+
+#. module: documents_hr_payroll
+#: model:mail.template,subject:documents_hr_payroll.mail_template_new_payslip
+msgid "{{ object.employee_id.name }}, a new payslip is available for you"
+msgstr "{{ object.employee_id.name }}، فیش حقوقی جدیدی دارید"

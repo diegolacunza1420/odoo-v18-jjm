@@ -1,0 +1,121 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* spreadsheet_dashboard_hr_appraisal
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-28 17:57+0000\n"
+"PO-Revision-Date: 2026-12-12 18:46+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"spreadsheet_dashboard_hr_appraisal/fa/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Language: fa\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Age"
+msgstr "سن"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Age Levels"
+msgstr "رده‌های سنی"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_sample_dashboard.json:0
+msgid "Appraisal Final Rating"
+msgstr "امتیاز نهایی ارزیابی"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Birthday"
+msgstr "تاریخ تولد"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Date"
+msgstr "تاریخ"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Department"
+msgstr "دپارتمان"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_sample_dashboard.json:0
+msgid "Departments"
+msgstr "دپارتمان‌ها"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_hr_appraisal.spreadsheet_dashboard_employee
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_sample_dashboard.json:0
+msgid "Employee Pyramid"
+msgstr "هرم کارکنان"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_sample_dashboard.json:0
+msgid "FTE"
+msgstr "معادل نیروی تمام‌وقت"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Name"
+msgstr "نام"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_sample_dashboard.json:0
+msgid "Open Appraisals"
+msgstr "ارزیابی‌های باز"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+msgid "Sex"
+msgstr "جنسیت"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_hr_appraisal
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_hr_appraisal
+msgid "Spreadsheet"
+msgstr "صفحه گسترده"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_hr_appraisal
+msgid "Spreadsheet dashboard for Employee"
+msgstr "داشبورد صفحه گسترده برای کارمندان"
+
+#. module: spreadsheet_dashboard_hr_appraisal
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_appraisal/data/files/employee_sample_dashboard.json:0
+msgid "Turnover Rate"
+msgstr "نرخ ترک خدمت"

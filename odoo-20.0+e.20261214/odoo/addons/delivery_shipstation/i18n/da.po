@@ -1,0 +1,728 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* delivery_shipstation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-07 17:46+0000\n"
+"PO-Revision-Date: 2026-12-07 14:18+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"delivery_shipstation/da/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: da\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__4x6
+msgid "4x6"
+msgstr "4x6"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> In <b>Test Environment</b>, your shippings are automatically <b>archived</b> after the label creation. <br/>\n"
+"                        Please note that charges can still occur for label creations and some shipping carriers may automatically validate the shipment when printing labels."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> I <b>Testmiljø</b>, bliver dine "
+"forsendelser automatisk <b>arkiveret</b> efter oprettelse af etiketten. <br/>"
+"\n"
+"                        Bemærk, at der stadig kan opstå gebyrer for "
+"oprettelse af etiketter, og at nogle fragtfirmaer automatisk validerer "
+"forsendelsen, når etiketterne udskrives."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__adult_signature
+msgid "Adult Signature"
+msgstr "Underskrift af voksen"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__age_verification_16_plus
+msgid "Age Verification 16+"
+msgstr "Aldersverifikation 16+"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Automatically cancelling ShipStation shipment as the carrier is not in "
+"Production Mode."
+msgstr ""
+"Annullerer automatisk ShipStation-forsendelsen, da fragtfirmaet ikke er i "
+"produktionstilstand."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "Available layouts (sizes) in which shipping labels can be downloaded."
+msgstr ""
+"Tilgængelige layouts (størrelser), som forsendelsesetiketter kan downloades "
+"i."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__package_carrier_type
+msgid "Carrier"
+msgstr "Fragtfirma"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__carrier
+msgid "Carrier-Provided Insurance"
+msgstr "Forsikring fra fragtfirmaet"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Carriers"
+msgstr "Fragtfirmaer"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Copy the Production Key"
+msgstr "Kopiér Production Key"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Cost: %(price).2f %(currency)s"
+msgstr "Pris: %(price).2f %(currency)s"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Create a ShipStation Account"
+msgstr "Opret en ShipStation-konto"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Create one delivery method for each carrier and service you want to enable "
+"for ShipStation."
+msgstr ""
+"Opret én leveringsmetode for hvert fragtfirma og hver service, du vil "
+"aktivere for ShipStation."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "DOM"
+msgstr "DOM"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "Default package type for ShipStation"
+msgstr "Standardpakketype for ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Define a default package."
+msgstr "Angiv en standardpakke."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__delivery
+msgid "Delivery"
+msgstr "Levering"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_delivery_carrier
+msgid "Delivery Method"
+msgstr "Leveringsmetode"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Discard"
+msgstr "Kassér"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__display_name
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enable Carriers in ShipStation"
+msgstr "Aktivér fragtfirmaer i ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Enabling Carriers in ShipStation"
+msgstr "Aktivering af fragtfirmaer i ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__third_party
+msgid "External Insurance"
+msgstr "Ekstern forsikring"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to create the return label!"
+msgstr "Returetiketten kunne ikke oprettes!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Failed to fetch ShipStation Carriers, Please try again later."
+msgstr "Kunne ikke hente fragtfirmaer fra ShipStation. Prøv igen senere."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Failed to save."
+msgstr "Kunne ikke gemme."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Generate a V2 API Key"
+msgstr "Generér en V2 API-nøgle"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Go to"
+msgstr "Gå til"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__id
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__id
+msgid "ID"
+msgstr "ID"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "INTL"
+msgstr "INTL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"In your ShipStation account, go to <b>Settings &gt; Account &gt; Shipping "
+"&gt; Carriers</b> and use the On/Off toggle on the carrier list to enable "
+"the ones you need.<br/>"
+msgstr ""
+"Gå til <b>Settings &gt; Account &gt; Shipping &gt; Carriers</b> i din "
+"ShipStation-konto, og brug til/fra-knappen på listen over fragtfirmaer for "
+"at aktivere dem, du har brug for.<br/>"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "Indicates a preferred insurance provider for your shipment."
+msgstr "Angiver en foretrukken forsikringsudbyder for din forsendelse."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid ""
+"Indicates the type of delivery confirmation you want for your shipment. The "
+"available options depend on the carrier and service you choose."
+msgstr ""
+"Angiver, hvilken type leveringsbekræftelse du ønsker for din forsendelse. De "
+"tilgængelige muligheder afhænger af det valgte fragtfirma og den valgte "
+"service."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Length, Width, and Height is necessary for a ShipStation Package."
+msgstr "Længde, bredde og højde er påkrævet for en ShipStation-pakke."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_layout__letter
+msgid "Letter"
+msgstr "Letter"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Multi-Package"
+msgstr "Flere pakker"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"No carrier is set on \"%(delivery_method)s\". To use ShipStation, you'll "
+"need to sync your carriers with your account."
+msgstr ""
+"Der er ikke angivet noget fragtfirma på \"%(delivery_method)s\". For at "
+"bruge ShipStation skal du synkronisere dine fragtfirmaer med din konto."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "No label reference found on the picking. Unable to cancel shipment."
+msgstr ""
+"Der blev ikke fundet nogen etiketreference på plukningen. Forsendelsen kan "
+"ikke annulleres."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"No label reference found on the picking. Unable to create return shipment."
+msgstr ""
+"Der blev ikke fundet nogen etiketreference på plukningen. Returforsendelsen "
+"kan ikke oprettes."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once generated, copy the <b>Production Key</b>, as it is required on the "
+"delivery method configuration in Odoo.<br/>"
+msgstr ""
+"Når den er genereret, skal du kopiere <b>Production Key</b>, da den skal "
+"bruges i konfigurationen af leveringsmetoden i Odoo.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Once your account is created, go to <b>Settings &gt; Account &gt; API "
+"Settings</b>, select the <b>V2 API</b> and click <b>Generate API "
+"Key</b>.<br/>"
+msgstr ""
+"Når din konto er oprettet, skal du gå til <b>Settings &gt; Account &gt; API "
+"Settings</b>, vælg <b>V2 API</b> og klik på <b>Generate API Key</b>.<br/>"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "Only system administrators can sync ShipStation carriers."
+msgstr ""
+"Kun systemadministratorer kan synkronisere fragtfirmaer fra ShipStation."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_insurance_provider__parcelguard
+msgid "ParcelGuard"
+msgstr "ParcelGuard"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Partner information is required to get rate."
+msgstr "Partneroplysninger er påkrævet for at hente en pris."
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Paste the Production Key copied from your ShipStation account, making sure "
+"you are using the V2 API."
+msgstr ""
+"Indsæt den Production Key, du har kopieret fra din ShipStation-konto, og "
+"sørg for, at du bruger V2 API."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Please select a service"
+msgstr "Vælg en service"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid ""
+"Possible file formats in which shipping labels can be downloaded. We "
+"recommend PDF format because it is supported by all carriers."
+msgstr ""
+"Mulige filformater, som forsendelsesetiketter kan downloades i. Vi anbefaler "
+"PDF-formatet, da det understøttes af alle fragtfirmaer."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__delivery_type
+msgid "Provider"
+msgstr "Udbyder"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_additional_handling
+msgid "Requires Additional Handling"
+msgstr "Kræver ekstra håndtering"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Return label generation is only supported for domestic shipments. Skipping."
+msgstr ""
+"Oprettelse af returetiketter understøttes kun for indenlandske forsendelser. "
+"Springer over."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Return shipment(s) created into ShipStation:"
+msgstr "Returforsendelse(r) oprettet i ShipStation:"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Returns"
+msgstr "Returneringer"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Sale Order is required to get rate."
+msgstr "En salgsordre er nødvendig for at få satsen."
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Save"
+msgstr "Gem"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Saved"
+msgstr "Gemt"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Carrier"
+msgstr "Vælg fragtfirma"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "Select Service"
+msgstr "Vælg service"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Select a Carrier and Service"
+msgstr "Vælg et fragtfirma og en service"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.xml:0
+msgid "Select a carrier to view services"
+msgstr "Vælg et fragtfirma for at se services"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Select the carrier and service using the sync button <i class=\"oi\" data-"
+"icon=\"refresh\"/>.<br/>"
+msgstr ""
+"Vælg fragtfirma og service med synkroniseringsknappen <i class=\"oi\" data-"
+"icon=\"refresh\"/>.<br/>"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Set up in Odoo"
+msgstr "Opsætning i Odoo"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid ""
+"Set up your additional ShipStation preferences: label format and layout, "
+"confirmation type, and insurance provider. When selecting an insurance "
+"provider, make sure an <b>Insurance Percentage</b> is set."
+msgstr ""
+"Konfigurer dine øvrige ShipStation-præferencer: etiketformat og -layout, "
+"bekræftelsestype og forsikringsudbyder. Når du vælger en forsikringsudbyder, "
+"skal du sørge for, at en <b>forsikringsprocent</b> er angivet."
+
+#. module: delivery_shipstation
+#: model:delivery.carrier,name:delivery_shipstation.delivery_carrier_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__delivery_type__shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__stock_package_type__package_carrier_type__shipstation
+#: model:product.template,name:delivery_shipstation.product_product_delivery_shipstation_product_template
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation"
+msgstr "ShipStation"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation API Key"
+msgstr "ShipStation API-nøgle"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_package_type__shipstation_carrier_code
+msgid "ShipStation Carrier Code"
+msgstr "ShipStation-fragtfirmakode"
+
+#. module: delivery_shipstation
+#. odoo-javascript
+#: code:addons/delivery_shipstation/static/src/components/shipstation_selection_dialog.js:0
+msgid "ShipStation Carrier Selector"
+msgstr "Vælger af ShipStation-fragtfirma"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Configuration"
+msgstr "ShipStation-konfiguration"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_confirmation_type
+msgid "ShipStation Confirmation"
+msgstr "ShipStation-bekræftelse"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_default_package_type_id
+msgid "ShipStation Default Package"
+msgstr "ShipStation-standardpakke"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Error: %(message)s"
+msgstr "ShipStation-fejl: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation Error: The following products don't have weights set: "
+"%(product_names)s"
+msgstr ""
+"ShipStation-fejl: Følgende produkter har ingen vægt angivet: %(product_names)"
+"s"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_insurance_provider
+msgid "ShipStation Insurance Provider"
+msgstr "ShipStation-forsikringsudbyder"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_file_type
+msgid "ShipStation Label Format"
+msgstr "ShipStation-etiketformat"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_label_layout
+msgid "ShipStation Label Layout"
+msgstr "ShipStation-etiketlayout"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_stock_picking__shipstation_label_ref
+msgid "ShipStation Label Reference"
+msgstr "ShipStation-etiketreference"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+msgid "ShipStation Service Code"
+msgstr "ShipStation-servicekode"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid "ShipStation Service Name"
+msgstr "ShipStation-servicenavn"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "ShipStation Set Up"
+msgstr "Opsætning af ShipStation"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid "ShipStation V2 API Production Token"
+msgstr "ShipStation V2 API-produktionstoken"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation Warning: %(message)s"
+msgstr "ShipStation-advarsel: %(message)s"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "ShipStation order(s) not found to cancel shipment!"
+msgstr ""
+"Der blev ikke fundet nogen ShipStation-ordre(r) at annullere forsendelsen "
+"for!"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"ShipStation refused the API key. Make sure it is an active V2 production "
+"key: V1 keys are not supported."
+msgstr ""
+"ShipStation afviste API-nøglen. Sørg for, at det er en aktiv V2-"
+"produktionsnøgle: V1-nøgler understøttes ikke."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unexpected error (HTTP %(status_code)s)."
+msgstr "ShipStation returnerede en uventet fejl (HTTP %(status_code)s)."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned an unreadable response."
+msgstr "ShipStation returnerede et svar, der ikke kan læses."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "ShipStation returned no rates for this shipment."
+msgstr "ShipStation returnerede ingen priser for denne forsendelse."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Shipment created into ShipStation:"
+msgstr "Forsendelse oprettet i ShipStation:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__signature
+msgid "Signature"
+msgstr "Signatur"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_package_type
+msgid "Stock package type"
+msgstr "Lagerpakketype"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_multipackage
+msgid "Support Multi-Package"
+msgstr "Understøt flere pakker"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,field_description:delivery_shipstation.field_delivery_carrier__shipstation_supports_returns
+msgid "Support Returns"
+msgstr "Understøt returneringer"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "Sync Carriers/Services from ShipStation"
+msgstr "Synkronisér fragtfirmaer/services fra ShipStation"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"The 'Letter' layout is only compatible with the PDF format. Please choose a "
+"different combination."
+msgstr ""
+"Layoutet 'Letter' er kun kompatibelt med PDF-formatet. Vælg en anden "
+"kombination."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"The carrier does not support multi-package shipments. The packages were "
+"split into %(count)s separate shipments."
+msgstr ""
+"Fragtfirmaet understøtter ikke forsendelser med flere pakker. Pakkerne blev "
+"opdelt i %(count)s separate forsendelser."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_carrier_code
+msgid ""
+"The carrier on ShipStation used by this carrier. The service code belongs to"
+" it."
+msgstr ""
+"Fragtfirmaet i ShipStation, som bruges af denne leveringsmetode. "
+"Servicekoden hører til det."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_code
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_service_name
+msgid ""
+"The service that will be used for this carrier. This is set when you select "
+"a carrier from the wizard."
+msgstr ""
+"Ydelsen, der bliver brugt til dette transportfirma. Den angives, når du "
+"vælger et transportfirma i assistenten."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"There was an error in your ShipStation request. (Reference ID: "
+"%(request_id)s)"
+msgstr ""
+"Der opstod en fejl i din ShipStation-anmodning. (Reference-id: %(request_id)"
+"s)"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid "This action requires a ShipStation carrier."
+msgstr "Denne handling kræver et ShipStation-fragtfirma."
+
+#. module: delivery_shipstation
+#: model:ir.model.fields,help:delivery_shipstation.field_delivery_carrier__shipstation_production_api_key
+msgid ""
+"To integrate, generate a Production V2 API Key within your ShipStation "
+"dashboard. Note: V1 keys are not supported for this implementation."
+msgstr ""
+"Generér en Production V2 API Key i dit ShipStation-dashboard for at "
+"integrere. Bemærk: V1-nøgler understøttes ikke i denne implementering."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Top up your ShipStation account in your ShipStation portal to continue "
+"creating labels."
+msgstr ""
+"Fyld din ShipStation-konto op i ShipStation-portalen for at fortsætte med at "
+"oprette etiketter."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid "Tracking Numbers:"
+msgstr "Sporingsnumre:"
+
+#. module: delivery_shipstation
+#: model:ir.model,name:delivery_shipstation.model_stock_picking
+msgid "Transfer"
+msgstr "Overførsel"
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/shipstation_request.py:0
+msgid ""
+"Unable to cancel for an unknown reason. Please try again or investigate in "
+"your ShipStation portal."
+msgstr ""
+"Kunne ikke annullere af en ukendt årsag. Prøv igen, eller undersøg sagen i "
+"din ShipStation-portal."
+
+#. module: delivery_shipstation
+#. odoo-python
+#: code:addons/delivery_shipstation/models/delivery_carrier.py:0
+msgid ""
+"Unable to cancel the following tracking number(s) %(tracking_numbers)s due "
+"to warnings below:"
+msgstr ""
+"Kunne ikke annullere følgende sporingsnummer/-numre %(tracking_numbers)s på "
+"grund af nedenstående advarsler:"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_confirmation_type__verbal_confirmation
+msgid "Verbal Confirmation"
+msgstr "Mundtlig bekræftelse"
+
+#. module: delivery_shipstation
+#: model:ir.model.fields.selection,name:delivery_shipstation.selection__delivery_carrier__shipstation_label_file_type__zpl
+msgid "ZPL"
+msgstr "ZPL"
+
+#. module: delivery_shipstation
+#: model_terms:ir.ui.view,arch_db:delivery_shipstation.view_delivery_carrier_form
+msgid "to create an account.<br/>"
+msgstr "for at oprette en konto.<br/>"

@@ -1,0 +1,210 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mrp_subcontracting_purchase
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-18 17:39+0000\n"
+"PO-Revision-Date: 2026-12-12 15:22+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"mrp_subcontracting_purchase/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.module.module,description:base.module_mrp_subcontracting_purchase
+msgid ""
+"\n"
+"This bridge module adds some smart buttons between Purchase and "
+"Subcontracting\n"
+msgstr ""
+"\n"
+"این ماژول رابط، چند دکمه هوشمند بین خرید و پیمانکاری اضافه می‌کند\n"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/mrp_production.py:0
+msgid "%(name)s - Subcontracting"
+msgstr "%(name)s - پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_move.py:0
+msgid "%(value)s for %(quantity)s %(unit)s from %(production)s"
+msgstr "%(value)s به مقدار %(quantity)s %(unit)s از %(production)s"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_rule.py:0
+msgid "+ %d days"
+msgstr "+ %d روز"
+
+#. module: mrp_subcontracting_purchase
+#: model_terms:ir.ui.view,arch_db:mrp_subcontracting_purchase.purchase_order_form_mrp_subcontracting_purchase
+msgid "<span class=\"o_stat_text\">Resupply</span>"
+msgstr "<span class=\"o_stat_text\">تأمین مجدد</span>"
+
+#. module: mrp_subcontracting_purchase
+#: model_terms:ir.ui.view,arch_db:mrp_subcontracting_purchase.stock_picking_form_mrp_subcontracting
+msgid "<span class=\"o_stat_text\">Source PO</span>"
+msgstr "<span class=\"o_stat_text\">سفارش خرید مبدأ</span>"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_report_mrp_report_bom_structure
+msgid "BOM Overview Report"
+msgstr "گزارش نمای کلی صورت مواد اولیه"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_purchase_order__subcontracting_resupply_picking_count
+msgid "Count of Subcontracting Resupply"
+msgstr "تعداد تأمین مجدد پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,help:mrp_subcontracting_purchase.field_purchase_order__subcontracting_resupply_picking_count
+msgid "Count of Subcontracting Resupply for component"
+msgstr "تعداد تأمین مجدد اجزای پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_rule.py:0
+msgid "Days to Supply Components"
+msgstr "تعداد روز تا تأمین اجزا"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_account_move__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_product_product__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_report_mrp_report_bom_structure__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_report_mrp_report_mo_overview__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_move__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_rule__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_account_move__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_account_move_line__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_mrp_production__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_product_product__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_purchase_order__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_report_mrp_report_bom_structure__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_report_mrp_report_mo_overview__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_move__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_picking__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_rule__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_account_move
+msgid "Journal Entry"
+msgstr "سند حسابداری"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_account_move_line
+msgid "Journal Item"
+msgstr "آیتم دفتر روزنامه"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,help:mrp_subcontracting_purchase.field_mrp_production__subcontract_extra_move_id
+msgid ""
+"Journal entry neutralising the subcontractor bill's stock valuation, so the "
+"finished move keeps the full cost while the bill is not counted twice."
+msgstr ""
+"سند حسابداری که ارزش‌گذاری موجودی صورتحساب پیمانکار را خنثی می‌کند تا جابه‌جایی "
+"محصول نهایی بهای تمام‌شده کامل را حفظ کند و صورتحساب دو بار محاسبه نشود."
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_report_mrp_report_mo_overview
+msgid "MO Overview Report"
+msgstr "گزارش نمای کلی سفارش تولید"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_rule.py:0
+msgid "Manufacturing Lead Time"
+msgstr "زمان انتظار تولید"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "سفارش تولید"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_stock_picking__subcontracting_source_purchase_count
+msgid "Number of subcontracting PO Source"
+msgstr "تعداد سفارش‌های خرید مبدأ پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,help:mrp_subcontracting_purchase.field_stock_picking__subcontracting_source_purchase_count
+msgid "Number of subcontracting Purchase Order Source"
+msgstr "تعداد سفارش‌های خرید مبدأ پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_product_product
+msgid "Product Variant"
+msgstr "گونه محصول"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_rule.py:0
+msgid "Production Start Date"
+msgstr "تاریخ شروع تولید"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_purchase_order
+msgid "Purchase Order"
+msgstr "سفارش خرید"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_purchase
+msgid "Purchase and Subcontracting Management"
+msgstr "مدیریت خرید و پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_rule.py:0
+msgid "Receipt Date"
+msgstr "تاریخ رسید"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_picking.py:0
+msgid "Source PO of %s"
+msgstr "سفارش خرید مبدأ %s"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_stock_move
+msgid "Stock Move"
+msgstr "انتقال موجودی"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_stock_rule
+msgid "Stock Rule"
+msgstr "قانون موجودی انبار"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model.fields,field_description:mrp_subcontracting_purchase.field_mrp_production__subcontract_extra_move_id
+msgid "Subcontracting Cost Entry"
+msgstr "سند هزینه پیمانکاری"
+
+#. module: mrp_subcontracting_purchase
+#: model:ir.model,name:mrp_subcontracting_purchase.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: mrp_subcontracting_purchase
+#. odoo-python
+#: code:addons/mrp_subcontracting_purchase/models/stock_rule.py:0
+msgid "Vendor Lead Time"
+msgstr "زمان انتظار فروشنده"

@@ -1,0 +1,70 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_lb_hr_payroll_account
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 18:17+0000\n"
+"PO-Revision-Date: 2026-11-23 09:34+0000\n"
+"Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
+"Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
+"l10n_lb_hr_payroll_account/fr/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Language: fr\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: l10n_lb_hr_payroll_account
+#: model:ir.module.module,description:base.module_l10n_lb_hr_payroll_account
+msgid ""
+"\n"
+"Accounting Data for Lebanon Payroll Rules\n"
+"=========================================\n"
+"Salary journal and default accounts of the Lebanese chart of accounts: wages (631200), bonuses (631101),\n"
+"personnel transportation (631910), schooling (631950), end-of-service indemnity paid by the employer (631990),\n"
+"NSSF expenses and contributions (635100), end-of-service indemnity difference (635500), income tax on salaries\n"
+"borne by the employer (641000), due to personnel (421101), personnel receivable (428001) for the advances and\n"
+"loans, NSSF payables for the family allowances (431101), the sickness and maternity (431102) and the\n"
+"end-of-service indemnity (431103), taxes due on salaries (441101), miscellaneous payables (461901) for the other\n"
+"deductions.\n"
+msgstr ""
+"\n"
+"Données comptables pour les règles salariales du Liban\n"
+"=========================================\n"
+"Journal de paie et comptes par défaut du plan comptable libanais : salaires "
+"(631200), primes (631101),\n"
+"transport du personnel (631910), frais de scolarité (631950), indemnité de "
+"fin de service versée par l'employeur (631990),\n"
+"charges et cotisations à la CNSS (635100), différence d'indemnité de fin de "
+"service (635500), impôt sur les traitements et salaires\n"
+"à la charge de l'employeur (641000), sommes dues au personnel (421101), "
+"créances sur le personnel (428001) pour les avances et\n"
+"prêts, dettes envers la CNSS au titre des allocations familiales (431101), "
+"de la maladie et de la maternité (431102) et de\n"
+"l'indemnité de fin de service (431103), impôts dus sur les salaires (441101)"
+", dettes diverses (461901) pour les autres\n"
+"retenues.\n"
+
+#. module: l10n_lb_hr_payroll_account
+#: model:ir.model,name:l10n_lb_hr_payroll_account.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Modèle de plan comptable"
+
+#. module: l10n_lb_hr_payroll_account
+#: model:ir.model.fields,field_description:l10n_lb_hr_payroll_account.field_account_chart_template__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: l10n_lb_hr_payroll_account
+#: model:ir.model.fields,field_description:l10n_lb_hr_payroll_account.field_account_chart_template__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_lb_hr_payroll_account
+#: model:ir.module.module,shortdesc:base.module_l10n_lb_hr_payroll_account
+msgid "Lebanon - Payroll with Accounting"
+msgstr "Liban - Paie avec comptabilité"

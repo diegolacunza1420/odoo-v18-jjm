@@ -1,0 +1,438 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ai_product
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~19.3+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:47+0000\n"
+"PO-Revision-Date: 2026-12-12 17:36+0000\n"
+"Last-Translator: mohammad saeedian <saeedian.moh@gmail.com>\n"
+"Language-Team: Persian <https://translate.odoo.com/projects/odoo-20/"
+"ai_product/fa/>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "# Product Description Generator"
+msgstr "# تولیدکننده توضیحات محصول"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "## Execution"
+msgstr "## اجرا"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "## Guidelines:"
+msgstr "## دستورالعمل‌ها:"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "## Input Information:"
+msgstr "## اطلاعات ورودی:"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "## Output Format:"
+msgstr "## قالب خروجی:"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "## Variant Attributes (if any):"
+msgstr "## مشخصه‌های گونه (در صورت وجود):"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "## Your Task:"
+msgstr "## وظیفه شما:"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"**Existing Description Sale** (if any): <span data-ai-"
+"field=\"description_sale\">description_sale</span>"
+msgstr ""
+"**توضیحات فروش فعلی** (در صورت وجود): <span data-ai-"
+"field=\"description_sale\">description_sale</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+msgid ""
+"**Existing Description Sale** (if available): <span data-ai-"
+"field=\"description_sale\">description_sale</span>"
+msgstr ""
+"**توضیحات فروش فعلی** (در صورت موجود بودن): <span data-ai-"
+"field=\"description_sale\">description_sale</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"**Existing Description** (if any): <span data-ai-"
+"field=\"description\">description</span>"
+msgstr ""
+"**توضیحات فعلی** (در صورت وجود): <span data-ai-field=\"description\">"
+"description</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+msgid ""
+"**Existing Description** (if available): <span data-ai-"
+"field=\"description\">description</span>"
+msgstr ""
+"**توضیحات فعلی** (در صورت موجود بودن): <span data-ai-field=\"description\">"
+"description</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"**Product Image** (if any): <span data-ai-field=\"image_1024\">image_1024</"
+"span>"
+msgstr ""
+"**تصویر محصول** (در صورت وجود): <span data-ai-field=\"image_1024\">"
+"image_1024</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+msgid ""
+"**Product Image** (if available): <span data-ai-"
+"field=\"image_1024\">image_1024</span>"
+msgstr ""
+"**تصویر محصول** (در صورت موجود بودن): <span data-ai-field=\"image_1024\">"
+"image_1024</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "**Product Name**: <span data-ai-field=\"name\">name</span>"
+msgstr "**نام محصول**: <span data-ai-field=\"name\">name</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "**Product Type/Category**: <span data-ai-field=\"type\">type</span>"
+msgstr "**نوع/دسته‌بندی محصول**: <span data-ai-field=\"type\">type</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_enhance_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_enhance_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_enhance_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_enhance_product_variant_image_media_manager
+msgid ""
+"1. If an image is provided (<span data-ai-field=\"image_1024\">image_1024</"
+"span>):\n"
+"    - Ask the user what changes they would like to make. \n"
+"    - Provide a few concise example options inspired by the image (e.g., "
+"lighting, time of day, motion blur, color temperature, background, etc.). \n"
+"    - The response must be **a list of 3 recommended changes**.\n"
+"    - Keep it **very concise and direct**.\n"
+"        \n"
+"2. If no image is provided:\n"
+"    - Ask the user to provide an image.\n"
+"    - Ask them to mention the enhancements they would like.\n"
+"\n"
+"Example (image provided):\n"
+"    What changes would you like to make to this image?\n"
+"    - time of day.\n"
+"    - motion blur amount.\n"
+"    - background style.\n"
+"Example (no image):\n"
+"    Please provide an image and tell me what enhancement you would like to "
+"see in the image."
+msgstr ""
+"1. اگر تصویری ارائه شده است (<span data-ai-field=\"image_1024\">image_1024</"
+"span>):\n"
+"    - از کاربر بپرس چه تغییراتی می‌خواهد اعمال کند. \n"
+"    - چند گزینه نمونه کوتاه با الهام از تصویر پیشنهاد بده (مثلاً نورپردازی، "
+"زمان روز، تاری حرکت، دمای رنگ، پس‌زمینه و غیره). \n"
+"    - پاسخ باید **فهرستی از 3 تغییر پیشنهادی** باشد.\n"
+"    - پاسخ را **بسیار کوتاه و مستقیم** نگه دار.\n"
+"        \n"
+"2. اگر تصویری ارائه نشده است:\n"
+"    - از کاربر بخواه یک تصویر ارائه کند.\n"
+"    - از او بخواه بهبودهایی را که می‌خواهد ذکر کند.\n"
+"\n"
+"مثال (با تصویر):\n"
+"    چه تغییراتی می‌خواهید روی این تصویر اعمال کنید؟\n"
+"    - زمان روز.\n"
+"    - میزان تاری حرکت.\n"
+"    - سبک پس‌زمینه.\n"
+"مثال (بدون تصویر):\n"
+"    لطفاً یک تصویر ارائه کنید و بگویید چه بهبودی می‌خواهید در آن ببینید."
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"<strong>Accurately describes the product</strong> based on what you can see "
+"in the image and the provided information"
+msgstr ""
+"<strong>محصول را به‌دقت توصیف کند</strong> بر اساس آنچه در تصویر می‌بینی و "
+"اطلاعات ارائه‌شده"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"<strong>Highlights key features and benefits</strong> that would matter to "
+"potential customers"
+msgstr ""
+"<strong>ویژگی‌ها و مزایای کلیدی را برجسته کند</strong> که برای مشتریان بالقوه "
+"اهمیت دارند"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "<strong>Includes relevant details</strong> such as:"
+msgstr "<strong>جزئیات مرتبط را شامل شود</strong> مانند:"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "<strong>Maintains a professional yet accessible tone</strong>"
+msgstr "<strong>لحنی حرفه‌ای و در عین حال قابل‌فهم داشته باشد</strong>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"<strong>Uses engaging, persuasive language</strong> appropriate for the "
+"product type"
+msgstr ""
+"<strong>از زبانی جذاب و متقاعدکننده استفاده کند</strong> که متناسب با نوع "
+"محصول باشد"
+
+#. module: ai_product
+#: model:ir.module.module,shortdesc:base.module_ai_product
+#: model:ir.module.module,summary:base.module_ai_product
+msgid "AI Product"
+msgstr "محصول هوشواره"
+
+#. module: ai_product
+#: model:ir.model,name:ai_product.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr "پیکربندی‌های مدل هوشواره (پرامپت پیش‌فرض) برای نگارش متن."
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"Attributes Values: <span data-ai-"
+"field=\"product_template_variant_value_ids.product_attribute_value_id.name\">product_template_variant_value_ids "
+"&gt; product_attribute_value_id &gt; name</span>"
+msgstr ""
+"مقادیر مشخصه‌ها: <span data-ai-"
+"field=\"product_template_variant_value_ids.product_attribute_value_id.name\">"
+"product_template_variant_value_ids &gt; product_attribute_value_id &gt; "
+"name</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"Attributes: <span data-ai-"
+"field=\"product_template_variant_value_ids.attribute_id.name\">product_template_variant_value_ids "
+"&gt; attribute_id &gt; name</span>"
+msgstr ""
+"مشخصه‌ها: <span data-ai-"
+"field=\"product_template_variant_value_ids.attribute_id.name\">"
+"product_template_variant_value_ids &gt; attribute_id &gt; name</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"Avoid making claims that cannot be verified from the image or provided "
+"information"
+msgstr ""
+"از ادعاهایی که از روی تصویر یا اطلاعات ارائه‌شده قابل تأیید نیستند پرهیز کن"
+
+#. module: ai_product
+#: model:ir.model.fields,field_description:ai_product.field_ai_composer__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Ensure the description is scannable with good flow"
+msgstr "مطمئن شو توضیحات به‌راحتی قابل مرور است و روان خوانده می‌شود"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Focus on customer benefits, not just features"
+msgstr "بر مزایای مشتری تمرکز کن، نه فقط بر ویژگی‌ها"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Functional benefits and use cases"
+msgstr "مزایای کاربردی و موارد استفاده"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid "Generate an image for this product:"
+msgstr "برای این محصول یک تصویر تولید کن:"
+
+#. module: ai_product
+#: model:ir.model.fields,field_description:ai_product.field_ai_composer__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"If an old description exists, improve upon it by adding detail, clarity, or "
+"more compelling language"
+msgstr ""
+"اگر توضیحات قدیمی وجود دارد، با افزودن جزئیات، وضوح یا زبانی گیراتر آن را "
+"بهبود بده"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+msgid "Length: 1 paragraph (approximately 50 words)"
+msgstr "طول: 1 پاراگراف (حدود 50 کلمه)"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Length: 2-4 paragraphs (approximately 100-200 words)"
+msgstr "طول: 2 تا 4 پاراگراف (حدود 100 تا 200 کلمه)"
+
+#. module: ai_product
+#. odoo-javascript
+#: code:addons/ai_product/static/src/modules/mail/core/common/message_actions_patch.js:0
+msgid "Main Photo"
+msgstr "تصویر اصلی"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Physical characteristics (size, color, material, design)"
+msgstr "ویژگی‌های فیزیکی (اندازه، رنگ، جنس، طراحی)"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"Provide only the product description text, ready to use on an e-commerce "
+"platform or marketing materials."
+msgstr ""
+"فقط متن توضیحات محصول را ارائه کن، به‌گونه‌ای که برای استفاده در فروشگاه "
+"اینترنتی یا محتوای بازاریابی آماده باشد."
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Quality indicators"
+msgstr "شاخص‌های کیفیت"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Target audience or ideal usage scenarios"
+msgstr "مخاطبان هدف یا سناریوهای استفاده ایده‌آل"
+
+#. module: ai_product
+#. odoo-python
+#: code:addons/ai_product/models/ai_composer.py:0
+msgid "The record linked to this session has not been found."
+msgstr "رکورد مرتبط با این نشست یافت نشد."
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid "Use sensory and descriptive language where appropriate"
+msgstr "در جای مناسب از زبان حسی و توصیفی استفاده کن"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"Use the generated description to update the <span data-ai-"
+"field=\"description_sale\">description_sale</span> field of the record of "
+"the current product unless stated otherwise by the user."
+msgstr ""
+"از توضیحات تولیدشده برای به‌روزرسانی فیلد <span data-ai-"
+"field=\"description_sale\">description_sale</span> در رکورد محصول فعلی "
+"استفاده کن، مگر اینکه کاربر چیز دیگری گفته باشد."
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid "Variant Attributes (if any):"
+msgstr "مشخصه‌های گونه (در صورت وجود):"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_description
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_write_product_variant_description
+msgid ""
+"You are an expert product copywriter tasked with creating compelling, "
+"accurate product descriptions."
+msgstr ""
+"تو یک نویسنده متخصص محتوای محصول هستی و وظیفه داری توضیحاتی جذاب و دقیق برای "
+"محصولات بنویسی."
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid ""
+"product_description: <span data-ai-field=\"description\">description</span>"
+msgstr ""
+"product_description: <span data-ai-field=\"description\">description</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid ""
+"product_description_sale: <span data-ai-"
+"field=\"description_sale\">description_sale</span>"
+msgstr ""
+"product_description_sale: <span data-ai-field=\"description_sale\">"
+"description_sale</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid "product_image: <span data-ai-field=\"image_1024\">image_1024</span>"
+msgstr "product_image: <span data-ai-field=\"image_1024\">image_1024</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid "product_name: <span data-ai-field=\"name\">name</span>"
+msgstr "product_name: <span data-ai-field=\"name\">name</span>"
+
+#. module: ai_product
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_image_media_manager
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_chatter
+#: model_terms:ai.prompt.button,prompt:ai_product.ai_prompt_generate_product_variant_image_media_manager
+msgid "product_type: <span data-ai-field=\"type\">type</span>"
+msgstr "product_type: <span data-ai-field=\"type\">type</span>"

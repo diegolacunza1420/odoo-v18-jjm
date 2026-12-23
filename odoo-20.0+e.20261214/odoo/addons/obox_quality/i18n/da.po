@@ -1,0 +1,79 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* obox_quality
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.4a1+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 17:50+0000\n"
+"PO-Revision-Date: 2026-12-03 10:36+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"obox_quality/da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: obox_quality
+#: model:ir.module.module,description:base.module_obox_quality
+msgid ""
+"\n"
+"Base module for quality checks/points using Obox devices.\n"
+"This module is required for Obox integrations in both Manufacturing\n"
+"and Quality Control apps.\n"
+msgstr ""
+"\n"
+"Basismodul til kvalitetskontroller/-punkter med Obox-enheder.\n"
+"Modulet er påkrævet for Obox-integrationer i både Produktion\n"
+"og Kvalitetskontrol.\n"
+
+#. module: obox_quality
+#: model:ir.model.fields,field_description:obox_quality.field_quality_check__display_name
+#: model:ir.model.fields,field_description:obox_quality.field_quality_point__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: obox_quality
+#: model:ir.model.fields,field_description:obox_quality.field_quality_check__id
+#: model:ir.model.fields,field_description:obox_quality.field_quality_point__id
+msgid "ID"
+msgstr "ID"
+
+#. module: obox_quality
+#: model:ir.model.fields,field_description:obox_quality.field_quality_check__obox_ip
+msgid "Local address"
+msgstr "Lokal adresse"
+
+#. module: obox_quality
+#: model:ir.model.fields,field_description:obox_quality.field_quality_point__obox_device_id
+msgid "Obox Device"
+msgstr "Obox-enhed"
+
+#. module: obox_quality
+#: model:ir.model.fields,field_description:obox_quality.field_quality_check__obox_device_identifier
+msgid "Obox device identifier"
+msgstr "Obox-enheds-ID"
+
+#. module: obox_quality
+#: model:ir.model,name:obox_quality.model_quality_check
+msgid "Quality Check"
+msgstr "Kvalitetskontrol"
+
+#. module: obox_quality
+#: model:ir.model,name:obox_quality.model_quality_point
+msgid "Quality Control Point"
+msgstr "Kvalitetskontrolpunkt"
+
+#. module: obox_quality
+#: model:ir.module.module,shortdesc:base.module_obox_quality
+msgid "Quality Steps & Obox"
+msgstr "Kvalitetstrin og Obox"
+
+#. module: obox_quality
+#: model:ir.module.module,summary:base.module_obox_quality
+msgid "Quality steps and Obox devices"
+msgstr "Kvalitetstrin og Obox-enheder"

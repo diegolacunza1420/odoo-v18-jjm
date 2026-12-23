@@ -1,0 +1,16 @@
+{
+    "payslip_1": {
+        "BASIC": 400000.0,
+        "FESTIVAL_BONUS": 3000000.0,
+        "GROSS": 3400000.0,
+        "SSB_EMP": -6000.0,
+        "SSB_EMPLR": 9000.0,
+        "TAXABLE_SALARY": 3400000.0,
+        "PIT_ANNUAL_INCOME": 7800000.0,
+        "PIT_RELIEFS": 1632000.0,
+        "PIT_ANNUAL_TAXABLE": 6168000.0,
+        "PIT_ANNUAL_TAX": 208400.0,
+        "PAYE": -17367.0,
+        "NET": 3376633.0
+    }
+}

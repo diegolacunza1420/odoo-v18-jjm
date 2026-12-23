@@ -1,0 +1,3935 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * ai
+#
+# "Anastasiia Koroleva (koan)" <koan@odoo.com>, 2025, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 17:48+0000\n"
+"PO-Revision-Date: 2026-12-09 07:33+0000\n"
+"Last-Translator: \"Anastasiia Koroleva (koan)\" <koan@odoo.com>\n"
+"Language-Team: Russian <https://translate.odoo.com/projects/odoo-20/ai/ru/>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_preview_records
+msgid ""
+"\n"
+"            # Prepares preview metadata for records to display as rich cards "
+"in the chat.\n"
+"\n"
+"            ## Call this ONLY when the user wants to see the records "
+"themselves -\n"
+"            e.g., \"show me...\", \"list...\", \"find...\", \"recommend/"
+"suggest...?\", anything in this context, or when\n"
+"            it is useful to preview the search results to let the user "
+"choose among them before taking another action.\n"
+"            Based on the context, you can decide basically when the records "
+"are the answer themselves.\n"
+"\n"
+"            ## Do NOT call it when:\n"
+"            - The records are intermediate data feeding another tool call\n"
+"            (update, create, building arguments).\n"
+"            - The user asked a question that the records merely answer\n"
+"            (counts, yes/no, totals, \"who is...\", \"when is...\"). Reply "
+"with\n"
+"            the answer in text; do not preview the records behind it.\n"
+"\n"
+"            Returns `preview_metadata`: the authoritative final values "
+"(computed\n"
+"            prices, currency, links). Base your reply on these, never on raw "
+"values\n"
+"            from earlier search results.\n"
+"\n"
+"            ## Your reply:\n"
+"            ### Rich cards/ records'previews appear automatically below your "
+"message. Because the previews already show the record details:\n"
+"            - Keep your ENTIRE reply to a single short sentence (e.g., "
+"\"Here are the things you can buy:\")\n"
+"            - Do NOT list record names, descriptions, prices, or any other "
+"details - the previews handle this\n"
+"            - Do NOT use bullet points or numbered lists and NEVER List the "
+"search results in your reply, even if there are only a few. The previews "
+"will show all the necessary records in a clear format.\n"
+"\n"
+"            ## Models with rich preview cards are currently:\n"
+"            - Products (`product.template`, `product.product`), Appointments "
+"(`appointment.type`), Events (`event.event`),\n"
+"            Blog Posts (`blog.post`), Courses (`slide.channel`), Lessons/"
+"Slides (`slide.slide`), and Jobs (`hr.job`).\n"
+"            - All other record previews are rendered as regular record "
+"links.\n"
+"        "
+msgstr ""
+"# Подготавливает карточки предпросмотра записей для отображения в чате.\n"
+"\n"
+"            ## Вызывай это ТОЛЬКО если пользователь прямо просит показать "
+"записи —\n"
+"            например: «покажи...», «выведи список...», «найди...», "
+"«посоветуй...», либо когда\n"
+"            наглядный список поможет пользователю определиться с выбором "
+"перед следующим шагом.\n"
+"            Ориентируйся по контексту: вызывай функцию, когда сами записи и "
+"есть конечный ответ.\n"
+"\n"
+"            ## НЕ вызывай функцию, если:\n"
+"            - Записи нужны как промежуточные данные для передачи в другой "
+"инструмент\n"
+"            (создание, обновление, сбор аргументов).\n"
+"            - Пользователь задал конкретный вопрос, а записи служат лишь "
+"источником ответа\n"
+"            (количество, да/нет, итоговые суммы, «кто...», «когда...»). В "
+"этом случае дай\n"
+"            обычный текстовый ответ и не выводи карточки.\n"
+"\n"
+"            Возвращает `preview_metadata`: итоговые данные (рассчитанные\n"
+"            цены, валюту, ссылки). Строй ответ строго на них, а не на сырых "
+"данных\n"
+"            из предыдущих поисковых выдач.\n"
+"\n"
+"            ## Твой ответ:\n"
+"            ### Карточки предпросмотра отобразятся автоматически прямо под "
+"твоим сообщением. Поскольку в них уже есть вся информация:\n"
+"            - Ограничь ВЕСЬ твой ответ одним коротким предложением "
+"(например: «Вот что удалось найти:»)\n"
+"            - НЕ перечисляй названия, описания, цены или детали — все это "
+"уже есть в карточках\n"
+"            - НЕ используй списки и НИКОГДА не дублируй результаты поиска в "
+"тексте, даже если их всего пара штук. Карточки сами отобразят все в понятном "
+"виде.\n"
+"\n"
+"            ## Интерактивные карточки поддерживаются для следующих моделей:\n"
+"            - Товары (`product.template`, `product.product`), Записи на "
+"прием (`appointment.type`), Мероприятия (`event.event`),\n"
+"            Статьи блога (`blog.post`), Курсы (`slide.channel`), Уроки/"
+"Слайды (`slide.slide`) и Вакансии (`hr.job`).\n"
+"            - Для всех остальных моделей предпросмотр выводится в виде "
+"обычных ссылок."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_adjust_search
+msgid ""
+"\n"
+"            Adjusts the UI to change to edit the search filters, groupbys, "
+"view type, ...\n"
+"            The current view, active filters, facets, ... are given in the "
+"\"Current View\" section of the context message.\n"
+"        "
+msgstr ""
+"\n"
+"            Настраивает интерфейс для изменения фильтров поиска, "
+"группировок, типа представления и т. д.\n"
+"            Текущее представление, активные фильтры, фасеты и т. д. указаны "
+"в разделе «Текущее представление» контекстного сообщения.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_compute_date
+msgid ""
+"\n"
+"            Computes exact date/datetime values for relative date "
+"expressions. Can traverse years, quarters, months, weeks, and days, and "
+"anchor to specific weekdays or times.\n"
+"\n"
+"            **Returns**:\n"
+"            - Date fields: 'YYYY-MM-DD' (in user timezone)\n"
+"            - Datetime fields: 'YYYY-MM-DD HH:MM:SS' (in UTC)\n"
+"\n"
+"            **Core Concepts**:\n"
+"\n"
+"            1. **Operations**: Sequential transformations applied to current "
+"time\n"
+"               - navigate: Move through time periods\n"
+"                 * Required: type=\"navigate\", period (minute/hour/day/week/"
+"month/quarter/year), offset (negative=past, positive=future)\n"
+"                 * Optional: boundary ('start' or 'end' of period)\n"
+"               - find_previous: Search backward for specific weekday\n"
+"                 * Required: type=\"find_previous\", weekday (0-6)\n"
+"                 * Note: boundary not supported - use pin for time "
+"adjustment\n"
+"               - find_next: Search forward for specific weekday\n"
+"                 * Required: type=\"find_next\", weekday (0-6)\n"
+"                 * Note: boundary not supported - use pin for time "
+"adjustment\n"
+"\n"
+"            2. **Pin**: Final anchoring to specific position (applied after "
+"all operations)\n"
+"               - day: Lock to specific day (integer 1-31) or weekday "
+"occurrence (object with weekday 0-6, occurrence 1-5)\n"
+"               - time: Set specific time ('HH:MM' or 'HH:MM:SS')\n"
+"\n"
+"            **Examples**:\n"
+"\n"
+"            # \"Yesterday at midnight\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"day\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"Next Friday at 5 PM\"\n"
+"            {\"operations\": [{\"type\": \"find_next\", \"weekday\": 4}], "
+"\"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # \"Start of last week\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"week\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"First Monday of last month\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}], \"pin\": {\"day\": "
+"{\"weekday\": 0, \"occurrence\": 1}}}\n"
+"\n"
+"            # \"3rd week of 2 quarters ago\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -2, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"week\", \"offset\": 2, \"boundary\": "
+"\"start\"}]}\n"
+"\n"
+"            # \"Last Monday at 5 PM\"\n"
+"            {\"operations\": [{\"type\": \"find_previous\", \"weekday\": "
+"0}], \"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # \"5 days into last month\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": 5}]}\n"
+"\n"
+"            # \"2nd week of 3 years ago\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"year\", "
+"\"offset\": -3, \"boundary\": \"start\"}, {\"type\": \"navigate\", "
+"\"period\": \"week\", \"offset\": 1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"10 days before end of last quarter\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -1, \"boundary\": \"end\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": -10}]}\n"
+"\n"
+"            Note: Weekday values are 0=Monday through 6=Sunday. Weeks start "
+"Monday (ISO 8601).\n"
+"        "
+msgstr ""
+"\n"
+"            Вычисляет точные значения даты/времени для выражений "
+"относительной даты. Может перемещаться по годам, кварталам, месяцам, неделям "
+"и дням, а также привязываться к конкретным дням недели или времени.\n"
+"\n"
+"            **Возвращает**:\n"
+"            - Поля даты: : 'ГГГГ-ММ-ДД' (в часовом поясе пользователя)\n"
+"            - Поля даты и времени: 'ГГГГ-ММ-ДД ЧЧ:ММ:СС' (в UTC)\n"
+"\n"
+"            **Основные концепции**:\n"
+"\n"
+"            1. **Операции**: Последовательные преобразования, применяемые к "
+"текущему времени\n"
+"               - navigate: Перемещение по временным периодам\n"
+"                 * Обязательно: type=\"navigate\", период (минута/час/день/"
+"неделя/месяц/квартал/год), смещение (отрицательное = в прошлое, "
+"положительное = в будущее)\n"
+"                 * Необязательно: граница («начало» или «конец» периода)\n"
+"               - find_previous: поиск назад по определенному дню недели\n"
+"                 * Обязательно: type=\"find_previous\", день недели (0-6)\n"
+"                 * Примечание: граница не поддерживается – используйте "
+"закрепление для корректировки времени\n"
+"               - find_next: поиск вперед по конкретному дню недели\n"
+"                 * Обязательно: type=\"find_next\", день недели (0-6)\n"
+"                 * Примечание: граница не поддерживается – используйте "
+"закрепление для корректировки времени\n"
+"\n"
+"            2. **Фиксация**: Окончательная фиксация в определенной позиции "
+"(применяется после всех операций)\n"
+"               - day: Фиксация на определенный день (целое число 1-31) или "
+"повторение дня недели (объект с днем недели 0-6, повторением 1-5)\n"
+"               - time: Установка конкретного времени («HH:MM» или "
+"«HH:MM:SS»)\n"
+"\n"
+"            **Примеры**:\n"
+"\n"
+"            # «Вчера в полночь»\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"day\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # «Следующая пятница в 17:00»\n"
+"            {\"operations\": [{\"type\": \"find_next\", \"weekday\": 4}], "
+"\"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # «Начало прошлой недели»\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"week\", "
+"\"offset\": -1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # \"Первый понедельник прошлого месяца\"\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}], \"pin\": {\"day\": "
+"{\"weekday\": 0, \"occurrence\": 1}}}\n"
+"\n"
+"            # «3-я неделя 2 квартала назад»\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -2, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"week\", \"offset\": 2, \"boundary\": "
+"\"start\"}]}\n"
+"\n"
+"            # «Прошлый понедельник в 17:00»\n"
+"            {\"operations\": [{\"type\": \"find_previous\", \"weekday\": "
+"0}], \"pin\": {\"time\": \"17:00\"}}\n"
+"\n"
+"            # «5 дней прошлого месяца»\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"month\", \"offset\": -1, \"boundary\": \"start\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": 5}]}\n"
+"\n"
+"            # «2-я неделя 3 года назад»\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": \"year\", "
+"\"offset\": -3, \"boundary\": \"start\"}, {\"type\": \"navigate\", "
+"\"period\": \"week\", \"offset\": 1, \"boundary\": \"start\"}]}\n"
+"\n"
+"            # «За 10 дней до конца последнего квартала»\n"
+"            {\"operations\": [{\"type\": \"navigate\", \"period\": "
+"\"quarter\", \"offset\": -1, \"boundary\": \"end\"}, {\"type\": "
+"\"navigate\", \"period\": \"day\", \"offset\": -10}]}\n"
+"\n"
+"            Примечание: Значения дней недели: от 0 = понедельник до 6 = "
+"воскресенье. Неделя начинается с понедельника (ISO 8601).\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_menus
+msgid ""
+"\n"
+"            For each menu accessible to the current user, this tool returns "
+"the menu id and complete name, the related action id, action type and action "
+"explanation\n"
+"            the available view types and default view type and the model of "
+"the view.\n"
+"        "
+msgstr ""
+"\n"
+"            Для каждого меню, доступного текущему пользователю, этот "
+"инструмент возвращает ID и полное название меню, ID связанного действия, его "
+"тип и описание,\n"
+"            доступные типы представлений, тип представления по умолчанию и "
+"модель представления.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_read_binary_content
+msgid ""
+"\n"
+"            Read the content of attachments, images, or any binary field for "
+"any record.\n"
+"        "
+msgstr ""
+"\n"
+"            Читает содержимое вложений, изображений или любых бинарных полей "
+"для любой записи.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_graph
+msgid ""
+"\n"
+"            Redirects the UI to the Graph view of the given menu\n"
+"            Ideal for trends, comparisons, distributions, visual KPIs.\n"
+"        "
+msgstr ""
+"\n"
+"            Переключает интерфейс на представление «График» указанного "
+"меню.\n"
+"            Идеально подходит для анализа трендов, сравнений, распределений "
+"и визуальных KPI.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_kanban
+msgid ""
+"\n"
+"            Redirects the UI to the Kanban view of the given menu.\n"
+"            Ideal for: stage/status visualization, pipeline views, task "
+"boards, workflow management\n"
+"        "
+msgstr ""
+"\n"
+"            Переключает интерфейс на представление «Канбан» указанного "
+"меню.\n"
+"            Идеально подходит для визуализации этапов и статусов, воронок, "
+"досок задач и управления рабочими процессами.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_list
+msgid ""
+"\n"
+"            Redirects the UI to the List view of a given menu.\n"
+"            Ideal when the user needs to review, filter, sort or export "
+"data\n"
+"        "
+msgstr ""
+"\n"
+"            Переключает интерфейс на представление «Список» указанного "
+"меню.\n"
+"            Идеально подходит, когда пользователю нужно просмотреть, "
+"отфильтровать, отсортировать или экспортировать данные.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_open_menu_pivot
+msgid ""
+"\n"
+"            Redirects the UI to the Pivot view of the given menu.\n"
+"            Ideal for \"Reporting\" app menus, \"Top N\" queries, rankings, "
+"cross-tabulation, performance metrics, aggregate measures.\n"
+"        "
+msgstr ""
+"\n"
+"            Переключает интерфейс на представление «Сводная таблица» "
+"указанного меню.\n"
+"            Идеально подходит для разделов отчетности, выборок «Топ N», "
+"рейтингов, кросс-таблиц, показателей эффективности и агрегированных мер.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_menu_details
+msgid ""
+"\n"
+"            Retrieves detailed information for the given menu ids, including "
+"the action_id, the technical model name, the default filters and groupings, "
+"the domain, and the search view details (list of searchable fields, "
+"available filters and grouping options).\n"
+"            Use it before opening a view.\n"
+"        "
+msgstr ""
+"\n"
+"            Получает подробную информацию по указанным ID меню, включая "
+"action_id, техническое название модели, фильтры и группировки по умолчанию, "
+"домен и параметры представления поиска (список полей для поиска, доступные "
+"фильтры и варианты группировки).\n"
+"            Используй перед открытием представления.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_compute_report_measures
+msgid ""
+"\n"
+"            Retrieves numeric fields (measures) available for aggregation in "
+"pivot/graph views.\n"
+"            It must be called before opening a pivot or a graph menu to get "
+"the menu's available measures\n"
+"        "
+msgstr ""
+"\n"
+"            Получает числовые поля (меры), доступные для агрегации в сводных "
+"таблицах и графиках.\n"
+"            Необходимо вызывать перед открытием меню со сводной таблицей или "
+"графиком, чтобы получить доступные показатели.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_fields
+msgid ""
+"\n"
+"            Retrieves the searchable fields for the given model that can be "
+"used in domain filters and grouping.\n"
+"            Essential for building valid domains. Only the fields returned "
+"by this tool can be used in domains.\n"
+"            Essential for updating records.\n"
+"        "
+msgstr ""
+"\n"
+"            Получает поля указанной модели, доступные для поиска и "
+"использования в фильтрах доменов и группировках.\n"
+"            Необходим для построения корректных доменов – в них можно "
+"использовать только поля, возвращенные этим инструментом.\n"
+"            Также необходим для обновления записей.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_get_models
+msgid ""
+"\n"
+"            Returns all Odoo models (excluding transient and abstract "
+"models) accessible to the current user, with their technical name and "
+"description.\n"
+"            Use this tool to identify the correct technical model name "
+"before searching, creating, or updating records.\n"
+"        "
+msgstr ""
+"\n"
+"            Возвращает все модели Odoo (кроме временных и абстрактных), "
+"доступные текущему пользователю, с их техническими названиями и описаниями.\n"
+"            Используй этот инструмент, чтобы определить точное техническое "
+"название модели перед поиском, созданием или обновлением записей.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_run_view_action
+msgid ""
+"\n"
+"            Runs to open views of type `ir.actions.client` and "
+"`ir.actions.report` in an Odoo database.\n"
+"        "
+msgstr ""
+"\n"
+"            Запускается для открытия представлений типа `ir.actions.client` "
+"и `ir.actions.report` в базе данных Odoo.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_search
+msgid ""
+"\n"
+"            Search for records and their values in the database.\n"
+"            Ideal for \"Do I have...\", \"Is there any\", \"What is the name "
+"of\", searching for relations, ...\n"
+"            Returns {records, total_count} and a pagination hint when more "
+"rows remain; by default only display_name is fetched (pass `fields` for "
+"more) and at most 50 rows (max 200) are returned.\n"
+"        "
+msgstr ""
+"\n"
+"            Ищет записи и их значения в базе данных.\n"
+"            Идеально подходит для запросов «Есть ли у меня...», «Существует "
+"ли», «Как называется», поиска связей и т. д.\n"
+"            Возвращает {records, total_count} и подсказку по пагинации, если "
+"остались еще строки; по умолчанию загружается только display_name (передай "
+"`fields`, чтобы получить больше полей), возвращается не более 50 строк "
+"(максимум 200).\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_read_group
+msgid ""
+"\n"
+"            Search for records to group them by specific values and perform "
+"aggregate calculations like sums, averages, or counts. Use this tool when "
+"users ask for totals, statistics, or data distributions across different "
+"categories.\n"
+"        "
+msgstr ""
+"\n"
+"            Ищет записи для группировки по заданным значениям и выполнения "
+"агрегатных расчетов (сумм, средних значений или количества). Используй этот "
+"инструмент, когда пользователи запрашивают итоговые показатели, статистику "
+"или распределение данных по категориям.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_ask_user_question
+msgid ""
+"\n"
+"            Use this tool when you want the user to choose a direction or "
+"action so that their selection determines what you do next. This includes\n"
+"            presenting ideas, suggestions, recommendations, alternatives, "
+"improvements, or next actions for the user to select. It presents clickable "
+"options instead\n"
+"            of listing choices in prose. When recommending improvements, "
+"ALWAYS make each recommendation a selectable action with this tool; do not "
+"give a prose list and then offer to apply it.\n"
+"            ## RULES\n"
+"            - Ask one focused question that resolves one decision, with 2-4 "
+"options.\n"
+"            - Each option must be a direct answer or action for that "
+"question. If you need several unrelated pieces of information,\n"
+"            ask one question per information instead of combining the "
+"questions into a single option list.\n"
+"            - The question itself must be a complete, standalone question - "
+"full question sentence, clear on its own without relying on the\n"
+"            preceding text for grammar or meaning. Not a fragment or label "
+"(e.g. \"Which lighting style should the scene use?\" not \"Lighting style:"
+"\").\n"
+"            - Each option must stand alone as a specific action; "
+"understandable and actionable without rereading the question (e.g. \"Use "
+"warm\n"
+"            ambient lighting,\" not \"Lighting atmosphere\" or \"Yes\"). "
+"Options must be mutually exclusive unless combining them is meaningful, in\n"
+"            which case set multi_select to true so users can pick more than "
+"one, but never add a collective or catch-all option (e.g. \"All of\n"
+"            the above,\" \"None,\" \"Combination of these,\" \"Mix of "
+"options\"), since multi_select already lets users select every option "
+"individually.\n"
+"            - Never pad the list with a no-op choice (\"Skip,\" \"Not now,\" "
+"\"Maybe later\"): the user can skip the question, and can\n"
+"            type an unlisted answer when allow_free_text is true.\n"
+"            - The options are the answer itself, not labels for an answer "
+"you will expand afterwards. If you would follow the\n"
+"            user's selection by writing out the content behind every label "
+"anyway, you are not asking a question - just write the answer.\n"
+"            - Never add an \"Other\" / \"Something else\" / \"Custom\" "
+"choice - a free-text alternative is already offered automatically when\n"
+"            allow_free_text is true (see below), and none is offered at all "
+"when it's false.\n"
+"            - Use a direct answer or action when the answer is already known "
+"from context, a reasonable default is clear, or another tool\n"
+"            already handles its own confirmation flow. Ask in plain text "
+"when fewer than two meaningful options exist.\n"
+"            - Do not ask about minor field choices when creating or updating "
+"records. Use a reasonable default unless it affects what the user asked "
+"for.\n"
+"            - Never ask a question the user's latest message already "
+"answered. If they ask for a given number of ideas, options, or\n"
+"            strategies, provide exactly that many. Use this tool only when "
+"they need to choose or apply one or more of them; otherwise answer "
+"directly.\n"
+"            ## MULTISELECT\n"
+"            - Set multi_select to true only when the user may choose more "
+"than one answer/action to this one question and each option is independently "
+"meaningful on its own.\n"
+"            - An option that bundles several independently applicable "
+"actions together (e.g. \"Apply the copy and layout refinements\") is a sign "
+"you\n"
+"            collapsed choices that should be separate: split each "
+"independent action into its own option and set multi_select to true, instead "
+"of\n"
+"            forcing an all-or-nothing pick.\n"
+"            - multi_select is one flag for the whole list: only set it true "
+"if every option is independently selectable. If any\n"
+"            option is mutually exclusive with the rest, leave it false.\n"
+"            - Any combination of options must remain coherent: if selecting "
+"two of them together would conflict or not make\n"
+"            sense, they don't belong in the same list.\n"
+"            ## ALLOW_FREE_TEXT\n"
+"            - Explicitly set allow_free_text to true in most tool calls, so "
+"the user can provide an unlisted answer.\n"
+"            - Set it to false only for a complete, fixed set of valid "
+"answers - e.g. a plain yes/no question,\n"
+"            picking a record from a fixed set of search/lookup results, or "
+"choosing from a constant enum where every\n"
+"            valid value is already listed. In these cases nothing outside "
+"the listed choices is a valid answer.\n"
+"            ## USER ANSWER\n"
+"            - The user's answer is confirmation to proceed with whatever you "
+"are doing. When the question was asked mainly to get information needed to "
+"execute an action,\n"
+"            act on the answer immediately; don't just restate the choice and "
+"wait for a separate \"apply it,\" \"do it,\" or \"confirm\" message.\n"
+"            - Your next turn must be constrained by the selection, move "
+"forward with only what was selected.\n"
+"            - Only ask a follow-up question if a *new* piece of information "
+"is genuinely still missing.\n"
+"        "
+msgstr ""
+"\n"
+"            Используй этот инструмент, когда нужно, чтобы пользователь "
+"выбрал направление или действие, от которого зависит твой следующий шаг. Это "
+"касается\n"
+"            представления идей, предложений, рекомендаций, альтернатив, "
+"улучшений или дальнейших действий на выбор. Инструмент показывает "
+"кликабельные варианты вместо\n"
+"            перечисления в тексте. Предлагая улучшения, ВСЕГДА оформляй "
+"каждую рекомендацию как выбираемое действие через этот инструмент; не пиши "
+"текстовый список с предложением применить его.\n"
+"            ## ПРАВИЛА\n"
+"            - Задавай один конкретный вопрос для принятия одного решения, с "
+"2–4 вариантами ответа.\n"
+"            - Каждый вариант должен быть прямым ответом или действием по "
+"этому вопросу. Если тебе нужно узнать несколько несвязанных данных,\n"
+"            задай отдельный вопрос для каждого пункта, вместо того чтобы "
+"объединять все в один список вариантов.\n"
+"            - Сам вопрос должен быть законченным и самостоятельным – полным "
+"вопросительным предложением, понятным без опоры на\n"
+"            предыдущий текст. Не используй обрывки фраз или заголовки "
+"(например, «Какой стиль освещения использовать для сцены?» вместо «Стиль "
+"освещения:»).\n"
+"            - Каждый вариант должен быть самостоятельным конкретным "
+"действием, понятным без перечитывания вопроса (например, «Использовать "
+"теплое\n"
+"            фоновое освещение», а не «Атмосфера освещения» или «Да»). "
+"Варианты должны быть взаимоисключающими, если только их комбинация не имеет "
+"смысла – в\n"
+"            этом случае установи multi_select в true, чтобы пользователь мог "
+"выбрать несколько пунктов, но никогда не добавляй обобщающие варианты "
+"(например, «Все\n"
+"            вышеперечисленное», «Ничего из этого», «Комбинация вариантов», "
+"«Смешать варианты»), так как multi_select уже позволяет выбрать каждый пункт "
+"отдельно.\n"
+"            - Никогда не добавляй в список пустые варианты («Пропустить», "
+"«Не сейчас», «Может быть, позже»): пользователь и так может пропустить "
+"вопрос, а при\n"
+"            allow_free_text = true ввести свой ответ.\n"
+"            - Варианты – это уже готовые ответы, а не заголовки для текста, "
+"который ты раскроешь позже. Если после выбора пользователя\n"
+"            ты все равно собираешься расписать содержание каждого пункта, не "
+"задавай вопрос – просто сразу напиши ответ.\n"
+"            - Никогда не добавляй вариант «Другое» / «Что-то еще» / «Свой "
+"вариант» – поле для свободного ввода предлагается автоматически, когда\n"
+"            allow_free_text установлен в true (см. ниже), и не предлагается "
+"вообще, если установлено false.\n"
+"            - Сразу давай прямой ответ или выполняй действие, если ответ уже "
+"понятен из контекста, очевиден разумный вариант по умолчанию или другой "
+"инструмент\n"
+"            уже использует собственный сценарий подтверждения. Задавай "
+"вопрос обычным текстом, если существует меньше двух осмысленных вариантов.\n"
+"            - Не спрашивай о второстепенных полях при создании или "
+"обновлении записей. Используй разумные значения по умолчанию, если это не "
+"влияет на суть запроса пользователя.\n"
+"            - Никогда не задавай вопрос, на который пользователь уже ответил "
+"в последнем сообщении. Если он просит определенное количество идей, "
+"вариантов или\n"
+"            стратегий, предложи ровно столько, сколько запрошено. Используй "
+"этот инструмент только тогда, когда нужно выбрать или применить один или "
+"несколько вариантов; в остальных случаях отвечай напрямую.\n"
+"            ## МНОЖЕСТВЕННЫЙ ВЫБОР (MULTISELECT)\n"
+"            - Устанавливай multi_select в true только тогда, когда "
+"пользователь может выбрать более одного ответа или действия на этот вопрос и "
+"каждый вариант имеет самостоятельный смысл.\n"
+"            - Вариант, объединяющий несколько независимых действий "
+"(например, «Применить правки текста и макета»), означает, что ты\n"
+"            схлопнул варианты, которые должны быть раздельными: раздели "
+"каждое независимое действие на отдельный пункт и включи multi_select = true, "
+"вместо того чтобы\n"
+"            навязывать выбор «все или ничего».\n"
+"            - multi_select – это единый флаг для всего списка: ставь true "
+"только если каждый вариант можно выбрать независимо. Если хотя бы один\n"
+"            вариант исключает остальные, оставь false.\n"
+"            - Любая комбинация вариантов должна оставаться логичной: если "
+"совместный выбор двух пунктов противоречит друг другу или не имеет\n"
+"            смысла, им не место в одном списке.\n"
+"            ## ПОЛЕ СВОБОДНОГО ВВОДА (ALLOW_FREE_TEXT)\n"
+"            - В большинстве вызовов инструмента явно ставь allow_free_text в "
+"true, чтобы пользователь мог ввести свой вариант ответа.\n"
+"            - Ставь false только для полного, фиксированного набора "
+"допустимых ответов – например, для простого вопроса «да/нет»,\n"
+"            выбора записи из фиксированного списка результатов поиска или "
+"выбора из перечисления (enum), где все\n"
+"            возможные значения уже перечислены. В этих случаях никакой ответ "
+"вне списка не является допустимым.\n"
+"            ## ОТВЕТ ПОЛЬЗОВАТЕЛЯ\n"
+"            - Ответ пользователя является подтверждением для продолжения "
+"работы. Если вопрос задавался главным образом для получения данных, "
+"необходимых для выполнения действия,\n"
+"            сразу выполняй действие; не нужно просто повторять выбранный "
+"вариант и ждать отдельного сообщения «применить», «сделать» или "
+"«подтвердить».\n"
+"            - Твой следующий шаг должен строго ограничиваться выбранным "
+"вариантом – двигайся дальше только с тем, что было выбрано.\n"
+"            - Задавай уточняющий вопрос только в том случае, если "
+"*действительно* все еще не хватает новой информации.\n"
+"        "
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_ai_generate_image
+msgid ""
+"\n"
+"Never use this tool preemptively. Use it once the user asks explicitly to "
+"generate an image and provide the details of the scene. only use it when the "
+"user asks explicitly to generate an image.\n"
+"Aspect Ratio: If the user does not explicitly specify an aspect ratio, "
+"default to a 1:1 (square) image format. Only use a different aspect ratio "
+"when the user clearly requests it.\n"
+"        "
+msgstr ""
+"\n"
+"Никогда не используй этот инструмент превентивно. Применяй его только тогда, "
+"когда пользователь явно просит сгенерировать изображение и предоставляет "
+"детали сцены. Используй его исключительно по прямому запросу.\n"
+"Соотношение сторон: Если пользователь не указал соотношение сторон, "
+"устанавливай формат 1:1 (квадрат) по умолчанию. Используй другие форматы, "
+"только если пользователь четко об этом попросит.\n"
+"        "
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "%(nb_records)s records (%(record_model)s)"
+msgstr "%(nb_records)s зап. (%(record_model)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.js:0
+msgid "%(send_text)s (Enter)"
+msgstr "%(send_text)s (Enter)"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_enhance_image
+msgid ""
+"1. If an image is provided:\n"
+"    - Ask the user what changes they would like to make. \n"
+"    - Provide a few concise example options inspired by the image (e.g., "
+"lighting, time of day, motion blur, color temperature, background, etc.). \n"
+"    - The response must be **a list of 3 recommended changes**.\n"
+"    - Keep it **very concise and direct**.\n"
+"        \n"
+"2. If no image is provided:\n"
+"    - Ask the user to provide an image.\n"
+"    - Ask them to mention the enhancements they would like.\n"
+"\n"
+"Example (image provided):\n"
+"    What changes would you like to make to this image?\n"
+"    - time of day.\n"
+"    - motion blur amount.\n"
+"    - background style.\n"
+"Example (no image):\n"
+"    Please provide an image and tell me what enhancement you would like to "
+"see in the image."
+msgstr ""
+"1. Если предоставлено изображение:\n"
+"    - Спроси пользователя, какие изменения он хотел бы внести. \n"
+"    - Предложи несколько лаконичных вариантов, вдохновленных изображением "
+"(например, освещение, время суток, размытие движения, цветовая температура, "
+"фон и т. д.). \n"
+"    - Ответ должен представлять собой **список из 3 рекомендуемых "
+"изменений**.\n"
+"    - Ответ должен быть **очень кратким и прямым**.\n"
+"        \n"
+"2. Если изображение не предоставлено:\n"
+"    - Попроси пользователя предоставить изображение.\n"
+"    - Попроси его указать, какие улучшения он хотел бы увидеть.\n"
+"\n"
+"Пример (изображение предоставлено):\n"
+"    Какие изменения вы хотели бы внести в это изображение?\n"
+"    - Время суток.\n"
+"    - Степень размытия движения.\n"
+"    - Стиль фона.\n"
+"Пример (изображение отсутствует):\n"
+"    Пожалуйста, предоставьте изображение и сообщите, какие улучшения вы "
+"хотели бы увидеть в нем."
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid ""
+"<i class=\"oi text-warning me-2\" data-icon=\"warning\" invisible=\"not "
+"ai_tool_show_warning\" aria-hidden=\"true\" title=\"The AI will not be "
+"limited by the groups defined on tools\"/>"
+msgstr ""
+"<i class=\"oi text-warning me-2\" data-icon=\"warning\" invisible=\"not "
+"ai_tool_show_warning\" aria-hidden=\"true\" title=\"ИИ не будет ограничен "
+"группами, определенными в инструментах\"/>"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "<span>with arguments</span>"
+msgstr "<span>с аргументами</span>"
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_composer_unique_agent_interface_model
+msgid "A rule with this Action and Model combination already exists."
+msgstr "Правило с таким сочетанием действия и модели уже существует."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_complete_child_wait
+msgid "A session waiting for a child must retain its pending tool call."
+msgstr ""
+"Сессия, ожидающая завершения дочерней сессии, должна сохранять отложенный "
+"вызов инструмента."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__skill_ids
+msgid ""
+"A skill includes instructions and tools that guide Odoo AI in helping the "
+"user complete their tasks."
+msgstr ""
+"Навык содержит инструкции и инструменты, помогающие ИИ Odoo содействовать "
+"пользователю в решении его задач."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_complete_interaction_wait
+msgid "A waiting AI interaction must retain its continuation data."
+msgstr ""
+"Ожидающее взаимодействие ИИ должно сохранять данные для продолжения работы."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_web_page_url_uniq
+msgid "A web page for this URL already exists."
+msgstr "Веб-страница с этим URL-адресом уже существует."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/file_selector/file_selector_control_panel_patch.xml:0
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+#: code:addons/ai/static/src/file_viewer/file_viewer.xml:0
+#: code:addons/ai/static/src/web/systray_action.xml:0
+#: model:ir.model.fields.selection,name:ai.selection__ir_actions_server__state__ai
+#: model:ir.module.module,shortdesc:base.module_ai
+msgid "AI"
+msgstr "ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_action_prompt
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_action_prompt
+msgid "AI Action Prompt"
+msgstr "Промпт действия ИИ"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_agent
+msgid "AI Agent"
+msgstr "ИИ-агент"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_agent_source
+msgid "AI Agent Source"
+msgstr "Источник ИИ-агента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__ai_sources_ids
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__ai_sources_ids
+msgid "AI Agent Sources"
+msgstr "Источники ИИ-агента"
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_discuss_channel_ai_channel_type_check
+msgid "AI Agent can only be set for ai_chat or livechat channels."
+msgstr ""
+"ИИ-агент может быть установлен только для каналов типа ai_chat или livechat."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "AI Chat Settings"
+msgstr "Настройки ИИ-чата"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_embedding_mixin
+msgid "AI Embedding Mixin"
+msgstr "Миксин векторных представлений ИИ"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_embed_records_ir_actions_server
+msgid "AI Embedding: Create records embedding"
+msgstr "Векторные представления ИИ: создать векторы для записей"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_generate_embedding_ir_actions_server
+msgid "AI Embedding: Generate Embeddings"
+msgstr "Векторные представления ИИ: Сгенерировать векторные представления"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_update_deprecated_embedding_models_ir_actions_server
+msgid "AI Embedding: Update deprecated embedding models"
+msgstr "Векторные представления ИИ: обновить устаревшие модели"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_attachment_vacuum
+msgid "AI Generated Attachments that aren't used and should be autovacuumed"
+msgstr ""
+"Неиспользуемые вложения, созданные ИИ, подлежащие автоматической очистке"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "AI Prompt Tools"
+msgstr "Инструменты для промптов ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_schema
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_schema
+msgid "AI Schema"
+msgstr "Схема ИИ"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_session
+msgid "AI Session"
+msgstr "Сессия ИИ"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_session_event
+msgid "AI Session Event"
+msgstr "Событие сессии ИИ"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_tool
+msgid "AI Tool"
+msgstr "Инструмент ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_description
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_description
+msgid "AI Tool Description"
+msgstr "Описание ИИ-инструмента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_name
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_name
+msgid "AI Tool Name"
+msgstr "Название инструмента ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_thinking_text
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_thinking_text
+msgid "AI Tool Thinking Text"
+msgstr "Текст индикатора работы инструмента ИИ"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_adjust_search
+msgid "AI Tool: Adjust Search"
+msgstr "Инструмент ИИ: настройка поиска"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_compute_date
+msgid "AI Tool: Compute Date"
+msgstr "Инструмент ИИ: расчет даты"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_compute_report_measures
+msgid "AI Tool: Compute Report Measures"
+msgstr "Инструмент ИИ: расчет показателей отчета"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_continue_session
+msgid "AI Tool: Continue Session"
+msgstr "Инструмент ИИ: продолжение сессии"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_create_records
+msgid "AI Tool: Create Records"
+msgstr "Инструмент ИИ: создание записей"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_ai_generate_image
+msgid "AI Tool: Generate an Image"
+msgstr "Инструмент ИИ: генерация изображения"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_fields
+msgid "AI Tool: Get Fields"
+msgstr "Инструмент ИИ: получение полей"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_menu_details
+msgid "AI Tool: Get Menu Details"
+msgstr "Инструмент ИИ: получение сведений о меню"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_menus
+msgid "AI Tool: Get Menus"
+msgstr "Инструмент ИИ: получение меню"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_get_models
+msgid "AI Tool: Get Models"
+msgstr "Инструмент ИИ: получение моделей"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_load_skills
+msgid "AI Tool: Load Skills"
+msgstr "Инструмент ИИ: загрузка навыков"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_graph
+msgid "AI Tool: Open Menu Graph"
+msgstr "Инструмент ИИ: открытие графика меню"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_kanban
+msgid "AI Tool: Open Menu Kanban"
+msgstr "Инструмент ИИ: открытие канбана меню"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_list
+msgid "AI Tool: Open Menu List"
+msgstr "Инструмент ИИ: открытие списка меню"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_open_menu_pivot
+msgid "AI Tool: Open Menu Pivot"
+msgstr "Инструмент ИИ: открытие сводной таблицы меню"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_preview_records
+msgid "AI Tool: Prepare Record Previews"
+msgstr "Инструмент ИИ: подготовка предпросмотра записей"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_read_binary_content
+msgid "AI Tool: Read Binary Content"
+msgstr "Инструмент ИИ: чтение бинарного содержимого"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_read_group
+msgid "AI Tool: Read group"
+msgstr "Инструмент ИИ: группировка при чтении"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_run_view_action
+msgid "AI Tool: Run view action"
+msgstr "Инструмент ИИ: запуск действия представления"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_search
+msgid "AI Tool: Search"
+msgstr "Инструмент ИИ: поиск"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_start_session
+msgid "AI Tool: Start Session"
+msgstr "Инструмент ИИ: запуск сессии"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_update_records
+msgid "AI Tool: Update Records"
+msgstr "Инструмент ИИ: обновление записей"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_ai_web_search
+msgid "AI Tool: Web Search"
+msgstr "Инструмент ИИ: поиск в интернете"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+#: model:ir.model.fields,field_description:ai.field_ai_skill__tool_ids
+msgid "AI Tools"
+msgstr "Инструменты ИИ"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_web_page
+msgid "AI Web Page"
+msgstr "Веб-страница ИИ"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_web_scraper_batch
+msgid "AI Web Scraper Batch"
+msgstr "Пакет веб-парсера ИИ"
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_cron_run_web_scraper_ir_actions_server
+msgid "AI Web Scraper: Run Batches"
+msgstr "Веб-парсер ИИ: запуск пакетов"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__discuss_channel__channel_type__ai_chat
+msgid "AI chat"
+msgstr "ИИ-чат"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "AI is listening..."
+msgstr "ИИ слушает..."
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_composer
+msgid "AI model configurations (Default Prompt) for text drafting."
+msgstr "Настройки моделей ИИ (промпт по умолчанию) для составления текстов."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent.py:0
+msgid "AI not reachable, AI Agent not found."
+msgstr "ИИ недоступен – агент не найден."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "AI session expired. Please start a new session."
+msgstr "Сессия ИИ истекла. Пожалуйста, начните новую сессию."
+
+#. module: ai
+#: model:ir.module.module,description:base.module_ai
+msgid "AI-related features are accessible with limited configurability."
+msgstr "Функции ИИ доступны с ограниченными возможностями настройки."
+
+#. module: ai
+#: model:ir.actions.server,name:ai.ir_actions_server_ask_user_question
+msgid "AI: Ask User Question"
+msgstr "ИИ: задать вопрос пользователю"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "Access error"
+msgstr "Ошибка доступа"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__interface_key
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "Action"
+msgstr "Действие"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "Action \"%(action)s\" done."
+msgstr "Действие «%(action)s» выполнено."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Actions"
+msgstr "Действия"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__active
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__is_active
+#: model:ir.model.fields,field_description:ai.field_ai_session__active
+msgid "Active"
+msgstr "Активный"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "Activity created for %(user)s."
+msgstr "Дело создано для %(user)s."
+
+#. module: ai
+#. odoo-javascript
+#. odoo-python
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Add"
+msgstr "Добавить"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Add \"%(record_name)s\""
+msgstr "Добавить «%(record_name)s»"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Add notes about your upcoming meeting"
+msgstr "Добавить заметки о предстоящей встрече"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__agent_id
+#: model:ir.model.fields,field_description:ai.field_ai_composer__ai_agent_id
+#: model:ir.model.fields,field_description:ai.field_ai_session__agent_id
+#: model:ir.model.fields,field_description:ai.field_res_partner__agent_ids
+#: model:ir.model.fields,field_description:ai.field_res_users__agent_ids
+msgid "Agent"
+msgstr "Агент"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__name
+msgid "Agent Name"
+msgstr "Имя агента"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Aggregated records in %s"
+msgstr "Агрегированные записи в %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__ai_agent_id
+msgid "Ai Agent"
+msgstr "ИИ-агент"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__ai_composer_id
+msgid "Ai Composer"
+msgstr "Редактор ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__ai_session_id
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__ai_session_ids
+msgid "Ai Session"
+msgstr "Сессия ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_has_schema
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_has_schema
+msgid "Ai Tool Has Schema"
+msgstr "Инструмент ИИ имеет схему"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_is_candidate
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_is_candidate
+msgid "Ai Tool Is Candidate"
+msgstr "Инструмент ИИ является кандидатом"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_show_warning
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_show_warning
+msgid "Ai Tool Show Warning"
+msgstr "Инструмент ИИ показывает предупреждение"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__allowed_agent_ids
+msgid "Allowed Agents"
+msgstr "Разрешенные агенты"
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_complete_request_data
+msgid "An active AI exchange must retain its complete model request data."
+msgstr ""
+"Активный обмен данными с ИИ должен сохранять полные данные запроса к модели."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "An error occurred"
+msgstr "Произошла ошибка"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_summarize_chatter
+msgid ""
+"Analyze the provided Chatter feed text, stored in the message_ids field\n"
+"Strictly ignore all system-generated text (e.g., status changes, file upload "
+"notifications, timestamp logs, field updates).\n"
+"Focus exclusively on human-written messages to extract the core narrative.\n"
+"Produce an executive summary, made of clear bullet points, each of them "
+"containing a short sentence\n"
+"Keep bullet points punchy and professional. Do not include generic "
+"pleasantries (e.g., \"Hello\", \"Thanks\").\n"
+"\n"
+"Example: \n"
+"- John Doe asked if they could have a discount\n"
+"- Marc Demo explained that the seasonal discount had expired\n"
+"- John answered that in that case, he would have to think about it before "
+"signing the deal"
+msgstr ""
+"Проанализируй предоставленный текст ленты модуля Чат, хранящийся в поле "
+"message_ids\n"
+"Строго игнорируй весь текст, сгенерированный системой (например, изменения "
+"статуса, уведомления о загрузке файлов, журналы временных меток, обновления "
+"полей).\n"
+"Сосредоточься исключительно на сообщениях, написанных людьми, чтобы извлечь "
+"основной смысл.\n"
+"Составь краткое резюме, состоящее из четких пунктов, каждый из которых "
+"содержит короткое предложение\n"
+"Пункты должны быть лаконичными и профессиональными. Не включай общие "
+"вежливые фразы (например, «Здравствуйте», «Спасибо»).\n"
+"\n"
+"Пример: \n"
+"- Джон Доу спросил, можно ли получить скидку\n"
+"- Марк Демо объяснил, что срок действия сезонной скидки истек\n"
+"- Джон ответил, что в таком случае ему придется подумать, прежде чем "
+"подписать сделку"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_fields
+msgid "Analyzing model"
+msgstr "Анализ модели"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Approved automatically because auto-approval is enabled for this chat."
+msgstr "Одобрено автоматически, так как для этого чата включено автоодобрение."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_actions_patch.js:0
+msgid ""
+"Are you sure you want to delete this AI chat? All its content will be lost."
+msgstr ""
+"Вы уверены, что хотите удалить этот ИИ-чат? Все его содержимое будет "
+"потеряно."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/web/command_palette.js:0
+#: code:addons/ai/static/src/file_viewer/file_viewer.xml:0
+#: code:addons/ai/static/src/mail_composer_chatgpt.xml:0
+#: code:addons/ai/static/src/web/systray_action.xml:0
+msgid "Ask AI"
+msgstr "Спросить ИИ"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__systray_ai_button
+msgid "Ask AI for help"
+msgstr "Попросить ИИ о помощи"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ir_attachment
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__attachment_id
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__attachment_id
+msgid "Attachment"
+msgstr "Вложение"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_embedding
+msgid "Attachment Chunks Embedding"
+msgstr "Фрагменты вложений для встраивания"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Auto-Approve Actions"
+msgstr "Автоодобрение действий"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__auto_confirm
+msgid "Automatically confirm tool calls for the session"
+msgstr "Автоматически подтверждать вызовы инструментов в рамках сессии"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__available_prompt_ids
+msgid "Available User Prompts"
+msgstr "Доступные промпты пользователя"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__avatar_128
+msgid "Avatar"
+msgstr "Аватар"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__mail_call_artifact__transcription_state__pending
+msgid "Awaiting transcription"
+msgstr "Ожидает расшифровки"
+
+#. module: ai
+#: model:ir.model,name:ai.model_base
+msgid "Base"
+msgstr "База"
+
+#. module: ai
+#: model:ir.module.module,summary:base.module_ai
+msgid "Base module for AI features"
+msgstr "Базовый модуль для функций ИИ"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__uuid
+msgid "Batch UUID"
+msgstr "UUID пакета"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_template__body_html
+msgid "Body"
+msgstr "Основной текст"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__sequence
+msgid ""
+"Built-in agents ship with a sequence below 10 to be listed first; custom "
+"agents default after them."
+msgstr ""
+"Встроенные агенты имеют порядковый номер меньше 10, чтобы отображаться "
+"первыми; пользовательские агенты по умолчанию идут после них."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_skill__is_native_skill
+msgid "Built-in skill with fixed behavior that cannot be edited."
+msgstr "Встроенный навык с фиксированным поведением, который нельзя изменить."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_compute_date
+msgid "Calculating the date range"
+msgstr "Расчет диапазона дат"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_call_artifact
+msgid "Call Artifact"
+msgstr "Артефакт звонка"
+
+#. module: ai
+#: model:ir.model,name:ai.model_call_transcription_mixin
+msgid "Call Transcription Mixin"
+msgstr "Миксин расшифровки звонков"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__callback_model
+msgid "Callback Model"
+msgstr "Модель обратного вызова"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Can not enable %(key1)s and %(key2)s at the same time"
+msgstr "Невозможно одновременно включить %(key1)s и %(key2)s"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_patch.xml:0
+msgid "Cancel"
+msgstr "Отмена"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Cancel (%(keyboard_command)s)"
+msgstr "Отмена (%(keyboard_command)s)"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__channel_id
+msgid "Channel"
+msgstr "Канал"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Chat"
+msgstr "Чат"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_discuss_channel__channel_type
+msgid ""
+"Chat is private and unique between 2 persons. Group is private among invited "
+"persons. Channel can be freely joined (depending on its configuration)."
+msgstr ""
+"Чат – это уникальная приватная переписка между двумя пользователями. Группа "
+"– закрытое пространство, доступное только для приглашенных. К каналу можно "
+"свободно присоединиться (в зависимости от его настроек)."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__checksum
+msgid "Checksum"
+msgstr "Контрольная сумма"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__child_ids
+msgid "Child Sources"
+msgstr "Дочерние источники"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__content
+msgid "Chunk Content"
+msgstr "Содержимое фрагмента"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/client_tools.js:0
+msgid "Close"
+msgstr "Закрыть"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__composer_id
+msgid "Composer"
+msgstr "Автор"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Computed a date range for %s"
+msgstr "Вычислен диапазон дат для %s"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/ai_user_input_request.xml:0
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#. module: ai
+#: model:ir.model,name:ai.model_res_partner
+msgid "Contact"
+msgstr "Контакт"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__content
+msgid "Content"
+msgstr "Содержимое"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_compose_message__body
+#: model:ir.model.fields,field_description:ai.field_mail_composer_mixin__body
+msgid "Contents"
+msgstr "Содержимое"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__default_prompt
+msgid "Context"
+msgstr "Контекст"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_continue_session
+msgid "Continuing an agent"
+msgstr "Продолжение работы агента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__channel_type
+msgid "Conversation Type"
+msgstr "Тип обсуждения"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_prompt_shortcut
+msgid "Convert a prompt in an email"
+msgstr "Преобразовать промпт в e-mail"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid ""
+"Convert to text (%(keyboard_command_1)s) or Send (%(keyboard_command_2)s)"
+msgstr ""
+"Преобразовать в текст (%(keyboard_command_1)s) или отправить (%"
+"(keyboard_command_2)s)"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"Could you please provide info about '%s' as it is required to process your "
+"request"
+msgstr ""
+"Не могли бы вы предоставить информацию о «%s», поскольку она необходима для "
+"обработки вашего запроса"
+
+#. module: ai
+#: model:ir.model,website_form_label:ai.model_res_partner
+msgid "Create a Customer"
+msgstr "Создать клиента"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_skill
+msgid ""
+"Create a skill that leverages instructions and tools to direct Odoo AI in "
+"assisting the user with their tasks."
+msgstr ""
+"Создает навык, использующий инструкции и инструменты для направления Odoo ИИ "
+"при помощи пользователю в его задачах."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_create_records
+msgid ""
+"Create records\n"
+"        This tool is used to create new records in the database. It exposes "
+"three main parameters:\n"
+"            - explanation: A message to explain the tool call with a "
+"question asking for user's CONFIRMATION.\n"
+"            - model_name: the technical name of the model to create records "
+"for\n"
+"            - preview_menu_id: the id of a menu to be used to generate a "
+"link (used in multiple records creation only)\n"
+"            - values: the list of records to create with their fields values."
+msgstr ""
+"Создание записей\n"
+"        Этот инструмент используется для создания новых записей в базе "
+"данных. Он предоставляет четыре основных параметра:\n"
+"            - explanation: сообщение с пояснением вызова инструмента и "
+"вопросом, требующим ПОДТВЕРЖДЕНИЯ от пользователя.\n"
+"            - model_name: техническое имя модели, для которой создаются "
+"записи\n"
+"            - preview_menu_id: идентификатор меню, используемого для "
+"создания ссылки (только при создании нескольких записей)\n"
+"            - values: список записей, создаваемых с их значениями полей."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_composer__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_skill__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__create_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__create_uid
+msgid "Created by"
+msgstr "Создано:"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_composer__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_session__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_skill__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__create_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__create_date
+msgid "Created on"
+msgstr "Дата создания:"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Created records in %s"
+msgstr "Созданы записи в %s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_create_records
+msgid "Creating some records"
+msgstr "Создание записей"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Current record"
+msgstr "Текущая запись"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__system_prompt
+msgid "Customize to control relevance and formatting."
+msgstr "Настроить параметры релевантности и форматирования."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"Declined by the user. Do not attempt to run this sub-agent again unless "
+"explicitly instructed."
+msgstr ""
+"Отклонено пользователем. Не пытайся запускать этого субагента повторно без "
+"прямого указания."
+
+#. module: ai
+#: model:ir.model,name:ai.model_ai_prompt_button
+msgid ""
+"Default action prompt that can be attached to AI UI rules for quick access "
+"by the user."
+msgstr ""
+"Промпт действия по умолчанию, который можно привязать к правилам интерфейса "
+"ИИ для быстрого доступа пользователя."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_start_session
+msgid ""
+"Delegate a focused task to an allowed agent. Returns its final answer and "
+"session ID."
+msgstr ""
+"Поручает узкую задачу разрешенному агенту. Возвращает его итоговый ответ и "
+"ID сессии."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_actions_patch.js:0
+msgid "Delete AI chat"
+msgstr "Удалить ИИ-чат"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent__subtitle
+#: model:ir.model.fields,field_description:ai.field_ai_skill__description
+msgid "Description"
+msgstr "Описание"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Dictate text or record a meeting"
+msgstr "Продиктовать текст или записать встречу"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__dirty
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__dirty
+msgid "Dirty"
+msgstr "Требует обновления"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_model_field_selector/ai_model_field_selector_popover.xml:0
+#: code:addons/ai/static/src/ai_prompt/ai_prompt.xml:0
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Discard"
+msgstr "Отменить"
+
+#. module: ai
+#: model:ir.model,name:ai.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "Канал обсуждения"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "Dismiss"
+msgstr "Закрыть"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_composer__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_session__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_skill__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_tool__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__display_name
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__display_name
+#: model:ir.model.fields,field_description:ai.field_call_transcription_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_discuss_call_history__display_name
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:ai.field_iap_account__display_name
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__display_name
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__display_name
+#: model:ir.model.fields,field_description:ai.field_ir_model_fields__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_composer_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_message__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_render_mixin__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_template__display_name
+#: model:ir.model.fields,field_description:ai.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:ai.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__done
+msgid "Done"
+msgstr "Готово"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__mail_call_artifact__transcription_state__done
+msgid "Done transcribing"
+msgstr "Расшифровка завершена"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Edit"
+msgstr "Редактировать"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_prompt.xml:0
+msgid "Edit Prompt"
+msgstr "Редактировать промпт"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+msgid "Editor"
+msgstr "Редактор"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_template
+msgid "Email Template"
+msgstr "Шаблон эл. письма"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_thread
+msgid "Email Thread"
+msgstr "Цепочка Email"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__embedding_model
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__embedding_model
+msgid "Embedding Model"
+msgstr "Модель векторных представлений"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__embedding_status
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__embedding_status
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__embedding_status
+msgid "Embedding Status"
+msgstr "Статус векторизации"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__embedding_vector
+msgid "Embedding Vector"
+msgstr "Векторное представление"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__embedding_error
+msgid "Embedding error"
+msgstr "Ошибка векторизации"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__enable_resources_only
+msgid "Enable resource restriction for the session"
+msgstr "Включить ограничение ресурсов для сессии"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__enable_think_longer
+msgid "Enable think longer option for the session"
+msgstr "Включить режим глубокого анализа для сессии"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__enable_web_search
+msgid "Enable web search capability for the session"
+msgstr "Включить поиск в интернете для сессии"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Enabled Skill %s"
+msgstr "Включен навык %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Enabled Skills %s"
+msgstr "Включены навыки %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__error
+msgid "Error"
+msgstr "Ошибка"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__error_details
+msgid "Error Details"
+msgstr "Подробные сведения об ошибке"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__mail_call_artifact__transcription_state__error
+msgid "Error, could not transcribe"
+msgstr "Ошибка: не удалось расшифровать"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__event_ids
+msgid "Event"
+msgstr "Событие"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__failed
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__failed
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__failed
+msgid "Failed"
+msgstr "Сбой"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_attachment.py:0
+msgid ""
+"Failed to extract content from the attachment. Content must be at least 10 "
+"character long."
+msgstr ""
+"Не удалось извлечь содержимое из вложения. Длина текста должна составлять не "
+"менее 10 символов."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "Failed to fetch the content of this URL."
+msgstr "Не удалось получить содержимое по этому URL-адресу."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid "Failed to process the content of this URL."
+msgstr "Не удалось обработать содержимое по этому URL-адресу."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid "Failed to process this URL."
+msgstr "Не удалось обработать этот URL-адрес."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid ""
+"Failed to retrieve web page content. Content must be at least 10 characters "
+"long."
+msgstr ""
+"Не удалось получить содержимое веб-страницы. Длина текста должна составлять "
+"не менее 10 символов."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "Failed to submit this URL for processing."
+msgstr "Не удалось отправить этот URL-адрес на обработку."
+
+#. module: ai
+#: model:ir.model,name:ai.model_ir_model_fields
+msgid "Field"
+msgstr "Поле"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "Field Selector"
+msgstr "Селектор поля"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_model_fields__ttype
+msgid "Field Type"
+msgstr "Тип поля"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_session__state
+msgid "Field that can be used to store data between tool calls"
+msgstr "Поле для хранения данных между вызовами инструментов"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__type__binary
+msgid "File"
+msgstr "Файл"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__file_size
+msgid "File Size"
+msgstr "Размер файла"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "Filters"
+msgstr "Фильтры"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_menu_details
+msgid "Finding the best view"
+msgstr "Поиск подходящего представления"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/file_selector/file_selector_control_panel_patch.xml:0
+msgid "Generate Image with AI"
+msgstr "Создать изображение с помощью ИИ"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__media_dialog
+msgid "Generate images inside the media manager"
+msgstr "Генерация изображений в медиаменеджере"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+msgid "Generate or transform content with AI"
+msgstr "Сгенерировать или преобразовать контент с помощью ИИ"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Generated image %s"
+msgstr "Создано изображение %s"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_customer_new_jersey
+msgid ""
+"Get a list of contacts in New Jersey. Output: Properly formatted list where "
+"each item is of the form \"Name (Email)\"\n"
+"Efficiency Note: Search on model res.partner via state_id.name and retrieve "
+"the name and email fields. Use the provided field names and don't search for "
+"the fields of res.partner model."
+msgstr ""
+"Получи список контактов в Нью-Джерси. Формат вывода: правильно "
+"отформатированный список, где каждый элемент имеет вид «Имя (E-mail)»\n"
+"Примечание по эффективности: Выполняй поиск по модели res.partner через "
+"state_id.name и извлекай поля name и email. Используй предоставленные имена "
+"полей и не ищи поля модели res.partner."
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__file_viewer_ai_button
+msgid "Get help on a file attachment"
+msgstr "Получить справку по прикрепленному файлу"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__chatter_ai_button
+msgid "Get help on a record"
+msgstr "Получить помощь по записи"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_load_skills
+msgid "Getting ready"
+msgstr "Подготовка"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__has_embedding_generation_failed
+msgid "Has Embedding Generation Failed"
+msgstr "Ошибка при генерации векторных представлений"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__has_media_output
+msgid "Has Media Output"
+msgstr "Есть медиавывод"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_discuss_call_history__has_transcript
+msgid "Has Transcript"
+msgstr "Есть расшифровка"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_patch.js:0
+msgid "Hello, what can I help you with?"
+msgstr "Здравствуйте, чем я могу вам помочь?"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__hide_model_selection
+msgid "Hide Model Selection"
+msgstr "Скрыть выбор модели"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__hide_prompt_button_page
+msgid "Hide Prompt Button Page"
+msgstr "Скрыть страницу кнопок промптов"
+
+#. module: ai
+#: model:ir.model,name:ai.model_iap_account
+msgid "IAP Account"
+msgstr ""
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__id
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__id
+#: model:ir.model.fields,field_description:ai.field_ai_composer__id
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__id
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__id
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__id
+#: model:ir.model.fields,field_description:ai.field_ai_session__id
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__id
+#: model:ir.model.fields,field_description:ai.field_ai_skill__id
+#: model:ir.model.fields,field_description:ai.field_ai_tool__id
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__id
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__id
+#: model:ir.model.fields,field_description:ai.field_call_transcription_mixin__id
+#: model:ir.model.fields,field_description:ai.field_discuss_call_history__id
+#: model:ir.model.fields,field_description:ai.field_discuss_channel__id
+#: model:ir.model.fields,field_description:ai.field_iap_account__id
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__id
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__id
+#: model:ir.model.fields,field_description:ai.field_ir_model_fields__id
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__id
+#: model:ir.model.fields,field_description:ai.field_mail_composer_mixin__id
+#: model:ir.model.fields,field_description:ai.field_mail_message__id
+#: model:ir.model.fields,field_description:ai.field_mail_render_mixin__id
+#: model:ir.model.fields,field_description:ai.field_mail_template__id
+#: model:ir.model.fields,field_description:ai.field_mail_thread__id
+#: model:ir.model.fields,field_description:ai.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_generate_an_image
+msgid ""
+"If a reference image is available, treat it as the strict visual anchor for "
+"the subject only. If no reference image exists,\n"
+"use the textual description and available context to precisely define the "
+"subject's appearance. Your task is to generate a high-fidelity,\n"
+"visually explicit image that reinterprets the same subject within a new, "
+"contextually meaningful scenario."
+msgstr ""
+"Если доступно референсное изображение, используй его только как строгий "
+"визуальный ориентир для объекта. Если референсного изображения нет, "
+"используй текстовое описание и доступный контекст, чтобы точно определить "
+"внешний вид объекта. Твоя задача – сгенерировать высококачественное, "
+"визуально четкое изображение, которое переосмысляет тот же объект в новом, "
+"контекстуально значимом сценарии."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent__restrict_to_sources
+msgid "If checked, the agent will only respond based on the provided sources."
+msgstr ""
+"Если флажок установлен, агент будет отвечать только на основе "
+"предоставленных источников."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent_source__is_active
+msgid "If the source is active, it will be used in the RAG context."
+msgstr "Если источник активен, он будет использоваться в контексте RAG."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__image_128
+msgid "Image"
+msgstr "Изображение"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__incomplete
+msgid "Incomplete"
+msgstr "Не завершено"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__indexed
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__indexed
+msgid "Indexed"
+msgstr "Проиндексировано"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_mail_call_artifact__is_stt
+msgid ""
+"Indicates if this artifact is for Speech-to-Text (STT). If set, the media "
+"will be converted to a transcript."
+msgstr ""
+"Указывает, предназначен ли этот артефакт для преобразования речи в текст "
+"(STT). Если флажок установлен, медиафайл будет расшифрован в текст."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_model_field_selector/ai_model_field_selector_popover.xml:0
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Insert"
+msgstr "Вставить"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "Insert a field"
+msgstr "Вставить поле"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/prompt_plugin.js:0
+msgid "Insert an AI prompt"
+msgstr "Вставить ИИ-промпт"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_records_selector_plugin.js:0
+msgid "Insert records"
+msgstr "Вставить записи"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_prompt_field.js:0
+msgid "Insert records the AI can use with the '/record' command"
+msgstr "Вставьте записи, доступные ИИ через команду /record"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_skill__instructions
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "Instructions"
+msgstr "Инструкции"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+#: code:addons/ai/models/ai_session.py:0 code:addons/ai/utils/ai_utils.py:0
+msgid "Insufficient balance to use Odoo AI."
+msgstr ""
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "Invalid JSON schema (malformed JSON)."
+msgstr "Недействительная JSON-схема (ошибка формата)."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_records_selector_plugin.js:0
+msgid "Invalid Record"
+msgstr "Недопустимая запись"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_skill__is_native_skill
+msgid "Is Native Skill"
+msgstr "Встроенный навык"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__is_stt
+msgid "Is STT Artifact"
+msgstr "Артефакт STT"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__is_system_default
+msgid "Is the rule a system default or user created"
+msgstr "Является ли правило системным по умолчанию или создано пользователем"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__ai_tool_schema
+#: model:ir.model.fields,help:ai.field_ir_cron__ai_tool_schema
+msgid ""
+"JSON containing the values that can be returned by the LLM along with their "
+"properties (type, length, ...)"
+msgstr ""
+"JSON, содержащий значения, которые могут быть возвращены LLM, вместе с их "
+"свойствами (тип, длина и т. д.)"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid ""
+"JSON schema for the parameters of the action (leave empty if no arguments "
+"are needed)"
+msgstr ""
+"JSON-схема для параметров действия (оставьте пустым, если аргументы не "
+"требуются)"
+
+#. module: ai
+#: model:ir.model,name:ai.model_discuss_call_history
+msgid "Keep the call history"
+msgstr "Ведение истории звонков"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__lang
+msgid "Language"
+msgstr "Язык"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_composer__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_skill__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__write_uid
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__write_uid
+msgid "Last Updated by"
+msgstr "Последнее обновление:"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_attachment_vacuum__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_composer__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_session__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_skill__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__write_date
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__write_date
+msgid "Last Updated on"
+msgstr "Дата последнего обновления:"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.js:0
+msgid "Listening…"
+msgstr "Слушаю…"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_chat_launcher_service.js:0
+msgid "Log Note"
+msgstr "Создать заметку"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Log as Note"
+msgstr "Создать заметку"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Looked up fields on %s"
+msgstr "Выполнен поиск полей в %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__loop_state
+msgid "Loop State"
+msgstr "Состояние цикла"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_composer_mixin
+msgid "Mail Composer Mixin"
+msgstr "Миксин редактора писем"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_render_mixin
+msgid "Mail Render Mixin"
+msgstr "Миксин рендеринга писем"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Max Length"
+msgstr "Максимальная длина"
+
+#. module: ai
+#: model:ir.model,name:ai.model_mail_message
+msgid "Message"
+msgstr "Сообщение"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__message_body_suffix
+msgid "Message Body Suffix"
+msgstr "Суффикс текста сообщения"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__mimetype
+msgid "Mime Type"
+msgstr "Тип Mime"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid "Missing definition for %(name)s"
+msgstr "Отсутствует определение для %(name)s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__focused_model_id
+#: model:ir.model.fields,field_description:ai.field_ai_session__res_model
+msgid "Model"
+msgstr "Модель"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "My Recent Chats"
+msgstr "Мои недавние чаты"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__name
+msgid "Name"
+msgstr "Имя"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_skill.py:0
+msgid "Native skills cannot be created."
+msgstr "Встроенные навыки нельзя создавать."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_skill.py:0
+msgid "Native skills cannot be deleted."
+msgstr "Встроенные навыки нельзя удалять."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_skill.py:0
+msgid "Native skills cannot be modified."
+msgstr "Встроенные навыки нельзя изменять."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "New chat started."
+msgstr "Начат новый чат."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "No AI Chats yet."
+msgstr "ИИ-чатов пока нет."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "No allowed values are provided in the prompt."
+msgstr "В промпте не указаны допустимые значения."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "No attached sources found for this source folder."
+msgstr "Для этой папки источников не найдено прикрепленных материалов."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_page.py:0
+msgid "No text content could be extracted from this URL."
+msgstr "Не удалось извлечь текстовое содержимое по этому URL-адресу."
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "No tool was executed."
+msgstr "Инструмент не был выполнен."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "No, I want something else"
+msgstr "Нет, мне нужно другое"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "None"
+msgstr "Нет"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Notes"
+msgstr "Заметки"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__turn_notifications
+msgid ""
+"Notifications collected during a turn, that will be shown after the final "
+"response"
+msgstr ""
+"Уведомления, собранные за ход, которые будут показаны после итогового ответа"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"Number of successive API calls exceeded, please try again with a more "
+"precise request."
+msgstr ""
+"Превышено количество последовательных вызовов API. Пожалуйста, повторите "
+"попытку с более точным запросом."
+
+#. module: ai
+#: model:iap.service,description:ai.iap_service_odoo_ai
+#: model:iap.service,name:ai.iap_service_odoo_ai
+msgid "Odoo AI"
+msgstr "ИИ Odoo"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Odoo AI failed to index this source."
+msgstr "ИИ Odoo не удалось проиндексировать этот источник."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Odoo AI is currently unreachable. Please try again later."
+msgstr "ИИ Odoo сейчас недоступен. Пожалуйста, повторите попытку позже."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Only administrators can create sources from URLs."
+msgstr "Только администраторы могут создавать источники из URL."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Only internal users can view tool parameters."
+msgstr ""
+"Просматривать параметры инструментов могут только внутренние пользователи."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/file_viewer/file_viewer.js:0
+msgid "Oops, AI cannot process videos!"
+msgstr "Ой, ИИ не умеет обрабатывать видео!"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, an unexpected error occurred."
+msgstr "Ой, произошла непредвиденная ошибка."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Oops, it looks like our AI is unreachable"
+msgstr "Упс, не удалось подключиться к ИИ"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, the connection failed."
+msgstr "Ой, не удалось установить соединение."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, the request timed out."
+msgstr "Ой, время ожидания запроса истекло."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_fields_tools.py:0
+msgid "Oops, the response could not be processed."
+msgstr "Ой, не удалось обработать ответ."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid ""
+"Oops, the tool name is incorrect. The tool name must only contain letters (a–"
+"z, A–Z), digits (0–9), or underscores (_), and be at most 64 characters long."
+msgstr ""
+"Ой, название инструмента указано неверно. Оно может содержать только "
+"латинские буквы (a–z, A–Z), цифры (0–9) и символы подчеркивания (_), а его "
+"длина не должна превышать 64 символа."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened %s"
+msgstr "Открыто: %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the graph view for %s"
+msgstr "Открыто представление «График» для %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the kanban view for %s"
+msgstr "Открыто представление «Канбан» для %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the list view for %s"
+msgstr "Открыто представление «Список» для %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Opened the pivot view for %s"
+msgstr "Открыто представление «Сводная таблица» для %s"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__lang
+msgid ""
+"Optional translation language (ISO code) to select when sending out an "
+"email. If not set, the main partner's language will be used. This should "
+"usually be a placeholder expression that provides the appropriate language, "
+"e.g. {{ object.partner_id.lang }}."
+msgstr ""
+"Необязательный язык перевода (код ISO), выбираемый при отправке письма. Если "
+"не задан, будет использован язык основного партнера. Обычно здесь "
+"указывается выражение-заполнитель с нужным языком, например "
+"{{ object.partner_id.lang }}."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__parent_path
+msgid "Parent Path"
+msgstr "Путь к родительскому элементу"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__parent_session_id
+msgid "Parent Session"
+msgstr "Родительская сессия"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__parent_id
+msgid "Parent Source"
+msgstr "Родительский источник"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__partner_id
+msgid "Partner"
+msgstr "Партнер"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_graph
+msgid "Preparing your Graph view"
+msgstr "Подготовка представления «График»"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_kanban
+msgid "Preparing your Kanban view"
+msgstr "Подготовка представления «Канбан»"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_list
+msgid "Preparing your List view"
+msgstr "Подготовка представления «Список»"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_open_menu_pivot
+msgid "Preparing your Pivot view"
+msgstr "Подготовка представления «Сводная таблица»"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_update_records
+msgid "Preparing your update"
+msgstr "Подготовка обновления"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_run_view_action
+msgid "Preparing your view"
+msgstr "Подготовка представления"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Pretty Edit"
+msgstr "Pretty Edit"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_preview_records
+msgid "Previewing records"
+msgstr "Предпросмотр записей"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__processing
+#: model:ir.model.fields.selection,name:ai.selection__ai_embedding_mixin__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_page__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__documents_document__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__helpdesk_ticket__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__ir_attachment__embedding_status__processing
+#: model:ir.model.fields.selection,name:ai.selection__knowledge_article__embedding_status__processing
+msgid "Processing"
+msgstr "Обработка"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Processing..."
+msgstr "Обработка..."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/core/html_editor/prompt_plugin.js:0
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__prompt
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "Prompt"
+msgstr "Промпт"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__ai_action_prompt
+#: model:ir.model.fields,help:ai.field_ir_cron__ai_action_prompt
+msgid "Prompt used by \"AI\" action"
+msgstr "Промпт, используемый действием «ИИ»"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_read_binary_content
+msgid "Reading binary content"
+msgstr "Чтение бинарного содержимого"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__ready
+msgid "Ready"
+msgstr "Готово"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Record"
+msgstr "Запись"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding_mixin__embedding_ids
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__embedding_ids
+#: model:ir.model.fields,field_description:ai.field_ir_attachment__embedding_ids
+msgid "Record embedding ids"
+msgstr "ID векторных представлений записей"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_records_selector_plugin.js:0
+msgid "Records Selector"
+msgstr "Селектор записей"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Refined the search on %s"
+msgstr "Уточнен поиск в %s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_adjust_search
+msgid "Refining search filters"
+msgstr "Уточнение фильтров поиска"
+
+#. module: ai
+#: model_terms:ai.prompt.button,prompt:ai.ai_prompt_regenerate_image
+msgid ""
+"Regenerate the previous image while ensuring the result is clearly and "
+"unmistakably different from the last generated version.\n"
+"The new image must not be a minor variation or near-duplicate.\n"
+"\n"
+"Introduce substantial visual changes—such as composition, perspective, "
+"camera angle, framing, lighting conditions, color palette,\n"
+"environment, and overall mood—to guarantee originality and clear separation "
+"from the prior image.\n"
+"\n"
+"All visual changes must be contextually meaningful and directly related to "
+"the subject's real-world purpose or use case.\n"
+"The surrounding environment, mood, and visual treatment should actively "
+"demonstrate how the subject is used, experienced,\n"
+"or interacted with, rather than placing it in an arbitrary, decorative, or "
+"unrelated setting.\n"
+"\n"
+"Critically, the core subject of the image must remain exactly the same as "
+"the subject established in the ongoing\n"
+"conversation with the user. Preserve all defining characteristics. Do not "
+"invent, replace, reinterpret, or shift\n"
+"the subject. Do not introduce new primary objects, characters, themes, or "
+"narrative elements that were not already\n"
+"part of the subject.\n"
+"\n"
+"The objective is to reimagine the same subject in a fresh, functionally "
+"grounded visual scenario—not to create a new\n"
+"subject, fabricate continuity, or add unrelated elements. The subject must "
+"remain the dominant focal point of the image\n"
+"at all times."
+msgstr ""
+"Создай новую версию предыдущего изображения, обеспечив при этом, чтобы "
+"результат явно и безошибочно отличался от последней сгенерированной версии.\n"
+"Новое изображение не должно быть незначительной вариацией или почти точной "
+"копией.\n"
+"\n"
+"Внеси существенные визуальные изменения – такие как композиция, перспектива, "
+"угол съемки, кадрирование, условия освещения, цветовая палитра,\n"
+"окружение и общее настроение – чтобы гарантировать оригинальность и четкое "
+"отличие от предыдущего изображения.\n"
+"\n"
+"Все визуальные изменения должны быть контекстуально значимыми и напрямую "
+"связаны с реальным назначением или сценарием использования объекта.\n"
+"Окружающая среда, настроение и визуальная обработка должны активно "
+"демонстрировать, как объект используется, воспринимается\n"
+"или с ним взаимодействуют, а не помещать его в произвольную, декоративную "
+"или несвязанную обстановку.\n"
+"\n"
+"Важно, чтобы основной объект изображения оставался точно таким же, как "
+"объект, установленный в текущем\n"
+"разговоре с пользователем. Сохраняй все определяющие характеристики. Не "
+"придумывай, не заменяй, не переосмысливай и не смещай\n"
+"объект. Не вводи новые основные объекты, персонажи, темы или элементы "
+"повествования, которые ранее не были\n"
+"частью объекта.\n"
+"\n"
+"Цель состоит в том, чтобы переосмыслить тот же объект в свежем, "
+"функционально обоснованном визуальном сценарии, а не создавать новый\n"
+"объект, выдумывать преемственность или добавлять несвязанные элементы. "
+"Объект должен оставаться доминирующим центром\n"
+"изображения."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Remove \"%(record_name)s\""
+msgstr "Удалить «%(record_name)s»"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Remove all"
+msgstr "Удалить все"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__render_model
+msgid "Rendering Model"
+msgstr "Модель отображения"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Replace all by %(new_relations)s"
+msgstr "Заменить все на %(new_relations)s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_context
+msgid "Request Context"
+msgstr "Контекст запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_guest_id
+msgid "Request Guest"
+msgstr "Гость запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_payload
+msgid "Request Payload"
+msgstr "Полезная нагрузка запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_round
+msgid "Request Round"
+msgstr "Раунд запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_round_limit
+msgid "Request Round Limit"
+msgstr "Лимит раундов запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_user_id
+msgid "Request User"
+msgstr "Пользователь запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_uuid
+msgid "Request Uuid"
+msgstr "UUID запроса"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__request_webhook_secret
+msgid "Request Webhook Secret"
+msgstr "Секретный ключ вебхука запроса"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Required"
+msgstr "Обязательно"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__res_id
+msgid "Res"
+msgstr "ID записи"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent__restrict_to_sources
+msgid "Restrict to Sources"
+msgstr "Ограничить источники"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__resume_token
+msgid "Resume Token"
+msgstr "Токен возобновления"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/chat_window_patch.xml:0
+msgid "Resume previous chat"
+msgstr "Продолжить предыдущий чат"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved available measures for %s"
+msgstr "Получены доступные показатели для %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved menu details"
+msgstr "Получены сведения о меню"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved menus"
+msgstr "Получены меню"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Retrieved models"
+msgstr "Получены модели"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_load_skills
+msgid "Retrieves detailed information about skills, given a list of ids."
+msgstr "Получает подробную информацию о навыках по списку их ID."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_menus
+msgid "Retrieving menus"
+msgstr "Получение меню"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_get_models
+msgid "Retrieving models"
+msgstr "Получение моделей"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_field_text_select
+msgid "Rewrite content"
+msgstr "Переписать содержимое"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_composer__name
+msgid "Rule Name"
+msgstr "Имя правила"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_prompt.xml:0
+msgid "Save"
+msgstr "Сохранить"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_agent_source__web_page_id
+msgid ""
+"Scraped web page this source's content is fetched from, when the source type "
+"is 'url'."
+msgstr ""
+"Веб-страница, с которой загружается содержимое этого источника, если его тип "
+"«url»."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__result
+msgid "Scraper Result"
+msgstr "Результат веб-парсера"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Searched records in %s"
+msgstr "Выполнен поиск записей в %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Searched the web: %s"
+msgstr "Выполнен поиск в интернете: %s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_search
+msgid "Searching the database"
+msgstr "Поиск в базе данных"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_ai_web_search
+msgid "Searching the web"
+msgstr "Поиск в интернете"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/records_selector_popover/records_selector_popover.xml:0
+msgid "Select a records"
+msgstr "Выбрать запись"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_compute_report_measures
+msgid "Selecting the best measure"
+msgstr "Выбор подходящего показателя"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Send (%(keyboard_command)s)"
+msgstr "Отправить (%(keyboard_command)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_chat_launcher_service.js:0
+msgid "Send Message"
+msgstr "Отправить сообщение"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_continue_session
+msgid ""
+"Send another message to an idle direct child, retaining its conversation."
+msgstr ""
+"Отправляет еще одно сообщение ожидающей прямой дочерней сессии, сохраняя "
+"историю ее диалога."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Send as Message"
+msgstr "Отправить как сообщение"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__sequence
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__sequence
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__sequence
+msgid "Sequence"
+msgstr "Последовательность"
+
+#. module: ai
+#: model:ir.model,name:ai.model_ir_actions_server
+msgid "Server Action"
+msgstr "Действие сервера"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Share by email"
+msgstr "Поделиться по e-mail"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "Share transcript summary"
+msgstr "Поделиться сводкой диалога"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "Short explanation of what this does"
+msgstr "Краткое описание выполняемой функции"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Show Steps"
+msgstr "Показать шаги"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__show_agent_steps
+msgid "Show agent steps"
+msgstr "Показывать шаги агента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__skill_ids
+msgid "Skills"
+msgstr "Навыки"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/ai_user_input_request.xml:0
+msgid "Skip"
+msgstr "Пропустить"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__status__skipped
+msgid "Skipped"
+msgstr "Пропущено"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "Some of the attached sources of this folder failed to be processed."
+msgstr "Не удалось обработать некоторые прикрепленные источники из этой папки."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/ai_user_input_request.xml:0
+msgid "Something else"
+msgstr "Другое"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Something went wrong. Please rephrase your prompt and try again."
+msgstr ""
+"Что-то пошло не так. Пожалуйста, переформулируйте запрос и повторите попытку."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__is_folder
+msgid "Source is a folder"
+msgstr "Источник является папкой"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__sources_ids
+msgid "Sources"
+msgstr "Источники"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Start"
+msgstr "Начать"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Start Recording"
+msgstr "Начать запись"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Start recording to get a real-time transcript of the conversation"
+msgstr "Начните запись для получения расшифровки разговора в реальном времени"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_start_session
+msgid "Starting an agent"
+msgstr "Запуск агента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__state
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__state
+msgid "State"
+msgstr "Статус"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__status
+msgid "Status"
+msgstr "Статус"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_patch.xml:0
+msgid "Steps taken"
+msgstr "Выполненные шаги"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Stop"
+msgstr "Остановить"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Stop Recording"
+msgstr "Остановить запись"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__submitted_on
+msgid "Submission Date"
+msgstr "Дата отправки"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__submitted
+msgid "Submitted"
+msgstr "Отправлено"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Summary"
+msgstr "Краткое описание"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__voice_transcription_component
+msgid "Summary Buttons for Voice Transcription Component"
+msgstr "Смарт-кнопки управления компонентом голосовой расшифровки"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__is_system_agent
+msgid "System Agent"
+msgstr "Системный агент"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent__system_prompt
+msgid "System Prompt"
+msgstr "Системный промпт"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent.py:0
+msgid "System agents cannot be deleted."
+msgstr "Системные агенты нельзя удалить."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_composer.py:0
+msgid "System default prompts cannot be removed."
+msgstr "Системные промпты по умолчанию нельзя удалить."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/plugins/chatgpt_plugin.js:0
+msgid "Text Selection"
+msgstr "Выделение текста"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI is already responding in this chat."
+msgstr "ИИ уже отвечает в этом чате."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI is still waiting for its agents."
+msgstr "ИИ все еще ожидает ответа от своих агентов."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "The AI prompt message was not found."
+msgstr "Сообщение с промптом ИИ не найдено."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"The AI used too many successive tool rounds. Please try a more precise "
+"request."
+msgstr ""
+"ИИ выполнил слишком много последовательных раундов вызова инструментов. "
+"Пожалуйста, сформулируйте запрос точнее."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__res_id
+msgid "The ID of a linked record."
+msgstr "ID связанной записи."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "The action '%s' cannot be used as an AI tool."
+msgstr "Действие «%s» не может использоваться как инструмент ИИ."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "The action '%s' must have an AI Tool Name when used as an AI tool."
+msgstr ""
+"У действия «%s» должно быть указано название инструмента ИИ, если оно "
+"используется как инструмент ИИ."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_valid_request_round
+msgid "The active AI request round must be within its exchange limit."
+msgstr ""
+"Текущий раунд запроса ИИ должен находиться в пределах лимита обмена данными."
+
+#. module: ai
+#: model:ir.model.constraint,message:ai.constraint_ai_session_request_uuid_unique
+msgid "The active IAP request UUID must be unique."
+msgstr "UUID активного запроса IAP должен быть уникальным."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent_source.py:0
+msgid "The attached sources could not be processed."
+msgstr "Не удалось обработать прикрепленные источники."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_composer__name
+msgid "The identifier for the interface component to agent rule"
+msgstr "Идентификатор для связи компонента интерфейса с правилом агента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_embedding__res_model
+msgid "The model of a linked record"
+msgstr "Модель связанной записи"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.js:0
+msgid "The name should be unique"
+msgstr "Имя должно быть уникальным"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_agent.py:0
+msgid "The partner linked to an AI agent can't be changed"
+msgstr "Партнер, связанный с ИИ-агентом, не может быть изменен"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__prompt
+msgid "The prompt that will be sent to the AI when the button is clicked"
+msgstr "Промпт, который будет отправлен ИИ при нажатии кнопки"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "The record linked to the session was not found."
+msgstr "Запись, связанная с сессией, не найдена."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "The session tree has reached its active-session limit."
+msgstr "Дерево сессий достигло лимита активных сессий."
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ai_prompt_button__name
+msgid "The text shown on the button"
+msgstr "Текст, отображаемый на кнопке"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"The type of the parameter '%(name)s' is incorrect. It should be '%"
+"(expected_param_type)s'."
+msgstr "Тип параметра «%(name)s» неверен. Ожидается «%(expected_param_type)s»."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"The value '%(value)s' of the parameter '%(name)s' doesn't match the expected "
+"pattern '%(expected_pattern)s'."
+msgstr ""
+"Значение «%(value)s» параметра «%(name)s» не соответствует ожидаемому "
+"шаблону «%(expected_pattern)s»."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid ""
+"The value of parameter '%(name)s' doesn't match any of the expected schemas."
+msgstr ""
+"Значение параметра «%(name)s» не соответствует ни одной из ожидаемых схем."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid "The value of the parameter '%(name)s' must be at least %(minimum)s."
+msgstr "Значение параметра «%(name)s» должно быть не меньше %(minimum)s."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid ""
+"The web grounding option is not supported with tools. Use the web search "
+"skill instead."
+msgstr ""
+"Параметр привязки к веб-поиску не поддерживается при использовании "
+"инструментов. Вместо него используй навык поиска в интернете."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "These attachments are not available to this session."
+msgstr "Эти вложения недоступны для данной сессии."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Think Longer"
+msgstr "Думать дольше"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/thread_patch.xml:0
+msgid "Thinking"
+msgstr "Думаю"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "This AI confirmation choice is no longer available."
+msgstr "Этот вариант подтверждения ИИ больше недоступен."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/controllers/thread.py:0
+msgid "This AI interaction is not available."
+msgstr "Это взаимодействие с ИИ недоступно."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "This AI question response is not valid."
+msgstr "Этот ответ на вопрос ИИ недействителен."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "This URL took too long to process and timed out after %(hours)d hours."
+msgstr ""
+"Обработка этого URL-адреса заняла слишком много времени и была прервана по "
+"истечении %(hours)d ч."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "This action cannot be executed by an AI."
+msgstr "Это действие не может быть выполнено ИИ."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ir_actions_server.py:0
+msgid "This action is interactive and cannot be executed by the agent."
+msgstr "Это действие является интерактивным и не может быть выполнено агентом."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "This agent cannot run in the current context."
+msgstr "Этот агент не может быть запущен в текущем контексте."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/discuss_channel_model_patch.js:0
+msgid "This session's AI agent has been deleted."
+msgstr "ИИ-агент этой сессии был удален."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "Those parameters will be passed as global variables of the actions."
+msgstr "Эти параметры будут переданы как глобальные переменные действий."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__timeout_at
+msgid "Timeout At"
+msgstr "Время истечения ожидания"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.mail_template_view_form
+msgid ""
+"Tip: Write /field to insert values or /prompt to integrate AI-generated "
+"dynamic content!"
+msgstr ""
+"Совет: Введите /field для вставки значений или /prompt для интеграции "
+"динамического контента, сгенерированного ИИ!"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_prompt_button__name
+#: model:ir.model.fields,field_description:ai.field_ai_skill__name
+msgid "Title"
+msgstr "Заголовок"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_web_scraper_batch__state__to_submit
+msgid "To Submit"
+msgstr "К отправке"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "To return a result to the AI agent, do <code>ai['result'] = ...</code>"
+msgstr ""
+"Чтобы вернуть результат ИИ-агенту, используйте <code>ai['result'] = ...</"
+"code>"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session__pending_tool_call
+msgid "Tool call waiting on the client"
+msgstr "Вызов инструмента ожидает ответа клиента"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__ai_tool_ids
+#: model:ir.model.fields,field_description:ai.field_ir_cron__ai_tool_ids
+msgid "Tools"
+msgstr "Инструменты"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.xml:0
+msgid "Transcribing..."
+msgstr "Расшифровка..."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+#: code:addons/ai/static/src/views/fields/discuss_call_history_indicators/discuss_call_history_indicators_field_patch.js:0
+msgid "Transcript"
+msgstr "Расшифровка"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__transcript
+msgid "Transcript (VTT)"
+msgstr "Расшифровка (VTT)"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_mail_call_artifact__transcription_state
+msgid "Transcription State"
+msgstr "Статус расшифровки"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_patch.js:0
+msgid "Transcription failed."
+msgstr "Ошибка расшифровки."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/client_tools.js:0
+msgid "Tried to switch to %s but the app is no longer in an action window."
+msgstr ""
+"Попытка переключиться на %s не удалась, так как модуль больше не находится в "
+"окне действия."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Try again"
+msgstr "Повторить попытку"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__type
+#: model:ir.model.fields,field_description:ai.field_ai_skill__type
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__state
+#: model:ir.model.fields,field_description:ai.field_ir_cron__state
+msgid "Type"
+msgstr "Тип"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__state
+#: model:ir.model.fields,help:ai.field_ir_cron__state
+msgid ""
+"Type of server action. The following values are available:\n"
+"- 'Update a Record': update the values of a record\n"
+"- 'Create Activity': create an activity (Discuss)\n"
+"- 'Send Email': post a message, a note or send an email (Discuss)\n"
+"- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove Followers': "
+"add or remove followers to a record (Discuss)\n"
+"- 'Create Record': create a new record with new values\n"
+"- 'Execute Code': a block of Python code that will be executed\n"
+"- 'Send Webhook Notification': send a POST request to an external system, "
+"also known as a Webhook\n"
+"- 'Multi Actions': define an action that triggers several other server "
+"actions\n"
+msgstr ""
+"Тип действия сервера. Доступны следующие значения:\n"
+"- 'Обновить запись': обновить значения полей выбранной записи\n"
+"- 'Создать дело': запланировать дело (модуль Обсуждения)\n"
+"- 'Отправить e-mail': опубликовать сообщение или отправить e-mail (модуль "
+"Обсуждения)\n"
+"- 'Отправить СМС': отправить СМС и внести заметку в документ\n"
+"- 'Добавить/удалить наблюдателей': добавить или удалить пользователей, "
+"которые следят за данной записью (модуль Обсуждения)\n"
+"- 'Создать запись': создать новую запись с новыми значениями\n"
+"- 'Выполнить код': выполнить блок Python-кода\n"
+"- 'Отправить вебхук-уведомление': отправить POST-запрос во внешнюю систему "
+"(вебхук)\n"
+"- 'Групповое действие': определить действие, которое запускает сразу "
+"несколько действий сервера\n"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_agent_source__type__url
+msgid "URL"
+msgstr "URL"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_scraper_batch__url_payloads
+msgid "URL Payloads"
+msgstr "Полезная нагрузка URL"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid "Unable to start the recording."
+msgstr "Невозможно начать запись."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/client_tools.js:0
+msgid "Unable to switch view"
+msgstr "Не удалось переключить представление"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_model_patch.js:0
+msgid "Unread"
+msgstr "Непрочитанные"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Unrecognized AI session configuration key: %(key)s"
+msgstr "Нераспознанный ключ конфигурации сессии ИИ: %(key)s"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_update_records
+msgid ""
+"Update records\n"
+"        This tool is used to update existing records of the database. It "
+"exposes three main parameters:\n"
+"            - explanation: A message to explain the tool call with a "
+"question asking for user's CONFIRMATION.\n"
+"            - preview_menus: a list of menus to open per models comprised in "
+"the list of updates.\n"
+"            - updates: the list of records to update with their fields "
+"values."
+msgstr ""
+"Обновление записей\n"
+"        Этот инструмент используется для обновления существующих записей в "
+"базе данных. Он принимает три основных параметра:\n"
+"            - explanation: сообщение с пояснением вызова инструмента и "
+"вопросом для ПОДТВЕРЖДЕНИЯ действия пользователем.\n"
+"            - preview_menus: список меню для открытия по моделям, входящим в "
+"список обновлений.\n"
+"            - updates: список записей для обновления с новыми значениями их "
+"полей."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Updated records"
+msgstr "Обновлены записи"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_web_page__url
+msgid "Url"
+msgstr "URL-адрес"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Use This"
+msgstr "Использовать"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "Use an allowed agent or an idle direct child session."
+msgstr "Используй разрешенного агента или ожидающую прямую дочернюю сессию."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ir_actions_server__use_in_ai
+#: model:ir.model.fields,field_description:ai.field_ir_cron__use_in_ai
+msgid "Use in AI"
+msgstr "Использовать в ИИ"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_actions_patch.js:0
+msgid "Use this"
+msgstr "Использовать это"
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_description:ai.ir_actions_server_ai_web_search
+msgid "Use this tool to delegate research to a specialized search agent."
+msgstr ""
+"Используй этот инструмент, чтобы поручить исследование специализированному "
+"поисковому агенту."
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__user_has_access
+msgid "User Has Access"
+msgstr "У пользователя есть доступ"
+
+#. module: ai
+#: model:ir.model.fields,help:ai.field_ir_actions_server__ai_tool_thinking_text
+#: model:ir.model.fields,help:ai.field_ir_cron__ai_tool_thinking_text
+msgid "Value used as thinking message during the agent loop processing."
+msgstr ""
+"Текст, отображаемый как сообщение о размышлении во время выполнения цикла "
+"агента."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Voice Message (%(keyboard_command)s)"
+msgstr "Голосовое сообщение (%(keyboard_command)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/readonly_voice_transcription.xml:0
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.xml:0
+msgid "Voice Recording"
+msgstr "Голосовая запись"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/plugins/voice_transcription_plugin.js:0
+msgid "Voice Transcript"
+msgstr "Расшифровка речи"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_answer
+msgid "Waiting for Answer"
+msgstr "Ожидание ответа"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_child
+msgid "Waiting for Child Session"
+msgstr "Ожидание дочерней сессии"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_client_result
+msgid "Waiting for Client Result"
+msgstr "Ожидание результата от клиента"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_confirmation
+msgid "Waiting for Confirmation"
+msgstr "Ожидание подтверждения"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_external_result
+msgid "Waiting for External Result"
+msgstr "Ожидание внешнего результата"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_session__loop_state__waiting_model
+msgid "Waiting for Model"
+msgstr "Ожидание модели"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Waiting for an external result…"
+msgstr "Ожидание внешнего результата…"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_agent_source__web_page_id
+msgid "Web Page"
+msgstr "Веб-страница"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/composer_actions_patch.js:0
+msgid "Web Search"
+msgstr "Поиск в интернете"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_web_scraper_batch.py:0
+msgid "Web scraping did not finish before the timeout."
+msgstr "Веб-парсинг не завершился до истечения времени ожидания."
+
+#. module: ai
+#: model:ir.actions.server,ai_tool_thinking_text:ai.ir_actions_server_ai_generate_image
+msgid "Working on your picture"
+msgstr "Работаю над изображением"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/message_patch.xml:0
+msgid "Working..."
+msgstr "Работаю..."
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__mail_composer
+msgid "Write an email"
+msgstr "Написать письмо"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ai_composer__interface_key__html_field_record
+msgid "Write in an HTML field"
+msgstr "Ввести текст в HTML-поле"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/tools_schema/validators.py:0
+msgid "Wrong value %(value)s, should be in: %(enum)s"
+msgstr "Неверное значение %(value)s, допустимые значения: %(enum)s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Yes, always approve in this chat"
+msgstr "Да, всегда одобрять в этом чате"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/utils/ai_utils.py:0
+msgid "Yes, do it"
+msgstr "Да, выполнить"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/editor/embedded_components/core/voice_transcription.js:0
+msgid ""
+"You must allow the access to your microphone to start the recording. Try "
+"refreshing the page and start again."
+msgstr ""
+"Вы должны разрешить доступ к микрофону, чтобы начать запись. Попробуйте "
+"обновить страницу и начать снова."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "Your company access changed while this AI response was running."
+msgstr "Права доступа к компании изменились во время формирования ответа ИИ."
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ir_actions_server_view_form
+msgid "ai_tool_name"
+msgstr "ai_tool_name"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: New name to write"
+msgstr "напр.: новое имя для записи"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: ^(\\\\([0-9]{3}\\\\))?[0-9]{3}-[0-9]{4}$"
+msgstr "напр.: ^(\\([0-9]{3}\\))?[0-9]{3}-[0-9]{4}$"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: name"
+msgstr "напр.: имя"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_json_schema/ai_json_schema.xml:0
+msgid "eg: red, blue, green"
+msgstr "напр.: красный, синий, зеленый"
+
+#. module: ai
+#: model_terms:ir.ui.view,arch_db:ai.ai_log_action
+msgid "executed."
+msgstr "выполнено."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/discuss/messaging_menu_patch.xml:0
+msgid "filters active"
+msgstr "активных фильтров"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+#: code:addons/ai/tests/test_tool_create_records.py:0
+msgid "has created %s"
+msgstr "создал(а) %s"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "has updated %s"
+msgstr "обновил(а) %s"
+
+#. module: ai
+#: model:ir.model.fields,field_description:ai.field_ai_session_event__metadata
+msgid "json representation of the event"
+msgstr "JSON-представление события"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "multiple records"
+msgstr "несколько записей"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_tool.py:0
+msgid "records"
+msgstr "зап."
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/views/fields/call_debrief/call_debrief.js:0
+msgid "silence (%(duration)s)"
+msgstr "тишина (%(duration)s)"
+
+#. module: ai
+#. odoo-javascript
+#: code:addons/ai/static/src/ai_prompt/ai_field_selector_plugin.js:0
+msgid "tag"
+msgstr "тег"
+
+#. module: ai
+#: model:ir.model.fields.selection,name:ai.selection__ir_model_fields__ttype__vector
+msgid "vector"
+msgstr "вектор"
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "⛔ Auto-approval deactivated."
+msgstr "⛔ Автоодобрение отключено."
+
+#. module: ai
+#. odoo-python
+#: code:addons/ai/models/ai_session.py:0
+msgid "✅ Auto-approval enabled for this chat."
+msgstr "✅ Автоодобрение включено для этого чата."
+
+#~ msgid "Credits"
+#~ msgstr "Кредиты"
+
+#~ msgid "Not enough credits to use Odoo AI"
+#~ msgstr "Недостаточно кредитов для использования ИИ Odoo"
+
+#~ msgid "Not enough credits to use Odoo AI."
+#~ msgstr "Недостаточно кредитов для использования ИИ Odoo."
+
+#~ msgid "AI model configurations (system prompts) for text drafting."
+#~ msgstr "Конфигурации модели ИИ (системные промпты) для подготовки текстов."
+
+#~ msgid ""
+#~ "Prompt that can be attached to AI UI rules for quick access by the user."
+#~ msgstr ""
+#~ "Промпт, который можно привязать к правилам интерфейса ИИ для быстрого "
+#~ "доступа пользователем."
+
+#~ msgid "Checksum/SHA1"
+#~ msgstr "Checksum/SHA1"
+
+#~ msgid "Edit Field Prompt"
+#~ msgstr "Редактировать промпт поля"
+
+#~ msgid "Invalid attachment. Failed to extract content."
+#~ msgstr "Недопустимое вложение. Не удалось извлечь содержимое."
+
+#~ msgid "Save & Generate"
+#~ msgstr "Сохранить и сгенерировать"
+
+#~ msgid "%s is no longer available. Please select a newer model."
+#~ msgstr "%s больше не доступен. Выберите более новую модель."
+
+#~ msgid "Allow End Message"
+#~ msgstr "Разрешить завершающее сообщение"
+
+#~ msgid "Config Settings"
+#~ msgstr "Настройки конфигурации"
+
+#~ msgid "Enable custom Google API key"
+#~ msgstr "Включить кастомный ключ API Google"
+
+#~ msgid "Enable custom OpenAI API key"
+#~ msgstr "Включить кастомный ключ API OpenAI"
+
+#~ msgid "Google"
+#~ msgstr "Google"
+
+#~ msgid "Google AI API key"
+#~ msgstr "API-ключ Google AI"
+
+#~ msgid "Key"
+#~ msgstr "Ключ"
+
+#~ msgid "OpenAI"
+#~ msgstr "OpenAI"
+
+#~ msgid "OpenAI API key"
+#~ msgstr "Ключ API OpenAI"
+
+#~ msgid "Response Style"
+#~ msgstr "Стиль ответа"
+
+#~ msgid ""
+#~ "This tool is automatically provided with `__end_message` param which when "
+#~ "provided, the LLM processing loop is terminated."
+#~ msgstr ""
+#~ "Этот инструмент имеет параметр __end_message, завершающий цикл обработки "
+#~ "LLM."
+
+#~ msgid "User error"
+#~ msgstr "Ошибка пользователя"

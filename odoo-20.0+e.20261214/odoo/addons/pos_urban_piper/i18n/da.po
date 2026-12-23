@@ -1,0 +1,2306 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * pos_urban_piper
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+# "Kira Petersen François (peti)" <peti@odoo.com>, 2025, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-20 17:52+0000\n"
+"PO-Revision-Date: 2026-12-07 16:33+0000\n"
+"Last-Translator: Mads Søndergaard <msn@edora.dk>\n"
+"Language-Team: Danish <https://translate.odoo.com/projects/odoo-20/"
+"pos_urban_piper/da/>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid ""
+"\n"
+"Items that could not be synced:\n"
+msgstr ""
+"\n"
+"Elementer, der ikke kunne synkroniseres:\n"
+
+#. module: pos_urban_piper
+#: model:ir.module.module,description:base.module_pos_urban_piper
+msgid ""
+"\n"
+"This module integrates with UrbanPiper to receive and manage orders from "
+"various food delivery platforms.\n"
+msgstr ""
+"\n"
+"Modulet integrerer med UrbanPiper for at modtage og administrere ordrer fra "
+"forskellige madleveringsplatforme.\n"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid " - %(label)s: %(value)s\n"
+msgstr " - %(label)s: %(value)s\n"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid " Contact your provider for support."
+msgstr " Kontakt din udbyder for at få support."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid " is offline on ."
+msgstr " er offline nu."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid " is online on ."
+msgstr " er online nu."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "%s is %s online food delivery for all platform in this locations."
+msgstr "%s er %s for online madlevering på alle platforme på disse lokationer."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "- %s Previous Order(s)"
+msgstr "- %s tidligere ordre(r)"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/order_display/order_display.xml:0
+msgid ": Quick Order"
+msgstr ": Hurtig ordre"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid ""
+"<i class=\"oi oi-fw me-1 pe-none\" data-icon=\"menu\" role=\"img\" "
+"title=\"Products\"/>"
+msgstr ""
+"<i class=\"oi oi-fw me-1 pe-none\" data-icon=\"menu\" role=\"img\" "
+"title=\"Produkter\"/>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid ""
+"<i class=\"oi oi-fw me-1 pe-none\" data-icon=\"shopping_basket\" "
+"role=\"img\" title=\"Orders\"/>"
+msgstr ""
+"<i class=\"oi oi-fw me-1 pe-none\" data-icon=\"shopping_basket\" "
+"role=\"img\" title=\"Ordrer\"/>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid ""
+"<i class=\"oi oi-fw text-muted align-items-center\" data-"
+"icon=\"location_on\" role=\"img\" title=\"City\"/>"
+msgstr ""
+"<i class=\"oi oi-fw text-muted align-items-center\" data-"
+"icon=\"location_on\" role=\"img\" title=\"By\"/>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"shopping_bag_speed\" role=\"img\" "
+"title=\"Point of Sale\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"shopping_bag_speed\" role=\"img\" "
+"title=\"Kassesystem\"/>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_receipt_header
+msgid "<span class=\"text-bold\">UrbanPiper</span><br/>"
+msgstr "<span class=\"text-bold\">UrbanPiper</span><br/>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_change_receipt
+msgid "<span class=\"text-normal\">Quick Order</span>"
+msgstr "<span class=\"text-normal\">Hurtig ordre</span>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid ""
+"<span invisible=\"not use_test_mode\" class=\"badge rounded-pill text-bg-"
+"warning\">Test Mode</span>\n"
+"                            <span invisible=\"use_test_mode or not "
+"is_webhook_register\" class=\"badge rounded-pill text-bg-success\">Active</"
+"span>"
+msgstr ""
+"<span invisible=\"not use_test_mode\" class=\"badge rounded-pill text-bg-"
+"warning\">Testtilstand</span>\n"
+"                            <span invisible=\"use_test_mode or not "
+"is_webhook_register\" class=\"badge rounded-pill text-bg-success\">Aktiv</"
+"span>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urban_piper_test_order_wizard_view_form
+msgid "<span>%</span>"
+msgstr "<span>%</span>"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_receipt_header
+msgid "<span>Quick Order</span>"
+msgstr "<span>Hurtig ordre</span>"
+
+#. module: pos_urban_piper
+#: model:ir.model.constraint,message:pos_urban_piper.constraint_pos_config_urbanpiper_store_uniq
+msgid ""
+"A food delivery store cannot be linked to more than one Point of Sale. "
+"Please assign a unique PoS to each store."
+msgstr ""
+"En madleveringsbutik kan ikke knyttes til mere end ét kassesystem. Tildel et "
+"unikt kassesystem til hver butik."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__urbanpiper_apikey
+msgid "API Key"
+msgstr "API-nøgle"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "API Key is required.\n"
+msgstr "API-nøgle er påkrævet.\n"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__urbanpiper_apikey
+msgid "API key for accessing the UrbanPiper services."
+msgstr "API-nøgle til adgang til UrbanPiper-tjenesterne."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Accept"
+msgstr "Godkend"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/utils.js:0
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__delivery_status__acknowledged
+msgid "Acknowledged"
+msgstr "Anerkendt"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_needaction
+msgid "Action Needed"
+msgstr "Handling påkrævet"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__preparation_time
+msgid "Actual preparation time taken for the food to prepare."
+msgstr "Faktisk tilberedningstid for maden."
+
+#. module: pos_urban_piper
+#: model_terms:ir.actions.act_window,help:pos_urban_piper.action_pos_urbanpiper_store
+msgid "Add an UrbanPiper store"
+msgstr "Tilføj en UrbanPiper-butik"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order_line__urbanpiper_tax_liability__aggregator
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_order_filter_inherit_pos_urban_piper
+msgid "Aggregator"
+msgstr "Aggregator"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Aggregator (Handled by Platform)"
+msgstr "Fragtformidler (håndteret af platform)"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_order.py:0
+msgid "Aggregator Discount: %(currency)s %(value)s"
+msgstr "Aggregatorrabat: %(currency)s %(value)s"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__delivery_provider_ids
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_product__urbanpiper_pos_platform_ids
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__urbanpiper_pos_platform_ids
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Aggregators"
+msgstr "Aggregatorer"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_product__allowed_delivery_provider_ids
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__allowed_delivery_provider_ids
+msgid "Allowed Delivery Aggregators"
+msgstr "Tilladte leveringsaggregatorer"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_attachment_count
+msgid "Attachment Count"
+msgstr "Antal vedhæftninger"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/product_info_popup/product_info_popup.xml:0
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "Available"
+msgstr "Til rådighed"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__available_country_ids
+msgid "Available Countries"
+msgstr "Tilgængelige lande"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__available_ptav_ids
+msgid "Available Product Options"
+msgstr "Tilgængelige produktvalg"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_report_pos_order__average_prep_time
+msgid "Average Preparation Time"
+msgstr "Gennemsnitlig tilberedningstid"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_report_pos_order__average_prep_time
+msgid "Average preparation time for orders with delivery providers."
+msgstr "Gennemsnitlig tilberedningstid for ordrer med leveringsudbydere."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/product_screen/product_screen.xml:0
+msgid "Back"
+msgstr "Tilbage"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+#: code:addons/pos_urban_piper/static/src/utils.js:0
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__delivery_status__cancelled
+msgid "Cancelled"
+msgstr "Annulleret"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/utils/urbanpiper_connector.py:0
+msgid "Cannot reach the server. Please try again later."
+msgstr "Kan ikke nå serveren. Prøv igen senere."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/urbanpiper_store_aggregator.py:0
+msgid ""
+"Cannot update availability: the associated Point of Sale session is "
+"currently closed."
+msgstr ""
+"Tilgængeligheden kan ikke opdateres: den tilknyttede kassesession er lukket."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Card on Delivery"
+msgstr "Levering mod efterkrav"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Cash"
+msgstr "Kontant"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Channel"
+msgstr "Kanal"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__city
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_search
+msgid "City"
+msgstr "By"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.xml:0
+msgid "Close"
+msgstr "Luk"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__company_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__company_id
+msgid "Company"
+msgstr "Virksomhed"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Complete Order"
+msgstr "Afslut ordre"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/utils.js:0
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__delivery_status__completed
+msgid "Completed"
+msgstr "Afsluttet"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationsindstillinger"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Connectivity Issue"
+msgstr "Problemer med forbindelsen"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Contact Access Code"
+msgstr "Adgangskode for kontakt"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_report_pos_order__urbanpiper_canceled_order_count
+msgid "Count of canceled urbanpiper orders."
+msgstr "Antal annullerede UrbanPiper-ordrer."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_delivery_provider__available_country_ids
+msgid "Countries where this provider is available"
+msgstr "Lande, hvor udbyderen er aktiv"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__country_id
+msgid "Country"
+msgstr "Land"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__country_code
+msgid "Country Code"
+msgstr "Landekode"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__use_create_customer
+msgid "Create Customer"
+msgstr "Opret kunde"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Create Store"
+msgstr "Opret butik"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Create or update system webhooks for UrbanPiper event synchronization."
+msgstr ""
+"Opret eller opdatér system-webhooks til synkronisering af UrbanPiper-"
+"hændelser."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Created"
+msgstr "Oprettet"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__create_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__create_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__create_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__create_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__create_uid
+msgid "Created by"
+msgstr "Oprettet af"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__create_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__create_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__create_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__create_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__create_date
+msgid "Created on"
+msgstr "Oprettet den"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Credentials"
+msgstr "Legitimationsoplysninger"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__order_notification_sound
+msgid "Custom MP3 sound to play when a new online delivery order is received."
+msgstr ""
+"Brugerdefineret MP3-lyd, der afspilles, når der modtages en ny "
+"onlineleveringsordre."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__partner_id
+msgid "Customer"
+msgstr "Kunde"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Customer Info"
+msgstr "Kundeoplysninger"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Customer Name"
+msgstr "Kundenavn"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Customer Phone"
+msgstr "Kundetelefon"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_urbanpiper_store_aggregator__default_customer_id
+msgid "Customer used for orders when 'Use Default Customer' is selected."
+msgstr "Kunde, der bruges til ordrer, når 'Brug standardkunde' er valgt."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__default_customer_id
+msgid "Default Customer"
+msgstr "Standardkunde"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Deleted"
+msgstr "Slettet"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Delivery Address"
+msgstr "Leveringsadresse"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__delivery_provider_id
+msgid "Delivery Aggregator"
+msgstr "Leveringsaggregator"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Delivery Channel"
+msgstr "Distributionskanal"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__delivery_charge
+msgid "Delivery Charge"
+msgstr "Leveringsomkostning"
+
+#. module: pos_urban_piper
+#: model:product.template,name:pos_urban_piper.product_delivery_charges_product_template
+msgid "Delivery Charges"
+msgstr "Leveringsomkostninger"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__delivery_identifier
+msgid "Delivery ID"
+msgstr "Leverings-ID"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__delivery_instruction
+msgid "Delivery Instructions"
+msgstr "Leveringsinstruktioner"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__delivery_json
+msgid "Delivery JSON"
+msgstr "Leveringsdata i JSON-format"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_receipt_header
+msgid "Delivery OTP :"
+msgstr "Leverings-OTP:"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Delivery Order Status"
+msgstr "Status for ordre"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__delivery_provider_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_payment_method__delivery_provider_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__delivery_provider_id
+msgid "Delivery Provider"
+msgstr "Leveringsudbyder"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__delivery_rider_json
+msgid "Delivery Rider JSON"
+msgstr "Leveringschaufførens JSON"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__delivery_status
+msgid "Delivery Status"
+msgstr "Leveringsstatus"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Delivery Time"
+msgstr "Leveringstid"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__aggregator_lines
+msgid "Delivery aggregators and their configurations for online orders."
+msgstr "Leveringsaggregatorer og deres konfigurationer for onlineordrer."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__delivery_charge
+msgid "Delivery charges for test order."
+msgstr "Leveringsomkostninger for testordre."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_report_pos_order__delivery_provider_id
+msgid "Delivery provider for online orders, e.g., UberEats, Zomato."
+msgstr "Leveringsudbyder for onlineordrer, f.eks. UberEats, Zomato."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__delivery_provider_ids
+#: model:ir.model.fields,help:pos_urban_piper.field_product_product__allowed_delivery_provider_ids
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template__allowed_delivery_provider_ids
+msgid "Delivery providers associated with this UrbanPiper store."
+msgstr "Leveringsudbydere tilknyttet denne UrbanPiper-butik."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_urbanpiper_store_aggregator__delivery_provider_id
+msgid "Delivery providers used for online delivery through UrbanPiper."
+msgstr "Leveringsudbydere, der bruges til onlinelevering via UrbanPiper."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_change_receipt
+msgid "Delivery/Online"
+msgstr "Levering/online"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Dispatch Order"
+msgstr "Forsendelsesordre"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/utils.js:0
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__delivery_status__dispatched
+msgid "Dispatched"
+msgstr "Sendt"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_account_tax__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_category__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order_line__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order_receipt__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_payment__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_payment_method__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_prep_display__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_preset__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_session__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_line__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_value__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_report_pos_order__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__display_name
+msgid "Display Name"
+msgstr "Visningsnavn"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_line__display_type
+msgid "Display Type"
+msgstr "Visningstype"
+
+#. module: pos_urban_piper
+#: model:pos.urbanpiper.store,name:pos_urban_piper.pos_urbanpiper_demo_store
+msgid "Downtown Shop"
+msgstr "Butik i centrum"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_preset
+msgid "Easily load a set of configuration options"
+msgstr "Nem indlæsning af et sæt konfigurationsindstillinger"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template__urbanpiper_meal_type__3
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template_attribute_value__urbanpiper_meal_type__3
+msgid "Eggetarian"
+msgstr "Ovo-vegetar"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Email"
+msgstr "E-mail"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template_attribute_line__is_urbanpiper_multi_modifiers
+msgid "Enable or disable support for multiple modifiers in UrbanPiper."
+msgstr "Aktivér eller deaktivér understøttelse af flere tilvalg i UrbanPiper."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__use_test_mode
+msgid ""
+"Enable test mode to synchronize the store with UrbanPiper's test environment "
+"(Atlas)."
+msgstr ""
+"Aktivér testtilstand for at synkronisere butikken med UrbanPipers testmiljø "
+"(Atlas)."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Enter your API Key"
+msgstr "Indtast din API-nøgle"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Enter your API access Username"
+msgstr "Indtast dit API-brugernavn"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Error occurred while updating  status."
+msgstr "Der opstod en fejl under opdatering af status."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Error to send delivery order in preparation display."
+msgstr "Fejl ved afsendelse af leveringsordre til tilberedningsskærm."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Error to send in preparation display."
+msgstr "Fejl skal sendes til klargøringsdisplay."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Errors"
+msgstr "Fejl"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_urbanpiper_store__tax_type__total_excluded
+msgid "Exclusive"
+msgstr "Eksklusiv"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/utils/urbanpiper_connector.py:0
+msgid "Failed to parse server response."
+msgstr "Serverens svar kunne ikke fortolkes."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/product_info_popup/product_info_popup.js:0
+msgid "Failed to update food delivery availability."
+msgstr "Tilgængeligheden for madlevering kunne ikke opdateres."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__order_notification_filename
+msgid "Filename for Order Notification Sound"
+msgstr "Filnavn for ordrenotifikationslyd"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Fill this form to get Username and API Key"
+msgstr "Udfyld denne formular for at få brugernavn og API-nøgle"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.res_config_settings_view_form_pos_urban_piper
+msgid "Fill this form to get Username and Api key"
+msgstr "Udfyld denne formular for at få brugernavn og API-nøgle"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__discount_amount
+msgid "Fixed discount applied on the entire order."
+msgstr "Fast rabat på hele ordren."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Flush and Sync Menu"
+msgstr "Ryd og synkronisér menu"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_follower_ids
+msgid "Followers"
+msgstr "Følgere"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Følgere (partnere)"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0
+msgid "Food Delivery"
+msgstr "Madlevering"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.product_template_search_view_inherit_pos_urban_piper
+msgid "Food Delivery Location"
+msgstr "Lokation for madlevering"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.res_config_settings_view_form_pos_urban_piper
+msgid "Food Delivery Store"
+msgstr "Madleveringsbutik"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__prep_time
+msgid "Food Preparation Time"
+msgstr "Tid til tilberedning af mad"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/utils.js:0
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__delivery_status__food_ready
+msgid "Food Ready"
+msgstr "Mad klar"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_report_pos_order__delivery_provider_id
+msgid "Food delivery Aggregator"
+msgstr "Aggregator for madlevering"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Fulfilment Mode"
+msgstr "Behandlingstilstand"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__has_active_store_session
+msgid "Has Active Store Session"
+msgstr "Har aktiv butikssession"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__has_message
+msgid "Has Message"
+msgstr "Har besked"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "HungerStation Code"
+msgstr "HungerStation-kode"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_account_tax__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_category__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order_line__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order_receipt__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_payment__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_payment_method__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_prep_display__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_preset__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_session__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_line__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_value__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_report_pos_order__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_res_config_settings__id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_preset__identification
+msgid "Identification"
+msgstr "Identifikation"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Hvis dette felt er markeret, kræver nye beskeder din opmærksomhed."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__message_has_error
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+"Hvis dette felt er markeret, indeholder nogle beskeder en leveringsfejl."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_urbanpiper_store__tax_type__total_included
+msgid "Inclusive"
+msgstr "Inklusive"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_product__is_alcoholic_on_urbanpiper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template__is_alcoholic_on_urbanpiper
+msgid "Indicates if the product contains alcohol."
+msgstr "Angiver, om produktet indeholder alkohol."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__is_webhook_register
+msgid ""
+"Indicates if the webhook registered or refresh cron job needs to be run for "
+"this store."
+msgstr ""
+"Angiver, om webhook-registrering eller cron-jobbet til opdatering skal køres "
+"for denne butik."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_urbanpiper_store_aggregator__use_create_customer
+msgid ""
+"Indicates whether a customer should be created for this aggregator if it is "
+"not created before."
+msgstr ""
+"Angiver, om der skal oprettes en kunde for denne aggregator, hvis den ikke "
+"er oprettet før."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order_line__urbanpiper_tax_liability
+msgid ""
+"Indicates whether the aggregator or the merchant is responsible for paying "
+"taxes for this online delivery order line."
+msgstr ""
+"Angiver, om aggregatoren eller forhandleren er ansvarlig for at betale moms "
+"for denne onlineleveringsordrelinje."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_urbanpiper_store_aggregator__is_online
+msgid "Indicates whether this aggregator is currently active on UrbanPiper."
+msgstr "Angiver, om denne aggregator i øjeblikket er aktiv på UrbanPiper."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__delivery_instruction
+msgid "Instructions for test order."
+msgstr "Instruktioner for testordre."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Invalid Product"
+msgstr "Ugyldigt produkt"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Invalid Variant/Addons"
+msgstr "Ugyldig variant/udvidelser"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_product__is_alcoholic_on_urbanpiper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__is_alcoholic_on_urbanpiper
+msgid "Is Alcoholic"
+msgstr "Er alkoholiseret"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_is_follower
+msgid "Is Follower"
+msgstr "Er følger"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__is_online
+msgid "Is Online?"
+msgstr "Er online?"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_product__is_recommended_on_urbanpiper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__is_recommended_on_urbanpiper
+msgid "Is Recommended"
+msgstr "Er anbefalet"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__is_webhook_register
+msgid "Is Webhook Registered?"
+msgstr "Er webhook registreret?"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__delivery_rider_json
+msgid "JSON data of the delivery rider."
+msgstr "Leveringschaufførens JSON-data."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__delivery_json
+msgid "JSON data of the order."
+msgstr "Ordrens JSON-data."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__journal_code
+msgid "Journal Short Code"
+msgstr "Journalens korte kode"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__write_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__write_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__write_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__write_uid
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__write_uid
+msgid "Last Updated by"
+msgstr "Sidst opdateret af"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__write_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__write_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__write_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__write_date
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__write_date
+msgid "Last Updated on"
+msgstr "Sidst opdateret den"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Leave blank to use the default notification sound."
+msgstr "Lad stå tomt for at bruge standardnotifikationslyden."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Location"
+msgstr "Lokation"
+
+#. module: pos_urban_piper
+#: model_terms:ir.actions.act_window,help:pos_urban_piper.action_pos_urbanpiper_store
+msgid "Manage UrbanPiper stores for online food delivery configurations."
+msgstr ""
+"Administrér UrbanPiper-butikker til konfiguration af online madlevering."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Mark as ready"
+msgstr "Markér som klar"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template_attribute_line__urbanpiper_max_qty
+msgid ""
+"Maximum quantity allowed for product modifier on UrbanPiper (-1 = no limit). "
+"To configure, the Attribute's display type should be Multi-checkbox"
+msgstr ""
+"Maksimalt antal tilladt for produkttilvalg på UrbanPiper (-1 = ingen grænse)"
+". For at konfigurere det skal attributtens visningstype være "
+"flervalgsafkrydsning"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_product__urbanpiper_meal_type
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__urbanpiper_meal_type
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_value__urbanpiper_meal_type
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "Meal Type"
+msgstr "Måltidstype"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Menu"
+msgstr "Menu"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/utils/urbanpiper_connector.py:0
+msgid "Menu sync initiated on UrbanPiper."
+msgstr "Menusynkronisering startet på UrbanPiper."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order_line__urbanpiper_tax_liability__merchant
+msgid "Merchant"
+msgstr "Forhandler"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_has_error
+msgid "Message Delivery error"
+msgstr "Fejl ved levering af besked"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_ids
+msgid "Messages"
+msgstr "Beskeder"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_change_receipt
+msgid "Min"
+msgstr "Min"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__minimum_preparation_time
+msgid "Minimum Preparation Time (Minutes)"
+msgstr "Minimal tilberedningstid (minutter)"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template_attribute_line__urbanpiper_min_qty
+msgid ""
+"Minimum quantity allowed for product modifier on UrbanPiper (0 = no limit). "
+"To configure, the Attribute's display type should be Multi-checkbox"
+msgstr ""
+"Minimalt antal tilladt for produkttilvalg på UrbanPiper (0 = ingen grænse). "
+"For at konfigurere det skal attributtens visningstype være "
+"flervalgsafkrydsning"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/product_template_attribute_line.py:0
+msgid "Minimum quantity cannot be greater than maximum quantity."
+msgstr "Minimumsantallet kan ikke være større end maksimumsantallet."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/product_template_attribute_line.py:0
+msgid "Minimum quantity cannot be less than 0"
+msgstr "Minimumsantallet kan ikke være mindre end 0"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/order_display/order_display.xml:0
+msgid "Minutes"
+msgstr "Minutter"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template__urbanpiper_meal_type__4
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template_attribute_value__urbanpiper_meal_type__4
+msgid "N/A"
+msgstr "Ikke relevant"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__name
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__name
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Name"
+msgstr "Navn"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_delivery_provider__name
+msgid "Name of the delivery provider i.e. Zomato, UberEats, etc."
+msgstr "Navn på leveringsudbyder, f.eks. Zomato, UberEats osv."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "New"
+msgstr "Ny"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "New online order received."
+msgstr "Ny onlineordre modtaget."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template__urbanpiper_meal_type__2
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template_attribute_value__urbanpiper_meal_type__2
+msgid "Non-Vegetarian"
+msgstr "Ikke-vegetarisk"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/product_info_popup/product_info_popup.xml:0
+msgid "Not Available"
+msgstr "Utilgængelig"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Not Specified"
+msgstr "Ikke angivet"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.urbanpiper_store_product_template_list_view
+msgid "Not available on any platforms."
+msgstr "Ikke tilgængelig på nogen platforme."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Antal handlinger"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_has_error_counter
+msgid "Number of errors"
+msgstr "Antal fejl"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Antal meddelelser, der kræver handling"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Antal beskeder med leveringsfejl"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Oh snap !"
+msgstr "Øv!"
+
+#. module: pos_urban_piper
+#: model:pos.preset,name:pos_urban_piper.pos_online_preset
+msgid "Online Delivery"
+msgstr "Onlinelevering"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_delivery_provider
+msgid "Online Delivery Provider"
+msgstr "Onlineleveringsudbyder"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__source__online
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_preset__identification__online
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_order_filter_inherit_pos_urban_piper
+msgid "Online Food Delivery"
+msgstr "Online madlevering"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/product_info_popup/product_info_popup.xml:0
+msgid "Online Food Delivery:"
+msgstr "Online madlevering:"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Online Order"
+msgstr "Onlineordre"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_order_form_inherit_pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_order_list_inherit_pos_urban_piper
+msgid "Online Order ID"
+msgstr "Onlineordre-ID"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_order.py:0
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid ""
+"Online orders cannot be deleted. If needed, reject the order instead or "
+"contact the food delivery provider."
+msgstr ""
+"Onlineordrer kan ikke slettes. Afvis i stedet ordren, eller kontakt "
+"madleveringsudbyderen, hvis det er nødvendigt."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Order Details: "
+msgstr "Ordredetaljer: "
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Order ID"
+msgstr "Ordre-ID"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Order Info"
+msgstr "Ordreoplysninger"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__discount_amount
+msgid "Order Level Discount"
+msgstr "Rabat på ordreniveau"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__order_notification_sound
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Order Notification Sound"
+msgstr "Ordrenotifikationslyd"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Order OTP"
+msgstr "Engangskode til bestilling"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Order Time"
+msgstr "Bestillingstidspunkt"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_order.py:0
+msgid "Order cancelled by %(cancelled_by)s due to %(cancellation_reason)s"
+msgstr ""
+"Ordren er annulleret af %(cancelled_by)s på grund af %(cancellation_reason)s"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_order.py:0
+msgid "Order cancelled due to %s"
+msgstr "Ordren er annulleret på grund af %s"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Order does not load from server"
+msgstr "Ordre kan ikke indlæses fra server"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid "Orders"
+msgstr "Ordrer"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__source
+msgid "Origin"
+msgstr "Oprindelse"
+
+#. module: pos_urban_piper
+#: model:product.template,name:pos_urban_piper.product_other_charges_product_template
+msgid "Other Charges"
+msgstr "Andre omkostninger"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Others"
+msgstr "Andre"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Out of Delivery Radius"
+msgstr "Uden for leveringsområdet"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "POS Category"
+msgstr "Kassesystemkategori"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "POS Product Category"
+msgstr "Produktkategori i kassesystem"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__store_identifier
+msgid "POS Store ID"
+msgstr "Butiks-ID i kassesystem"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__packaging_charge
+msgid "Packaging Charge"
+msgstr "Emballageomkostning"
+
+#. module: pos_urban_piper
+#: model:product.template,name:pos_urban_piper.product_packaging_charges_product_template
+msgid "Packaging Charges"
+msgstr "Emballageomkostninger"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__packaging_charge
+msgid "Packaging charge for test order."
+msgstr "Emballageomkostning for testordre."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Paid"
+msgstr "Betalt"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Payment Gateway"
+msgstr "Betalingsgateway"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Payment Mode"
+msgstr "Betalingsform"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_urbanpiper_store_aggregator__payment_method_id
+msgid "Payment method used for online order payments."
+msgstr "Betalingsmetode, der bruges til betaling af onlineordrer."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Paytm"
+msgstr "Paytm"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__line_discount
+msgid "Percentage discount applied on the product line."
+msgstr "Procentrabat på produktlinjen."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urban_piper_test_order_wizard_view_form
+msgid "Place Order"
+msgstr "Bestil"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/debug/debug_widget.xml:0
+msgid "Place UrbanPiper Test Order"
+msgstr "Afgiv UrbanPiper-testordre"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/utils.js:0
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__pos_order__delivery_status__placed
+msgid "Placed"
+msgstr "Bestilt"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_urbanpiper_store
+msgid "PoS UrbanPiper Store"
+msgstr "UrbanPiper-butik i kassesystem"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__config_id
+msgid "Point of Sale"
+msgstr "POS"
+
+#. module: pos_urban_piper
+#: model:ir.module.module,shortdesc:base.module_pos_urban_piper
+msgid "Point of Sale - UrbanPiper"
+msgstr "Kassesystem - UrbanPiper"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_category
+msgid "Point of Sale Category"
+msgstr "POS-kategori"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "POS-konfiguration"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_order
+msgid "Point of Sale Order"
+msgstr "Kasseordre"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_order_line
+msgid "Point of Sale Order Line"
+msgstr "Kasseordrelinje"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_order_receipt
+msgid "Point of Sale Order Receipt Generator"
+msgstr "Generator til kvitteringer for kasseordrer"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_report_pos_order
+msgid "Point of Sale Orders Report"
+msgstr "Rapport over kasseordrer"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_payment
+msgid "Point of Sale Payment"
+msgstr "Betaling i kassesystem"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_payment_method
+msgid "Point of Sale Payment Method"
+msgstr "Betalingsmetode i kassesystem"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_session
+msgid "Point of Sale Session"
+msgstr "POS-session"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Point of Sale is required.\n"
+msgstr "Kassesystem er påkrævet.\n"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__config_id
+msgid ""
+"Point of Sale used to manage online food delivery orders for this UrbanPiper "
+"store."
+msgstr ""
+"Kassesystem, der bruges til at administrere online madleveringsordrer for "
+"denne UrbanPiper-butik."
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_prep_display
+msgid "Pos Preparation Display"
+msgstr "POS-klargøringsdisplay"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Posted"
+msgstr "Bogført"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Prepaid"
+msgstr "Forudbetalt"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Preparation Time"
+msgstr "Tilberedningstid"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__prep_time
+msgid "Preparation time for the food as provided by UrbanPiper."
+msgstr "Tid til tilberedning af mad leveret af UrbanPiper."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_order_change_receipt
+msgid "Preparation time:"
+msgstr "Tilberedningstid:"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__preset_id
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_search
+msgid "Preset"
+msgstr "Forudindstilling"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__preset_id
+msgid ""
+"Preset used for food delivery orders.\n"
+"The following properties are applied from the preset:\n"
+" - Pricelist (used as the store's global pricelist)\n"
+" - Fiscal Position\n"
+" - Schedule (store timings)\n"
+msgstr ""
+"Forudindstilling, der bruges til madleveringsordrer.\n"
+"Følgende egenskaber anvendes fra forudindstillingen:\n"
+" - Prisliste (bruges som butikkens globale prisliste)\n"
+" - Regnskabsmæssig position\n"
+" - Plan (butikkens åbningstider)\n"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__pricelist_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__pricelist_id
+msgid "Pricelist"
+msgstr "Prisliste"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_urbanpiper_store_aggregator__pricelist_id
+msgid ""
+"Pricelist used by the UrbanPiper delivery aggregator to update prices during "
+"menu syncing.\n"
+"If not set, product prices will be based on the store preset pricelist"
+msgstr ""
+"Prisliste, som UrbanPipers leveringsaggregator bruger til at opdatere priser "
+"ved menusynkronisering.\n"
+"Hvis den ikke er angivet, baseres produktpriserne på prislisten i butikkens "
+"forudindstilling"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_product_template
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__product_id
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "Product"
+msgstr "Produkt"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__line_discount
+msgid "Product Level Discount"
+msgstr "Rabat på produktniveau"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.urbanpiper_store_product_template_list_view
+msgid "Product Name"
+msgstr "Produktnavn"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__ptav_ids
+msgid "Product Options"
+msgstr "Produktvalg"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_product_template_attribute_line
+msgid "Product Template Attribute Line"
+msgstr "Egenskabslinje for produktskabelon"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_product_template_attribute_value
+msgid "Product Template Attribute Value"
+msgstr "Attributværdi for produktskabelon"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template_attribute_value__urbanpiper_meal_type
+msgid "Product attribute meal type i.e. Veg, Non-Veg, etc."
+msgstr ""
+"Produktattribut for måltidstype, f.eks. vegetarisk, ikke-vegetarisk osv."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Product is out of Stock"
+msgstr "Produkt er ikke på lager"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__ptav_ids
+msgid "Product options for test order."
+msgstr "Produktvalg til testordre."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_product__urbanpiper_meal_type
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template__urbanpiper_meal_type
+msgid "Product type i.e. Veg, Non-Veg, etc."
+msgstr "Produkttype, f.eks. vegetarisk, ikke-vegetarisk osv."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.urbanpiper_store_product_template_list_view
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_kanban
+msgid "Products"
+msgstr "Produkter"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__avatar_128
+msgid "Provider Avatar"
+msgstr "Udbyderens avatar"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__image_128
+msgid "Provider Image"
+msgstr "Udbyderens billede"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_delivery_provider__technical_name
+msgid "Provider Name"
+msgstr "Udbydernavn"
+
+#. module: pos_urban_piper
+#: model:ir.model.constraint,message:pos_urban_piper.constraint_pos_delivery_provider_technical_name_uniq
+msgid "Provider Name must be unique."
+msgstr "Udbydernavn skal være unik."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__quantity
+msgid "Quantity"
+msgstr "Antal"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/pos_preparation_display_override/components/order/order.xml:0
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__is_instant_order
+msgid "Quick Order"
+msgstr "Hurtig ordre"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__rating_ids
+msgid "Ratings"
+msgstr "Bedømmelser"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_product__is_recommended_on_urbanpiper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template__is_recommended_on_urbanpiper
+msgid "Recommended products on food platforms."
+msgstr "Anbefalede produkter på madplatforme."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.report_invoice_document_pos_urban_piper
+msgid "Reference"
+msgstr "Reference"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Refresh Webhook"
+msgstr "Opdatér webhook"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Refresh webhooks"
+msgstr "Opdatér webhooks"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Reject"
+msgstr "Afvis"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_report_pos_order__urbanpiper_canceled_order_count
+msgid "Reject Food delivery orders"
+msgstr "Afvis madleveringsordrer"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Reject Order"
+msgstr "Afvis ordre"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Rejecting this order is not allowed for \"%(providerName)s\""
+msgstr "Det er ikke muligt at afvise ordre for \"%(providerName)s\""
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Replace the existing UrbanPiper menu with the latest menu on Atlas."
+msgstr "Erstat den eksisterende UrbanPiper-menu med den seneste menu i Atlas."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__delivery_provider_id
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_payment_method__delivery_provider_id
+msgid "Responsible delivery provider for online order, e.g., UberEats, Zomato."
+msgstr "Ansvarlig leveringspartner ved onlineordre, f.eks. UberEats, Zomato."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__delivery_provider_id
+msgid "Responsible delivery provider for test order, e.g., UberEats, Zomato."
+msgstr "Ansvarlig leveringspartner ved testordre, f.eks. UberEats, Zomato."
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Review"
+msgstr "Gennemgang"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Review Orders"
+msgstr "Gennemse ordrer"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Rider Info"
+msgstr "Bud-oplysninger"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Rider Mask Code"
+msgstr "Budets maskeringskode"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Rider Name"
+msgstr "Budets navn"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Rider Phone"
+msgstr "Budets telefon"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Rider is Not Available"
+msgstr "Rider er ikke tilgængelig"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Fejl ved sms-levering"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.urbanpiper_store_product_template_list_view
+msgid "Sales Price"
+msgstr "Salgspris"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/pos_preparation_display_override/components/order/order.xml:0
+msgid "Scheduled At:"
+msgstr "Planlagt til:"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "Scheduled Delivery Order"
+msgstr "Planlagt leveringsordre"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.xml:0
+msgid "Scheduled time:"
+msgstr "Planlagt tidspunkt:"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.product_template_only_form_view_inherit_pos_urban_piper
+msgid "Select food delivery aggregators."
+msgstr "Vælg madleveringsaggregatorer."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.product_template_only_form_view_inherit_pos_urban_piper
+msgid "Select store for online orders."
+msgstr "Vælg butik til onlineordrer."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_product__urbanpiper_pos_platform_ids
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template__urbanpiper_pos_platform_ids
+msgid ""
+"Select the online food delivery platforms on which this product will be "
+"available."
+msgstr ""
+"Vælg de online madleveringsplatforme, hvor dette produkt skal være "
+"tilgængeligt."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template_attribute_value__urbanpiper_store_ids
+msgid "Set the online food delivery stores for this product option to be sold."
+msgstr ""
+"Angiv de online madleveringsbutikker, hvor dette produktvalg skal sælges."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_product__urbanpiper_store_ids
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template__urbanpiper_store_ids
+msgid "Set the online food delivery stores for this product to be sold."
+msgstr "Angiv de online madleveringsbutikker, hvor dette produkt skal sælges."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_delivery_provider__journal_code
+msgid "Short code of the journal to be used for journal creation"
+msgstr "Journalens korte kode bruges til oprettelse af journal"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Simpl (Deferred Payment)"
+msgstr "Simpl (udskudt betaling)"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__tax_type
+msgid ""
+"Specify whether taxes are included in the price or added separately for "
+"UrbanPiper orders.\n"
+"- Inclusive: Tax collection by Merchant\n"
+"- Exclusive: Tax collection by Aggregator"
+msgstr ""
+"Angiv, om moms er inkluderet i prisen eller lægges til separat for "
+"UrbanPiper-ordrer.\n"
+"- Inklusive: Moms opkræves af forhandleren\n"
+"- Eksklusive: Moms opkræves af aggregatoren"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Status"
+msgstr "Status"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__delivery_status
+msgid "Status of the order as provided by UrbanPiper."
+msgstr "Ordrestatus som oplyst af UrbanPiper."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Store %(action)s completed on UrbanPiper."
+msgstr "Butik-%(action)s gennemført på UrbanPiper."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__aggregator_lines
+msgid "Store Aggregators"
+msgstr "Butikkens aggregatorer"
+
+#. module: pos_urban_piper
+#: model:ir.model.constraint,message:pos_urban_piper.constraint_pos_urbanpiper_store_urbanpiper_store_identifier_uniq
+msgid "Store ID must be unique to configure the Online Food Delivery Store."
+msgstr ""
+"Butiks-ID skal være unikt for at konfigurere butikken til online madlevering."
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Store Info"
+msgstr "Butiksinfo"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__store_order_count
+msgid "Store Order Count"
+msgstr "Antal butiksordrer"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Store Orders"
+msgstr "Butiksordrer"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__store_product_count
+msgid "Store Product Count"
+msgstr "Antal butiksprodukter"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Store Products"
+msgstr "Butiksprodukter"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Store is Busy"
+msgstr "Butik er optaget"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Store is Closed"
+msgstr "Butik er lukket"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Store menu synced successfully on UrbanPiper.\n"
+msgstr "Butikkens menu er synkroniseret på UrbanPiper.\n"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid ""
+"Store sync failed on UrbanPiper.\n"
+"Error: %(error)s"
+msgstr ""
+"Synkroniseringen af butikken mislykkedes på UrbanPiper.\n"
+"Fejl: %(error)s"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Store sync initiated on UrbanPiper."
+msgstr "Synkronisering af butikken startet på UrbanPiper."
+
+#. module: pos_urban_piper
+#: model:ir.actions.act_window,name:pos_urban_piper.action_pos_urbanpiper_store
+#: model:ir.ui.menu,name:pos_urban_piper.menu_pos_urban_piper_store
+msgid "Stores"
+msgstr "Butikker"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Sync Menu"
+msgstr "Synronisér menu"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__preparation_time
+msgid "Taken Preparation Time"
+msgstr "Anvendt tilberedningstid"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Talabat Code"
+msgstr "Talabat-kode"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Talabat Short Code"
+msgstr "Talabat-kort kode"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_account_tax
+msgid "Tax"
+msgstr "Moms"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__tax_type
+msgid "Tax Type"
+msgstr "Momstype"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_delivery_provider__technical_name
+msgid "Technical name of the provider used by UrbanPiper"
+msgstr "Udbyderens tekniske navn anvendt af UrbanPiper"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/debug/debug_widget.js:0
+msgid "Test Food Delivery Order"
+msgstr "Testordre til levering af måltider"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__use_test_mode
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Test Mode"
+msgstr "Testtilstand"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__partner_id
+msgid "Test order customer"
+msgstr "Kunde til testordre"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__product_id
+msgid "Test order product"
+msgstr "Testordreprodukt"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_test_order_wizard__quantity
+msgid "Test order quantity"
+msgstr "Testordremængde"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"ISO-landekoden med to tegn. \n"
+"Dette felt kan bruges til hurtig søgning."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_res_config_settings__pos_urbanpiper_store_id
+msgid "The Urbanpiper Store, which is used for online food delivery."
+msgstr "UrbanPiper-butikken, der bruges til online madlevering."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_product_template_attribute_line__display_type
+msgid "The display type used in the Product Configurator."
+msgstr "Visningsmåden brugt i Produkt Konfiguratoren."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__minimum_preparation_time
+msgid ""
+"The minimum amount of time the customer must wait for the order to be "
+"prepared."
+msgstr "Den minimale tid, kunden skal vente på, at ordren tilberedes."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__urbanpiper_username
+msgid "The username of the UrbanPiper API account."
+msgstr "Brugernavnet på UrbanPiper-API-kontoen."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/utils/urbanpiper_connector.py:0
+msgid "There are no products to sync."
+msgstr "Der er ingen produkter at synkronisere."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__urbanpiper_synced_json
+msgid "To keep track of synced urbanpiper menu like products, options etc.)"
+msgstr ""
+"Til at holde styr på den synkroniserede UrbanPiper-menu, f.eks. produkter, "
+"valg osv.)"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Today"
+msgstr "I dag"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Total Missmatch"
+msgstr "Samlet antal afvigelser"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "Unavailable"
+msgstr "Ikke tilgængelig"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_urbanpiper_store__store_identifier
+msgid "Unique POS store ID for UrbanPiper (Atlas) integration."
+msgstr "Unikt butiks-ID i kassesystemet til integration med UrbanPiper (Atlas)."
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_order__delivery_identifier
+msgid "Unique delivery ID provided by UrbanPiper."
+msgstr "Unik leverings-ID leveret af UrbanPiper."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_order.py:0
+msgid "Unknown reason"
+msgstr "Ukendt årsag"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "Unsynced Products"
+msgstr "Ikke-synkroniserede produkter"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "Update Store"
+msgstr "Opdatér butik"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Updated"
+msgstr "Opdateret"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+#: model:ir.ui.menu,name:pos_urban_piper.pos_menu_urbanpiper_configuration
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.product_template_only_form_view_inherit_pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_order_form_inherit_pos_urban_piper
+msgid "UrbanPiper"
+msgstr "UrbanPiper"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_urbanpiper_store_aggregator
+msgid ""
+"UrbanPiper Aggregators and their related information for Online Food "
+"Delivery Stores"
+msgstr ""
+"UrbanPiper-aggregatorer og tilhørende oplysninger for online "
+"madleveringsbutikker"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__event_name
+msgid "UrbanPiper Event Name"
+msgstr "UrbanPiper-hændelsesnavn"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_line__urbanpiper_max_qty
+msgid "UrbanPiper Max Qty"
+msgstr "UrbanPiper maks. antal"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_line__urbanpiper_min_qty
+msgid "UrbanPiper Min Qty"
+msgstr "UrbanPiper min. antal"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_line__is_urbanpiper_multi_modifiers
+msgid "UrbanPiper Multi-Modifiers"
+msgstr "UrbanPiper flere tilvalg"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__payment_method_id
+msgid "UrbanPiper Payment Method"
+msgstr "UrbanPiper-betalingsmetode"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order__urbanpiper_printed
+msgid "UrbanPiper Preparation Ticket Printed"
+msgstr "UrbanPiper-tilberedningsbon udskrevet"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_config__urbanpiper_store_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__store_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_res_config_settings__pos_urbanpiper_store_id
+#: model:ir.model.fields,field_description:pos_urban_piper.field_urbanpiper_store_aggregator__store_id
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.pos_urbanpiper_store_product_search_view
+msgid "UrbanPiper Store"
+msgstr "UrbanPiper-butik"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_product__urbanpiper_store_ids
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template__urbanpiper_store_ids
+#: model:ir.model.fields,field_description:pos_urban_piper.field_product_template_attribute_value__urbanpiper_store_ids
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_list
+msgid "UrbanPiper Stores"
+msgstr "UrbanPiper-butikker"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__urbanpiper_synced_json
+msgid "UrbanPiper Sync Metadata"
+msgstr "UrbanPiper-synkroniseringsmetadata"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_order_line__urbanpiper_tax_liability
+msgid "UrbanPiper Tax Liability"
+msgstr "UrbanPiper-momsansvar"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/debug/debug_widget.xml:0
+msgid "UrbanPiper Test Order"
+msgstr "UrbanPiper-testordre"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_urban_piper_webhook
+msgid "UrbanPiper Webhook"
+msgstr "UrbanPiper-webhook"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__webhook_id
+msgid "UrbanPiper Webhook ID"
+msgstr "UrbanPiper-webhook-ID"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urban_piper_webhook__webhook_url
+msgid "UrbanPiper Webhook URL"
+msgstr "UrbanPiper-webhook-URL"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,help:pos_urban_piper.field_pos_config__urbanpiper_store_id
+msgid ""
+"UrbanPiper store linked to this point of sale for handling online delivery "
+"orders"
+msgstr ""
+"UrbanPiper-butik knyttet til dette kassesystem til håndtering af "
+"onlineleveringsordrer"
+
+#. module: pos_urban_piper
+#: model:ir.actions.server,name:pos_urban_piper.cron_update_urban_piper_webhook_urls_ir_actions_server
+msgid "UrbanPiper: Update Webhook URLs"
+msgstr "UrbanPiper: Opdatér webhook-URL'er"
+
+#. module: pos_urban_piper
+#: model:ir.model,name:pos_urban_piper.model_pos_urbanpiper_test_order_wizard
+msgid "Urbanpiper test order wizard"
+msgstr "UrbanPiper-testordre-assistent"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields,field_description:pos_urban_piper.field_pos_urbanpiper_store__urbanpiper_username
+msgid "Username"
+msgstr "Brugernavn"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "Username is required.\n"
+msgstr "Brugernavn er påkrævet.\n"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/screens/ticket_screen/ticket_screen.js:0
+msgid "Variants/Addons out of Stock"
+msgstr "Varianter/udvidelser ikke på lager"
+
+#. module: pos_urban_piper
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template__urbanpiper_meal_type__1
+#: model:ir.model.fields.selection,name:pos_urban_piper.selection__product_template_attribute_value__urbanpiper_meal_type__1
+msgid "Vegetarian"
+msgstr "Vegetarisk"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/components/popups/order_info_popup/order_info_popup.js:0
+msgid "Wallet Credit"
+msgstr "Saldo i tegnebog"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_payment_method.py:0
+msgid ""
+"You cannot archive this payment method because it is linked to a delivery "
+"provider that is configured in a Urbanpiper Store."
+msgstr ""
+"Du kan ikke arkivere denne betalingsmetode, fordi den er knyttet til en "
+"leveringsudbyder, der er konfigureret i en UrbanPiper-butik."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid ""
+"You cannot change the store while its Point of Sale has an active session.\n"
+"Please close the active session first."
+msgstr ""
+"Du kan ikke ændre butikken, mens dens kassesystem har en aktiv session.\n"
+"Luk den aktive session først."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_payment_method.py:0
+msgid ""
+"You cannot delete this payment method because it is linked to a delivery "
+"provider that is configured in a Urbanpiper Store."
+msgstr ""
+"Du kan ikke slette denne betalingsmetode, fordi den er knyttet til en "
+"leveringsudbyder, der er konfigureret i en UrbanPiper-butik."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid ""
+"You cannot delete this store while its session is still open.\n"
+"Please close the active session first."
+msgstr ""
+"Du kan ikke slette denne butik, mens dens session stadig er åben.\n"
+"Luk den aktive session først."
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "creation"
+msgstr "oprettelse"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "deleted"
+msgstr "slettet"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "disabled"
+msgstr "deaktiveret"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.res_config_settings_view_form_pos_urban_piper
+msgid "e.g. Downtown Shop"
+msgstr "f.eks. Butik i centrum"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "e.g. Odoo Cafe - Ahmedabad"
+msgstr "f.eks. Odoo Café - Ahmedabad"
+
+#. module: pos_urban_piper
+#. odoo-javascript
+#: code:addons/pos_urban_piper/static/src/point_of_sale_override/services/pos_store.js:0
+msgid "enabled"
+msgstr "aktiveret"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "errors"
+msgstr "fejl"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "f2d9cdfa227c4296804912e0b31fdce"
+msgstr "f2d9cdfa227c4296804912e0b31fdce"
+
+#. module: pos_urban_piper
+#: model_terms:ir.ui.view,arch_db:pos_urban_piper.view_pos_urbanpiper_store_form
+msgid "minutes"
+msgstr "minutter"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "update"
+msgstr "opdatering"
+
+#. module: pos_urban_piper
+#. odoo-python
+#: code:addons/pos_urban_piper/models/pos_urbanpiper_store.py:0
+msgid "updated"
+msgstr "opdateret"
+
+#~ msgid "Edit"
+#~ msgstr "Redigér"

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Bases: carried by the paid time types and by every rule feeding them -->
+    <record id="MM_REMUNERATION_BASE" model="hr.salary.rule.category">
+        <field name="name">Remuneration Base</field>
+        <field name="code">MM_REMUNERATION_BASE</field>
+        <field name="country_id" ref="base.mm"/>
+        <field name="note">Basic category to compute the net salary: the paid time types and every amount paid to or withheld from the employee.</field>
+    </record>
+
+    <record id="MM_SSB_BASE" model="hr.salary.rule.category">
+        <field name="name">Social Security Base</field>
+        <field name="code">MM_SSB_BASE</field>
+        <field name="country_id" ref="base.mm"/>
+        <field name="note">Total monthly wages bearing the social security contributions: basic salary and the other monthly payments, but not the refunds of work expenses, the travelling allowances, the annual bonus, the festival aids and the service rewards (Social Security Rules, r.60 and r.61). The minimum wage floor and the ceiling are applied by the contribution rules.</field>
+    </record>
+
+    <record id="MM_PIT_TAXABLE" model="hr.salary.rule.category">
+        <field name="name">PIT Taxable Salary</field>
+        <field name="code">MM_PIT_TAXABLE</field>
+        <field name="country_id" ref="base.mm"/>
+        <field name="note">Income under the head salaries: salary, wages, bonus, rewards, fees and perquisites received in lieu of or in addition to the salary (Income Tax Law, s.9). Free housing provided by the employer, refunds of expenses and the severance are not salary.</field>
+    </record>
+
+    <record id="MM_PIT_RECURRING" model="hr.salary.rule.category">
+        <field name="name">PIT Recurring Salary</field>
+        <field name="code">MM_PIT_RECURRING</field>
+        <field name="country_id" ref="base.mm"/>
+        <field name="note">Monthly allowances agreed in the contract: with the monthly wage, they project the salary of the remaining months of the income year to estimate the yearly tax (Income Tax Law, s.16(a)).</field>
+    </record>
+
+    <record id="MM_PIT_EXEMPT" model="hr.salary.rule.category">
+        <field name="name">PIT Non-taxable Payment</field>
+        <field name="code">MM_PIT_EXEMPT</field>
+        <field name="country_id" ref="base.mm"/>
+        <field name="note">Payments to the employee outside the income under the head salaries: casual and non-recurring receipts, compensation for death or injury (Income Tax Law, s.5(a)).</field>
+    </record>
+
+</odoo>

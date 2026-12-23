@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="ai_usage_menu_action" name="Usage"
+              parent="ai_agentic.ai_menu_root" action="ai_usage.ai_usage_action"
+              groups="base.group_system" sequence="35"/>
+
+</odoo>

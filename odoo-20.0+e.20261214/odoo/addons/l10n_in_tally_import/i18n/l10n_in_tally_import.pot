@@ -1,0 +1,499 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_in_tally_import
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 18:28+0000\n"
+"PO-Revision-Date: 2026-12-04 18:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_in_tally_import
+#: model:ir.module.module,description:base.module_l10n_in_tally_import
+msgid ""
+"\n"
+"Import the accounting history of a company from the XML exports of Tally (TallyPrime or Tally.ERP 9).\n"
+"\n"
+"The masters create the accounts, with the groups of Tally as parent accounts, the partners (ledgers under Sundry\n"
+"Debtors and Sundry Creditors), the bank and cash journals, the products (stock items), the analytic accounts\n"
+"(cost centres) and the opening balances.\n"
+"The transactions create one entry per accounting voucher, in one journal per voucher type. The sales, purchases,\n"
+"credit notes and debit notes are invoices and bills with the GST taxes of the Indian localization, in the company\n"
+"or the branch of their GST registration.\n"
+"The bill-wise details reconcile the receivables and payables. The bills on both accounts are transferred by the\n"
+"entries of a Tally Import journal.\n"
+"\n"
+"The files are read and split in the browser, so they can be larger than the upload limit of the server.\n"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model_terms:ir.ui.view,arch_db:l10n_in_tally_import.l10n_in_tally_import_wizard_form
+msgid ""
+"<span colspan=\"2\" class=\"fw-bold\">Import the XML exports of the masters "
+"and transactions of Tally.</span>"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Accounting Settings"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Automatic Balancing Line"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Bill %s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Closing Stock: %s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model,name:l10n_in_tally_import.model_res_company
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__company_id
+msgid "Company"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_res_company__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.xml:0
+msgid "File:"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__id
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_res_company__id
+msgid "ID"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.xml:0
+msgid "Import"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.module.module,summary:base.module_l10n_in_tally_import
+msgid "Import Accounting Data from Tally"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__date_from
+msgid "Import From"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__import_summary_id
+msgid "Import Summary"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.xml:0
+msgid "Import from Tally"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Imported as a journal entry instead of an invoice: %s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.js:0
+msgid "Importing from Tally"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"In Tally, the bill %(bill)s of %(party)s groups %(vouchers)s. In Odoo, the "
+"sales are on the receivable account and the purchases on the payable "
+"account, the other vouchers on the account of the party's group in Tally: "
+"this entry transfers the amounts of the bill on %(accounts)s to %(account)s,"
+" the account of its first invoice, so that the bill is on one account as in "
+"Tally."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"In Tally, the closing stock of %(ledger)s is %(stock)s on %(date)s, and "
+"%(balance)s in Odoo: this entry books the difference on the Closing Stock "
+"account, shown as closing stock by the Indian profit and loss."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"In Tally, the stock of %(ledger)s is %(stock)s on %(date)s, the date of the "
+"opening balances, and %(balance)s in Odoo: the opening balance of the ledger"
+" is its stock on the first day of the books. This entry books the "
+"difference, with the variation of the stock in the fiscal year "
+"%(fiscal_year)s (%(variation)s) on the Closing Stock account, and the one of"
+" the earlier fiscal years in the earnings, like the income and expenses of "
+"their vouchers."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"In Tally, the stock of %(ledger)s is %(stock)s on %(date)s, the opening "
+"stock of the fiscal year %(fiscal_year)s. The Indian profit and loss shows "
+"the balance of the Closing Stock account as closing stock, and its balance "
+"until the day before the period as opening stock: this entry starts it at "
+"the stock of Tally, against the Opening Stock account."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.module.module,shortdesc:base.module_l10n_in_tally_import
+msgid "India - Tally Import"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"Install the Indian fiscal localization on the company before importing from "
+"Tally."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"Its GST nature (%(natures)s) is the one of a %(side)s, unlike its voucher "
+"type, e.g. a debit note for a price increase of a sale."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Opening Balance"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Opening Stock: %s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.xml:0
+msgid "Progress bar"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.js:0
+msgid "Reading the Tally files..."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.xml:0
+msgid "Replace"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"Set the default receivable and payable accounts of the company before "
+"importing Tally ledgers."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"Set the stock valuation account of the company before importing the opening "
+"stock of Tally."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "Stock: %s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/models/res_company.py:0
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+#: model:ir.actions.server,name:l10n_in_tally_import.l10n_in_tally_import_action
+#: model_terms:ir.ui.view,arch_db:l10n_in_tally_import.l10n_in_tally_import_wizard_form
+msgid "Tally Import"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model,name:l10n_in_tally_import.model_l10n_in_tally_import_wizard
+msgid "Tally Import Wizard"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,field_description:l10n_in_tally_import.field_l10n_in_tally_import_wizard__tally_masters
+msgid "Tally Masters"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"Tally marks the GST of this voucher as uncertain: its GST details are "
+"incomplete or don't match, so Tally leaves it out of the GST returns until "
+"they are corrected."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"Tally reports this sale as a supply to a Special Economic Zone, but its "
+"party has no GSTIN."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "The %(voucher_type)s voucher %(name)s is not balanced."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The GST of the voucher (%(voucher_gst)s) doesn't match the GST rates of its "
+"lines (%(computed_gst)s)."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The GSTIN %(gstin)s of the GST registration %(name)s doesn't start with the "
+"code of a state. Create the branch of this registration, with its state and "
+"GSTIN, before importing."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The Opening Stock and Closing Stock accounts of the Indian chart of accounts"
+" are missing: they carry the stock of the ledgers under Stock-in-Hand of "
+"Tally. Restore them before importing."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "The cess on GST is not supported."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The currency %s of Tally doesn't match any currency of Odoo. Set its ISO "
+"code (e.g. USD) as formal name in Tally, and import the masters again."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "The file is not a valid XML export of Tally: %s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.js:0
+msgid ""
+"The files don't contain any data of Tally. Select the XML exports of Tally."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The following cost centres are unknown, import the masters before the transactions:\n"
+"%s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The following ledgers are unknown, import the masters before the transactions:\n"
+"%s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The following stock items are unknown, import the masters before the transactions:\n"
+"%s"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "The group %(group)s of the ledger %(ledger)s is unknown."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The lines of the voucher don't have a GST rate in Tally, and its GST "
+"(%(tax_amount)s) is %(rate)s%% of their amount (%(base_amount)s): there is "
+"no such tax in Odoo."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The opening balances were posted by an earlier import (%s), and their bills "
+"are reconciled: the opening balances of this import can't be added to them."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The opening balances were posted on %(date)s by an earlier import "
+"(%(move)s), but this import has vouchers until that date: import them with "
+"%(next_date)s as import date, to add them to the opening balances."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The stock of the ledger %(ledger)s in Tally can't be booked on %(date)s, in "
+"a locked period (%(lock_dates)s): unlock it to import the stock."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The voucher has amounts in a foreign currency other than the one of its "
+"party."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "The voucher has both IGST and CGST/SGST."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "The voucher has several parties."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The voucher type %s is not in the masters. Select the export of the masters "
+"with the transactions, even if the masters were already imported: the import"
+" reads their voucher types, groups and GST rates."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#: model:ir.model.fields,help:l10n_in_tally_import.field_l10n_in_tally_import_wizard__date_from
+msgid ""
+"The vouchers before this date are imported in the opening balances. Leave "
+"empty to import all the vouchers."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid ""
+"The vouchers of the GST registration %(gstin)s go to the company "
+"%(company)s, which you can't access."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "There is no tax %s in Odoo."
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-javascript
+#: code:addons/l10n_in_tally_import/static/src/tally_import.xml:0
+msgid "Upload"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "no GST"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "purchase"
+msgstr ""
+
+#. module: l10n_in_tally_import
+#. odoo-python
+#: code:addons/l10n_in_tally_import/wizard/tally_import_wizard.py:0
+msgid "sale"
+msgstr ""

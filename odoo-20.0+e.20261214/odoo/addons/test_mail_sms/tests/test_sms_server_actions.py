@@ -1,0 +1,96 @@
+# -*- coding: utf-8 -*-
+# Part of Odoo. See LICENSE file for full copyright and licensing details.
+
+from odoo.addons.base.tests.test_ir_cron import CronMixinCase
+from odoo.addons.sms.tests.common import SMSCommon
+from odoo.addons.test_mail_sms.tests.common import TestSMSRecipients
+from odoo.tests import tagged
+
+
+@tagged('ir_actions')
+@tagged('at_install', '-post_install')  # LEGACY at_install
+class TestServerAction(SMSCommon, TestSMSRecipients, CronMixinCase):
+
+    @classmethod
+    def setUpClass(cls):
+        super(TestServerAction, cls).setUpClass()
+        cls.test_record = cls.env['mail.test.sms'].create({
+            'name': 'Test',
+            'customer_id': cls.partner_1.id,
+        })
+        cls.test_record_2 = cls.env['mail.test.sms'].create({
+            'name': 'Test Record 2',
+            'customer_id': False,
+            'phone_nbr': cls.test_numbers[0],
+        })
+
+        cls.sms_template = cls._create_sms_template('mail.test.sms')
+        cls.action = cls.env['ir.actions.server'].create({
+            'name': 'Test SMS Action',
+            'model_id': cls.env['ir.model']._get('mail.test.sms').id,
+            'state': 'sms',
+            'sms_template_id': cls.sms_template.id,
+            'group_ids': cls.env.ref('base.group_user'),
+        })
+
+    def test_action_sms(self):
+        context = {
+            'active_model': 'mail.test.sms',
+            'active_ids': (self.test_record | self.test_record_2).ids,
+        }
+
+        with self.mockSMSGateway():
+            with self.with_user('employee'), \
+                    self.capture_triggers('sms.ir_cron_sms_scheduler_action') as captured_triggers:
+                self.action.with_user(self.env.user).with_context(**context).run()
+
+            # SMS are queued, not sent within the transaction running the action:
+            # if it is rolled back (e.g. failing automation), nothing has been sent
+            self.assertEqual(self._sms, [])
+            self.assertTrue(captured_triggers.records)
+            self.assertSMSNotification(
+                [{'partner': self.test_record.customer_id, 'state': 'ready'}],
+                'Dear %s this is an SMS.' % self.test_record.display_name,
+                messages=self.test_record.message_ids[0],
+            )
+
+            self.env.ref('sms.ir_cron_sms_scheduler_action').sudo().method_direct_trigger()
+
+        self.assertSMSNotification(
+            [{'partner': self.test_record.customer_id, 'state': 'pending'}],
+            'Dear %s this is an SMS.' % self.test_record.display_name,
+            messages=self.test_record.message_ids[0]
+        )
+        self.assertSMSNotification(
+            [{'partner': self.env['res.partner'],
+              'number': self.test_numbers_san[0],
+              'state': 'pending'}],
+            'Dear %s this is an SMS.' % self.test_record_2.display_name,
+            messages=self.test_record_2.message_ids[0]
+        )
+
+    def test_action_sms_single(self):
+        context = {
+            'active_model': 'mail.test.sms',
+            'active_id': self.test_record.id,
+        }
+
+        with self.mockSMSGateway():
+            # single record with an active_id, as run by automation rules
+            with self.with_user('employee'):
+                self.action.with_user(self.env.user).with_context(**context).run()
+
+            self.assertEqual(self._sms, [])
+            self.assertSMSNotification(
+                [{'partner': self.test_record.customer_id, 'state': 'ready'}],
+                'Dear %s this is an SMS.' % self.test_record.display_name,
+                messages=self.test_record.message_ids[0],
+            )
+
+            self.env.ref('sms.ir_cron_sms_scheduler_action').sudo().method_direct_trigger()
+
+        self.assertSMSNotification(
+            [{'partner': self.test_record.customer_id, 'state': 'pending'}],
+            'Dear %s this is an SMS.' % self.test_record.display_name,
+            messages=self.test_record.message_ids[0],
+        )

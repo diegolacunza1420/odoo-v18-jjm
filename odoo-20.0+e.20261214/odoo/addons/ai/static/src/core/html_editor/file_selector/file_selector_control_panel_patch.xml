@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates>
+    <t t-name="ai_html_editor.FileSelectorControlPanel" t-inherit="html_editor.FileSelectorControlPanel" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('btn-group')]" position="after">
+            <t t-if="this.aiControlPanelProps.allowAI">
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    t-on-click="this.openAIChat"
+                    title="Generate Image with AI"
+                >
+                    <img class="d-block" src="/ai/static/description/icon.png" style="height: 1.5em" alt="AI"/>
+                </button>
+            </t>
+        </xpath>
+    </t>
+</templates>
